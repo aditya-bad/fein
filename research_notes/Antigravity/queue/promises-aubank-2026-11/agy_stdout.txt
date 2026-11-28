@@ -1,0 +1,28 @@
+I have launched eight parallel research passes—one for each earnings call transcript—to extract every forward-looking, measurable management promise with verbatim quotes and exact page/line references. I will compile, verify, and normalize the results once all transcripts have been processed.
+Waiting for the remaining seven transcripts to finish processing (1 of 8 completed: Q2 FY27 / Oct 2026).
+2 of 8 transcripts completed (Q4 FY26 / Apr 2026 and Q2 FY27 / Oct 2026); waiting for the remaining six.
+3 of 8 transcripts completed (Q3 FY26 / Jan 2026, Q4 FY26 / Apr 2026, Q2 FY27 / Oct 2026); waiting for the remaining five.
+4 of 8 transcripts completed (all four 2026 filings done); waiting for the four 2025 transcripts.
+5 of 8 transcripts completed (Q1 FY26 / Jul 2025 plus all four 2026 filings); waiting for the remaining three transcripts.
+6 of 8 transcripts completed (Q1 FY26 through Q2 FY27); waiting for the remaining two transcripts (Q3 FY25 / Jan 2025 and Q4 FY25 / Apr 2025).
+7 of 8 transcripts completed; waiting for the final transcript (Q3 FY25 / Jan 2025).
+Extracted **249** forward-looking, measurable management promises across all eight AU Small Finance Bank earnings call transcripts and verified JSONL schema validity, verbatim accuracy, and exact per-call counts.
+
+### Output Files
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/promises.jsonl) — 249 single-line JSON objects (`{"call_date","speaker","quote","category","metric","target","deadline","page_or_line"}`), ordered chronologically by conference call date and line number, with `"not in the documents"` where no explicit deadline was stated.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/summary.md) — Per-call promise counts and the 3 most important management promises per call with verbatim quotes and `=== PAGE n ===` / line citations.
+
+### Per-Call Counts
+| Quarter | Call Date | Transcript File | Promises |
+|---|---|---|---:|
+| Q3 FY25 | 2025-01-24 | [AUBANK_TR_2025-01-31.txt](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/docs/AUBANK_TR_2025-01-31.txt) | 47 |
+| Q4 FY25 | 2025-04-22 | [AUBANK_TR_2025-04-29.txt](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/docs/AUBANK_TR_2025-04-29.txt) | 48 |
+| Q1 FY26 | 2025-07-19 | [AUBANK_TR_2025-07-25.txt](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/docs/AUBANK_TR_2025-07-25.txt) | 40 |
+| Q2 FY26 | 2025-10-17 | [AUBANK_TR_2025-10-18.txt](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/docs/AUBANK_TR_2025-10-18.txt) | 35 |
+| Q3 FY26 | 2026-01-20 | [AUBANK_TR_2026-01-22.txt](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/docs/AUBANK_TR_2026-01-22.txt) | 32 |
+| Q4 FY26 | 2026-04-27 | [AUBANK_TR_2026-04-29.txt](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/docs/AUBANK_TR_2026-04-29.txt) | 18 |
+| Q1 FY27 | 2026-07-25 | [AUBANK_TR_2026-07-28.txt](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/docs/AUBANK_TR_2026-07-28.txt) | 15 |
+| Q2 FY27 | 2026-10-24 | [AUBANK_TR_2026-10-28.txt](file:///home/aditya/Desktop/money/agy-work/q/jc886f72d05/docs/AUBANK_TR_2026-10-28.txt) | 14 |
+| **Total** | | | **249** |
+
+--stderr--

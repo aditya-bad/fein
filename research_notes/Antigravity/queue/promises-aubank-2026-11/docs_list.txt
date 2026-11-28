@@ -1,0 +1,8 @@
+docs/AUBANK_TR_2025-01-31.txt
+docs/AUBANK_TR_2025-04-29.txt
+docs/AUBANK_TR_2025-07-25.txt
+docs/AUBANK_TR_2025-10-18.txt
+docs/AUBANK_TR_2026-01-22.txt
+docs/AUBANK_TR_2026-04-29.txt
+docs/AUBANK_TR_2026-07-28.txt
+docs/AUBANK_TR_2026-10-28.txt
