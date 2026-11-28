@@ -1,0 +1,11 @@
+I have completed the skeptical long-term investor review using only the five provided documents and written both outputs in the workspace folder:
+
+- **[second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/jc927531f72/second_opinion.md)** — Covers all five requested sections with `=== PAGE n ===` and section citations for every claim (and explicitly notes `'not in the documents'` where figures such as current stock price/market cap, BioForLife acquisition price, consolidated FY26 R&D, and minority-buyout pricing formulas are undisclosed).
+- **[facts.csv](file:///home/aditya/Desktop/money/agy-work/q/jc927531f72/facts.csv)** — Contains 50 verified, source-cited factual records (`claim,value,page,document`) backing the analysis.
+
+### Key Highlights from the Review
+- **Earnings & cash-flow divergence:** FY26 Adjusted EBITDA (ex-ESOP) rose 59.6% to ₹7,025 Mn, yet operating cash flow fell 6.3% YoY to ₹3,229.13 Mn (46.0% conversion; 44.2% in H1 FY27), while 60.9% of FY26 consolidated PAT came from two 60%-owned subsidiaries (APPCO USA and Karizoo Spain, with 21.1% NCI profit leakage and a one-off Q2 FY26 US CGT exclusivity boost).
+- **Governance, RPT & accounting red flags:** Pre-merger ₹740 Mn bonus accrual / ₹730 Mn FY26 payout to the MD & Group CEO alongside removal of vesting hurdles on 1.53 Cr founder warrants; Q1 FY27 grant of 1.3 Cr ESOPs lifting FY27 ESOP cost to ₹148–149 Cr; ₹60 Mn current asset balance with newly added related party Aterna Labs; direct CG Report contradiction on ₹13.24 Mn in professional/consultancy fees to two NEDs/their entity; ₹561.63 Mn capitalization of contract cost assets (Note 10); Rule 11(g) database-level audit trail modification; and ₹293.3 Cr of 11.3%–12.35% bullet debt maturing in April 2027.
+- **5-year 3x probability:** **15%**, reflecting rich implied valuation on the ₹230 Q1 FY27 reference price (~10% warrant/ESOP dilution, ~57x FY26 Diluted EPS), back-end loaded FY29–FY30+ launches, Carlyle's remaining PE exit overhang, unpriced minority buyouts, and weak cash conversion.
+
+--stderr--

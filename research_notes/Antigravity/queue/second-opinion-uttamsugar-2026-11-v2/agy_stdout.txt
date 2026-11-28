@@ -1,0 +1,5 @@
+Let me read the Corporate Governance report and MD&A (pages 55–70).
+
+--stderr--
+error: Third-party quota reached. Please switch to Gemini models or upgrade your subscription to increase your limits. Resets in 4h57m16s. (response may be truncated)
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Third-party quota reached. Please switch to Gemini models or upgrade your subscription to increase your limits. Resets in 4h57m16s.","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"be35122b-70d3-4810-8374-59fdcacb9550-43"}
