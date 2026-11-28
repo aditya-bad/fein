@@ -3,7 +3,7 @@
 Task cloud-20261128-1844-9. Stage 3 (signals: promise tracker). Research, not SEBI-registered advice.
 
 - **Model: Gemini 4 Neon (High)** (agy settings.json default; confirmed in every run log as `model override ... "Gemini 4 Neon (High)"`.
-  It was **not Hydrogen**. The only lighter model in the logs is agy's built-in safety monitor, `MODEL_TIER_FLASH_LITE`.) Effort: High (the "(High)" variant).
+  It was **not Hydrogen**. The only lighter model in the logs is agy's built-in safety monitor, `MODEL_TIER_FLASH_LITE`.) Effort: High (the "(High)" variant). There are no Hydrogen outputs to mark "not scored": none of these runs used Hydrogen.
 - Command: `agy --sandbox -p "<prompt>"` per transcript, run by `run_all.sh`. Same instruction as the SKIPPER test
   (`../../Promise tracker pilot/antigravity_test_2026-11-28/agy_prompt.txt`). Only the transcript was in the folder.
 - Transcripts: NSE public PDFs -> `pdftotext -layout` (pipeline fetch.py). INTELLECT's Q4FY26 NSE filing is a cover letter
