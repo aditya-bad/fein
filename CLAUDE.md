@@ -71,6 +71,24 @@ Claude usage is the scarce resource; Antigravity (agy on the Pi, Google's quota)
 - **Keep a usage reserve for the Pi's scheduled/monitoring work:** at most 1 cloud subagent at a time unless the user asks for more;
   stop and save state when a limit warning appears.
 
+## agy queue model & limit process (user decision, 29-Nov-2026 — EVERY agent follows this)
+One queue (`comms/agy_queue/`), two workers on the Pi (`tools/agyq/run_queue.py --lane gemini|fallback`; timers
+`fein-agyq` at :00/15 and `fein-agyq-fb` at :07/15). Jobs run **one at a time per worker, never handed out in batches**.
+Example queue A B C D E F G H I:
+1. **Gemini 4 Neon (High) does the work** while its pool has room (`python3 tools/agyq/quota.py` reads `agy /usage`).
+2. **Gemini runs out while on E:** E is *reserved for Gemini* (only Gemini resumes it). The **fallback = Claude Opus 5.5 High**
+   takes F, then G, then H … one at a time, continuously, while Gemini is exhausted. No Sonnet, no other models.
+3. **Gemini comes back while Opus is on H:** Gemini resumes E at once (in parallel); Opus finishes H; then Opus stops and
+   Gemini continues with I.
+4. **Opus runs out while on H:** H is *reserved for Opus*; Gemini skips H and takes I. When the Claude pool is back, Opus
+   finishes **only H**, then cools down.
+5. **One Opus 5-hour block, ever:** the fallback ends for good when Gemini is back, when its own pool runs low, or 5 h after it
+   started (`~/fein-data/agyq_fallback.json`, status `spent`). The next Gemini outage just waits for the reset. Only the user
+   re-enables the fallback (they will decide after seeing Opus-vs-Gemini job counts; every `.done.json` records lane + model).
+6. A run that hits a usage limit is never marked done/failed — it stays pending (reserved as above) and is retried after the reset.
+   Claude sessions keep a quota watch (`quota.py --watch 600` under Monitor) and re-trigger missing work after a reset.
+Don't add lanes, workers, models or batch sizes without the user's OK.
+
 ## Work-pacing rule
 Default to 2–3 subagents at a time, as a pipeline: finish tasks, then start the next (lesson L23). This is Claude's judgment call, not a hard cap: use more when tasks are small or the limit has headroom, fewer when tasks are heavy.
 

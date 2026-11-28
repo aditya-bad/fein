@@ -92,6 +92,16 @@ def unreserve(jid):
     try: os.remove(os.path.join(STATE, jid + ".reserved_gemini"))
     except FileNotFoundError: pass
 
+def reserved_fb(jid): return os.path.exists(os.path.join(STATE, jid + ".reserved_fallback"))
+
+def reserve_for_fallback(jid):
+    """H: a job the fallback was running when ITS pool ran out. Gemini skips it; only the fallback finishes it later."""
+    os.makedirs(STATE, exist_ok=True); open(os.path.join(STATE, jid + ".reserved_fallback"), "w").write(dt.datetime.now().isoformat())
+
+def unreserve_fb(jid):
+    try: os.remove(os.path.join(STATE, jid + ".reserved_fallback"))
+    except FileNotFoundError: pass
+
 def fb_state():
     try: return json.load(open(FALLBACK_STATE))
     except Exception: return {"status": "unused"}
@@ -233,6 +243,7 @@ def selftest():
     keep = STATE; STATE = tempfile.mkdtemp()
     claim("job-a", "gemini"); assert claimed("job-a"); unclaim("job-a"); assert not claimed("job-a")
     reserve_for_gemini("job-e"); assert reserved("job-e"); unreserve("job-e"); assert not reserved("job-e")
+    reserve_for_fallback("job-h"); assert reserved_fb("job-h") and not reserved("job-h"); unreserve_fb("job-h"); assert not reserved_fb("job-h")
     json.dump({"pid": 999999999}, open(os.path.join(STATE, "job-dead.claim"), "w")); assert not claimed("job-dead")
     shutil.rmtree(STATE); STATE = keep
     print("selftest ok")
@@ -256,12 +267,30 @@ if __name__ == "__main__":
     if lane == "gemini":
         if g_st == "low":
             log(f"quota: Gemini {g_pct}% left, resets {quota.fmt(g_reset)}; {len(jobs)} job(s) pending"); sys.exit(0)
+        jobs = [j for j in jobs if not reserved_fb(j["id"])]                                     # H waits for the fallback
+        if not jobs: log("only a job reserved for the fallback (H) is left"); sys.exit(0)
         jobs.sort(key=lambda j: (not reserved(j["id"]), -int(j.get("priority", 50)), j["id"]))   # the interrupted job E first
         cmd = shlex.split(AGYQ_CMD)
     else:
         st = fb_state()
+        owed = [j for j in jobs if reserved_fb(j["id"])]
         if st.get("status") == "spent":
-            log("fallback: already used its one 5-hour block; waiting for Gemini only"); sys.exit(0)
+            if not owed:
+                log("fallback: already used its one 5-hour block; waiting for Gemini only"); sys.exit(0)
+            c_st, c_pct, c_reset = quota.pool_state(u, "claude") if u else ("unknown", None, None)
+            if c_st != "ok":
+                log(f"fallback: owes {owed[0]['id']} but the Claude pool is {c_st} (resets {quota.fmt(c_reset)})"); sys.exit(0)
+            j = owed[0]; cmd = cmd_for(FALLBACK_MODEL)                     # finish ONLY H, then cool down for good
+            log(f"fallback: Claude pool back -> finishing only {j['id']}")
+            if dry:
+                run_job(j, dry=True, cmd=cmd, lane=lane); sys.exit(0)
+            claim(j["id"], lane)
+            try: d = run_job(j, cmd=cmd, lane=lane)
+            finally: unclaim(j["id"])
+            if d != "limit":
+                unreserve_fb(j["id"])
+                if d: sync_push(f"agy queue (fallback, owed job): {j['id']} {d['status']}")
+            sys.exit(0)
         if g_st == "unknown":
             log("fallback: agy /usage did not answer; doing nothing this tick"); sys.exit(0)
         if g_st != "low":
@@ -278,7 +307,7 @@ if __name__ == "__main__":
                 log("fallback: block finished; stopping until Gemini is back (and not using fallback again)"); sys.exit(0)
         elif c_st == "low":
             log("fallback: Claude pool already low; not starting"); sys.exit(0)
-        jobs = [j for j in jobs if not reserved(j["id"])]          # never take E
+        jobs = [j for j in jobs if not reserved(j["id"]) and not reserved_fb(j["id"])]          # never take E
         if not jobs: log("fallback: only jobs reserved for Gemini are left"); sys.exit(0)
         if st.get("status") != "active" and not dry:
             fb_set(status="active", started=dt.datetime.now().isoformat(timespec="seconds"), model=FALLBACK_MODEL)
@@ -296,7 +325,9 @@ if __name__ == "__main__":
         if lane == "gemini":
             reserve_for_gemini(j["id"])            # E: only Gemini resumes it
         else:
-            fb_set(status="spent", ended=dt.datetime.now().isoformat(timespec="seconds"), why="Claude pool hit its limit")
+            reserve_for_fallback(j["id"])          # H: Gemini skips it; only the fallback finishes it when its pool is back
+            fb_set(status="spent", ended=dt.datetime.now().isoformat(timespec="seconds"), why="Claude pool hit its limit",
+                   owed=j["id"])
         sys.exit(0)
     if lane == "gemini":
         unreserve(j["id"])
