@@ -68,6 +68,17 @@ def pending():
         jobs.append(j)
     return sorted(jobs, key=lambda j: (-int(j.get("priority", 50)), j["id"]))
 
+def add_page_markers(t):
+    """'=== PAGE n ===' at each form feed (prompts ask for page citations) and squeeze layout padding (Pi, 28-Nov-2026)."""
+    pages = open(t, errors="replace").read().split("\f")
+    txt = "".join(f"\n=== PAGE {i + 1} ===\n" + pg for i, pg in enumerate(pages) if pg.strip())
+    txt = re.sub(r"[ \t]{3,}", "   ", txt); txt = re.sub(r"\n{3,}", "\n\n", txt)
+    open(t, "w").write(txt)
+
+GREP_RULE = ("Page breaks are marked '=== PAGE n ==='. To search large files you may run grep, but only as ONE plain command "
+             "with no pipes (|), no redirects (>), no && or ;, and no other programs, e.g. grep -n -i -m 40 'related party' "
+             "docs/FILE.txt (agy print mode denies anything else). Otherwise use your file-reading tool. Do not access the internet.")
+
 def fetch(step, docs):
     if step.get("source") != "nse" or step.get("what") not in WHAT or not re.match(r"^[A-Z0-9&-]{1,20}$", step.get("symbol", "")):
         raise ValueError(f"fetch step not allowed: {step}")
@@ -84,6 +95,7 @@ def fetch(step, docs):
         t = p[:-4] + ".txt"
         subprocess.run(["pdftotext", "-layout", p, t], capture_output=True, timeout=300)
         if os.path.exists(t):
+            add_page_markers(t)
             out.append(os.path.relpath(t, docs))
     return out
 
@@ -101,7 +113,7 @@ def run_job(j, dry=False):
             log("fetch failed", s, e)
     prompt = (j["prompt"].strip() + "\n\nThe documents are text files under ./docs (list below). Work only in this folder. "
               "Write your outputs as files in this folder (" + ", ".join(j.get("outputs", ["*.md"])) + "). "
-              "Quote page/section for every claim; write 'not in the documents' instead of guessing.\nFiles:\n- " +
+              "Quote page/section for every claim; write 'not in the documents' instead of guessing.\n" + GREP_RULE + "\nFiles:\n- " +
               "\n- ".join(fetched or ["(none fetched)"]))
     open(os.path.join(wdir, "PROMPT.md"), "w").write(prompt)
     t0 = time.time(); rc = None; err = ""
@@ -130,6 +142,10 @@ def run_job(j, dry=False):
 def selftest():
     j = {"id": "x-1", "fetch": [{"source": "nse", "what": "transcripts", "symbol": "ABC", "keep": 2}], "prompt": "p"}
     assert ID_RE.match(j["id"]) and not ID_RE.match("../etc")
+    import tempfile
+    tf = tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False); tf.write("p1 a      b\fp2"); tf.close()
+    add_page_markers(tf.name); txt = open(tf.name).read(); os.unlink(tf.name)
+    assert "=== PAGE 1 ===" in txt and "=== PAGE 2 ===" in txt and "      " not in txt
     for bad in ({"source": "nse", "what": "rm -rf", "symbol": "A"}, {"source": "web", "what": "transcripts", "symbol": "A"},
                 {"source": "nse", "what": "transcripts", "symbol": "a;b"}):
         try: fetch(bad, "/tmp"); raise AssertionError("should refuse")
