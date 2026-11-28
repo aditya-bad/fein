@@ -1,0 +1,8 @@
+docs/IOLCP_TR_2025-05-27.txt
+docs/IOLCP_TR_2025-08-13.txt
+docs/IOLCP_TR_2025-11-19.txt
+docs/IOLCP_TR_2026-02-18.txt
+docs/IOLCP_TR_2026-05-28.txt
+docs/IOLCP_TR_2026-08-20.txt
+docs/IOLCP_TR_2026-09-17.txt
+docs/IOLCP_TR_2026-11-05.txt

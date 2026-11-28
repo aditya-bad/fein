@@ -1,0 +1,22 @@
+I have read the first four earnings call transcripts (Q4 FY25 through Q3 FY26). Next, I will read the remaining four transcripts (May 2026 through November 2026) so I can extract every measurable forward-looking management promise across all eight calls.
+I have read the remaining four transcripts (Q4 FY26 through Q2 FY27, including the September 2026 Business Update Call) and extracted all forward-looking, measurable management promises across all eight calls. Next, I will write `promises.jsonl` and `summary.md` to the workspace folder and verify their contents.
+Extracted **122** forward-looking, measurable management promises across all 8 IOL Chemicals and Pharmaceuticals Limited transcripts and saved the outputs in the workspace folder:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/promises.jsonl) — 122 JSON objects (one per line) with exact schema `{"call_date","speaker","quote","category","metric","target","deadline","page_or_line"}`, verbatim quotes, and `PAGE n, lines x-y` references (using `"not in the documents"` where a deadline was not stated).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/summary.md) — Per-call promise counts, the 3 most important promises for each call with page/line citations, and a cross-call revision summary.
+
+### Promise Counts by Call
+
+| Call Date | Transcript | Promises |
+|-----------|------------|---------:|
+| 2025-05-20 | [IOLCP_TR_2025-05-27.txt](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/docs/IOLCP_TR_2025-05-27.txt) | 9 |
+| 2025-08-08 | [IOLCP_TR_2025-08-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/docs/IOLCP_TR_2025-08-13.txt) | 18 |
+| 2025-11-13 | [IOLCP_TR_2025-11-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/docs/IOLCP_TR_2025-11-19.txt) | 14 |
+| 2026-02-12 | [IOLCP_TR_2026-02-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/docs/IOLCP_TR_2026-02-18.txt) | 16 |
+| 2026-05-22 | [IOLCP_TR_2026-05-28.txt](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/docs/IOLCP_TR_2026-05-28.txt) | 18 |
+| 2026-08-13 | [IOLCP_TR_2026-08-20.txt](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/docs/IOLCP_TR_2026-08-20.txt) | 14 |
+| 2026-09-11 | [IOLCP_TR_2026-09-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/docs/IOLCP_TR_2026-09-17.txt) | 13 |
+| 2026-11-02 | [IOLCP_TR_2026-11-05.txt](file:///home/aditya/Desktop/money/agy-work/q/j416935b0fe/docs/IOLCP_TR_2026-11-05.txt) | 20 |
+| **Total** | **8 transcripts** | **122** |
+
+--stderr--
