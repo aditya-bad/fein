@@ -131,3 +131,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 - 28-Nov-2026 22:10 IST (Pi): Antigravity-first rule in effect. agy model confirmed Neon High (user: keep). 9-concall promise extraction (130 items, 0 invented quotes) and HARSHA/SHK second opinions (grep-only allow, user decision) pushed to research_notes/Antigravity/. Watcher 300 s. Queued: lender data job (cloud-20261128-2040-12). Open: Monday pledge re-check.
 - 28-Nov-2026: agy confirmed on Gemini 4 Neon High (user keeps it). agy vs pipeline promise overlap ~54–65% over 9 calls (crude match); hand-check GREENLAM Nov + INTELLECT Jul next. Lender AR job sent blind (15 lenders, FY2016 ARs).
 
+- 28-Nov-2026: user said work slowed after the Pi. Built agy job queue (tools/agyq), seeded 10 jobs (6 blind second opinions, 4 promise ledgers); Pi installing timer. L59.
+

@@ -463,3 +463,9 @@ and ranked poorly (AUC 0.60 < 0.65 bar) → not adopted; lender cards keep the c
 WHOLESALE (34% vs 22%); fast growth and high yield pointed the WRONG way in 2016–23 (growers were winners). Post-hoc: on *permanent*
 blow-ups the model ranks well (AUC 0.69/0.77) → next prereg on fresh cohorts. The real signals (GNPA, credit cost, CET1, ALM, CP share)
 need annual-report/Pillar-3 PDFs — a job for the Pi (Indian IP) + Antigravity reading, not screener.
+
+## L59 (2026-11-28) — Plumbing ate the week; the extra workforce must run without Claude in the loop
+User: "after the Pi came you are not proactively learning… I thought we'd accelerate but it's the opposite." True: most of
+26–28 Nov went to Pi setup, mailbox, permissions, and Claude usage limits stalled research, while Antigravity sat idle.
+Fix: an agy JOB QUEUE on the Pi (tools/agyq, systemd timer every 15 min) runs research jobs back-to-back on Google's quota with
+no Claude usage; Claude only adds jobs and reviews outputs in batches (scheduled check-ins). Rule: always keep ≥5 jobs queued.
