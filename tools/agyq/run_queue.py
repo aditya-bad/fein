@@ -138,6 +138,12 @@ def filing_key(p):
     m = re.search(r"_(\d{2})(\d{2})(20\d{2})(\d{6})(?!\d)", os.path.basename(p))
     return (1, m.group(3) + m.group(2) + m.group(1) + m.group(4)) if m else (0, str(os.path.getmtime(p)))
 
+def work_name(jid):
+    """Neutral agy folder name, no dates (29-Nov-2026): with '...-2026-11' folders agy merged the folder's date with a doc's
+    date ('...-2026-10-07.txt') into a path outside its workspace -> read_file denied (AUTOAXLES v2/v3, UTTAMSUGAR)."""
+    import hashlib
+    return "j" + hashlib.sha1(jid.encode()).hexdigest()[:10]
+
 def add_page_markers(t):
     """'=== PAGE n ===' at each form feed (prompts ask for page citations) and squeeze layout padding (Pi, 28-Nov-2026)."""
     pages = open(t, errors="replace").read().split("\f")
@@ -176,7 +182,7 @@ def fetch(step, docs):
 
 def run_job(j, dry=False, cmd=None, lane="gemini"):
     cmd = cmd or shlex.split(AGYQ_CMD)
-    wid = j["id"]; wdir = os.path.join(WORK, "q", wid); docs = os.path.join(wdir, "docs")
+    wid = j["id"]; wdir = os.path.join(WORK, "q", work_name(wid)); docs = os.path.join(wdir, "docs")
     started = dt.datetime.now().isoformat(timespec="seconds")
     if dry:
         log("DRY", wid, "lane:", lane, "fetch:", j.get("fetch"), "cmd:", " ".join(cmd)); return
@@ -237,6 +243,7 @@ def selftest():
                 {"source": "nse", "what": "transcripts", "symbol": "a;b"}):
         try: fetch(bad, "/tmp"); raise AssertionError("should refuse")
         except ValueError: pass
+    assert re.fullmatch(r"j[0-9a-f]{10}", work_name("second-opinion-uttamsugar-2026-11"))
     c = cmd_for("claude-opus-5-5-high")
     assert c[c.index("--model") + 1] == "claude-opus-5-5-high" and c.count("--model") == 1, c
     global STATE

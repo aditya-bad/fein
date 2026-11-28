@@ -12,5 +12,6 @@
   "PROMPT.md",
   "agy_stdout.txt"
  ],
- "error": ""
+ "error": "",
+ "note": "read_file denied: agy merged the dated folder name with the doc date into a path outside its workspace; fixed with neutral folder names; re-queued as -v2"
 }
