@@ -52,6 +52,61 @@ def sync_push(msg):
         time.sleep(2 ** (i + 1))
     log("ERROR: push failed")
 
+# --- lanes (29-Nov-2026, user's rules) -------------------------------------------------------------------------------
+# gemini   : the main worker (Neon High). Runs only while the Gemini pool has room. Picks jobs RESERVED for it first
+#            (a job interrupted by the Gemini limit, "E"), then the queue in order.
+# fallback : Claude Opus 5.5 High, only while Gemini is exhausted, never takes a reserved job, one job at a time
+#            (F, G, H ...), and is used for ONE 5-hour block in total: it stops for good once Gemini is back, once its own
+#            pool runs low, or 5 h after it started. Re-enable only by the user (delete or edit FALLBACK_STATE).
+STATE = os.path.join(WORK, "q", ".state")
+FALLBACK_STATE = os.path.expanduser(os.environ.get("AGYQ_FALLBACK_STATE", "~/fein-data/agyq_fallback.json"))
+FALLBACK_MODEL = os.environ.get("AGYQ_FALLBACK_MODEL", "claude-opus-5-5-high")
+FALLBACK_HOURS = 5
+
+def _alive(pid):
+    try: os.kill(int(pid), 0); return True
+    except Exception: return False
+
+def claimed(jid):
+    f = os.path.join(STATE, jid + ".claim")
+    if not os.path.exists(f): return False
+    try: c = json.load(open(f))
+    except Exception: return False
+    return _alive(c.get("pid", 0))
+
+def claim(jid, lane):
+    os.makedirs(STATE, exist_ok=True)
+    json.dump({"lane": lane, "pid": os.getpid(), "at": dt.datetime.now().isoformat(timespec="seconds")},
+              open(os.path.join(STATE, jid + ".claim"), "w"))
+
+def unclaim(jid):
+    try: os.remove(os.path.join(STATE, jid + ".claim"))
+    except FileNotFoundError: pass
+
+def reserved(jid): return os.path.exists(os.path.join(STATE, jid + ".reserved_gemini"))
+
+def reserve_for_gemini(jid):
+    os.makedirs(STATE, exist_ok=True); open(os.path.join(STATE, jid + ".reserved_gemini"), "w").write(dt.datetime.now().isoformat())
+
+def unreserve(jid):
+    try: os.remove(os.path.join(STATE, jid + ".reserved_gemini"))
+    except FileNotFoundError: pass
+
+def fb_state():
+    try: return json.load(open(FALLBACK_STATE))
+    except Exception: return {"status": "unused"}
+
+def fb_set(**k):
+    st = fb_state(); st.update(k); os.makedirs(os.path.dirname(FALLBACK_STATE), exist_ok=True)
+    json.dump(st, open(FALLBACK_STATE, "w"), indent=1); return st
+
+def cmd_for(model):
+    """AGYQ_CMD with its --model replaced (or added)."""
+    parts = shlex.split(AGYQ_CMD)
+    if "--model" in parts: parts[parts.index("--model") + 1] = model
+    else: parts[1:1] = ["--model", model]
+    return parts
+
 def pending():
     jobs = []
     for f in glob.glob(os.path.join(Q, "*.json")):
@@ -63,7 +118,7 @@ def pending():
             log("bad job file", f, e); continue
         if not ID_RE.match(j.get("id", "")) or os.path.basename(f) != j["id"] + ".json":
             log("skip: id/filename mismatch", f); continue
-        if os.path.exists(os.path.join(Q, j["id"] + ".done.json")):
+        if os.path.exists(os.path.join(Q, j["id"] + ".done.json")) or claimed(j["id"]):
             continue
         jobs.append(j)
     return sorted(jobs, key=lambda j: (-int(j.get("priority", 50)), j["id"]))
@@ -109,11 +164,12 @@ def fetch(step, docs):
             out.append("docs/" + os.path.basename(t))
     return out
 
-def run_job(j, dry=False):
+def run_job(j, dry=False, cmd=None, lane="gemini"):
+    cmd = cmd or shlex.split(AGYQ_CMD)
     wid = j["id"]; wdir = os.path.join(WORK, "q", wid); docs = os.path.join(wdir, "docs")
     started = dt.datetime.now().isoformat(timespec="seconds")
     if dry:
-        log("DRY", wid, "fetch:", j.get("fetch"), "cmd:", AGYQ_CMD); return
+        log("DRY", wid, "lane:", lane, "fetch:", j.get("fetch"), "cmd:", " ".join(cmd)); return
     os.makedirs(docs, exist_ok=True)
     fetched = []
     for s in j.get("fetch", []):
@@ -128,7 +184,7 @@ def run_job(j, dry=False):
     open(os.path.join(wdir, "PROMPT.md"), "w").write(prompt)
     t0 = time.time(); rc = None; err = ""
     try:
-        r = subprocess.run(shlex.split(AGYQ_CMD) + [prompt], cwd=wdir, capture_output=True, text=True,
+        r = subprocess.run(cmd + [prompt], cwd=wdir, capture_output=True, text=True,
                            timeout=60 * int(j.get("timeout_min", 60)))
         rc = r.returncode; open(os.path.join(wdir, "agy_stdout.txt"), "w").write(r.stdout[-200000:] + "\n--stderr--\n" + r.stderr[-20000:])
     except subprocess.TimeoutExpired:
@@ -145,11 +201,13 @@ def run_job(j, dry=False):
     produced = [c for c in copied if c not in ("PROMPT.md", "agy_stdout.txt")]
     so = open(os.path.join(wdir, "agy_stdout.txt"), errors="replace").read() if os.path.exists(os.path.join(wdir, "agy_stdout.txt")) else ""
     if not produced and re.search(r"quota|rate.?limit|RESOURCE_EXHAUSTED|limit reached|exceeded your", so, re.I):
-        log("job", wid, "hit the agy usage limit: left PENDING for a retry after the reset"); return None
+        log("job", wid, lane, "hit the agy usage limit: left PENDING for a retry"); return "limit"
     status = "done" if rc == 0 and produced else (f"failed:{rc}" if rc != 0 else "failed:no_output")  # 28-Nov: rc 0 + no files = failure
     done = {"id": wid, "status": status, "started": started,
             "finished": dt.datetime.now().isoformat(timespec="seconds"), "minutes": round((time.time() - t0) / 60, 1),
-            "agy_cmd": AGYQ_CMD.split(" -p")[0], "docs": len(fetched), "files": sorted(set(copied)), "error": err}
+            "lane": lane, "model": cmd[cmd.index("--model") + 1] if "--model" in cmd else "agy default",
+            "agy_cmd": " ".join(cmd[:-1] if cmd and cmd[-1] == "-p" else cmd), "docs": len(fetched),
+            "files": sorted(set(copied)), "error": err}
     json.dump(done, open(os.path.join(Q, wid + ".done.json"), "w"), indent=1)
     log("job", wid, done["status"], done["minutes"], "min")
     return done
@@ -169,6 +227,14 @@ def selftest():
                 {"source": "nse", "what": "transcripts", "symbol": "a;b"}):
         try: fetch(bad, "/tmp"); raise AssertionError("should refuse")
         except ValueError: pass
+    c = cmd_for("claude-opus-5-5-high")
+    assert c[c.index("--model") + 1] == "claude-opus-5-5-high" and c.count("--model") == 1, c
+    global STATE
+    keep = STATE; STATE = tempfile.mkdtemp()
+    claim("job-a", "gemini"); assert claimed("job-a"); unclaim("job-a"); assert not claimed("job-a")
+    reserve_for_gemini("job-e"); assert reserved("job-e"); unreserve("job-e"); assert not reserved("job-e")
+    json.dump({"pid": 999999999}, open(os.path.join(STATE, "job-dead.claim"), "w")); assert not claimed("job-dead")
+    shutil.rmtree(STATE); STATE = keep
     print("selftest ok")
 
 if __name__ == "__main__":
@@ -177,14 +243,61 @@ if __name__ == "__main__":
     if "--list" in a:
         for j in pending(): print(j.get("priority", 50), j["id"], "-", j.get("title", ""))
         sys.exit(0)
+    lane = a[a.index("--lane") + 1] if "--lane" in a else "gemini"
+    assert lane in ("gemini", "fallback"), lane
+    dry = "--dry-run" in a
     sync_pull()
     jobs = pending()
     if not jobs: log("queue empty"); sys.exit(0)
-    if "--dry-run" not in a and "--ignore-quota" not in a:
-        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        import quota  # 28-Nov-2026: don't start (and burn) a job while the Gemini limit is used up
-        st, pct, reset = quota.gemini_state(quota.usage())
-        if st == "low":
-            log(f"quota: Gemini {pct}% left, resets {quota.fmt(reset)}; {len(jobs)} job(s) left pending"); sys.exit(0)
-    d = run_job(jobs[0], dry="--dry-run" in a)
-    if d: sync_push(f"agy queue: {jobs[0]['id']} {d['status']}")
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import quota
+    u = {} if (dry or "--ignore-quota" in a) else quota.usage()
+    g_st, g_pct, g_reset = quota.gemini_state(u) if u else ("ok", None, None)
+    if lane == "gemini":
+        if g_st == "low":
+            log(f"quota: Gemini {g_pct}% left, resets {quota.fmt(g_reset)}; {len(jobs)} job(s) pending"); sys.exit(0)
+        jobs.sort(key=lambda j: (not reserved(j["id"]), -int(j.get("priority", 50)), j["id"]))   # the interrupted job E first
+        cmd = shlex.split(AGYQ_CMD)
+    else:
+        st = fb_state()
+        if st.get("status") == "spent":
+            log("fallback: already used its one 5-hour block; waiting for Gemini only"); sys.exit(0)
+        if g_st == "unknown":
+            log("fallback: agy /usage did not answer; doing nothing this tick"); sys.exit(0)
+        if g_st != "low":
+            if st.get("status") == "active":
+                fb_set(status="spent", ended=dt.datetime.now().isoformat(timespec="seconds"), why="Gemini back")
+                log("fallback: Gemini is back -> fallback block ended for good")
+            sys.exit(0)
+        c_st, c_pct, c_reset = quota.pool_state(u, "claude") if u else ("ok", None, None)
+        if st.get("status") == "active":
+            age_h = (dt.datetime.now() - dt.datetime.fromisoformat(st["started"])).total_seconds() / 3600
+            if age_h >= FALLBACK_HOURS or c_st == "low":
+                fb_set(status="spent", ended=dt.datetime.now().isoformat(timespec="seconds"),
+                       why=f"{'5 h used' if age_h >= FALLBACK_HOURS else 'Claude pool low'}")
+                log("fallback: block finished; stopping until Gemini is back (and not using fallback again)"); sys.exit(0)
+        elif c_st == "low":
+            log("fallback: Claude pool already low; not starting"); sys.exit(0)
+        jobs = [j for j in jobs if not reserved(j["id"])]          # never take E
+        if not jobs: log("fallback: only jobs reserved for Gemini are left"); sys.exit(0)
+        if st.get("status") != "active" and not dry:
+            fb_set(status="active", started=dt.datetime.now().isoformat(timespec="seconds"), model=FALLBACK_MODEL)
+            log(f"fallback: starting the one 5-hour block on {FALLBACK_MODEL} (Gemini resets {quota.fmt(g_reset)})")
+        cmd = cmd_for(FALLBACK_MODEL)
+    j = jobs[0]
+    if dry:
+        run_job(j, dry=True, cmd=cmd, lane=lane); sys.exit(0)
+    claim(j["id"], lane)
+    try:
+        d = run_job(j, cmd=cmd, lane=lane)
+    finally:
+        unclaim(j["id"])
+    if d == "limit":
+        if lane == "gemini":
+            reserve_for_gemini(j["id"])            # E: only Gemini resumes it
+        else:
+            fb_set(status="spent", ended=dt.datetime.now().isoformat(timespec="seconds"), why="Claude pool hit its limit")
+        sys.exit(0)
+    if lane == "gemini":
+        unreserve(j["id"])
+    if d: sync_push(f"agy queue ({lane}): {j['id']} {d['status']}")

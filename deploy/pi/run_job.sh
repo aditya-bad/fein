@@ -141,6 +141,7 @@ run() {
     git-sync)    git_sync ;;
     logrotate)   rotate_logs ;;
     agyq)        cd "$FEIN_REPO" && "$PY" tools/agyq/run_queue.py ;;  # one queued Antigravity job; pushes its own results
+    agyq-fb)     cd "$FEIN_REPO" && "$PY" tools/agyq/run_queue.py --lane fallback ;;  # only while Gemini is exhausted
   esac
 }
 

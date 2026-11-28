@@ -15,6 +15,7 @@ FEIN_JOBS=(
   "macro|*-*-02 08:15:00 Asia/Kolkata|15 8 2 * *|768|20min|macro: tools/macro/snapshot.py -> FEIN_DATA/macro/snapshot_YYYY-MM.md/.json"
   "logrotate|Sun *-*-* 05:30:00 Asia/Kolkata|30 5 * * 0|194|15min|rotate FEIN_DATA logs, prune old scoreboard run logs"
   "agyq|*-*-* *:00/15:00 Asia/Kolkata|*/15 * * * *|3|120min|Antigravity queue: one job from comms/agy_queue (tools/agyq/run_queue.py)"
+  "agyq-fb|*-*-* *:07/15:00 Asia/Kolkata|7-59/15 * * * *|240|120min|Antigravity queue FALLBACK lane: Opus 5.5 High only while Gemini is exhausted, one 5-h block ever"
 )
 FEIN_BRANCH_DEFAULT="claude/focused-brahmagupta-g3hraq"
 FEIN_CRON_BEGIN="# >>> FEIN deploy/pi (managed by install.sh; remove with uninstall.sh) >>>"

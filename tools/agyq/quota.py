@@ -44,6 +44,15 @@ def gemini_state(u):
     return ("low" if pct <= LOW_PCT else "ok"), pct, reset
 
 
+def pool_state(u, prefix):
+    """Like gemini_state for any pool whose name starts with prefix (e.g. 'claude' = 'Claude and GPT models')."""
+    g = [(pct, reset) for (pool, _w), (pct, reset) in u.items() if pool.lower().startswith(prefix)]
+    if not g:
+        return "unknown", None, None
+    pct, reset = min(g, key=lambda x: x[0])
+    return ("low" if pct <= LOW_PCT else "ok"), pct, reset
+
+
 def fmt(reset):
     return reset.astimezone(IST).strftime("%a %d %b %H:%M IST") if reset else "-"
 
