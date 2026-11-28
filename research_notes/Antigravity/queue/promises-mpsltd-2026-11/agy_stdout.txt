@@ -1,0 +1,22 @@
+Extracted **96** forward-looking, measurable management promises across all 8 MPS Limited conference call transcripts and wrote the outputs to this folder:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/promises.jsonl) — 96 JSON objects (one per line) using the schema `{"call_date","speaker","quote","category","metric","target","deadline","page_or_line"}`, with verbatim quotes, exact `=== PAGE n ===` and line references, and `"not in the documents"` where no deadline is stated.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/summary.md) — per-call promise counts and the 3 most important promises for each transcript with verbatim quotes and page/line citations.
+
+### Promise Counts by Call
+
+| Call Date | Transcript | Promises |
+|---|---|---:|
+| 2025-05-16 | [MPSLTD_TR_2025-05-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/docs/MPSLTD_TR_2025-05-22.txt) (Q4 & FY'25) | 14 |
+| 2025-07-18 | [MPSLTD_TR_2025-07-25.txt](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/docs/MPSLTD_TR_2025-07-25.txt) (Q1 FY'26) | 17 |
+| 2025-11-12 | [MPSLTD_TR_2025-11-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/docs/MPSLTD_TR_2025-11-19.txt) (Q2 & H1 FY'26) | 14 |
+| 2026-02-02 | [MPSLTD_TR_2026-02-07.txt](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/docs/MPSLTD_TR_2026-02-07.txt) (Q3 & 9M FY'26) | 9 |
+| 2026-02-18 | [MPSLTD_TR_2026-02-25.txt](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/docs/MPSLTD_TR_2026-02-25.txt) (Unbound Medicine Call) | 10 |
+| 2026-05-18 | [MPSLTD_TR_2026-05-25.txt](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/docs/MPSLTD_TR_2026-05-25.txt) (Q4 & FY'26) | 10 |
+| 2026-07-22 | [MPSLTD_TR_2026-07-29.txt](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/docs/MPSLTD_TR_2026-07-29.txt) (Q1 FY'27) | 12 |
+| 2026-11-04 | [MPSLTD_TR_2026-11-11.txt](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/docs/MPSLTD_TR_2026-11-11.txt) (Q2 & H1 FY'27) | 10 |
+| **Total** | | **96** |
+
+Explicit capex guidance is **not in the documents** (management notes in [MPSLTD_TR_2026-11-11.txt](file:///home/aditya/Desktop/money/agy-work/q/j81a3fde39b/docs/MPSLTD_TR_2026-11-11.txt#L485-L486) that product development and tech-stack investments are expensed directly through the P&L rather than capitalised).
+
+--stderr--
