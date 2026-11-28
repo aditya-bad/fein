@@ -138,7 +138,9 @@ def run_job(j, dry=False):
             if os.path.isfile(f) and os.path.getsize(f) <= MAX_OUT_BYTES:
                 shutil.copy2(f, rdir); copied.append(os.path.basename(f))
     open(os.path.join(rdir, "docs_list.txt"), "w").write("\n".join(fetched) + "\n")
-    done = {"id": wid, "status": "done" if rc == 0 else f"failed:{rc}", "started": started,
+    produced = [c for c in copied if c not in ("PROMPT.md", "agy_stdout.txt")]
+    status = "done" if rc == 0 and produced else (f"failed:{rc}" if rc != 0 else "failed:no_output")  # 28-Nov: rc 0 + no files = failure
+    done = {"id": wid, "status": status, "started": started,
             "finished": dt.datetime.now().isoformat(timespec="seconds"), "minutes": round((time.time() - t0) / 60, 1),
             "agy_cmd": AGYQ_CMD.split(" -p")[0], "docs": len(fetched), "files": sorted(set(copied)), "error": err}
     json.dump(done, open(os.path.join(Q, wid + ".done.json"), "w"), indent=1)
