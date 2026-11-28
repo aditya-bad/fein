@@ -1,0 +1,21 @@
+Extracted **78 forward-looking, measurable management promises** across all 8 Bajaj Consumer Care Limited earnings call transcripts (Q3 FY25 through Q2 FY27), excluding vague statements without a quantifiable metric or specific date/timeframe.
+
+### Outputs Created
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/promises.jsonl) — 78 JSON objects (one per promise) with keys `call_date`, `speaker`, `quote` (verbatim), `category`, `metric`, `target`, `deadline`, and `page_or_line`.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/summary.md) — Per-call promise counts, category coverage notes, and the 3 most important promises per call with exact page and line citations.
+
+### Per-Call Promise Counts
+| Call Date | Quarter | Transcript | Promises |
+|---|---|---|---:|
+| 2025-02-14 | Q3 & 9M FY25 | [BAJAJCON_TR_2025-02-21.txt](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/docs/BAJAJCON_TR_2025-02-21.txt) | 10 |
+| 2025-05-05 | Q4 & FY25 | [BAJAJCON_TR_2025-05-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/docs/BAJAJCON_TR_2025-05-12.txt) | 12 |
+| 2025-08-12 | Q1 FY26 | [BAJAJCON_TR_2025-08-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/docs/BAJAJCON_TR_2025-08-22.txt) | 9 |
+| 2025-11-11 | Q2 FY26 | [BAJAJCON_TR_2025-11-14.txt](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/docs/BAJAJCON_TR_2025-11-14.txt) | 9 |
+| 2026-01-21 | Q3 FY26 | [BAJAJCON_TR_2026-01-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/docs/BAJAJCON_TR_2026-01-23.txt) | 7 |
+| 2026-04-17 | Q4 & FY26 | [BAJAJCON_TR_2026-04-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/docs/BAJAJCON_TR_2026-04-19.txt) | 13 |
+| 2026-07-13 | Q1 FY27 | [BAJAJCON_TR_2026-07-15.txt](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/docs/BAJAJCON_TR_2026-07-15.txt) | 9 |
+| 2026-10-15 | Q2 FY27 | [BAJAJCON_TR_2026-10-21.txt](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/docs/BAJAJCON_TR_2026-10-21.txt) | 9 |
+
+**Coverage notes:** Forward-looking **debt** targets/guidance are `not in the documents` across all 8 calls, and forward-looking **capacity/CapEx** guidance appears only in the 2025-08-12 (Q1 FY26) call ([BAJAJCON_TR_2025-08-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j4639a64db4/docs/BAJAJCON_TR_2025-08-22.txt#L782-L788)).
+
+--stderr--

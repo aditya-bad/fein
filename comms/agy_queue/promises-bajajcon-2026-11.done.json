@@ -1,0 +1,18 @@
+{
+ "id": "promises-bajajcon-2026-11",
+ "status": "done",
+ "started": "2026-11-29T03:16:32",
+ "finished": "2026-11-29T03:26:14",
+ "minutes": 8.4,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 8,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "promises.jsonl",
+  "summary.md"
+ ],
+ "error": ""
+}
