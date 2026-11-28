@@ -1,0 +1,25 @@
+{
+ "id": "second-opinion-uttamsugar-2026-11",
+ "title": "Blind second opinion on UTTAMSUGAR (compare with our live dive)",
+ "priority": 60,
+ "fetch": [
+  {
+   "source": "nse",
+   "what": "annual_reports",
+   "symbol": "UTTAMSUGAR",
+   "keep": 1
+  },
+  {
+   "source": "nse",
+   "what": "transcripts",
+   "symbol": "UTTAMSUGAR",
+   "keep": 4
+  }
+ ],
+ "prompt": "Acting as a skeptical long-term investor, read ONLY these documents (latest annual report and recent earnings-call transcripts) and write second_opinion.md with:\n(1) the 5 most important facts about this business; (2) the 3 biggest risks, including anything management avoids saying or answers vaguely;\n(3) what would have to be true for the stock to triple in 5 years, and your probability of that (0-100%) with reasons;\n(4) red flags in governance, related-party transactions, accounting or capital allocation; (5) the 3 questions you would ask management.\nQuote page/section for every claim. Also write facts.csv (claim, value, page, document).",
+ "outputs": [
+  "*.md",
+  "*.csv"
+ ],
+ "timeout_min": 90
+}
