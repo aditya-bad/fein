@@ -1,0 +1,76 @@
+{
+ "lender": "532772_DCBBANK",
+ "fields": {
+  "gnpa_pct": {
+   "value": 1.51,
+   "unit": "%",
+   "page": 108,
+   "snippet": "i. Gross NPAs to gross advances (%)   1.51%",
+   "note": "Directly reported in Pillar III Disclosures Section 5(f) (page 108) and Schedule 18 Note 5.5 Sector-wise Advances (page 78: Total Gross NPAs INR 197.38 crore / Outstanding Total Advances INR 13,032.97 crore = 1.51%)."
+  },
+  "nnpa_pct": {
+   "value": 0.75,
+   "unit": "%",
+   "page": 77,
+   "snippet": "(i)   Net NPAs to Net Advances (%)   0.75%   1.01%",
+   "note": "Directly reported in Schedule 18 Note 5.1 (page 77) as at March 31, 2016 (Net NPAs INR 97.46 crore / Net Advances INR 12,921.39 crore = 0.75%). Also reported on page 108."
+  },
+  "crar_pct": {
+   "value": 14.11,
+   "unit": "%",
+   "page": 72,
+   "snippet": "viii. Total Capital Ratio (CRAR) (%)   14.03%   15.05%   14.11%   14.95%",
+   "note": "Basel III Total Capital Ratio (CRAR) as at March 31, 2016 from Schedule 18 Note 1.1 (Total Capital INR 1,895.02 crore / Total RWA INR 13,429.87 crore = 14.11%). Basel II CRAR was 14.03%. Also reported on page 104."
+  },
+  "tier1_pct": {
+   "value": 12.79,
+   "unit": "%",
+   "page": 72,
+   "snippet": "v. Common Equity Tier 1 Capital Ratio (%)   N.A   N.A   12.79%   14.21% | vi. Tier 1 Capital Ratio (%)   12.74%   14.38%   12.79%   14.21%",
+   "note": "Both Basel III Tier 1 Capital Ratio and Common Equity Tier 1 (CET1) Capital Ratio are 12.79% as at March 31, 2016 (Tier 1 / CET1 Capital INR 1,718.17 crore / Total RWA INR 13,429.87 crore; no AT1 capital). Basel II Tier 1 Capital Ratio was 12.74%. Also reported on pages 104 and 113."
+  },
+  "credit_cost_pct": {
+   "value": 0.72,
+   "unit": "%",
+   "page": 97,
+   "snippet": "Provision/write-off towards non-performing assets   528,171 | Floating Provision   108,501 | Provision for Standard Assets**   123,416 | Sacrifice in One Time Settlement   85,522 | Provisions for Restructured Advances***   (1,366)",
+   "note": "Computed as total loan-loss provisions debited to P&L in FY2015-16 (Schedule 18 Note 12.1, page 97, in INR 000's: 528,171 NPA prov/write-off + 108,501 floating + 123,416 standard assets + 85,522 OTS sacrifice - 1,366 restructured = 844,244 thousand = INR 84.42 crore) divided by average net advances (Balance Sheet page 58: (129,213,868 + 104,650,599) / 2 = 116,932,233.5 thousand = INR 11,693.22 crore) = 0.7220% (0.72%). Using closing net advances (129,213,868 thousand) gives 0.65%. Using only Provisions for Advances (NPA + Floating = 636,672 thousand, Cash Flow Statement page 60) over average net advances gives 0.54%."
+  },
+  "alm_liab_lt1y": {
+   "value": 8510.87,
+   "unit": "INR crore",
+   "page": 86,
+   "snippet": "9.1   Maturity pattern of certain items of assets and liabilities as of March 31, 2016   (` in crore) ... Total   12,921.39   4,333.33   14,925.99   1,147.90",
+   "note": "Sum of Deposits and Borrowings across all buckets up to 1 year (Day 1 through Over 6 months & upto 1 year) from Schedule 18 Note 9.1 (page 86): Deposits <=1y = 414.54 + 270.90 + 374.30 + 505.28 + 819.59 + 583.14 + 1,752.25 + 3,404.05 = 8,124.05 crore; Borrowings <=1y = 0 + 233.00 + 75.00 + 0 + 0 + 0 + 39.41 + 39.41 = 386.82 crore; Total = 8,124.05 + 386.82 = 8,510.87 crore."
+  },
+  "alm_liquid_lt1y": {
+   "value": 4663.69,
+   "unit": "INR crore",
+   "page": 107,
+   "snippet": "5 (e) Residual contractual maturity breakdown of assets as on March 31, 2016: (` million) Cash 1,454.0 ... Balance with RBI ... Balances with Other Banks ... Investments ... Advances (Excl NPA provn)",
+   "note": "Computed from Pillar III Section 5(e) Residual contractual maturity breakdown of assets (page 107, reported in INR million, converted to INR crore by dividing by 10) across all buckets up to 1 year (Next Day through 6 Months - 1 Year): Cash (1,454.0 mn) + Balance with RBI <=1y (287.4 + 130.6 + 155.8 + 132.2 + 259.1 + 352.5 + 552.3 + 1,068.7 = 2,938.6 mn) + Balances with Other Banks <=1y (835.5 + 795.1 + 1.3 = 1,631.9 mn) + Investments <=1y (2,146.9 + 1,090.8 + 1,089.1 + 2,309.2 + 4,102.2 + 996.6 = 11,734.8 mn) + Advances <=1y (493.8 + 1,421.3 + 1,346.3 + 1,622.6 + 2,172.0 + 4,386.2 + 5,331.8 + 12,103.6 = 28,877.6 mn) = 46,636.9 mn = INR 4,663.69 crore (excludes Other Assets <=1y of 3,078.3 mn). Note: Schedule 18 Note 9.1 ALM table (page 86) reports only Investments <=1y (INR 1,173.48 crore) + Loans & Advances <=1y (INR 2,887.76 crore) = INR 4,061.24 crore."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 62,
+   "snippet": "SCHEDULE 4 \u2013 BORROWINGS ... TOTAL (I & II)   11,478,960   11,637,957",
+   "note": "Commercial Paper borrowing is not disclosed in the document. Schedule 4 Borrowings (page 62) reports total borrowings of INR 11,478,960 thousand (INR 1,147.90 crore) as on March 31, 2016 comprising RBI (3,080,000), Other Institutions and Agencies (7,532,960), and Sub-Ordinated Debts (866,000). Commercial Paper is mentioned only on the asset side under Schedule 8 Investments (page 64)."
+  },
+  "top20_conc_pct": {
+   "value": 8.0,
+   "unit": "%",
+   "page": 87,
+   "snippet": "Total Exposures to twenty largest borrowers / customers   1,386.16   1,424.25 | Percentage of Exposures to twenty largest borrowers / Customers to Total Exposures of   8.00%   9.71%",
+   "note": "Top-20 borrowers' exposure % of total exposures from Schedule 18 Note 9.4 (INR 1,386.16 crore; 8.00%). Also disclosed on page 87: Note 9.3 top-20 borrowers' advances = 8.11% (INR 1,376.26 crore); Note 9.2 top-20 depositors' % of total deposits = 13.99% (INR 2,088.16 crore)."
+  },
+  "restructured_pct": {
+   "value": 0.34,
+   "unit": "%",
+   "page": 80,
+   "snippet": "7   Restructured Accounts as on March 31, 2016 ... Amount outstanding ... 44.92   -   74.02   -   118.94",
+   "note": "Computed as Standard restructured advances outstanding as on March 31, 2016 (Schedule 18 Note 5.6, page 80: INR 44.92 crore across 5 borrowers; provision thereon INR 12.68 crore) divided by Gross Advances (Schedule 18 Note 5.5, page 78: INR 13,032.97 crore) = 0.3447% (0.34%). Using Balance Sheet Net Advances (page 58: INR 12,921.39 crore) gives 44.92 / 12,921.39 = 0.3476% (0.35%)."
+  }
+ },
+ "notes": "All figures are standalone as at March 31, 2016 (DCB Bank Ltd. had no subsidiaries per Pillar III Section 1, page 103). Page numbers refer to the '=== PAGE n ===' markers in DCBBANK_AnnualReport_FY2016.txt."
+}

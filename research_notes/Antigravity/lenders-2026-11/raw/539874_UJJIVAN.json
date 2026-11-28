@@ -1,0 +1,76 @@
+{
+ "lender": "539874_UJJIVAN",
+ "fields": {
+  "gnpa_pct": {
+   "value": 0.15,
+   "unit": "%",
+   "page": 12,
+   "snippet": "2/  /,00  ,+  \"/#,/*&+$  00\"10\u021b    \u021c &+ /\" 0\"! ... marginally to 0.15% of our portfolio with a cumulative repayment rate of 99.81%",
+   "note": "Reported as 0.15% in Letter from MD (Page 12) and MD&A Credit section (Page 88: encoded '\u01d5\u01fd\u01d6\u01da\u02a2' = 0.15%). Cross-checked against audited standalone notes: Gross NPAs as at 31-Mar-2016 = INR 77,871,138 (Note 25.9.5, Page 179; Note 25.5, Page 175 gives Sub-standard INR 40,719,252 + Doubtful INR 37,151,887 = INR 77,871,139) divided by Gross Receivables under financing activity = INR 50,643,879,629 (Note 25.5, Page 175) = 0.1538% (rounds to 0.15%)."
+  },
+  "nnpa_pct": {
+   "value": 0.04,
+   "unit": "%",
+   "page": 179,
+   "snippet": "25.9.5   Movement of NPAs | \u021b&\u021c  \"1    0 1,  \"1  !3 + \"0 \u021b\u02a2\u021c   \u01d5\u01fd\u01d5\u01d9\u02a2   \u01d5\u01fd\u01d5\u01d7\u02a2",
+   "note": "Decoded from PDF font-shifted encoding in Note 25.9.5 (Page 179): '(i) Net NPAs to Net Advances (%) 0.04% (FY15: 0.02%)'. Verified from Note 25.9.5 closing Net NPAs INR 20,359,625 (Gross NPAs INR 77,871,138 less NPA provisions INR 57,511,513) divided by Net Advances INR 50,586,368,116 (INR 50,643,879,629 - INR 57,511,513) = 0.0402%."
+  },
+  "crar_pct": {
+   "value": 24.14,
+   "unit": "%",
+   "page": 175,
+   "snippet": "(i) Capital to Risk asset ratio | Total Capital (%)   24.14%   24.24%",
+   "note": "From Note 25.6(i) (Page 175): Total Capital INR 12,545,936,425 (Tier I INR 11,627,627,471 + Tier II INR 918,308,954) / Total Risk Weighted Assets INR 51,970,023,492 = 24.1407% (24.14%). Also confirmed in Board's Report Section 5 (Page 93)."
+  },
+  "tier1_pct": {
+   "value": 22.37,
+   "unit": "%",
+   "page": 175,
+   "snippet": "Capital Ratios | &\"/     -&1 )  0   -\"/ \"+1 $\" ,#  ,1 )  &0(  \"&$%1\"!  00\"10 \u021b\u02a2\u021c   \u01d7\u01d7\u01fd\u01d8\u01dc\u02a2   \u01d7\u01d6\u01fd\u01dc\u01d5\u02a2",
+   "note": "Tier-1 (Tier I) capital ratio (CET1 is not separately disclosed as Ujjivan was an NBFC-MFI in FY2015-16). Decoded from Note 25.6(i) (Page 175): 'Tier I Capital as a percentage of Total Risk Weighted Assets (%) 22.37% (FY15: 21.70%)'. Verified from Tier I Capital INR 11,627,627,471 / Total Risk Weighted Assets INR 51,970,023,492 = 22.3737% (Tier II = 1.77%; sum = 24.14%)."
+  },
+  "credit_cost_pct": {
+   "value": 0.61,
+   "unit": "%",
+   "page": 173,
+   "snippet": ",1\" \u01d7\u01d9   /,3&0&,+ \u0221 4/&1\" ,\u019b #,/ /\" \"&3  )\"0 2+!\"/ \u019c+ + &+$   1&3&16 | Total   252,722,624   210,476,682",
+   "note": "Computed on average gross advances: Total P&L Provision / write off for receivables under financing activity (Note 24, Page 173 & P&L Page 146) = INR 252,722,624 [comprising Provision for receivables under financing activities INR 233,767,169 (NPA provision INR 72,156,905 + Standard asset provision INR 161,610,264 per Note 25.9.12, Page 181) + Net bad debts written off INR 18,955,455 (write-offs INR 33,055,547 less provision reversed INR 14,100,092)] / Average Gross Advances = INR 41,415,395,007.50 [average of Opening (31-Mar-2015) INR 32,186,910,386 and Closing (31-Mar-2016) INR 50,643,879,629 from Note 25.5, Page 175] = 0.6102% (0.61%). On closing gross advances: 252,722,624 / 50,643,879,629 = 0.50%; NPA provision only (INR 72,156,905) / average gross advances = 0.17%. Separately, MD&A (Page 86) reports 'Credit Cost Ratio on Average Assets' as 0.59%."
+  },
+  "alm_liab_lt1y": {
+   "value": 26225451040,
+   "unit": "INR",
+   "page": 176,
+   "snippet": "(iv) Maturity Pattern of Assets and Liabilities | Borrowings from Banks and others | Market Borrowings | Total   43,369,553,679   -",
+   "note": "Sum of the 5 <=1-year buckets under 'Borrowings from Banks and others' from Note 25.6(iv) (Page 176, decoded from font-shifted digits): Up to 1m INR 1,980,620,579 + 1m-2m INR 1,668,844,678 + 2m-3m INR 1,882,716,148 + 3m-6m INR 7,879,751,912 + 6m-1y INR 12,813,517,723 = INR 26,225,451,040 (INR 2,622.55 crore). Market Borrowings = INR 0 across all buckets; Public Deposits = Nil (non-deposit-taking NBFC-MFI). Verified against plain-text table total: <=1y INR 26,225,451,040 + >1y (1-3y INR 16,020,794,482 + 3-5y INR 1,123,308,157 + >5y INR 0 = INR 17,144,102,639) = INR 43,369,553,679."
+  },
+  "alm_liquid_lt1y": {
+   "value": 37793436164,
+   "unit": "INR",
+   "page": 176,
+   "snippet": "(iv) Maturity Pattern of Assets and Liabilities | Advances   Investments | Total   43,369,553,679   -   50,643,879,629   1,010,000",
+   "note": "Used Advances + Investments maturing within 1 year as given in the ALM table Note 25.6(iv) (Page 176), which reports only Advances and Investments (no Cash column). Decoded <=1-year Advances buckets: Up to 1m INR 3,928,648,874 + 1m-2m INR 4,052,451,811 + 2m-3m INR 3,912,544,355 + 3m-6m INR 10,700,465,760 + 6m-1y INR 15,199,325,364 = INR 37,793,436,164 (INR 3,779.34 crore; exactly matches Note 15 Current Receivables under financing activity, Page 169). Investments maturing <=1y = INR 0 (all INR 1,010,000 is unquoted equity in >5y bucket). Verified against table total: <=1y INR 37,793,436,164 + >1y (1-3y INR 12,695,897,401 + 3-5y INR 80,843,434 + >5y INR 73,702,630 = INR 12,850,443,465) = INR 50,643,879,629. Note: Balance Sheet Cash & Cash Equivalents (Note 16, Page 169) is INR 4,467,377,978 (excluding INR 445,280,265 earmarked deposits under lien; INR 13,548,937 of current account balance is restricted to customer security deposits); if Cash & Cash Equivalents were added to ALM <=1y advances, the sum would be INR 42,260,814,142."
+  },
+  "cp_share_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 189,
+   "snippet": "\"\u021c  ,**\"/ & )   -\"/      &) ",
+   "note": "Decoded from Schedule to the Balance Sheet as at 31-Mar-2016 (Page 189, item 1(e)): 'e) Commercial Paper: Nil'. Confirmed by Note 7 Short-term borrowings (Page 164), which contains only Cash Credit from Banks (INR 10,404,739), and Note 25.6(iv) (Page 176) showing Market Borrowings = Nil. Raw figures as at 31-Mar-2016: Commercial Paper = INR 0; Total Borrowings = INR 43,379,958,439 (INR 433,800 lakh / INR 4,338.00 crore = Long-term borrowings INR 17,331,603,052 [Note 5] + Short-term borrowings INR 10,404,739 [Note 7] + Current maturities of NCDs INR 1,237,500,000 [Note 9(a)] + Current maturities of long-term debt INR 24,800,450,648 [Note 9(c)], excluding interest accrued but not due INR 434,570,409; matches Page 189 sum of Debentures 52,750 + Term Loans 380,946 + Cash Credit 104 = 433,800 lakh). Ratio = 0 / 43,379,958,439 = 0.0%. Note: MD&A (Page 86) mentions INR 100 crore of Commercial Paper was raised during FY2015-16, but none was outstanding as at 31-Mar-2016."
+  },
+  "top20_conc_pct": {
+   "value": 0.04,
+   "unit": "%",
+   "page": 178,
+   "snippet": "25.9.2   Concentration of Exposures | \"/ \"+1 $\" ,#  5-,02/\"0 1, 14\"+16 ) /$ \"01  201,*\"/0 1,  ,1 )  5-,02/\" ,+ 201,*\"/0 | \u01d5\u01fd\u01d5\u01d9\u02a2   \u01d5\u01fd\u01d5\u01d9\u02a2",
+   "note": "Top-20 borrowers'/customers' exposure % from Note 25.9.2 'Concentration of Exposures' (Page 178, decoded): 'Percentage of Exposures to twenty largest customers to Total Exposure on customers: 0.04%' (FY15: 0.04%), based on Total Exposure to twenty largest customers = INR 18,839,843. Also on Page 178, Note 25.9.1 'Concentration of Advances' reports 'Percentage of Advances to twenty largest borrowers to Total Advances: 0.03%' (FY15: 0.02%), based on Total Advances to twenty largest borrowers = INR 19,084,909. Top-20 depositors % is not applicable as Ujjivan was a non-deposit-taking NBFC-MFI."
+  },
+  "restructured_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "No disclosure of restructured or rescheduled advances is present in UJJIVAN_AnnualReport_FY2016.txt (the only mentions of 'restructuring' refer to corporate/organization restructuring for Small Finance Bank transition)."
+  }
+ },
+ "notes": "Standalone financial statements of Ujjivan Financial Services Limited (an NBFC-MFI in FY2015-16 with no subsidiaries/JVs/associates) as at 31 March 2016. Much of the extracted PDF body text uses a deterministic font-encoding shift (digits 0-9 encoded as U+01D5 '\u01d5' through U+01DE '\u01de', ',' as '\u01fe', '.' as '\u01fd', '%' as '\u02a2', '-' as '\u0212', and lowercase d-z shifted by -67), which was verified to the exact rupee against plain-text column totals across Notes 5, 6, 7, 9, 14, 15, 16, 24, 25.5, 25.6(i), 25.6(iv), 25.9.5, and the Balance Sheet Schedule."
+}

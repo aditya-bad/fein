@@ -1,0 +1,76 @@
+{
+ "lender": "532505_UCOBANK",
+ "fields": {
+  "gnpa_pct": {
+   "value": 15.43,
+   "unit": "%",
+   "page": 139,
+   "snippet": "\u2022 Gross NPAs to gross advances   :   15.43%",
+   "note": "Standalone as at 31-Mar-2016 (Basel III Pillar 3 Table DF-3, page 139). Also reported as 15.43% in Schedule 18 Note 10.11 Sector wise Advances (page 116: Gross NPAs 20,908 / Total Advances 1,35,508 INR crore), 7-Year Financial Highlights (page 39), and Directors' Report (page 24-25). Exact components: Gross NPAs INR 20,907.73 crore / Gross Advances INR 1,35,508.13 crore = 15.43%."
+  },
+  "nnpa_pct": {
+   "value": 9.09,
+   "unit": "%",
+   "page": 94,
+   "snippet": "Net NPAs to Net Advances(%)   9.09 %   4.30%",
+   "note": "Standalone as at 31-Mar-2016 (Schedule 18 Note 4.1 Non-Performing Asset, page 94; 9.09% for 2015-16 vs 4.30% for 2014-15). Also reported on pages 25, 39, and 139. Exact components: Net NPAs INR 11,443.59 crore / Net Advances INR 1,25,905.37 crore = 9.09%."
+  },
+  "crar_pct": {
+   "value": 9.63,
+   "unit": "%",
+   "page": 88,
+   "snippet": "Total capital ratio (CRAR) (%)   9.63   12.17",
+   "note": "Standalone Basel-III CRAR as on 31.03.2016 (Schedule 18 Note 1.1 Capital Adequacy Ratio, page 88; 9.63% vs 12.17% as on 31.03.2015). Also reported on pages 19 and 39 (page 39 also lists Basel-II CRAR of 10.49%)."
+  },
+  "tier1_pct": {
+   "value": 7.63,
+   "unit": "%",
+   "page": 88,
+   "snippet": "Common Equity Tier 1 capital ratio (%)   7.52   8.94 | Tier 1 capital ratio (%)   7.63   9.05",
+   "note": "Tier-1 capital ratio under Basel-III as on 31.03.2016 is 7.63% (vs 9.05% as on 31.03.2015); Common Equity Tier 1 (CET1) ratio is also disclosed on the same table at 7.52% (vs 8.94% as on 31.03.2015)."
+  },
+  "credit_cost_pct": {
+   "value": 4.61,
+   "unit": "%",
+   "page": 113,
+   "snippet": "Provision towards NPA   6299.34   1836.37",
+   "note": "Computed as P&L Provision towards NPA of INR 6,299.34 crore (Schedule 18 Note 10.1, page 113) divided by Average Net Advances of INR 1,36,628.12 crore [average of Schedule 9 Net Advances on page 76: INR 1,25,905.37 crore (125905 36 77 thousand) as on 31.03.2016 and INR 1,47,350.87 crore (147350 86 57 thousand) as on 31.03.2015] = 6,299.34 / 1,36,628.12 = 4.61%. On closing net advances (INR 1,25,905.37 crore) it is 5.00%; on average gross advances (INR 1,43,660.07 crore, average of INR 1,35,508.13 crore and INR 1,51,812 crore from pages 39 & 100) it is 4.38%. Note: Provision towards Standard Assets was -INR 291.21 crore (page 113), and Note 4.1(iv) (page 94) shows NPA provisions made of INR 6,318.17 crore which includes INR 18.83 crore exchange difference (reconciled on page 139)."
+  },
+  "alm_liab_lt1y": {
+   "value": 125931.44,
+   "unit": "INR crore",
+   "page": 100,
+   "snippet": "Deposits   429.27   3,551.27   3,492.21   5,230.18   27,216.06   33,019.39   40,078.58 | Borrowings   91.81   7,163.28   2,762.64   331.28   861.04   902.54   801.89",
+   "note": "Computed from Schedule 18 Note 6.0 Asset Liability Management maturity-pattern table as on 31.03.2016 (page 100; identical table in Pillar 3 on page 139), summing buckets from Day 1 up to 1 year (Day 1, 2-7d, 8-14d, 15-28d, 29d-3m, >3m-6m, >6m-1y): Deposits <=1y = 429.27 + 3,551.27 + 3,492.21 + 5,230.18 + 27,216.06 + 33,019.39 + 40,078.58 = INR 1,13,016.96 crore; Borrowings <=1y = 91.81 + 7,163.28 + 2,762.64 + 331.28 + 861.04 + 902.54 + 801.89 = INR 12,914.48 crore; Total = 1,13,016.96 + 12,914.48 = INR 1,25,931.44 crore."
+  },
+  "alm_liquid_lt1y": {
+   "value": 50017.86,
+   "unit": "INR crore",
+   "page": 100,
+   "snippet": "/ Advances Gross   2,080.06   1,525.48   3,621.32   2,909.26   13,280.00   9,841.82   10,046.97 | Investments Gross   4.79   175.91   283.68   469.30   1,374.66   2,273.06   2,131.55",
+   "note": "Computed directly from Schedule 18 Note 6.0 ALM maturity-pattern table as on 31.03.2016 (page 100; identical on page 139), summing buckets from Day 1 up to 1 year for the two asset rows given in the table: Advances Gross <=1y = 2,080.06 + 1,525.48 + 3,621.32 + 2,909.26 + 13,280.00 + 9,841.82 + 10,046.97 = INR 43,304.91 crore; Investments Gross <=1y = 4.79 + 175.91 + 283.68 + 469.30 + 1,374.66 + 2,273.06 + 2,131.55 = INR 6,712.95 crore; Total = 43,304.91 + 6,712.95 = INR 50,017.86 crore. The ALM table does not report a maturity breakdown for Cash & Bank Balances; separately on the Balance Sheet (page 66, Schedules 6 & 7 on pages 73-74), Cash and Balances with RBI = INR 7,949.96 crore and Balances with Banks and Money at Call and Short Notice = INR 10,609.28 crore (total INR 18,559.23 crore; adding these would give INR 68,577.09 crore, or INR 57,967.82 crore adding Cash & RBI only)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 72,
+   "snippet": "Schedule 4 \u2014 BORROWINGS   (000\u2019s omitted) ... TOTAL (I & II)   17240 43 58   10252 54 00",
+   "note": "Commercial paper borrowings are not reported in the document. Schedule 4 Borrowings (page 72) reports Total Borrowings as on 31.03.2016 of INR 17,240.44 crore (17240 43 58 thousand), comprising RBI (9,179.00 cr), Other Banks (2,153.49 cr), Other Institutions & Agencies (5,872.06 cr \u2014 listing SIDBI/NABARD/NHB/Mudra refinance, Subordinated Debt, Upper Tier II Bonds, IPDI, NSTFDC), and Borrowings outside India (35.88 cr), with no Commercial Paper line item. Commercial Papers are only mentioned on the asset side under Investments (pages 83, 166-167)."
+  },
+  "top20_conc_pct": {
+   "value": 13.51,
+   "unit": "%",
+   "page": 116,
+   "snippet": "Percentage of exposures to twenty largest borrowers/customers to total exposure of the Bank on borrowers/customers   13.51%   15.28 %",
+   "note": "Top-20 borrowers/customers' exposure as % of total exposure on borrowers/customers (Schedule 18 Note 10.9(c), page 116: INR 22,632.70 crore, 13.51% in FY2015-16 vs 15.28% in FY2014-15). Also disclosed on page 115: Note 10.9(a) top-20 depositors' % of total deposits = 17.12% (INR 35,463.76 crore) and Note 10.9(b) top-20 borrowers' advances % of total advances = 8.52% (INR 13,179.34 crore)."
+  },
+  "restructured_pct": {
+   "value": 3.95,
+   "unit": "%",
+   "page": 98,
+   "snippet": "Restructured Accounts as on March 31 of the FY (closing figures)* ... Total Standard 5350.44   Sub-Standard 6607.81   Doubtful 1091.34   Loss 1.60   Total 13051.19",
+   "note": "Computed from Schedule 18 Note 4.2 Disclosure of Restructured Accounts as on 31-03-2016 (page 98): closing Standard restructured advances (gross amount outstanding) = INR 5,350.44 crore (CDR 2,237.77 + SME 54.37 + Others 3,058.30; excludes standard restructured advances not attracting higher provisioning/risk weight per footnote). Divided by Gross Advances of INR 1,35,508.13 crore (page 100 Note 6.0 / page 139) = 5,350.44 / 1,35,508.13 = 3.95%. If divided by Net Advances of INR 1,25,905.37 crore (Schedule 9, page 76), it is 4.25%."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2016 (UCO Bank has no subsidiaries/group entities requiring consolidated financial statements, as stated on pages 110 and 119). Page numbers refer to the '=== PAGE n ===' markers in UCOBANK_AnnualReport_FY2016.txt."
+}

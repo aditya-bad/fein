@@ -1,0 +1,76 @@
+{
+ "lender": "590071_SUNDARMFIN",
+ "fields": {
+  "gnpa_pct": {
+   "value": 2.08,
+   "unit": "%",
+   "page": 11,
+   "snippet": "the Gross and Net NPAs as at 31st March, 2016, based on the revised three month NPA classification norm adopted by your Company, stood at 2.08% and 0.92%, respectively,",
+   "note": "Standalone, as at 31 March 2016, under the revised 3-month NPA recognition norm adopted in advance for FY2015-16 (vs 120-day norm in FY2014-15). Note 27.16 (page 109) reports closing Gross NPAs of INR 293,20.69 lakhs (PY: INR 197,88.53 lakhs)."
+  },
+  "nnpa_pct": {
+   "value": 0.92,
+   "unit": "%",
+   "page": 109,
+   "snippet": "Net NPAs to Net Advances (%)   0.92%   0.52%",
+   "note": "Standalone, from audited Note 27.16 (Movement of NPAs) as at 31.03.2016 under the 3-month NPA norm (closing Net NPAs INR 127,70.93 lakhs; NPA provisions INR 165,49.76 lakhs). Also reported as 0.92% in the Board's Report (page 11)."
+  },
+  "crar_pct": {
+   "value": 18.43,
+   "unit": "%",
+   "page": 104,
+   "snippet": "CRAR (%)   18.43   21.41",
+   "note": "Standalone, from audited RBI disclosure Note 27.01 (Capital to Risk (weighted) Assets Ratio) as at 31.03.2016, which reconciles exactly with Tier I (14.84%) + Tier II (3.59%) = 18.43%. Note: the Board's Report (page 11) states 'Capital Adequacy (CRAR) at 18.51%', which differs slightly from the audited Note 27.01 figure."
+  },
+  "tier1_pct": {
+   "value": 14.84,
+   "unit": "%",
+   "page": 104,
+   "snippet": "CRAR - Tier I Capital (%)   14.84   17.22",
+   "note": "Tier-1 CRAR % from audited Note 27.01 as at 31.03.2016 (CET1 % is not separately disclosed in the report)."
+  },
+  "credit_cost_pct": {
+   "value": 0.54,
+   "unit": "%",
+   "page": 95,
+   "snippet": "Provision against non-performing assets (net)   38,65.45   28,76.84 ... Provision against Repossessed assets   (4,04.47) ... Bad Debts   16,53.87 ... Loss on assets sold/written off   24,68.31",
+   "note": "Computed as total loan-loss provisions and write-offs (excluding investment provisions) divided by average standalone Balance Sheet loans & advances. Numerator (FY2015-16, INR lakhs): Note 25 (p. 95) Provision against NPAs (net) 38,65.45 + Provision against Repossessed assets (4,04.47) + Bad Debts 16,53.87 + Loss on assets sold/written off 24,68.31 + P&L (p. 73) Contingent Provision against Standard Assets 1,31.68 = 77,14.84 lakhs (equivalently P&L Provisions and Write Off 79,74.30 - Investment provisions 3,91.14 + Standard Asset provision 1,31.68). Denominator (Balance Sheet, p. 72): closing Loans & Advances = 7887,54.93 (LT) + 6529,61.60 (ST) = 14417,16.53 lakhs; opening (31.03.2015) = 7210,94.14 + 6741,27.04 = 13952,21.18 lakhs; average = 14184,68.86 lakhs. Ratio = 77,14.84 / 14184,68.86 = 0.5439% (0.54%); on closing advances = 77,14.84 / 14417,16.53 = 0.5351% (0.54%). Alternatives: using strictly Note 27.10 (p. 108) Provisions towards NPA (net) 38,65.45 + Standard Assets 1,31.68 = 39,97.13 lakhs gives 0.28% of average advances; Provisions towards NPA (net) alone (38,65.45 lakhs, which is net of 23,65.91 lakhs write-offs/write-backs per Note 27.16 p. 109) gives 0.27%."
+  },
+  "alm_liab_lt1y": {
+   "value": 775498.29,
+   "unit": "INR lakhs",
+   "page": 106,
+   "snippet": "Deposits   110,38.64 106,29.10   100,88.22   337,86.95   539,58.55 ... Borrowings   739,00.02 925,58.67   125,00.00 1420,89.49 3126,16.29 ... Foreign Currency Liabilities   \u2013   \u2013   \u2013   \u2013   223,32.36",
+   "note": "From Note 27.05 (Maturity Pattern of certain items of Assets and Liabilities as at March 31, 2016, INR in lakhs), summing all five buckets up to 1 year (Upto 30/31d, >1m-2m, >2m-3m, >3m-6m, >6m-1y): Deposits = 110,38.64 + 106,29.10 + 100,88.22 + 337,86.95 + 539,58.55 = 1195,01.46 lakhs; Borrowings = 739,00.02 + 925,58.67 + 125,00.00 + 1420,89.49 + 3126,16.29 = 6336,64.47 lakhs; Foreign Currency Liabilities = 223,32.36 lakhs (confirmed by Note 4 p. 81 & Note 9 p. 83 to be Secured Term Loans from Banks maturing <1 year). Total = 7754,98.29 lakhs (INR 7,754.98 crores). Excluding Foreign Currency Liabilities (Deposits + Rupee Borrowings only) = 7531,65.93 lakhs."
+  },
+  "alm_liquid_lt1y": {
+   "value": 798817.29,
+   "unit": "INR lakhs",
+   "page": 106,
+   "snippet": "Advances   863,67.31 761,06.26   797,28.66 1849,78.90 3251,20.61 ... Investments   289,93.69   12,29.50   11,68.22   62,79.38   88,43.77 ... Foreign Currency Assets   0.99",
+   "note": "Used all asset rows maturing within 1 year in the Note 27.05 ALM table (p. 106, INR in lakhs): Advances (<=1y) = 863,67.31 + 761,06.26 + 797,28.66 + 1849,78.90 + 3251,20.61 = 7523,01.74 lakhs + Investments (<=1y) = 289,93.69 + 12,29.50 + 11,68.22 + 62,79.38 + 88,43.77 = 465,14.56 lakhs + Foreign Currency Assets (<=1y) = 0.99 lakhs = 7988,17.29 lakhs (INR 7,988.17 crores). Cash and Bank balances are not included in Note 27.05; per Note 17 (p. 90), Cash and cash equivalents are 89,57.82 lakhs and Bank Deposits upto 12 months maturity are 5,95.04 lakhs (subtotal 95,52.86 lakhs, excluding 454,30.10 lakhs >12m bank deposits and 2,73.45 lakhs unpaid dividend account), which if added would give 8083,70.15 lakhs."
+  },
+  "cp_share_pct": {
+   "value": 8.2,
+   "unit": "%",
+   "page": 111,
+   "snippet": "e   Commercial paper   1034,53.01   \u2013",
+   "note": "Computed using carrying values as at 31.03.2016 from Para 9BB Schedule (p. 111, INR in lakhs): Commercial paper = 1034,53.01 lakhs (also Note 7 p. 82: 665,05.45 + Note 9 p. 83: 369,47.55 = 1034,53.00 lakhs; face value = 1050,00.00 lakhs per Note 7 p. 82 & Board's Report p. 11). Total borrowings including deposits = 12620,15.43 lakhs (Secured NCDs 6483,00.58 + Unsecured NCDs 902,10.00 + Term Loans 391,55.40 + CP 1034,53.01 + Public Deposits 2238,04.67 + Bank Borrowing 1562,68.95 + Corporate Deposits 8,22.82; matches Indebtedness principal 12620,15.44 on p. 63, Financial Highlights Borrowings INR 12,620.15 cr on p. 65, and Note 27.05 total 12620,15.43 on p. 106). Ratio = 1034,53.01 / 12620,15.43 = 8.197% (8.20%). If Deposits (2246,27.49 lakhs) are excluded from total borrowings (denominator = 10373,87.94 lakhs), CP share is 9.97%."
+  },
+  "top20_conc_pct": {
+   "value": 3.21,
+   "unit": "%",
+   "page": 108,
+   "snippet": "27.13   Concentration of Exposures   (` in lakhs) ... Total Exposure to twenty largest borrowers   454,11.26   549,70.13   % of Twenty largest borrowers   3.21%   4.02%",
+   "note": "Top-20 borrowers' exposure % of total exposures (Note 27.13, p. 108: 3.21%, INR 454,11.26 lakhs). Also reported on page 108: Top-20 borrowers' advances % (Note 27.12: 1.71%, INR 196,19.90 lakhs) and Top-20 depositors' % of deposits (Note 27.11: 3.83%, INR 86,06.89 lakhs)."
+  },
+  "restructured_pct": {
+   "value": 0,
+   "unit": "%",
+   "page": 110,
+   "snippet": "Note 28: Disclosure on Restructured Accounts   (` in lakhs) ... Asset Classification   Standard   Sub - Standard   Doubtful   Loss   Total ... Restructured Accounts as on March 31, 2016   Amount outstanding   \u2013   4,76.09   \u2013   \u2013   4,76.09",
+   "note": "Standard restructured advances as at 31 March 2016 are NIL (0 borrowers, INR 0 outstanding), giving 0% of advances. All 6 restructured accounts outstanding as at 31 March 2016 (INR 4,76.09 lakhs, provision INR 1,19.02 lakhs) are classified as Sub-Standard (0.033% of closing Balance Sheet loans & advances of INR 14417,16.53 lakhs)."
+  }
+ },
+ "notes": "All figures are standalone for Sundaram Finance Limited as at / for the year ended 31 March 2016. Page numbers correspond to the '=== PAGE n ===' markers in SUNDARMFIN_AnnualReport_FY2016.txt (which are offset by +2 from printed report page numbers in the financial statements). Indian comma notation in the source (e.g., 1034,53.01 lakhs = 103,453.01 lakhs = INR 1,034.53 crores) has been converted to standard numeric values."
+}

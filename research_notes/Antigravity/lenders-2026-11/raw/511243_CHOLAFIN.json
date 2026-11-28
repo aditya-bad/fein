@@ -1,0 +1,76 @@
+{
+ "lender": "511243_CHOLAFIN",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.94,
+   "unit": "%",
+   "page": 120,
+   "snippet": "Others - Non - Performing Assets   102,184.86   80,276.26   -   -\n   1,818,765.84   1,546,796.92   772,247.07   671,556.72",
+   "note": "Computed on standalone on-book basis: Gross NPA \u20b9102,184.86 lakhs (Note 12, PDF p. 120; also Note 36(7) PDF p. 138 and Note 36.A.xiii PDF p. 144) / Gross Advances (Total receivables under financing activity = Non-Current \u20b91,818,765.84 lakhs + Current \u20b9772,247.07 lakhs = \u20b92,591,012.91 lakhs, Note 12, PDF p. 119-120) = 3.9438% (3.94%). Recognised at 4 months (120 days) overdue. Separately, MD&A / Key Ratios (PDF p. 29, 70, 74) reports GNPA of 3.5% as '% of AUM' (which includes off-balance-sheet securitised/assigned assets)."
+  },
+  "nnpa_pct": {
+   "value": 2.35,
+   "unit": "%",
+   "page": 144,
+   "snippet": "(i)   Net NPAs to Net Advances (%)   2.35%   2.39%",
+   "note": "Directly reported standalone Net NPAs to Net Advances (%) in Note 36.A.xiii (printed p. 131; equals Net NPA \u20b959,782.62 lakhs / Net Advances \u20b92,548,610.67 lakhs = 2.3457%). Separately, MD&A / Key Ratios (PDF p. 29, 70, 74) reports NNPA of 2.1% as '% of AUM' (4 months overdue)."
+  },
+  "crar_pct": {
+   "value": 19.68,
+   "unit": "%",
+   "page": 139,
+   "snippet": "Total Capital   528,501   484,846\n   Total Risk Weighted Assets   2,685,488   2,282,217\n   Total (%)   19.68%   21.24%",
+   "note": "Directly reported standalone Capital Adequacy Ratio in Note 36.A.i (printed p. 126; also Directors' Report PDF p. 43: 19.68%; rounded to 19.7% in MD&A/Highlights)."
+  },
+  "tier1_pct": {
+   "value": 13.26,
+   "unit": "%",
+   "page": 139,
+   "snippet": "Tier I Capital   356,210   297,116\n   Tier I Capital as a Percentage of Total Risk Weighted Assets (%)   13.26%   13.02%",
+   "note": "Tier-1 (Tier I) capital ratio as % of Total Risk Weighted Assets (\u20b9356,210 lakhs / \u20b92,685,488 lakhs = 13.2643%); CET1 is not reported as the company is an NBFC (Note 36.A.i, printed p. 126)."
+  },
+  "credit_cost_pct": {
+   "value": 1.78,
+   "unit": "%",
+   "page": 124,
+   "snippet": "Note : 22 PROVISIONS AND LOAN LOSSES\nLoss Assets Written Off (Net)   868.66   11,286.56\nLoss on Repossessed Assets (Net)   20,158.66   17,902.92\nProvision for Non -Performing Assets (Refer Note 2 & 33)   27,249.24   20,031.79\nProvision Released for Non- Performing Assets on recovery/write off (Refer Note 22.1 & 33)   (13,225.68)   (18,455.71)\n   35,050.88   30,765.56\nProvision for Standard Assets (Net) (Refer Note 2 & 33)   7,672.89   1,706.25\n   42,723.77   32,471.81",
+   "note": "Computed as standalone P&L Provisions and loan losses \u20b942,723.77 lakhs (PDF p. 96 & Note 22 p. 124; includes one-time standard assets provision of \u20b95,480 lakhs per Note 2, p. 104) / Average Gross Advances \u20b92,404,683.28 lakhs (mean of FY16 closing \u20b92,591,012.91 lakhs [1,818,765.84 + 772,247.07] and FY15 closing \u20b92,218,353.64 lakhs [1,546,796.92 + 671,556.72], Balance Sheet p. 95 & Note 12 p. 119) = 1.7767% (1.78%). On closing gross advances: 42,723.77 / 2,591,012.91 = 1.65%. Excluding standard assets provision (\u20b935,050.88 lakhs): 1.46% of average gross advances (1.35% of closing gross advances)."
+  },
+  "alm_liab_lt1y": {
+   "value": 1164149,
+   "unit": "INR lakhs",
+   "page": 140,
+   "snippet": "Borrowing from   77,492   9,000   47,500   221,667   359,200   521,633   -   -   1,236,492\n   Banks\n   Market   1,800   93,100   123,860   86,150   144,380   315,320   90,950   165,570   1,021,130\n   Borrowings",
+   "note": "Sum of <=1 year buckets (Upto 1 month + Over 1-2m + Over 2-3m + Over 3-6m + Over 6m-1y) from Note 36.A.iii ALM maturity pattern table (printed p. 127): Borrowing from Banks (77,492 + 9,000 + 47,500 + 221,667 + 359,200 = 714,859) + Market Borrowings (1,800 + 93,100 + 123,860 + 86,150 + 144,380 = 449,290) = \u20b91,164,149 lakhs (reconciles to BS Short-term borrowings \u20b9397,441.64 lakhs + Current maturities of long-term borrowings \u20b9766,707.00 lakhs = \u20b91,164,148.64 lakhs). Company is a non-deposit-taking NBFC so no Deposits row exists in the ALM table."
+  },
+  "alm_liquid_lt1y": {
+   "value": 772404,
+   "unit": "INR lakhs",
+   "page": 140,
+   "snippet": "Advances (Net   47,869   51,367   58,205   192,730   422,076   981,956   347,504   446,904   2,548,611\n   of Provision for\n   Non Performing\n   Assets)\n   Investment (Net   19   18   17   45   58   32   -   6,468   6,657",
+   "note": "Used what the ALM maturity pattern table (Note 36.A.iii, printed p. 127) provides for <=1 year buckets: Advances net of NPA provision maturing within 1 year (47,869 + 51,367 + 58,205 + 192,730 + 422,076 = 772,247 lakhs) + Investments net of diminution provision maturing within 1 year (19 + 18 + 17 + 45 + 58 = 157 lakhs) = \u20b9772,404 lakhs. The ALM table has no cash row; separately on Balance Sheet / Note 16 (PDF p. 95, 121), Cash and cash equivalents is \u20b949,047.18 lakhs (of which unencumbered AS-3 cash and cash equivalents is \u20b926,615.83 lakhs and \u20b921,933.61 lakhs is collateral deposits for derecognised assets). Adding AS-3 cash yields \u20b9799,019.83 lakhs (adding total BS cash & cash equivalents yields \u20b9821,451.18 lakhs)."
+  },
+  "cp_share_pct": {
+   "value": 12.07,
+   "unit": "%",
+   "page": 108,
+   "snippet": "Commercial Paper - Unsecured   -   -   272,600.00   47,250.00",
+   "note": "Computed from standalone Note 5 Borrowings (PDF p. 108; Balance Sheet PDF p. 95): Commercial Paper \u20b9272,600.00 lakhs / Total Borrowings \u20b92,257,621.64 lakhs (Long-term Non-Current \u20b91,093,473.00 + Current maturities of long-term borrowings \u20b9766,707.00 + Short-term borrowings \u20b9397,441.64) = 12.0747% (12.07%). Matches MD&A borrowing profile chart (PDF p. 69) showing Commercial Papers at 12.1% (CP \u20b92,726 crores / Total Borrowings \u20b922,576 crores). Note: In Note 36(1) (PDF p. 135), CP net of prepaid discount is \u20b9261,996.51 lakhs out of total borrowings inclusive of accrued interest of \u20b92,297,859.25 lakhs (11.40%)."
+  },
+  "top20_conc_pct": {
+   "value": 0.89,
+   "unit": "%",
+   "page": 143,
+   "snippet": "Total Exposure to twenty largest borrowers / customers   23,130.60   22,700.21\n   Percentage of Exposures to twenty largest borrowers / customers to Total Exposure of the NBFC   0.89%   1.02%",
+   "note": "Top-20 borrowers' exposure % (Note 36.A.x, printed p. 130): \u20b923,130.60 lakhs = 0.89% of Total Exposure of the NBFC. Identical to Top-20 borrowers' advances % in Note 36.A.ix on the same page (\u20b923,130.60 lakhs, 0.89% of Total Advances). Top-20 depositors % is not applicable as the company is a non-deposit-taking NBFC."
+  },
+  "restructured_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "No disclosure of standard restructured advances or restructured loan accounts appears in the FY2015-16 annual report."
+  }
+ },
+ "notes": "All extracted figures are standalone as at / for the year ended 31 March 2016 from Cholamandalam Investment and Finance Company Limited's FY2015-16 Annual Report. Page numbers correspond to '=== PAGE n ===' markers in CHOLAFIN_AnnualReport_FY2016.txt (printed report page numbers are 13 lower in the financial statements section). Standalone financial statements are reported in INR lakhs."
+}

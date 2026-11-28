@@ -1,0 +1,76 @@
+{
+ "lender": "532401_VIJAYABANK",
+ "fields": {
+  "gnpa_pct": {
+   "value": 6.64,
+   "unit": "%",
+   "page": 298,
+   "snippet": "\u2022   Gross NPAs to gross advances   6.64",
+   "note": "Reported as 6.64% as at 31.03.2016 in Basel Disclosure Table DF-3 (p. 298, printed p. 296), audited Notes on Accounts Note 10(xii) Sector-Wise advances (p. 273, printed p. 271: Gross NPAs Rs 6,027.07 crore / Gross Advances Rs 90,764.73 crore = 6.64%), Performance Highlights (p. 159), Performance at a Glance (p. 161), and Directors' Report (p. 174)."
+  },
+  "nnpa_pct": {
+   "value": 4.81,
+   "unit": "%",
+   "page": 298,
+   "snippet": "\u2022   Net NPAs to net advances   4.81",
+   "note": "Reported as 4.81% as at 31.03.2016 in Basel Disclosure Table DF-3 (p. 298, printed p. 296), Performance Highlights (p. 159), Performance at a Glance (p. 161), Chairman's Message (p. 162), MD & CEO's Message (p. 165), and Directors' Report (p. 174); matches Net NPAs Rs 4,276.82 crore / Schedule 9 Net Advances Rs 88,986.96 crore = 4.8061%. Note that Schedule 18 Note 10(vi)(a) (p. 265, printed p. 263) prints 'Net NPAs to Net Advances (%) 4.80'."
+  },
+  "crar_pct": {
+   "value": 12.58,
+   "unit": "%",
+   "page": 260,
+   "snippet": "iv)   Total Capital ratio (CRAR) (%)   12.58   11.43",
+   "note": "Basel III Total Capital ratio (CRAR) as on 31.03.2016 including Capital Conservation Buffer (CCB) of 0.625% (Schedule 18 Note 10(i), p. 259-260, printed p. 257-258; also Table DF-2, p. 292). Basel II CRAR is 12.90% (p. 259, 292)."
+  },
+  "tier1_pct": {
+   "value": 9.45,
+   "unit": "%",
+   "page": 260,
+   "snippet": "i)   Common Equity Tier 1 capital ratio (%)   8.31   7.60; ii)   Tier 1 capital ratio (%)   9.45   8.24",
+   "note": "Basel III Tier 1 capital ratio (%) as on 31.03.2016 (including CCB 0.625%). Common Equity Tier 1 (CET1) capital ratio (%) is 8.31% on the same table (Schedule 18 Note 10(i), p. 260, printed p. 258; also Table DF-2, p. 292). Basel II Tier I Capital ratio is 9.47% (p. 259, 292)."
+  },
+  "credit_cost_pct": {
+   "value": 1.69,
+   "unit": "%",
+   "page": 283,
+   "snippet": "Provisions towards NPA   1488.45   800.22",
+   "note": "Computed as FY2015-16 P&L 'Provisions towards NPA' Rs 1,488.45 crore (Schedule 18 Note 13(i), p. 283, printed p. 281) divided by Average Net Advances Rs 87,841.41 crore [(opening Rs 86,695.86 crore as on 31.03.2015 + closing Rs 88,986.96 crore as on 31.03.2016) / 2, from Balance Sheet Schedule 9, p. 240] = 1.6945% (1.69%). On closing net advances (Rs 88,986.96 crore), it is 1.67%; on average gross advances (Rs 89,228.14 crore, Note 10(xii), p. 273), it is 1.67%. If P&L 'Provisions towards Standard Assets (including Restructured Std.)' reversal of Rs (241.01) crore (p. 283) is included, net loan provisions are Rs 1,247.44 crore (1.42% of average net advances). Note 10(vi)(a)(iv) (p. 265) also shows NPA provisions made during the year of Rs 1,459.38 crore (1.66% of average net advances)."
+  },
+  "alm_liab_lt1y": {
+   "value": 86038.61,
+   "unit": "INR crore",
+   "page": 269,
+   "snippet": "Deposits   388.10   2071.26   2010.67   2978.59 18895.58 20860.49 32352.36 ... Borrowings**   0.00   5345.50   886.00   0.00   0.00   250.06   0.00",
+   "note": "From Schedule 18 Note 10(vii) Asset Liability Management maturity pattern table as on 31.03.2016 (p. 269, printed p. 267), summing buckets up to 1 year (1 day, 2-7 days, 8-14 days, 15-28 days, 29 days to 3 months, Over 3 months to 6 months, Over 6 months to 1 year): Deposits <=1y = 388.10 + 2,071.26 + 2,010.67 + 2,978.59 + 18,895.58 + 20,860.49 + 32,352.36 = Rs 79,557.05 crore (total Deposits Rs 125,440.72 crore); Borrowings <=1y = 0.00 + 5,345.50 + 886.00 + 0.00 + 0.00 + 250.06 + 0.00 = Rs 6,481.56 crore (total Borrowings Rs 10,300.57 crore). Sum = 79,557.05 + 6,481.56 = Rs 86,038.61 crore."
+  },
+  "alm_liquid_lt1y": {
+   "value": 26017.48,
+   "unit": "INR crore",
+   "page": 269,
+   "snippet": "Advances*   700.97   154.11   245.00   660.93   5189.21   4366.80   6282.40 ... Investments*   232.11   206.14   84.21   224.46   103.71   724.48   223.40",
+   "note": "Sum of: (1) Cash & Cash Equivalents from Balance Sheet (p. 240, printed p. 238; Cash Flow Statement p. 289) = Cash and Balance with RBI Rs 6,268.35 crore (Schedule 6: 6268 34 99 in Rs '000) + Balance with Banks and Money at Call and Short Notice Rs 351.20 crore (Schedule 7: 351 20 09 in Rs '000) = Rs 6,619.55 crore (the ALM table has no separate cash row); (2) Investments* maturing <=1 year from ALM table (p. 269, printed p. 267) = 232.11 + 206.14 + 84.21 + 224.46 + 103.71 + 724.48 + 223.40 = Rs 1,798.51 crore; (3) Advances* maturing <=1 year from ALM table (p. 269) = 700.97 + 154.11 + 245.00 + 660.93 + 5,189.21 + 4,366.80 + 6,282.40 = Rs 17,599.42 crore. Total = 6,619.55 + 1,798.51 + 17,599.42 = Rs 26,017.48 crore. Strictly from the ALM table alone (Investments <=1y + Advances <=1y, excluding Balance Sheet cash & bank balances), the subtotal is Rs 19,397.93 crore."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": 244,
+   "snippet": "SCHEDULE - 4 : BORROWINGS ... TOTAL   10300 57 18   7278 19 36",
+   "note": "Commercial paper borrowing is not disclosed in the document (as an Indian scheduled commercial bank, Vijaya Bank only references Commercial Paper under Schedule 8 Investments on p. 245 and LCR Level 2A HQLA criteria on p. 286). Total borrowings as on 31.03.2016 are Rs 10,300.57 crore (Schedule 4, p. 244, printed p. 242), broken down in Basel Table DF-12 (p. 313, printed p. 311) into Repo Rs 6,201.69 crore, Other Institutions & Agencies Rs 148.88 crore, Tier II Bonds Rs 2,950.00 crore, and Additional Tier I Bonds Rs 1,000.00 crore."
+  },
+  "top20_conc_pct": {
+   "value": 14.97,
+   "unit": "%",
+   "page": 272,
+   "snippet": "Percentage of Exposures to twenty largest borrowers/ customers to Total Exposure of the bank on borrowers/ customers   14.97%   16.63%",
+   "note": "Top-20 borrowers' exposure % of total exposure as on 31.03.2016 (Schedule 18 Note 10(xi)(c), p. 272, printed p. 270; Total Exposure of twenty largest borrowers/customers = Rs 15,806.74 crore). On the same page, Note 10(xi)(b) reports top-20 borrowers' advances at 17.08% of total advances (Rs 15,504.66 crore), and Note 10(xi)(a) reports top-20 depositors' deposits at 17.20% of total deposits (Rs 21,579.98 crore)."
+  },
+  "restructured_pct": {
+   "value": 2.28,
+   "unit": "%",
+   "page": 266,
+   "snippet": "b.   The amount of Standard assets subjected to restructuring, re-scheduling, re-negotiation   2067.31   5285.85",
+   "note": "Computed as Standard Restructured Advances Rs 2,067.31 crore as on 31.03.2016 (Schedule 18 Note 10(vi)(b), p. 266, printed p. 264; confirmed in Note 10(vi)(c), p. 267 as CDR Rs 392.76 crore + SME Rs 26.53 crore + Others Rs 1,648.02 crore = Rs 2,067.31 crore) divided by Gross Advances Rs 90,764.73 crore (Note 10(xii), p. 273; Table DF-3, p. 294) = 2.2777% (2.28%). As % of Balance Sheet Net Advances (Rs 88,986.96 crore, Schedule 9, p. 240), it is 2.32%. Total restructured advances (including sub-standard Rs 13.04 crore and doubtful/loss Rs 74.95 crore) are Rs 2,155.30 crore (2.37% of gross advances)."
+  }
+ },
+ "notes": "All figures are standalone as at / for the year ended 31 March 2016; Vijaya Bank has no subsidiaries (Table DF-1 and DF-2, p. 292). Page numbers refer to the '=== PAGE n ===' markers in VIJAYABANK_AnnualReport_FY2016.txt (which are offset by +2 from printed English page numbers)."
+}

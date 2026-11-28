@@ -1,0 +1,76 @@
+{
+ "lender": "533171_UNITEDBNK",
+ "fields": {
+  "gnpa_pct": {
+   "value": 13.26,
+   "unit": "%",
+   "page": 218,
+   "snippet": "(h) NPA ratios (in %) (a) Gross NPAs to Gross Advances 13.26",
+   "note": "Reported directly in Pillar-3 Table DF-3(h) (Page 218) and Directors' Report (Pages 135, 141, 142). Consistent with Gross NPAs of Rs. 9,471.01 crore (Note 2.4.1, Page 191) / Gross Advances of Rs. 71,412.00 crore (Note 4.9, Page 205; Page 133) = 13.26% (note that Note 4.9 on Page 205 contains a typographical error printing 12.63% next to 9,471.01 and 71,412.00)."
+  },
+  "nnpa_pct": {
+   "value": 9.04,
+   "unit": "%",
+   "page": 191,
+   "snippet": "(i) Net NPAs to Net Advances (%) 9.04% 6.22%",
+   "note": "Schedule 18, Note 2.4.1 Non-Performing Assets as on 31.03.2016 (FY2014-15: 6.22%). Closing Net NPAs = Rs. 6,110.71 crore. Also confirmed in Pillar-3 Table DF-3(h) (Page 218) and Directors' Report (Page 142)."
+  },
+  "crar_pct": {
+   "value": 10.08,
+   "unit": "%",
+   "page": 187,
+   "snippet": "iv) Total Capital ratio (CRAR) (%) 10.08 10.57 10.46 11.42",
+   "note": "Basel-III Total Capital ratio (CRAR) as on 31.03.2016 from Schedule 18, Note 2.1(a) (FY2014-15: 10.57%). Under Basel-II norms, CRAR is 10.46% (FY2014-15: 11.42%). Also confirmed on Pages 142, 213, and 214."
+  },
+  "tier1_pct": {
+   "value": 7.93,
+   "unit": "%",
+   "page": 187,
+   "snippet": "i) Common Equity Tier 1 Capital Ratio (%) 7.74 7.52 NA NA | ii) Tier 1 capital ratio (%) 7.93 7.52 7.23 7.77",
+   "note": "Basel-III Tier-1 capital ratio as on 31.03.2016 is 7.93% (FY2014-15: 7.52%); Common Equity Tier 1 (CET1) ratio is 7.74% (FY2014-15: 7.52%). Under Basel-II, Tier-1 ratio is 7.23% (FY2014-15: 7.77%). Schedule 18, Note 2.1(a)."
+  },
+  "credit_cost_pct": {
+   "value": 2.62,
+   "unit": "%",
+   "page": 202,
+   "snippet": "Provision towards NPA(Loans and Advances) 1769.17 844.87",
+   "note": "Computed as Provision towards NPA (Loans and Advances) for FY2015-16 of Rs. 1,769.17 crore (Note 4.1, Page 202; also Note 2.4.1(iv)(b), Page 191) / Average Net Advances of Rs. 67,411.62 crore (mean of Schedule 9 Net Advances of Rs. 66,763.04 crore as on 31.03.2015 and Rs. 68,060.20 crore as on 31.03.2016, Page 177) = 1,769.17 / 67,411.62 = 2.62%. Using closing Net Advances (Rs. 68,060.20 crore): 2.60%. Using closing Gross Advances (Rs. 71,412.00 crore, Page 205): 2.48%. If Provision towards Standard Assets including Restructured Standard Asset of Rs. (423.77) crore (Note 4.1, Page 202) is included, net loan provisions are Rs. 1,345.40 crore (2.00% of average net advances)."
+  },
+  "alm_liab_lt1y": {
+   "value": 34395.2,
+   "unit": "Rs crore",
+   "page": 195,
+   "snippet": "Deposits: 2122.18 3055.03 2110.22 1709.77 6019.23 7633.31 11174.80 ... 116401.28 | Borrowings: 0.86 0.00 0.00 0.00 100.00 334.90 134.90 ... 2912.51",
+   "note": "Sum of first 7 maturity buckets (Day 1 to Over 6 months & up to 1 Year) from Schedule 18, Note 2.6 Asset Liability Management (Page 195, Rs. in crore): Deposits <=1y = 2,122.18 + 3,055.03 + 2,110.22 + 1,709.77 + 6,019.23 + 7,633.31 + 11,174.80 = Rs. 33,824.54 crore; Borrowings <=1y = 0.86 + 0.00 + 0.00 + 0.00 + 100.00 + 334.90 + 134.90 = Rs. 570.66 crore; Total = 33,824.54 + 570.66 = Rs. 34,395.20 crore."
+  },
+  "alm_liquid_lt1y": {
+   "value": 22208.55,
+   "unit": "Rs crore",
+   "page": 195,
+   "snippet": "Advances: 632.06 409.85 303.43 732.58 3743.80 4930.84 4362.13 ... 68060.20 | Investments: 2.62 74.01 164.82 302.23 3333.09 1598.75 1618.34 ... 44723.38",
+   "note": "Used Investments + Advances maturing within 1 year (first 7 buckets, Day 1 to Over 6 months & up to 1 Year) from Schedule 18, Note 2.6 ALM maturity table (Page 195, Rs. in crore), as the table does not report a Cash/Bank Balances row: Advances <=1y = 632.06 + 409.85 + 303.43 + 732.58 + 3,743.80 + 4,930.84 + 4,362.13 = Rs. 15,114.69 crore; Investments <=1y = 2.62 + 74.01 + 164.82 + 302.23 + 3,333.09 + 1,598.75 + 1,618.34 = Rs. 7,093.86 crore; Total = 15,114.69 + 7,093.86 = Rs. 22,208.55 crore. Separately on the Balance Sheet (Page 172 / Schedules 6 & 7, Page 176), Cash & balances with RBI = Rs. 6,070.45 crore and Balances with Banks & Money at Call and Short Notice = Rs. 2,255.21 crore (subtotal Rs. 8,325.66 crore; adding all unbucketed cash/bank balances would give Rs. 30,534.21 crore)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 175,
+   "snippet": "SCHEDULE 4 - BORROWINGS (` in thousand) ... I. Borrowings in India i) Reserve Bank of India - ii) Other Banks 85,53 iii) Other Institutions & Agencies # 2911,65,12 II. Borrowings outside India - TOTAL : 2912,50,65",
+   "note": "Commercial paper borrowing is not disclosed in the document (commercial paper appears only as an investment asset under Schedule 8 Investments). Total Borrowings as on 31.03.2016 (Schedule 4, Page 175) = Rs. 2,912.51 crore (Rs. 2912,50,65 thousand), consisting of Other Banks Rs. 0.86 crore and Other Institutions & Agencies Rs. 2,911.65 crore (including Subordinated Debts for Tier II Capital Rs. 1,925.00 crore and IPDI for Tier 1 Capital Rs. 450.00 crore)."
+  },
+  "top20_conc_pct": {
+   "value": 19.48,
+   "unit": "%",
+   "page": 204,
+   "snippet": "Total Exposure to twenty largest borrowers / Customers 15262.61 16225.81 | Percentage of Exposure to twenty largest borrowers / customers to Total Exposure of the Bank on borrowers / customers 19.48% 15.08%",
+   "note": "Top-20 borrowers/customers' exposure as % of total exposure (Note 4.8.3, Page 204: Rs. 15,262.61 crore = 19.48%). Also disclosed: top-20 borrowers' advances % of total advances = 16.33% (Rs. 11,662.22 crore, Note 4.8.2, Page 204) and top-20 depositors' deposits % of total deposits = 4.23% (Rs. 4,923.14 crore, Note 4.8.1, Page 203)."
+  },
+  "restructured_pct": {
+   "value": 9.49,
+   "unit": "%",
+   "page": 193,
+   "snippet": "7 Restructured Accounts as on March 31 of the FY (closing figures)* Amount outstanding ... Total: Standard 6780.50 Sub-Standard 2437.71 Doubtful 1115.70 Loss 0.07 Total 10333.98",
+   "note": "Computed as Standard Restructured Advances as on 31.03.2016 of Rs. 6,780.50 crore (CDR Rs. 2,951.66 crore + SME Rs. 127.36 crore + Others Rs. 3,701.48 crore; Note 2.4.2, Page 193; excludes standard restructured advances no longer attracting higher provisioning/risk weight) / Gross Advances of Rs. 71,412.00 crore (Note 4.9, Page 205; Page 133; Page 217) = 6,780.50 / 71,412.00 = 9.49%. As % of Balance Sheet Net Advances of Rs. 68,060.20 crore (Schedule 9, Page 177): 6,780.50 / 68,060.20 = 9.96%. Total restructured advances including NPAs = Rs. 10,333.98 crore (14.47% of gross advances)."
+  }
+ },
+ "notes": "All figures are standalone as on 31 March 2016 (United Bank of India has no subsidiaries; see Schedule 18 Note 3.10 on Page 201 and Pillar-3 Table DF-1 on Page 212). Page numbers correspond to the '=== PAGE n ===' PDF page markers in UNITEDBNK_AnnualReport_FY2016.txt (Pages 1-128 are the Hindi version; the English report begins at Page 129)."
+}

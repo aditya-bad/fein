@@ -1,0 +1,76 @@
+{
+ "lender": "532209_JKBANK",
+ "fields": {
+  "gnpa_pct": {
+   "value": 8.32,
+   "unit": "%",
+   "page": 83,
+   "snippet": "TOTAL (A+B)   52493.74   4368.61   8.32   46300.54   2764.08   5.97",
+   "note": "Standalone Schedule 18 Note 34 (Sector Wise Advances) as at 31.03.2016: Gross NPA INR 4,368.61 Cr / Gross Advances INR 52,493.74 Cr = 8.32% (Previous Year: 5.97%). Also reported directly as 'Gross NPAs to gross advances 8.32' in Basel-III Pillar 3 Table DF-3 (page 147) and MD&A (page 35)."
+  },
+  "nnpa_pct": {
+   "value": 4.31,
+   "unit": "%",
+   "page": 67,
+   "snippet": "(i)   Net NPAs to Net Advances (%)   4.31%   2.77%",
+   "note": "Standalone Schedule 18 Note 12.1 (Non Performing Assets) as at 31.03.2016 (Previous Year: 2.77%). Net NPAs INR 2,163.95 Cr / Net Advances INR 50,193.29 Cr = 4.31%. Also reported as 4.31% in Pillar 3 Table DF-3 (page 147)."
+  },
+  "crar_pct": {
+   "value": 11.81,
+   "unit": "%",
+   "page": 62,
+   "snippet": "iv)   Total Capital ratio (CRAR) (%)   11.81   12.57",
+   "note": "Standalone Basel-III Total Capital ratio (CRAR) as at 31.03.2016 from Schedule 18 Note 4 (Previous Year: 12.57%). Also confirmed in Directors' Report (page 12), MD&A (page 35), and Pillar 3 Table DF-2 (page 145)."
+  },
+  "tier1_pct": {
+   "value": 10.6,
+   "unit": "%",
+   "page": 62,
+   "snippet": "i)   Common Equity Tier I Capital ratio (%)   10.60   11.26 | ii)   Tier I Capital Ratio %   10.60   11.26",
+   "note": "Standalone Schedule 18 Note 4 (Basel-III) as at 31.03.2016. Both Tier-1 Capital Ratio and Common Equity Tier 1 (CET1) Capital Ratio are 10.60% (Additional Tier 1 capital is zero; Previous Year: 11.26%). Also confirmed in Pillar 3 Table DF-2 (page 145)."
+  },
+  "credit_cost_pct": {
+   "value": 1.84,
+   "unit": "%",
+   "page": 81,
+   "snippet": "Provision against NPA's   869.62   813.18",
+   "note": "Computed as FY2015-16 P&L Provision against NPAs INR 869.62 Cr (Schedule 18 Note 24.1, page 81; exact INR 8,696,235 thousand in Cash Flow Statement, page 90) divided by Average Net Advances INR 47,389.55 Cr (average of 31.03.2015 INR 44,585.82 Cr / INR 445,858,160 thousand and 31.03.2016 INR 50,193.29 Cr / INR 501,932,893 thousand from Balance Sheet, page 50): 869.62 / 47,389.555 = 1.835% (1.84%). On closing net advances: 869.62 / 50,193.29 = 1.73%. For reference: P&L Provision for Standard Assets is INR 76.36 Cr (combined INR 945.98 Cr = 2.00% of avg net advances), Provision for diminution in fair value of restructured advances is INR 0.00 Cr, and Note 12.1(iv) (page 67) reports 'Provisions made during the year' in NPA provision movement of INR 960.67 Cr (2.03% of avg net advances)."
+  },
+  "alm_liab_lt1y": {
+   "value": 19847.66,
+   "unit": "INR Crore",
+   "page": 71,
+   "snippet": "DEPOSITS   149.56 1507.69 1398.91 1286.35   1772.83   3943.27 8324.05 30875.93 19599.71   531.94 69390.25 | BORROWINGS   1210.00   0.00   0.00   0.00   0.00   0.00   255.00   175.00   600.00   0.00   2240.00",
+   "note": "Standalone Schedule 18 Note 18(i) (Maturity pattern of certain items of assets and liabilities as on 31.03.2016, INR in Crores). Sum of buckets Day 1 through Over 6 Months & Upto 1 year: Deposits = 149.56 + 1507.69 + 1398.91 + 1286.35 + 1772.83 + 3943.27 + 8324.05 = INR 18,382.66 Cr; Borrowings = 1210.00 + 0.00 + 0.00 + 0.00 + 0.00 + 0.00 + 255.00 = INR 1,465.00 Cr; Total = 18,382.66 + 1,465.00 = INR 19,847.66 Cr."
+  },
+  "alm_liquid_lt1y": {
+   "value": 26010.29,
+   "unit": "INR Crore",
+   "page": 164,
+   "snippet": "1. Cash 2779.2 ... | 2. Balance with RBI 4233.1 0.0 0.0 1603.3 708.2 1642.1 3485.4 ... | 3. Balance with other Banks (I) Current Account 762.7 ... | 4. Investments (Standard) 18713.7 491.7 3284.1 1073.6 15718.7 13094.2 18416.9 ... | 5. Advances (performing) ...",
+   "note": "Computed from Pillar 3 Annexure-B (Residual contractual maturity of assets as on 31.03.2016, page 164, reported in INR million and converted at 10 million = 1 Crore), summing Next day through Over 6 Months & upto 1 year buckets for Cash + Balance with RBI + Balance with other Banks + Investments (Standard) + Advances (performing): Cash = INR 2,779.2 mn (INR 277.92 Cr); Balance with RBI = 4,233.1 + 1,603.3 + 708.2 + 1,642.1 + 3,485.4 = INR 11,672.1 mn (INR 1,167.21 Cr); Balance with other Banks = INR 762.7 mn (INR 76.27 Cr); Investments (Standard) = 18,713.7 + 491.7 + 3,284.1 + 1,073.6 + 15,718.7 + 13,094.2 + 18,416.9 = INR 70,792.9 mn (INR 7,079.29 Cr); Advances (performing: Bills 7,254.4 + CC/OD 32,532.7 + Term Loans 131,131.6 + Prepayment 3,177.3) = INR 174,096.0 mn (INR 17,409.60 Cr). Total = INR 260,102.9 mn = INR 26,010.29 Cr (excludes Interest receivable <=1y of INR 1,521.2 mn / INR 152.12 Cr; total inflows <=1y including interest receivable = INR 261,624.1 mn / INR 26,162.41 Cr). From Schedule 18 Note 18(i) alone (page 71, which does not list Cash/Bank balances), Investments <=1y (INR 7,079.29 Cr) + Advances <=1y (INR 17,409.59 Cr) = INR 24,488.88 Cr."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 53,
+   "snippet": "SCHEDULE 4 - BORROWINGS ... GRAND TOTAL (I & II)   22,400,001   23,396,667",
+   "note": "Commercial paper borrowings are not disclosed in the document. Standalone Schedule 4 (Borrowings, page 53) totals INR 22,400,001 thousand (INR 2,240.00 Cr), comprising Reserve Bank of India (INR 145.00 Cr), Other Banks (INR 430.00 Cr), Unsecured Redeemable Debentures/Bonds for Tier II Capital (INR 600.00 Cr), and Other Institutions & Agencies (INR 1,065.00 Cr), with no commercial paper line item. Note: 'e) Commercial Paper 465,766' thousand (INR 46.58 Cr) on page 54 is under Schedule 8 - Investments (an asset), not borrowings."
+  },
+  "top20_conc_pct": {
+   "value": 20.99,
+   "unit": "%",
+   "page": 83,
+   "snippet": "33.3   Concentration of Exposures (` in Crores) Total Exposure to 20 largest borrowers customers 14810 | Percentage of exposures to 20 largest borrowers /customers to Total exposure of the bank on borrowers/customers 20.99%",
+   "note": "Top-20 borrowers' exposure % from Standalone Schedule 18 Note 33.3 (page 83: INR 14,810 Cr, 20.99%). Also disclosed on page 82: top-20 depositors' % of total deposits = 18.81% (Note 33.1, INR 13,052 Cr) and top-20 borrowers' advances % of total advances = 27.61% (Note 33.2, INR 13,857 Cr)."
+  },
+  "restructured_pct": {
+   "value": 5.0,
+   "unit": "%",
+   "page": 69,
+   "snippet": "7   Restructured Accounts as on March 31 of the FY (closing figures)*   Amount outstanding   579.37 ... 0.82 ... 2044.55 ... 2624.74   200.52   384.26   25.83   3235.35",
+   "note": "Computed as Standard Restructured Advances outstanding INR 2,624.74 Cr (Standalone Schedule 18 Note 13 row 7 Total Standard: CDR INR 579.37 Cr + SME INR 0.82 Cr + Others INR 2,044.55 Cr, page 69) divided by Gross Advances INR 52,493.74 Cr (Note 34, page 83): 2,624.74 / 52,493.74 = 5.0001% (5.00%). Using Balance Sheet Net Advances INR 50,193.29 Cr (Schedule 9, page 50/55): 2,624.74 / 50,193.29 = 5.23%. Per Note 13 footnotes (page 69), excludes INR 1,099.07 Cr of additional fund-based facilities availed by restructured borrowers and excludes standard restructured advances not attracting higher provisioning/risk weight. Total restructured accounts (standard + NPA) = INR 3,235.35 Cr."
+  }
+ },
+ "notes": "All figures are standalone for The Jammu & Kashmir Bank Limited (532209_JKBANK) as at / for the year ended 31 March 2016. Page numbers correspond to the '=== PAGE n ===' markers in JKBANK_AnnualReport_FY2016.txt (which are offset by +2 from printed report page numbers in the financial statements)."
+}

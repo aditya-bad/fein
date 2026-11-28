@@ -1,0 +1,76 @@
+{
+ "lender": "500111_RELCAPITAL",
+ "fields": {
+  "gnpa_pct": {
+   "value": 2.24,
+   "unit": "%",
+   "page": 101,
+   "snippet": "XIV. Movement of NPAs (including debentures and bonds) (` in crore) ... ii) Movement of NPAs (Gross) ... (d) Closing balance 500 505",
+   "note": "Computed (not directly stated in report). Gross NPAs as at March 31, 2016 = Rs 500 crore (Note 41 XIV(ii)(d), Page 101; also Note 40(7)(i), Page 96: Related parties Rs 36 crore + Others Rs 464 crore), which per Note 40(7)(e) and Note 41 XIV includes loans & advances and debentures & bonds. Denominator = Gross Loans & Advances Rs 21,651 crore (Note 40(2), Page 94) + Gross Debentures & Bonds Rs 660 crore (Note 15(E), Page 73: Rs 29 crore Associate + Rs 631 crore Others; current debentures Nil per Note 18, Page 76) = Rs 22,311 crore. 500 / 22,311 = 2.24%. Cross-check: subtracting total NPA provisions of Rs 128 crore (Rs 99 crore on loans + Rs 29 crore on bonds; Note 41 XIV(iv)(d), Page 101) gives Net Advances incl. debentures & bonds of Rs 22,183 crore, and 372 / 22,183 = 1.68%, exactly matching the reported NNPA %. (If computed on Gross Loans & Advances excluding bonds, 500 / 21,651 = 2.31%.)"
+  },
+  "nnpa_pct": {
+   "value": 1.68,
+   "unit": "%",
+   "page": 101,
+   "snippet": "XIV. Movement of NPAs (including debentures and bonds) (` in crore) Particulars March 31, 2016 March 31, 2015 i) Net NPAs to Net Advances (%) 1.68% 1.62%",
+   "note": "Directly reported standalone ratio as at March 31, 2016 (includes debentures and bonds). Closing Net NPAs = Rs 372 crore (Note 41 XIV(iii)(d), Page 101)."
+  },
+  "crar_pct": {
+   "value": 24.81,
+   "unit": "%",
+   "page": 96,
+   "snippet": "V. Capital (` in crore) Items March 31, 2016 March 31, 2015 i) CRAR (%) 24.81 23.87",
+   "note": "Directly reported standalone Capital to Risk Assets Ratio as at March 31, 2016 (also confirmed in Directors' Report, Page 15)."
+  },
+  "tier1_pct": {
+   "value": 20.03,
+   "unit": "%",
+   "page": 96,
+   "snippet": "ii) CRAR - Tier I Capital (%) 20.03 19.05",
+   "note": "Directly reported Tier I Capital % (NBFC CRAR - Tier I Capital %; CET1 % is not separately reported). Tier II Capital % is 4.78% (sum = 24.81%)."
+  },
+  "credit_cost_pct": {
+   "value": 0.48,
+   "unit": "%",
+   "page": 80,
+   "snippet": "Provision for NPA, doubtful debts and balances written off * 100 308 ... Provision/(reversal) for NPA and doubtful debts (5) 49 | Contingent provision against standard assets 13 7 | Bad debts written off 92 73",
+   "note": "Computed using Standalone P&L 'Provision for NPA, doubtful debts and balances written off' = Rs 100 crore (Note 27, Page 80; comprising Rs (5) crore NPA/doubtful debt provision reversal + Rs 13 crore standard asset provision + Rs 92 crore bad debts written off) divided by average gross loans & advances = (20,316 + 21,651) / 2 = Rs 20,983.5 crore (Note 40(2), Page 94): 100 / 20,983.5 = 0.48%. On closing gross loans & advances (Rs 21,651 crore), 100 / 21,651 = 0.46%. Note 27 also separately reports 'Provision and loss on repossessed stock' of Rs 49 crore (Rs 12 crore provision + Rs 37 crore loss on sale); including it would give 149 / 20,983.5 = 0.71%."
+  },
+  "alm_liab_lt1y": {
+   "value": 7929,
+   "unit": "INR crore",
+   "page": 99,
+   "snippet": "VIII. Maturity pattern of asset and liabilities (At Book Values) (` in crore) ... Liabilities: Borrowings from bank 23 | 70 | 795 | 780 | 1 352 ... Total 7 927; Market Borrowings 632 | 2 409 | 328 | 213 | 1 327 ... Total 13 617",
+   "note": "Sum of all buckets up to 1 year (1-30/31d, >1-2m, >2-3m, >3-6m, >6m-1y) from Note 41 VIII ALM table: Borrowings from bank (23 + 70 + 795 + 780 + 1,352 = Rs 3,020 crore) + Market Borrowings (632 + 2,409 + 328 + 213 + 1,327 = Rs 4,909 crore) = Rs 7,929 crore. Company is a non-deposit-taking NBFC (deposits = 0)."
+  },
+  "alm_liquid_lt1y": {
+   "value": 7695,
+   "unit": "INR crore",
+   "page": 99,
+   "snippet": "Assets: Loans / Advances / Security Deposits 1 279 | 386 | 478 | 1 000 | 2 492 ... Total 21 586; Investments 439 | 9 | 7 | 15 | 95 ... Total 11 246",
+   "note": "Computed as Unrestricted Cash and cash equivalents (Rs 1,495 crore from Note 20(a), Page 78: bank current accounts Rs 1,489 crore + FDs <3m Rs 2 crore + cash on hand Rs 4 crore; excludes Rs 157 crore FDs under lien and Rs 18 crore unclaimed dividend accounts) + ALM table Investments maturing within 1 year (439 + 9 + 7 + 15 + 95 = Rs 565 crore, Page 99; per Note (a) all quoted investments are in the 1-30/31d bucket) + ALM table Loans/Advances/Security Deposits maturing within 1 year (1,279 + 386 + 478 + 1,000 + 2,492 = Rs 5,635 crore, Page 99) = Rs 7,695 crore. ALM table assets maturing within 1 year excluding cash = Rs 6,200 crore (565 + 5,635); if total cash & bank balances (Rs 1,670 crore) were included, total = Rs 7,870 crore."
+  },
+  "cp_share_pct": {
+   "value": 13.11,
+   "unit": "%",
+   "page": 67,
+   "snippet": "10 Short term borrowings ... Commercial paper (Refer Note c. below) -Others (Unsecured) 2 824 2 931",
+   "note": "Computed from Standalone financials as at March 31, 2016: Commercial Paper = Rs 2,824 crore (Note 10, Page 67; also Note 40(1)(e), Page 94). Total Borrowings = Rs 21,544 crore = Long-term borrowings Rs 13,615 crore (Note 6, Page 67) + Short-term borrowings Rs 3,812 crore (Note 10, Page 67) + Current maturities of long-term debt Rs 4,117 crore (NCDs Rs 2,084 crore + Term loans Rs 2,033 crore, Note 12, Page 68); also equals ALM table total borrowings (Rs 7,927 crore bank + Rs 13,617 crore market = Rs 21,544 crore, Page 99). 2,824 / 21,544 = 13.11%."
+  },
+  "top20_conc_pct": {
+   "value": 33.93,
+   "unit": "%",
+   "page": 101,
+   "snippet": "XI. Concentration of Exposures (` in crore) Particulars 2015-16 2014-15 Total Exposure to twenty largest borrowers 12 022 12 305 Percentage of Exposures to twenty largest borrowers to Total Exposure of the Company on borrowers 33.93% 35.38%",
+   "note": "Top-20 borrowers' exposure % of total exposure on borrowers (Rs 12,022 crore, Note 41 XI, Page 101). Separately, Note 41 X (Page 100) reports Concentration of Advances to twenty largest borrowers at 52.10% of total advances (Rs 11,251 crore). Top-20 depositors % is not applicable as the company is a non-deposit-taking NBFC."
+  },
+  "restructured_pct": {
+   "value": 0.28,
+   "unit": "%",
+   "page": 103,
+   "snippet": "43 Disclosure of details of Restructure accounts ... 7 Restructured Accounts as on March 31 of the FY 2015-16 ... Amount outstanding [Total Standard] 61.12 [Sub-Standard/Doubtful/Loss] - [Total] 61.12",
+   "note": "Computed (not directly reported as a %). Standard restructured accounts outstanding as at March 31, 2016 = Rs 61.12 crore (3 borrowers: CDR Rs 21 crore + Others Rs 40 crore; exact total Rs 61.12 crore; provision thereon Rs 2.07 crore; zero NPA restructured accounts; Note 43, Page 103) divided by Gross Loans & Advances = Rs 21,651 crore (Note 40(2), Page 94): 61.12 / 21,651 = 0.28%. (On net loans & advances Rs 21,552 crore: 0.28%; on gross advances incl. debentures & bonds Rs 22,311 crore: 0.27%.)"
+  }
+ },
+ "notes": "All figures are extracted from the Standalone Financial Statements and RBI NBFC disclosures of Reliance Capital Limited (a Systemically Important Non-Deposit Accepting NBFC) as at / for the year ended March 31, 2016, in RELCAPITAL_AnnualReport_FY2016.txt. All monetary values in the standalone financial statements are in INR crore (` in crore)."
+}

@@ -1,0 +1,76 @@
+{
+ "lender": "535322_REPCO",
+ "fields": {
+  "gnpa_pct": {
+   "value": 1.31,
+   "unit": "%",
+   "page": 20,
+   "snippet": "As of 31 March 2016, the gross NPA of the Company [...] was Rs.100.87crore (previous year Rs.79.12 crore) [...] constituting 1.31% (previous year 1.32%) of the total loans outstanding.",
+   "note": "Standalone Directors' Report (page 20; also reported as 1.31% on page 9 and page 15, and rounded to 1.3% in highlights on pages 4 and 16). Reconciles to Note 21(vi) (page 79): Gross NPA = Sub-Standard Rs. 61.29 crore + Doubtful Rs. 39.58 crore + Loss Nil = Rs. 100.87 crore; Total Gross Loans = Rs. 7,691.19 crore; 100.87 / 7,691.19 = 1.3115% (1.31%)."
+  },
+  "nnpa_pct": {
+   "value": 0.48,
+   "unit": "%",
+   "page": 15,
+   "snippet": "while Net NPAs improved to 0.48% (Rs 36.8 Crore)",
+   "note": "Standalone MD&A (page 15) and Directors' Report (page 20: 'Net NPA of the Company as at March 31, 2016 was 0.48% as against 0.50% in the corresponding period the previous year'). Reconciles to Note 21(vi) (page 79) & Note 5 (page 70): Gross NPA Rs. 100.87 crore minus NPA Provision Rs. 64.10 crore (Rs. 64,09,65,634) = Net NPA Rs. 36.77 crore; 36.77 / (7,691.19 - 64.10) = 0.482% (0.48%)."
+  },
+  "crar_pct": {
+   "value": 20.77,
+   "unit": "%",
+   "page": 83,
+   "snippet": "a) Capital to Risk Assets Ratio (CRAR) (As certified by the Management) | Items As on 31-03-2016 As on 31-03-2015 | i) CRAR (%) 20.77 20.26",
+   "note": "Standalone Note 21(xvi)(a) NHB disclosure (page 83; printed page 81). Also stated as 20.77% on pages 9, 15, and 20 (rounded to 20.8% on pages 4 and 16)."
+  },
+  "tier1_pct": {
+   "value": 20.77,
+   "unit": "%",
+   "page": 83,
+   "snippet": "ii) CRAR \u2013 Tier I Capital (%) 20.77 20.26 | iii) CRAR \u2013 Tier II Capital (%) -- --",
+   "note": "Reported as Tier I Capital (%) (CET1 % is not separately disclosed). Entire CRAR consists of Tier I capital; Tier II capital is nil ('--'). Also confirmed on pages 15 and 20."
+  },
+  "credit_cost_pct": {
+   "value": 0.57,
+   "unit": "%",
+   "page": 65,
+   "snippet": "Provision for Non-Performing Assets 2925,92,135 1404,19,595 | Contingency Provisions against Standard Assets / Others 954,56,925 617,07,478 | Bad Debts Written Off 33,82,482 13,13,864",
+   "note": "Computed from standalone Statement of Profit & Loss (page 65) and gross advances in Note 21(vi) (page 79) / Notes 11 & 13 (pages 73-74): total loan-loss provisions & write-offs = Rs. 29,25,92,135 (Provision for NPAs) + Rs. 9,54,56,925 (Contingency Provisions against Standard Assets/Others) + Rs. 33,82,482 (Bad Debts Written Off) = Rs. 39,14,31,542 (Rs. 39.1432 crore); average gross advances = (Rs. 6,012,92,20,712 FY15 + Rs. 7,691,19,28,031 FY16) / 2 = Rs. 6,852,05,74,372 (Rs. 6,852.06 crore); 39.1432 / 6,852.06 = 0.571% (0.57%). Matches the MD&A ROA Tree on page 15 ('Ratio of income and expenses to average loan assets: Provisions & Bad Debts written off: 0.6%'). Alternative bases: total provisions & write-offs / closing gross advances (Rs. 7,691.19 crore) = 0.51%; Provision for NPAs only (Rs. 29.26 crore) / average gross advances = 0.43% (0.38% of closing); Provision for NPAs + Bad Debts Written Off (Rs. 29.60 crore) / average gross advances = 0.43%."
+  },
+  "alm_liab_lt1y": {
+   "value": 1512.74,
+   "unit": "Rs. crore",
+   "page": 83,
+   "snippet": "Liabilities | Borrowings from Banks / NHB 589.50 150.56 81.66 255.93 435.09 [1 day to 1 year] ... Total 6,137.92 | Market Borrowings \u2013 \u2013 \u2013 \u2013 \u2013 [1 day to 1 year] 400 [1-3 years] Total 400",
+   "note": "Sum of <=1 year maturity buckets in standalone Note 21(xvi)(iii) ALM table (page 83, Rs. in crore): Borrowings from Banks / NHB = 589.50 (1d-1m) + 150.56 (1-2m) + 81.66 (2-3m) + 255.93 (3-6m) + 435.09 (6m-1y) = 1,512.74; Market Borrowings <=1 year = 0 (Rs. 400 crore NCDs mature in 1-3 years); Public Deposits = 0 (Company has not accepted public deposits per page 21 and page 60). Directly matches Note 21(xix) (page 84) Total Borrowings 'Upto 1 Year' = Rs. 1,512.74 crore, and Balance Sheet Short Term Borrowings (Note 6, Rs. 497.04 crore) + Current Maturities of Long Term Borrowings (Note 7, Rs. 1,015.70 crore) = Rs. 1,512.74 crore."
+  },
+  "alm_liquid_lt1y": {
+   "value": 499.32,
+   "unit": "Rs. crore",
+   "page": 83,
+   "snippet": "Advances (Gross) 62.54 38.03 38.38 117.16 243.21 [1 day to 1 year] ... Total 7,691.19 | Investments -- -- -- -- -- [1 day to 1 year] ... 12.40 [Over 10 years] Total 12.40",
+   "note": "Used Advances (Gross) maturing within 1 year + Investments maturing within 1 year from standalone Note 21(xvi)(iii) ALM table (page 83, Rs. in crore): Advances (Gross) = 62.54 (1d-1m) + 38.03 (1-2m) + 38.38 (2-3m) + 117.16 (3-6m) + 243.21 (6m-1y) = 499.32 (reconciles to Note 13 page 74 current maturities of loans Rs. 499.33 crore); Investments maturing within 1 year = 0 (Rs. 12.40 crore is unquoted associate equity in >10 year bucket). Cash is not reported in the ALM table; per Note 12 (page 73) & Cash Flow Statement (page 89), Cash and Cash Equivalents = Rs. 18.60 crore (Rs. 18,59,88,434) and Total Cash and Bank Balances = Rs. 20.03 crore (Rs. 20,02,73,434, of which Rs. 1.43 crore is >3m deposits mostly lien-marked). Adding Cash & Cash Equivalents yields Rs. 517.92 crore; adding Total Cash & Bank Balances yields Rs. 519.35 crore."
+  },
+  "cp_share_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 84,
+   "snippet": "Commercial Paper -- \u2013 \u2013 \u2013 \u2013 -- | Total 1,512.74 2,009.89 1,201.23 1,622.39 191.67 6,537.92",
+   "note": "Standalone Note 21(xix) (page 84, Rs. in crore): Commercial Paper outstanding as at 31 March 2016 = Rs. 0 ('--' / NIL, vs Rs. 60.00 crore as at 31 March 2015; Rs. 1,250 crore raised and repaid during FY16 per page 21 & Cash Flow page 89); Total Borrowings = Rs. 6,537.92 crore (exact from Balance Sheet Notes 3, 6 & 7: Rs. 5,025,18,11,605 + Rs. 497,03,66,506 + Rs. 1,015,69,87,715 = Rs. 6,537,91,65,826). 0 / 6,537.92 = 0.0%. Also directly shown as 'CPs 0 0%' of 'Total 6,538 100%' on page 14, and 'Nil' on pages 21, 70, and 71."
+  },
+  "top20_conc_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Neither top-20 borrowers' exposure % nor top-20 depositors' % of deposits is disclosed in the FY2015-16 annual report. The Company does not accept public deposits (page 21 and page 60), and NHB disclosures in Note 21(xvi) (page 83, under NHB circular dated October 11, 2010) cover only CRAR, Real Estate Sector Exposure, and ALM maturity pattern."
+  },
+  "restructured_pct": {
+   "value": 2.72,
+   "unit": "%",
+   "page": 84,
+   "snippet": "xxi) During the year Company has rephased certain advances consequent to floods in certain districts of Tamilnadu. The advances outstanding related to these accounts aggregate to Rs. 209.49 crore as at 31/03/2016. (As part of the Rephasement Company has extended repayment holiday ranging from 3 months to 6 months and these advances have been classified as Performing advances based on the NHB Directions.)",
+   "note": "Computed as standard (performing) flood-rephased advances of Rs. 209.49 crore (Note 21(xxi), page 84) divided by total gross advances of Rs. 7,691.19 crore (Note 21(vi), page 79) = 2.7238% (2.72%) (or 2.76% of standard advances Rs. 7,590.32 crore). The document has no separate 'restructured advances' / CDR schedule; Note 21(xxi) is the sole disclosure of rephased/restructured performing advances."
+  }
+ },
+ "notes": "All extracted figures are standalone as at 31 March 2016 for Repco Home Finance Limited (RHFL) from REPCO_AnnualReport_FY2016.txt. Page numbers correspond to the '=== PAGE n ===' markers in the text file (which are 2 ahead of printed report page numbers in the financial statements)."
+}

@@ -1,0 +1,76 @@
+{
+ "lender": "532652_KTKBANK",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.44,
+   "unit": "%",
+   "page": 85,
+   "snippet": "1   Gross NPA to Gross Advances (%)   3.44   2.95",
+   "note": "Standalone as at 31 March 2016 (Schedule 18 Note 1.4.1, printed p. 82; also Directors' Report p. 9 and Pillar III p. 37). Gross NPAs = Rs 1,180.40 crore; Gross Advances = Rs 34,273.28 crore (Note 3.9, page 95)."
+  },
+  "nnpa_pct": {
+   "value": 2.35,
+   "unit": "%",
+   "page": 85,
+   "snippet": "2   Net NPA to Net Advances (%)   2.35   1.98",
+   "note": "Standalone as at 31 March 2016 (Schedule 18 Note 1.4.1, printed p. 82; also p. 9 and p. 37). Net NPAs = Rs 795.47 crore; Net Advances = Rs 33,902.45 crore (Schedule 9, page 77)."
+  },
+  "crar_pct": {
+   "value": 12.03,
+   "unit": "%",
+   "page": 82,
+   "snippet": "d   Total Capital ratio (CRAR) (%)   12.03   12.41",
+   "note": "Standalone Basel III Total CRAR as at 31 March 2016 (Schedule 18 Note 1.1, printed p. 79; also p. 8 and Pillar III p. 33). Eligible Capital Funds = Rs 4,185.24 crore; Total RWA = Rs 34,787.34 crore (page 33)."
+  },
+  "tier1_pct": {
+   "value": 10.56,
+   "unit": "%",
+   "page": 82,
+   "snippet": "a   Common Equity Tier 1 capital ratio (%)   10.56   10.52 | b   Tier 1 capital ratio (%)   10.56   10.52",
+   "note": "Both Tier 1 capital ratio and Common Equity Tier 1 (CET1) capital ratio are 10.56% under Basel III as at 31 March 2016 (Schedule 18 Note 1.1, printed p. 79; no Additional Tier 1 capital; Tier 1 Capital = Rs 3,675.18 crore on page 32)."
+  },
+  "credit_cost_pct": {
+   "value": 0.81,
+   "unit": "%",
+   "page": 93,
+   "snippet": "2   Provisions towards NPA   267.18   223.07 | 3   Provisions towards Standard Assets (including NPV of Restructured Standard advances)   18.55   48.15",
+   "note": "Computed as Provisions towards NPA (Rs 267.18 crore, Note 3.1 p. 93 and Note 1.4.1 p. 85) / Average Net Advances (Rs 32,791.22 crore, average of opening Rs 31,679.99 crore and closing Rs 33,902.45 crore from Balance Sheet p. 71 / Schedule 9 p. 77) = 0.8148% (0.81%). On closing Net Advances (Rs 33,902.45 crore): 267.18 / 33,902.45 = 0.79%. On Average Gross Advances (Rs 33,134.31 crore from Note 3.9 p. 95): 267.18 / 33,134.31 = 0.81%. If Standard Assets provision (Rs 18.55 crore) is included (total loan-loss provisions Rs 285.73 crore): 0.87% of average Net Advances and 0.84% of closing Net Advances."
+  },
+  "alm_liab_lt1y": {
+   "value": 15564.52,
+   "unit": "Rs crore",
+   "page": 87,
+   "snippet": "1.6 Asset Liability Management: Maturity Pattern of certain items of assets and liabilities: (` in crore) ... 1 day ... Over 6 months and up to 12 months ... Total 50488.21 33902.45 16256.65 1051.48",
+   "note": "Sum of Deposits and Borrowings maturing within 1 year (buckets '1 day' through 'Over 6 months and up to 12 months') in Note 1.6 (printed p. 84): Deposits <=1y = 617.45 + 768.81 + 528.18 + 636.15 + 3,374.76 + 4,222.31 + 5,215.87 = Rs 15,363.53 crore; Borrowings <=1y = 47.90 + 0.00 + 0.00 + 53.00 + 46.38 + 17.90 + 35.81 = Rs 200.99 crore; Total = 15,363.53 + 200.99 = Rs 15,564.52 crore. Foreign Currency Liabilities column is a memo/forex disclosure and not added to avoid double-counting."
+  },
+  "alm_liquid_lt1y": {
+   "value": 13400.27,
+   "unit": "Rs crore",
+   "page": 87,
+   "snippet": "Maturity Pattern of certain items of assets and liabilities: (` in crore) Particulars Deposits Advances Investments Borrowings ... 1 day 617.45 803.99 13.36 47.90 ... Over 6 months and up to 12 months 5215.87 3621.97 517.38 35.81",
+   "note": "Used Investments + Advances maturing within 1 year from Note 1.6 ALM table (printed p. 84), as the table does not include a cash column: Investments <=1y = 13.36 + 365.41 + 469.86 + 74.60 + 1,405.82 + 355.92 + 517.38 = Rs 3,202.35 crore; Advances <=1y = 803.99 + 237.24 + 387.80 + 270.60 + 2,512.19 + 2,364.13 + 3,621.97 = Rs 10,197.92 crore; Sum = Rs 13,400.27 crore. Separately on the Balance Sheet (p. 71, Schedules 6 & 7 p. 76), Cash & balances with RBI = Rs 2,645.62 crore and Balances with Banks & Money at Call/Short Notice = Rs 399.30 crore (Total Cash & Cash Equivalents = Rs 3,044.92 crore, maturity split not disclosed; if added in full, sum would be Rs 16,445.19 crore). Note 3.20 (p. 98) also reports 12-month average HQLA = Rs 5,652.40 crore."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 75,
+   "snippet": "SCHEDULE - 4 BORROWINGS ... Total : (I and II)   1051,47,95   1037,75,78",
+   "note": "Commercial paper (CP) is not mentioned or disclosed anywhere in the document. Total Borrowings as at 31 March 2016 (Schedule 4, page 75, printed p. 72) = Rs 1,051.48 crore (Rs 1051,47,95 thousand), comprising RBI Rs 30.00 crore, Other Banks Rs 0, Other Institutions and Agencies Rs 322.10 crore, Subordinated Debts for Tier II Capital Rs 600.00 crore, and Borrowings outside India Rs 99.38 crore."
+  },
+  "top20_conc_pct": {
+   "value": 10.04,
+   "unit": "%",
+   "page": 94,
+   "snippet": "3.8.3 Concentration of Exposures: 1 Total exposures of 20 largest borrowers/ Customers (` in crore) 4744.80 4452.11 | 2 Percentage of Exposures to 20 largest borrowers / customers to Total Exposure of the bank on borrowers / customers 10.04 10.12",
+   "note": "Top-20 borrowers'/customers' exposure as % of total exposure (Note 3.8.3, printed p. 91; Rs 4,744.80 crore). Also disclosed on the same page 94: top-20 depositors' % of total deposits = 4.61% (Rs 2,325.38 crore, Note 3.8.1) and top-20 borrowers' advances % of total advances (credit exposures including derivatives) = 9.40% (Rs 3,950.66 crore, Note 3.8.2)."
+  },
+  "restructured_pct": {
+   "value": 4.51,
+   "unit": "%",
+   "page": 86,
+   "snippet": "7. Restructured Accounts as on March 31 of FY (Closing figure) Amount outstanding ... [Total STD] 1546.69   15.29   228.88   17.02 1807.88",
+   "note": "Computed as Standard Restructured Advances as on 31 March 2016 (Rs 1,546.69 crore = CDR Rs 290.51 crore + SME Rs 21.01 crore + Others Rs 1,235.17 crore, Note 1.4.2 row 7 Total STD column, p. 86, printed p. 83) / Gross Advances (Rs 34,273.28 crore, Note 3.9, p. 95) = 4.5128% (4.51%). On Balance Sheet Net Advances (Rs 33,902.45 crore, Schedule 9, p. 77): 1,546.69 / 33,902.45 = 4.56%. Total Restructured Advances (including NPA restructured) = Rs 1,807.88 crore."
+  }
+ },
+ "notes": "All figures are standalone for The Karnataka Bank Limited (532652_KTKBANK) as at / for the year ended 31 March 2016 (the Bank has no subsidiaries; its JV Universal Sompo General Insurance Co. Ltd. is not consolidated, p. 32). Page numbers in 'page' refer to the '=== PAGE n ===' markers in KTKBANK_AnnualReport_FY2016.txt (which are offset by +3 from the printed annual report page numbers)."
+}
