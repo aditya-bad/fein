@@ -64,6 +64,9 @@ Same id = update (fields merge, version increments, old versions stay in the JSO
 Claude usage is the scarce resource; Antigravity (agy on the Pi, Google's quota) is the cheap one. So:
 - **Bulk reading/extraction/first drafts go to agy** via the Pi mailbox (the Pi fetches public docs into agy-work, agy reads them — L57).
   Claude (cloud or Pi) only orchestrates, verifies samples, scores and decides.
+- **Pick the right agy model:** deep research, extraction that will be scored, second opinions → the strongest reasoning model
+  with effort high/xhigh (check `agy`'s model list and its descriptions; the user says **Hydrogen is only for everyday help**).
+  Light tasks (formatting, quick lookups) → a light/fast model. Record the model + effort used in every agy output file.
 - Before starting any cloud subagent, ask: can agy do the reading part? If yes, send it to the Pi instead.
 - **Keep a usage reserve for the Pi's scheduled/monitoring work:** at most 1 cloud subagent at a time unless the user asks for more;
   stop and save state when a limit warning appears.

@@ -47,3 +47,5 @@ Last updated: 2026-11-19
 
 - 28-Nov-2026: user wants Antigravity used WELL and routinely — as a second worker (bulk reading) and for new perspectives
   (independent second opinions), via the Pi (Pi fetches docs, agy reads; L57). Then continue the next-in-line items.
+- 28-Nov-2026: user: use a strong agy model for deep research; Hydrogen = everyday help only. Record model+effort per agy output.
+
