@@ -1,0 +1,20 @@
+{
+ "id": "promises-icicibank-2026-11",
+ "title": "Promise ledger draft for ICICIBANK (company with open predictions)",
+ "priority": 40,
+ "lane": "gemini",
+ "fetch": [
+  {
+   "source": "nse",
+   "what": "transcripts",
+   "symbol": "ICICIBANK",
+   "keep": 8
+  }
+ ],
+ "prompt": "Extract every forward-looking, measurable management promise (guidance, targets, dated milestones, capacity, capex, margins, debt, launches) from EACH transcript.\nWrite promises.jsonl, one JSON object per promise: {\"call_date\",\"speaker\",\"quote\"(verbatim),\"category\",\"metric\",\"target\",\"deadline\",\"page_or_line\"}.\nSkip vague statements without a number or date. Also write summary.md: per call, count of promises and the 3 most important.",
+ "outputs": [
+  "*.md",
+  "*.jsonl"
+ ],
+ "timeout_min": 90
+}

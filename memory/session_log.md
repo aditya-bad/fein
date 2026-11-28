@@ -135,3 +135,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 28-Nov-2026 23:30 IST: first real nightly run all OK (collect 83s, detect, pead-weekly nothing new, scoreboard fail=0 246 open, news pushed); agyq running (2 second opinions done); lender job re-running 3/15.
 
+- 28-Nov-2026: 3-lane plan sent to Pi (A Gemini queue +58 promise ledgers; B Claude-via-agy verification lane; C GPT-OSS news triage) + Gemini-quota fallback.
+

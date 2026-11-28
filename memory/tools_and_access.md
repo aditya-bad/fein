@@ -90,3 +90,7 @@ crypto extension; Pi 5 has it) — unverified for Pi.
 - 26-Nov-2026 Pi facts: repo at ~/Desktop/money/fein (Remote Control serves ~/Desktop/money as env "raspberrypi-twinkly-yeti");
   the cloud session CANNOT see the Pi (list_computer_folders empty) → Pi work happens in a session started in that environment.
   Pi jobs now publish alerts/news/solvency into research_notes/Live/ and push nightly when FEIN_GIT_PUSH=1 (needs a write credential). **28-Nov-2026: SSH deploy key with write access set up (Host github-fein).**
+- 28-Nov-2026: Antigravity also offers Claude Opus 5.5 / Sonnet 5.5 (Low/Med/High) and GPT-OSS 120B (Medium) on a SEPARATE
+  allowance from Gemini (5-hour + weekly). Use as (a) automatic fallback when Gemini quota is out, (b) a parallel lane for
+  verification jobs, (c) a light lane (GPT-OSS) for triage. Same data rule as all agy: public documents only, never our memory,
+  scores or predictions (they still run through Antigravity's service).
