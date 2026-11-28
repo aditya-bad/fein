@@ -143,6 +143,9 @@ def run_job(j, dry=False):
                 shutil.copy2(f, rdir); copied.append(os.path.basename(f))
     open(os.path.join(rdir, "docs_list.txt"), "w").write("\n".join(fetched) + "\n")
     produced = [c for c in copied if c not in ("PROMPT.md", "agy_stdout.txt")]
+    so = open(os.path.join(wdir, "agy_stdout.txt"), errors="replace").read() if os.path.exists(os.path.join(wdir, "agy_stdout.txt")) else ""
+    if not produced and re.search(r"quota|rate.?limit|RESOURCE_EXHAUSTED|limit reached|exceeded your", so, re.I):
+        log("job", wid, "hit the agy usage limit: left PENDING for a retry after the reset"); return None
     status = "done" if rc == 0 and produced else (f"failed:{rc}" if rc != 0 else "failed:no_output")  # 28-Nov: rc 0 + no files = failure
     done = {"id": wid, "status": status, "started": started,
             "finished": dt.datetime.now().isoformat(timespec="seconds"), "minutes": round((time.time() - t0) / 60, 1),
@@ -177,5 +180,11 @@ if __name__ == "__main__":
     sync_pull()
     jobs = pending()
     if not jobs: log("queue empty"); sys.exit(0)
+    if "--dry-run" not in a and "--ignore-quota" not in a:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import quota  # 28-Nov-2026: don't start (and burn) a job while the Gemini limit is used up
+        st, pct, reset = quota.gemini_state(quota.usage())
+        if st == "low":
+            log(f"quota: Gemini {pct}% left, resets {quota.fmt(reset)}; {len(jobs)} job(s) left pending"); sys.exit(0)
     d = run_job(jobs[0], dry="--dry-run" in a)
     if d: sync_push(f"agy queue: {jobs[0]['id']} {d['status']}")
