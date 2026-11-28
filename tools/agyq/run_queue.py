@@ -68,6 +68,11 @@ def pending():
         jobs.append(j)
     return sorted(jobs, key=lambda j: (-int(j.get("priority", 50)), j["id"]))
 
+def filing_key(p):
+    """Sort key: YYYYMMDDhhmmss from NSE's '_DDMMYYYYhhmmss' stamp; files without one sort first, by mtime."""
+    m = re.search(r"_(\d{2})(\d{2})(20\d{2})(\d{6})(?!\d)", os.path.basename(p))
+    return (1, m.group(3) + m.group(2) + m.group(1) + m.group(4)) if m else (0, str(os.path.getmtime(p)))
+
 def add_page_markers(t):
     """'=== PAGE n ===' at each form feed (prompts ask for page citations) and squeeze layout padding (Pi, 28-Nov-2026)."""
     pages = open(t, errors="replace").read().split("\f")
@@ -88,8 +93,9 @@ def fetch(step, docs):
                    capture_output=True, text=True, timeout=1800)
     pdfs = sorted(glob.glob(os.path.join(d, "*.pdf")), key=os.path.getmtime)
     keep = int(step.get("keep", 4))
-    # keep the newest `keep` by filename date if present, else by mtime
-    pdfs = sorted(pdfs, key=lambda p: re.findall(r"\d{4}-?\d{2}-?\d{2}|\d{8}", os.path.basename(p)) or [""])[-keep:]
+    # keep the newest `keep` by the NSE filing stamp in the name (_DDMMYYYYhhmmss_), else by mtime.
+    # (Fixed 28-Nov-2026: sorting the raw DDMMYYYY string picked a 2022 cover letter and an FY25 AR as "latest".)
+    pdfs = sorted(pdfs, key=filing_key)[-keep:]
     out = []
     for p in pdfs:
         t = p[:-4] + ".txt"
@@ -142,6 +148,10 @@ def run_job(j, dry=False):
 def selftest():
     j = {"id": "x-1", "fetch": [{"source": "nse", "what": "transcripts", "symbol": "ABC", "keep": 2}], "prompt": "p"}
     assert ID_RE.match(j["id"]) and not ID_RE.match("../etc")
+    names = ["X_22052026182736_Q4.pdf", "X_23052022182150_Cover.pdf", "X_24052025215606_Q4.pdf", "X_31052024180816_Q4.pdf",
+             "AR_27028_X_2024_2025_A_18072025200747.pdf"]
+    order = [n.split("_")[1] if n.startswith("X") else "AR" for n in sorted(names, key=lambda n: filing_key(n))]
+    assert order == ["23052022182150", "31052024180816", "24052025215606", "AR", "22052026182736"], order
     import tempfile
     tf = tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False); tf.write("p1 a      b\fp2"); tf.close()
     add_page_markers(tf.name); txt = open(tf.name).read(); os.unlink(tf.name)

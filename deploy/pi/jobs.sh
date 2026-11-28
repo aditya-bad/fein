@@ -14,6 +14,7 @@ FEIN_JOBS=(
   "git-sync|Mon *-*-* 07:00:00 Asia/Kolkata|0 7 * * 1|194|20min|git pull --ff-only of the branch (push only if opted in)"
   "macro|*-*-02 08:15:00 Asia/Kolkata|15 8 2 * *|768|20min|macro: tools/macro/snapshot.py -> FEIN_DATA/macro/snapshot_YYYY-MM.md/.json"
   "logrotate|Sun *-*-* 05:30:00 Asia/Kolkata|30 5 * * 0|194|15min|rotate FEIN_DATA logs, prune old scoreboard run logs"
+  "agyq|*-*-* *:00/15:00 Asia/Kolkata|*/15 * * * *|3|120min|Antigravity queue: one job from comms/agy_queue (tools/agyq/run_queue.py)"
 )
 FEIN_BRANCH_DEFAULT="claude/focused-brahmagupta-g3hraq"
 FEIN_CRON_BEGIN="# >>> FEIN deploy/pi (managed by install.sh; remove with uninstall.sh) >>>"

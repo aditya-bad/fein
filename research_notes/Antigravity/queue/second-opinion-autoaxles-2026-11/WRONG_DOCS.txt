@@ -1,0 +1,1 @@
+Run 1 (28-Nov-2026 22:26) used the WRONG documents: a filename-date sort bug picked the FY25 AR and a 2022 cover letter as "latest". Kept for reference only; NOT for scoring. Re-run as job second-opinion-autoaxles-2026-11-v2 after the fix (tools/agyq/run_queue.py filing_key).

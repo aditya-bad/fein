@@ -140,6 +140,7 @@ run() {
     macro)       cd "$FEIN_REPO" && "$PY" tools/macro/snapshot.py --out-dir "$FEIN_DATA/macro" ;;
     git-sync)    git_sync ;;
     logrotate)   rotate_logs ;;
+    agyq)        cd "$FEIN_REPO" && "$PY" tools/agyq/run_queue.py ;;  # one queued Antigravity job; pushes its own results
   esac
 }
 
