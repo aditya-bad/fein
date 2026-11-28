@@ -1,0 +1,14 @@
+{
+ "id": "second-opinion-autoaxles-2026-11-v3",
+ "status": "failed:no_output",
+ "started": "2026-11-28T23:04:59",
+ "finished": "2026-11-28T23:08:14",
+ "minutes": 2.1,
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings '{\"permissions\":{\"allow\":[\"command(grep)\",\"read_file\"]}}'",
+ "docs": 5,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt"
+ ],
+ "error": ""
+}
