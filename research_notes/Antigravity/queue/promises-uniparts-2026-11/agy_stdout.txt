@@ -1,0 +1,22 @@
+Extracted all **78** forward-looking, measurable management promises across the 8 Uniparts India Limited earnings call transcripts (`Q3 FY25` through `Q2 FY27`) and wrote both output files in the workspace folder:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/promises.jsonl) — 78 single-line JSON objects (`call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`), excluding vague statements without a number or date, historical actuals, and industry-only projections.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/summary.md) — per-call promise counts, the 3 most important promises per call with verbatim quotes and page/line citations, and a cross-call tracking summary.
+
+### Per-Call Counts
+
+| Call Date | Quarter | Transcript | Promises |
+|-----------|---------|------------|---------:|
+| 2025-02-07 | Q3 FY25 | [UNIPARTS_TR_2025-02-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/docs/UNIPARTS_TR_2025-02-13.txt) | 10 |
+| 2025-05-28 | Q4 FY25 | [UNIPARTS_TR_2025-06-03.txt](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/docs/UNIPARTS_TR_2025-06-03.txt) | 8 |
+| 2025-08-11 | Q1 FY26 | [UNIPARTS_TR_2025-08-14.txt](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/docs/UNIPARTS_TR_2025-08-14.txt) | 11 |
+| 2025-11-17 | Q2 FY26 | [UNIPARTS_TR_2025-11-21.txt](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/docs/UNIPARTS_TR_2025-11-21.txt) | 7 |
+| 2026-02-10 | Q3 FY26 | [UNIPARTS_TR_2026-02-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/docs/UNIPARTS_TR_2026-02-17.txt) | 9 |
+| 2026-05-26 | Q4 FY26 | [UNIPARTS_TR_2026-06-01.txt](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/docs/UNIPARTS_TR_2026-06-01.txt) | 8 |
+| 2026-08-05 | Q1 FY27 | [UNIPARTS_TR_2026-08-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/docs/UNIPARTS_TR_2026-08-12.txt) | 12 |
+| 2026-11-05 | Q2 FY27 | [UNIPARTS_TR_2026-11-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j13b81a8573/docs/UNIPARTS_TR_2026-11-12.txt) | 13 |
+| **Total** | | | **78** |
+
+*Note:* Forward-looking numeric **debt/leverage targets** are **not in the documents** (management reports current net-debt-free / net cash status on each call without setting a forward debt ceiling or leverage ratio).
+
+--stderr--
