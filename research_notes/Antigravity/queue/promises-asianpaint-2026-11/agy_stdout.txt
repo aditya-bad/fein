@@ -1,0 +1,22 @@
+Extracted **46** forward-looking, measurable management promises across all 8 Asian Paints transcripts (2 AGMs and 6 quarterly earnings calls) and wrote the outputs to:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/promises.jsonl) — 46 JSONL records following the exact schema `{"call_date","speaker","quote","category","metric","target","deadline","page_or_line"}` with verbatim quotes and page/line citations.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/summary.md) — per-call promise counts, the 3 most important promises per call with verbatim quotes and page/line references, and cross-call evolution highlights.
+
+### Promise Count by Call
+
+| Call Date | Event | Source File | Promises |
+|-----------|-------|-------------|---------:|
+| 2025-06-26 | 79th AGM | [ASIANPAINT_TR_2025-07-08.txt](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/docs/ASIANPAINT_TR_2025-07-08.txt) | 4 |
+| 2025-07-29 | Q1 FY2026 Call | [ASIANPAINT_TR_2025-08-02.txt](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/docs/ASIANPAINT_TR_2025-08-02.txt) | 5 |
+| 2025-11-12 | Q2 & H1 FY2026 Call | [ASIANPAINT_TR_2025-11-18.txt](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/docs/ASIANPAINT_TR_2025-11-18.txt) | 7 |
+| 2026-01-27 | Q3 & 9M FY2026 Call | [ASIANPAINT_TR_2026-02-02.txt](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/docs/ASIANPAINT_TR_2026-02-02.txt) | 6 |
+| 2026-05-29 | Q4 & FY2026 Call | [ASIANPAINT_TR_2026-06-03.txt](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/docs/ASIANPAINT_TR_2026-06-03.txt) | 6 |
+| 2026-07-09 | 80th AGM | [ASIANPAINT_TR_2026-07-16.txt](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/docs/ASIANPAINT_TR_2026-07-16.txt) | 3 |
+| 2026-07-29 | Q1 FY2027 Call | [ASIANPAINT_TR_2026-08-03.txt](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/docs/ASIANPAINT_TR_2026-08-03.txt) | 6 |
+| 2026-10-29 | Q2 & H1 FY2027 Call | [ASIANPAINT_TR_2026-11-03.txt](file:///home/aditya/Desktop/money/agy-work/q/jd0a3269cca/docs/ASIANPAINT_TR_2026-11-03.txt) | 9 |
+| | **Total** | | **46** |
+
+> **Note:** Forward-looking measurable **debt / leverage targets** are `not in the documents` across all 8 transcripts. Vague statements without a number or date, historical-only disclosures, and shareholder/analyst statements were excluded.
+
+--stderr--
