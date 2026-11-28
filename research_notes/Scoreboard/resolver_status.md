@@ -1,12 +1,9 @@
 # Resolver status (2026-11-28)
 
-Counts: not_due 234, review 3, waiting_data 9
+Counts: not_due 237, waiting_data 9
 
 | Call | Type | State | Check from | Resolve by | Reason |
 |---|---|---|---|---|---|
-| `VIYASH:card-2026-11-26-5y-blowup` | ?/- | review | - | 2031-11-25 | NO SPEC: add one to tools/scoreboard/specs.json (type c) |
-| `VIYASH:card-2026-11-26-5y-ge3x` | ?/- | review | - | 2031-11-25 | NO SPEC: add one to tools/scoreboard/specs.json (type a) |
-| `VIYASH:card-2026-11-26-5y-le0p5x` | ?/- | review | - | 2031-11-25 | NO SPEC: add one to tools/scoreboard/specs.json (type a) |
 | `BHARTIARTL:prepaid-tariff-hike-by-jun27` | d/human | waiting_data | 2026-11-21 | 2027-06-30 | judgment call: 0 docs scanned since 2026-11-21, no match yet |
 | `NAVINFLUOR:chemours-plant-commissioned-q3fy27` | c/assisted | waiting_data | 2026-11-21 | 2027-02-28 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
 | `PERSISTENT:nagarro-deal-closes-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 2 docs scanned since 2026-11-21, no match yet |
@@ -250,3 +247,6 @@ Counts: not_due 234, review 3, waiting_data 9
 | `UTTAMSUGAR:card-2026-11-25-5y-blowup` | d/human | not_due | 2031-11-24 | 2031-11-23 | check from 2031-11-24 (resolve by 2031-11-23) |
 | `UTTAMSUGAR:card-2026-11-25-5y-ge3x` | d/human | not_due | 2031-11-24 | 2031-11-23 | check from 2031-11-24 (resolve by 2031-11-23) |
 | `UTTAMSUGAR:card-2026-11-25-5y-le0p5x` | d/human | not_due | 2031-11-24 | 2031-11-23 | check from 2031-11-24 (resolve by 2031-11-23) |
+| `VIYASH:card-2026-11-26-5y-blowup` | d/human | not_due | 2031-11-26 | 2031-11-25 | check from 2031-11-26 (resolve by 2031-11-25) |
+| `VIYASH:card-2026-11-26-5y-ge3x` | d/human | not_due | 2031-11-26 | 2031-11-25 | check from 2031-11-26 (resolve by 2031-11-25) |
+| `VIYASH:card-2026-11-26-5y-le0p5x` | d/human | not_due | 2031-11-26 | 2031-11-25 | check from 2031-11-26 (resolve by 2031-11-25) |

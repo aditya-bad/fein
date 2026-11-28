@@ -55,10 +55,10 @@ _None._
 
 | Type | Meaning | Open calls | Automation split |
 |---|---|---|---|
-| a | reported number vs threshold | 145 | assisted 55, needs-spec 2, structured 88 |
+| a | reported number vs threshold | 143 | assisted 55, structured 88 |
 | b | price / relative return | 24 | structured 24 |
-| c | corporate event / guidance | 49 | assisted 46, needs-spec 1, structured 2 |
-| d | human judgment | 28 | human 28 |
+| c | corporate event / guidance | 48 | assisted 46, structured 2 |
+| d | human judgment | 31 | human 31 |
 
 ## Next checks
 

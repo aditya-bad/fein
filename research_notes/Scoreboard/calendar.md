@@ -247,9 +247,9 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2031-11-23 | 2031-11-24 | `thesis:paper-call:UTTAMSUGAR:card-2026-11-25-5y-blowup` | d | human | 0.1 | 0.1537 |
 | 2031-11-23 | 2031-11-24 | `thesis:paper-call:UTTAMSUGAR:card-2026-11-25-5y-ge3x` | d | human | 0.0084 | 0.2129 |
 | 2031-11-23 | 2031-11-24 | `thesis:paper-call:UTTAMSUGAR:card-2026-11-25-5y-le0p5x` | d | human | 0.3788 | 0.1127 |
-| 2031-11-25 | - | `thesis:paper-call:VIYASH:card-2026-11-26-5y-blowup` | c | needs-spec | 0.07 | 0.1537 |
-| 2031-11-25 | - | `thesis:paper-call:VIYASH:card-2026-11-26-5y-ge3x` | a | needs-spec | 0.0204 | 0.2129 |
-| 2031-11-25 | - | `thesis:paper-call:VIYASH:card-2026-11-26-5y-le0p5x` | a | needs-spec | 0.2678 | 0.1127 |
+| 2031-11-25 | 2031-11-26 | `thesis:paper-call:VIYASH:card-2026-11-26-5y-blowup` | d | human | 0.07 | 0.1537 |
+| 2031-11-25 | 2031-11-26 | `thesis:paper-call:VIYASH:card-2026-11-26-5y-ge3x` | d | human | 0.0204 | 0.2129 |
+| 2031-11-25 | 2031-11-26 | `thesis:paper-call:VIYASH:card-2026-11-26-5y-le0p5x` | d | human | 0.2678 | 0.1127 |
 
 ## Due per month
 
