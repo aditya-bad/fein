@@ -97,12 +97,16 @@ def fetch(step, docs):
     # (Fixed 28-Nov-2026: sorting the raw DDMMYYYY string picked a 2022 cover letter and an FY25 AR as "latest".)
     pdfs = sorted(pdfs, key=filing_key)[-keep:]
     out = []
+    tag = "AR" if step["what"] == "annual_reports" else "TR"
     for p in pdfs:
-        t = p[:-4] + ".txt"
+        # Short flat names in docs/ (28-Nov-2026): with long nested names agy mangled a path to outside its folder -> read denied.
+        k = filing_key(p)
+        stamp = f"{k[1][:4]}-{k[1][4:6]}-{k[1][6:8]}" if k[0] else str(len(out) + 1)
+        t = os.path.join(docs, f"{step['symbol']}_{tag}_{stamp}.txt")
         subprocess.run(["pdftotext", "-layout", p, t], capture_output=True, timeout=300)
         if os.path.exists(t):
             add_page_markers(t)
-            out.append(os.path.relpath(t, docs))
+            out.append("docs/" + os.path.basename(t))
     return out
 
 def run_job(j, dry=False):
@@ -117,7 +121,7 @@ def run_job(j, dry=False):
             fetched += fetch(s, docs)
         except Exception as e:
             log("fetch failed", s, e)
-    prompt = (j["prompt"].strip() + "\n\nThe documents are text files under ./docs (list below). Work only in this folder. "
+    prompt = (j["prompt"].strip() + "\n\nThe documents are text files under ./docs (list below; open them with exactly these relative paths). Work only in this folder. "
               "Write your outputs as files in this folder (" + ", ".join(j.get("outputs", ["*.md"])) + "). "
               "Quote page/section for every claim; write 'not in the documents' instead of guessing.\n" + GREP_RULE + "\nFiles:\n- " +
               "\n- ".join(fetched or ["(none fetched)"]))
