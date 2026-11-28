@@ -125,3 +125,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 - 28-Nov-2026: lender blow-up signals test not adopted (L58). Cohort 2 promise batch resumed; agy running 9-transcript promise test; agy second-opinion (HARSHA/SHK) queued.
 - 28-Nov-2026: user: Claude limit hit while agy at 0 → Antigravity-first rule in CLAUDE.md; cohort-2 agent stopped (all extraction done, cheap steps left).
 
+- 28-Nov-2026: user: drive the Pi without waiting for them, keep usage low (session at ~40%). Scheduled self check-ins every ~90 min (first 17:11 UTC), stopping after 23:30 IST.
+
