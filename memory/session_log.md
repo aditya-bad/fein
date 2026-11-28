@@ -137,3 +137,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 28-Nov-2026: 3-lane plan sent to Pi (A Gemini queue +58 promise ledgers; B Claude-via-agy verification lane; C GPT-OSS news triage) + Gemini-quota fallback.
 
+
+- 29-Nov-2026 00:00-03:05 IST (Pi): agy queue fallback lane live (user rules: E reserved for Gemini, H for Opus, one Opus 5-h block ever; CLAUDE.md section). Gemini ran out ~00:10; Opus fallback started 00:23 and used the whole Claude 5-h pool + 50% of its weekly pool in ~4 min on one job (UTTAMSUGAR v2, ~1 MB AR) -> reserved for Opus after 05:24, fallback spent. Fixes: dateless agy work folders (path mix-up), quota.py, limit hits stay pending. Lender FY2016 job done (15/15, 137/150 values, research_notes/Antigravity/lenders-2026-11/). Gemini reset 02:49, queue resumed (64 pending). Morning: report Opus vs Gemini jobs to the user.
