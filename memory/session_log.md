@@ -127,3 +127,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 28-Nov-2026: user: drive the Pi without waiting for them, keep usage low (session at ~40%). Scheduled self check-ins every ~90 min (first 17:11 UTC), stopping after 23:30 IST.
 
+
+- 28-Nov-2026 22:10 IST (Pi): Antigravity-first rule in effect. agy model confirmed Neon High (user: keep). 9-concall promise extraction (130 items, 0 invented quotes) and HARSHA/SHK second opinions (grep-only allow, user decision) pushed to research_notes/Antigravity/. Watcher 300 s. Queued: lender data job (cloud-20261128-2040-12). Open: Monday pledge re-check.
