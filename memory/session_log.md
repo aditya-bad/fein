@@ -123,3 +123,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 - 28-Nov-2026: two-way loop working: SEBI DNS fixed (verified by Pi); user approved nightly auto-push (FEIN_GIT_PUSH=1); agy duty task → our study right (L57); next agy job: promise extraction on 9 transcripts (INTELLECT/GREENLAM/SUPRAJIT) for scoring vs pipeline.
 
 - 28-Nov-2026: lender blow-up signals test not adopted (L58). Cohort 2 promise batch resumed; agy running 9-transcript promise test; agy second-opinion (HARSHA/SHK) queued.
+- 28-Nov-2026: user: Claude limit hit while agy at 0 → Antigravity-first rule in CLAUDE.md; cohort-2 agent stopped (all extraction done, cheap steps left).
+

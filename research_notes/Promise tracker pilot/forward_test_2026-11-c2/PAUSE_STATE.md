@@ -43,3 +43,8 @@ To restore: `mkdir -p /root/pt_cache_c2 && tar xzf extraction_cache.tgz -C /root
 Second run stopped at the weekly usage limit while doing the LANDMARK resolver with SFL extracting in parallel. User asked to
 pause everything for Pi setup. Cache re-backed-up into extraction_cache.tgz (now includes llm/*.raw.txt). Resume from the
 table above; check run logs in /root/pt_cache_c2/<SYM>*.log (or restore the tgz) to see which steps finished.
+
+## Paused (lead, 28-Nov-2026 ~15:10 UTC) — user asked to save Claude usage and use Antigravity
+Agent's last status: "Extraction complete for all 6. Running resolvers for SFL and RATEGAIN." So all model extraction is DONE
+(cached; backed up in extraction_cache.tgz). Remaining = cheap steps: resolve_past.py per company, Check B (N>=10), forward calls
+(forward_c2.py FWD), build.py. Do these in a short cloud turn or on the Pi; no new model extraction needed.

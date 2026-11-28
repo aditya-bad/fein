@@ -60,6 +60,14 @@ Cite record ids. If memdb has nothing, say so, then research.
 - `python3 -m memdb types` lists record types; `stats`, `compact`, `rebuild` for upkeep.
 Same id = update (fields merge, version increments, old versions stay in the JSONL).
 
+## Antigravity-first rule (user, 28-Nov-2026: "utilize agy… leave space for the nightly run")
+Claude usage is the scarce resource; Antigravity (agy on the Pi, Google's quota) is the cheap one. So:
+- **Bulk reading/extraction/first drafts go to agy** via the Pi mailbox (the Pi fetches public docs into agy-work, agy reads them — L57).
+  Claude (cloud or Pi) only orchestrates, verifies samples, scores and decides.
+- Before starting any cloud subagent, ask: can agy do the reading part? If yes, send it to the Pi instead.
+- **Keep a usage reserve for the Pi's scheduled/monitoring work:** at most 1 cloud subagent at a time unless the user asks for more;
+  stop and save state when a limit warning appears.
+
 ## Work-pacing rule
 Default to 2–3 subagents at a time, as a pipeline: finish tasks, then start the next (lesson L23). This is Claude's judgment call, not a hard cap: use more when tasks are small or the limit has headroom, fewer when tasks are heavy.
 
