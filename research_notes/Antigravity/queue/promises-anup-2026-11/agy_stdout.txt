@@ -1,0 +1,22 @@
+All 8 files under `./docs/` were read completely, and both output files have been written:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/promises.jsonl) (0 records — empty file)
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/summary.md)
+
+### Key Finding
+**0 measurable management promises** were found across all 8 files because the actual earnings call transcript text is **not in the documents**. Every provided file is only a 1-page SEBI Regulation 30 intimation letter from The Anup Engineering Limited (signed by Company Secretary Lay Desai) linking to an external PDF URL on `www.anupengg.com` with no transcript body attached:
+
+| File | Call Date | Pages / Lines | Promises | Top 3 Promises |
+|---|---|---:|---:|---|
+| [ANUP_TR_2025-02-05.txt](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/docs/ANUP_TR_2025-02-05.txt#L1-L44) | 2025-01-31 | 1 page (44 lines) | 0 | not in the documents |
+| [ANUP_TR_2025-05-16.txt](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/docs/ANUP_TR_2025-05-16.txt#L1-L45) | 2025-05-13 | 1 page (45 lines) | 0 | not in the documents |
+| [ANUP_TR_2025-08-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/docs/ANUP_TR_2025-08-12.txt#L1-L43) | 2025-08-05 | 1 page (43 lines) | 0 | not in the documents |
+| [ANUP_TR_2025-11-14.txt](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/docs/ANUP_TR_2025-11-14.txt#L1-L43) | 2025-11-10 | 1 page (43 lines) | 0 | not in the documents |
+| [ANUP_TR_2026-02-09.txt](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/docs/ANUP_TR_2026-02-09.txt#L1-L44) | 2026-02-04 | 1 page (44 lines) | 0 | not in the documents |
+| [ANUP_TR_2026-06-02.txt](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/docs/ANUP_TR_2026-06-02.txt#L1-L45) | 2026-05-28 | 1 page (45 lines) | 0 | not in the documents |
+| [ANUP_TR_2026-08-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/docs/ANUP_TR_2026-08-12.txt#L1-L40) | 2026-08-06 | 1 page (40 lines) | 0 | not in the documents |
+| [ANUP_TR_2026-11-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/docs/ANUP_TR_2026-11-12.txt#L1-L39) | 2026-11-06 | 1 page (39 lines) | 0 | not in the documents |
+
+Full page/line citations and the external transcript URLs referenced in each cover letter are documented in [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j1b81f3dc6c/summary.md).
+
+--stderr--

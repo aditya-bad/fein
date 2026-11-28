@@ -1,0 +1,8 @@
+docs/ANUP_TR_2025-02-05.txt
+docs/ANUP_TR_2025-05-16.txt
+docs/ANUP_TR_2025-08-12.txt
+docs/ANUP_TR_2025-11-14.txt
+docs/ANUP_TR_2026-02-09.txt
+docs/ANUP_TR_2026-06-02.txt
+docs/ANUP_TR_2026-08-12.txt
+docs/ANUP_TR_2026-11-12.txt
