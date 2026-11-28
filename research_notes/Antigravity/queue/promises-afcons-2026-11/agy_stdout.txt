@@ -1,0 +1,23 @@
+I have finished reading the first four transcripts (`2025-02-18` through `2025-11-17`). Next, I will read the remaining four transcripts (`2026-02-16` through `2026-11-06`).
+I have finished reading all eight transcripts in full. Next, I will systematically extract and verify every forward-looking, measurable management promise from each call.
+I have completed extracting and verifying 87 forward-looking, measurable management promises across all eight transcripts. Next, I will write `promises.jsonl` and `summary.md` in the workspace directory.
+I have extracted **87 distinct forward-looking, measurable management promises** across all eight Afcons Infrastructure Limited earnings call transcripts and written the requested output files in the workspace folder:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/promises.jsonl) — 87 JSON lines, one per measurable promise, containing `call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, and exact `page_or_line` citations (vague statements without a number or date were skipped, and same-call identical reiterations were deduplicated while preserving all cross-call updates and revisions).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/summary.md) — Per-call promise counts, overview table, and the 3 most important promises from each transcript with exact page and line citations.
+
+### Promise Counts by Call
+
+| Call Date | Quarter | Transcript | Promises |
+|---|---|---|---:|
+| 2025-02-14 | Q3 FY25 | [AFCONS_TR_2025-02-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/docs/AFCONS_TR_2025-02-18.txt) | 11 |
+| 2025-05-27 | Q4 & FY25 | [AFCONS_TR_2025-06-02.txt](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/docs/AFCONS_TR_2025-06-02.txt) | 11 |
+| 2025-08-08 | Q1 FY26 | [AFCONS_TR_2025-08-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/docs/AFCONS_TR_2025-08-13.txt) | 10 |
+| 2025-11-13 | Q2 & H1 FY26 | [AFCONS_TR_2025-11-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/docs/AFCONS_TR_2025-11-17.txt) | 11 |
+| 2026-02-11 | Q3 & 9M FY26 | [AFCONS_TR_2026-02-16.txt](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/docs/AFCONS_TR_2026-02-16.txt) | 9 |
+| 2026-05-19 | Q4 & FY26 | [AFCONS_TR_2026-05-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/docs/AFCONS_TR_2026-05-22.txt) | 9 |
+| 2026-08-10 | Q1 FY27 | [AFCONS_TR_2026-08-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/docs/AFCONS_TR_2026-08-13.txt) | 13 |
+| 2026-11-05 | Q2 & H1 FY27 | [AFCONS_TR_2026-11-06.txt](file:///home/aditya/Desktop/money/agy-work/q/j9880a357d1/docs/AFCONS_TR_2026-11-06.txt) | 13 |
+| **Total** | | | **87** |
+
+--stderr--

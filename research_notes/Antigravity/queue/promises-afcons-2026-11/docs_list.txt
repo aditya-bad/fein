@@ -1,0 +1,8 @@
+docs/AFCONS_TR_2025-02-18.txt
+docs/AFCONS_TR_2025-06-02.txt
+docs/AFCONS_TR_2025-08-13.txt
+docs/AFCONS_TR_2025-11-17.txt
+docs/AFCONS_TR_2026-02-16.txt
+docs/AFCONS_TR_2026-05-22.txt
+docs/AFCONS_TR_2026-08-13.txt
+docs/AFCONS_TR_2026-11-06.txt
