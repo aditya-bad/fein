@@ -143,3 +143,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 29-Nov-2026: second-opinion review: agy adds ~35 points across 6 dives (L61); agy P(3x) recorded as parallel forecasts; 6 citation-check jobs queued; 5 possible errors in our dives sent to Pi to check.
 
+- 29-Nov-2026: Pi verified all 5 agy-flagged errors in our dives (L62); corrections appended. UTTAMSUGAR AR pp3-13 are images (OCR needs tesseract = user decision). MODEL.txt now in every queue folder.
+

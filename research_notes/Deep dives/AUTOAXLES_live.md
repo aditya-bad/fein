@@ -327,3 +327,7 @@ name it); Ashok Leyland's own axle sourcing plans; BRSR physical-intensity cross
 - NSE bhavcopy 23-Nov-2026; NSE pledge API and SHP XBRL 30-Sep-2026; Yahoo v8 AUTOAXLES.NS, ^CRSLDX
 - screener.in AUTOAXLES, GNA, JAMNAAUTO, WHEELS, RKFORGE, BHARATFORG (23-Nov-2026); selection: 120 screener pages (scratchpad `live_dd3/dl/scr/`)
 - JPPOWER skip: `research_notes/Backtests/india_pead_live/eps_history.csv` + `sue_cutpoints.json`
+
+---
+## Correction addendum 29-Nov-2026 (found by Antigravity second opinion, verified by the Pi against the annual report; dated calls unchanged)
+- FY26 audit report is NOT fully clean: an exception under Rule 11(g) — audit trail not enabled at database level for SAP for certain access rights (AR p100–101, note 45 p160); opinion unqualified; no tampering found.

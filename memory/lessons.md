@@ -485,3 +485,10 @@ facts, valuation and long promise histories, and over-reads "not in the document
 where OUR dives may be wrong. **Rules (protocol v1.6 candidate):** queue the agy second opinion as soon as documents are fetched,
 before our write-up and dated calls; give it price, date and the 21% base rate; add a fixed sweep list (one-offs, policy changes,
 section contradictions, pay, related parties); score its P(3x) as a parallel forecaster.
+
+## L62 (2026-11-29) — Antigravity caught 5 factual errors in OUR live dives; our two-source rule slipped under time pressure
+All 5 points the blind reader disputed were confirmed against the annual reports by the Pi: UTTAMSUGAR loan-interest wording
+(not accounted only after 31-Mar-2024, not "since 2008") and preference redemption (Rs 17.10 cr, not 8.85); INDRAMEDCO Apollo stake
+22.97% (not 22.45%); UTKARSHBNK rating A (Negative) (not A-); AUTOAXLES audit-trail exception (not "clean audit"). Dated calls
+unaffected; corrections appended to each dive. **Rule:** every live dive gets the agy second opinion + a citation cross-check
+before calls are dated (L61); numbers that enter a card need the page reference in the dive, not memory of the page.

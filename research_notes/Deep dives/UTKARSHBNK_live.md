@@ -379,3 +379,7 @@ Source: `research_notes/News/verification_2026-11-26.md` (#14–#15).
   No new directive. The sector headlines ("SFBs reduce microfin portfolio", "state-specific income caps") were not verified.
 - Utkarsh's analyst/investor meet on 26-Nov-2026 is confirmed (NSE filing 20-Nov-2026). Check for any presentation filed afterwards.
 - Paper calls (Q3 FY27 profit > 0; Q4 FY27 PAT ≥ ₹67 cr; Nifty-relative) keep their original probabilities and dates.
+
+---
+## Correction addendum 29-Nov-2026 (found by Antigravity second opinion, verified by the Pi against the annual report; dated calls unchanged)
+- Long-term credit rating = **A (Negative)**, reaffirmed by ICRA and CARE (AR p11); CDs A1+ (ICRA). Not 'A-'.

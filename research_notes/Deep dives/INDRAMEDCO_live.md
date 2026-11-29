@@ -367,3 +367,7 @@ intentions for its 26% stake; Apollo's own disclosure on IMCL; postal-ballot vot
 - NSE bhavcopy 23-Nov-2026; NSE pledge API 23-Nov-2026; SHP XBRL 30-Sep-2026; Yahoo v8 INDRAMEDCO.NS, ^CRSLDX
 - screener.in INDRAMEDCO, ARTEMISMED, SHALBY, YATHARTH, JLHL, NH, APOLLOHOSP, KIMS (24-Nov-2026)
 - Selection: scratchpad `live_dd4/` (prereg_selection.md, selection_order.json); skips: `research_notes/Backtests/india_pead_live/eps_history.csv` + `sue_cutpoints.json`
+
+---
+## Correction addendum 29-Nov-2026 (found by Antigravity second opinion, verified by the Pi against the annual report; dated calls unchanged)
+- Apollo Hospitals Enterprise holding = **22.97%** (AR p75, 21,055,077 shares incl. nominees), not 22.45%.

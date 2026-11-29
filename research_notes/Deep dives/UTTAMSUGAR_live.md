@@ -304,3 +304,9 @@ Source: `research_notes/News/verification_2026-11-26.md` (#8–#13). Full table:
   (The Tribune 25-Nov-2026, single source). Haryana farmers demand ₹600. No confirmed supply halt.
 - Release quotas are now fortnightly: 13 LMT for the 2nd half of Nov-2026 (DFPD about 13-Nov). The "sugar prices fall 20%" headline is **unconfirmed**.
 - Paper calls `fy27-revenue-2200cr-plus`, `q3fy27-opm-12pct-plus` and `beats-nifty500-to-sep27` keep their original probabilities and dates.
+
+---
+## Correction addendum 29-Nov-2026 (found by Antigravity second opinion, verified by the Pi against the annual report; dated calls unchanged)
+- Uttarakhand loan: NOT 'interest unprovided since 2008'. Auditor's Emphasis of Matter (standalone AR p72, note 37(c)): Rs 656.68 lakh one-time state assistance (Jan-2008); the company has not accounted interest **after 31-Mar-2024**, Rs 52.52 lakh to 31-Mar-2026 (26.26 lakh FY25); opinion not modified. Principal 'continuously unpaid since January 2011' (p76).
+- FY26 preference share redemption = **Rs 17.10 cr** (cash-flow statement p79: 1,710.00 lakh), not Rs 8.85 cr (0.86 cr was a retained-earnings impact).
+- AR pages 3–13 are images (no text layer) — chairman's letter/highlights not read by either reader.
