@@ -1,0 +1,20 @@
+I have extracted all forward-looking, measurable management promises across the six earnings call transcripts and written the outputs to this workspace:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j93d415b3d8/promises.jsonl) — **114** JSON objects (one per promise) following the exact schema `{"call_date","speaker","quote","category","metric","target","deadline","page_or_line"}` with verbatim quotes and exact file/page/line citations.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j93d415b3d8/summary.md) — Per-call promise counts, category breakdown, the **3 most important promises per call** (with verbatim quotes and page/line references), and a cross-call tracker of multi-quarter commitment evolution.
+
+### Promise Counts by Earnings Call
+
+| Call Date | Quarter | Source Transcript | Promises |
+|-----------|---------|-------------------|---------:|
+| 2025-07-21 | Q1 FY26 | [INDIACEM_TR_2025-07-24.txt](file:///home/aditya/Desktop/money/agy-work/q/j93d415b3d8/docs/INDIACEM_TR_2025-07-24.txt) | 16 |
+| 2025-10-18 | Q2 FY26 | [INDIACEM_TR_2025-10-27.txt](file:///home/aditya/Desktop/money/agy-work/q/j93d415b3d8/docs/INDIACEM_TR_2025-10-27.txt) | 27 |
+| 2026-01-24 | Q3 FY26 | [INDIACEM_TR_2026-01-30.txt](file:///home/aditya/Desktop/money/agy-work/q/j93d415b3d8/docs/INDIACEM_TR_2026-01-30.txt) | 18 |
+| 2026-04-27 | Q4 FY26 | [INDIACEM_TR_2026-05-02.txt](file:///home/aditya/Desktop/money/agy-work/q/j93d415b3d8/docs/INDIACEM_TR_2026-05-02.txt) | 21 |
+| 2026-07-20 | Q1 FY27 | [INDIACEM_TR_2026-07-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j93d415b3d8/docs/INDIACEM_TR_2026-07-23.txt) | 17 |
+| 2026-10-19 | Q2 FY27 | [INDIACEM_TR_2026-10-27.txt](file:///home/aditya/Desktop/money/agy-work/q/j93d415b3d8/docs/INDIACEM_TR_2026-10-27.txt) | 15 |
+| **Total** | | **6 transcripts** | **114** |
+
+> **Note**: [INDIACEM_AR_2026-07-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j93d415b3d8/docs/INDIACEM_AR_2026-07-17.txt) is the 80th AGM Notice and FY26 Annual Report of The India Cements Limited (`PAGE 1`, lines 17–29), not an earnings call transcript, and was therefore excluded. All six transcript filings contain parent UltraTech Cement Limited's consolidated earnings calls covering UltraTech, India Cements, Kesoram Cement assets, and Wires & Cables (Ultravolt).
+
+--stderr--
