@@ -1,0 +1,107 @@
+bse:500106 | IFCI Ltd | FY2016
+bse:500106 | IFCI Ltd | FY2018
+bse:500111 | Reliance Capital Ltd | FY2016
+bse:500111 | Reliance Capital Ltd | FY2018
+bse:500116 | IDBI Bank Ltd | FY2016
+bse:500315 | Oriental Bank of Commerce(Merged | FY2016
+bse:500315 | Oriental Bank of Commerce(Merged | FY2018
+bse:500469 | Federal Bank Ltd | FY2016
+bse:500469 | Federal Bank Ltd | FY2018
+bse:501061 | State Bank of Bikaner and Jaipur(Merged) | FY2016
+bse:511196 | Can Fin Homes Ltd | FY2016
+bse:511196 | Can Fin Homes Ltd | FY2018
+bse:511243 | Cholamandalam Investment & Finance Company Ltd | FY2016
+bse:511243 | Cholamandalam Investment & Finance Company Ltd | FY2018
+bse:511288 | GRUH Finance Ltd(Merged) | FY2016
+bse:511676 | GIC Housing Finance Ltd | FY2016
+bse:511676 | GIC Housing Finance Ltd | FY2018
+bse:511766 | Muthoot Capital Services Ltd | FY2018
+bse:523756 | SREI Infrastructure Finance Ltd | FY2016
+bse:523756 | SREI Infrastructure Finance Ltd | FY2018
+bse:524000 | Poonawalla Fincorp Ltd | FY2016
+bse:524000 | Poonawalla Fincorp Ltd | FY2018
+bse:531213 | Manappuram Finance Ltd | FY2016
+bse:531213 | Manappuram Finance Ltd | FY2018
+bse:531595 | Capri Global Capital Ltd | FY2016
+bse:531595 | Capri Global Capital Ltd | FY2018
+bse:532121 | Dena Bank(Merged) | FY2016
+bse:532121 | Dena Bank(Merged) | FY2018
+bse:532149 | Bank of India | FY2016
+bse:532149 | Bank of India | FY2018
+bse:532179 | Corporation Bank(Merged) | FY2016
+bse:532179 | Corporation Bank(Merged) | FY2018
+bse:532191 | State Bank of Travancore(Merged) | FY2016
+bse:532200 | State Bank of Mysore(Merged) | FY2016
+bse:532209 | Jammu and Kashmir Bank Ltd | FY2016
+bse:532209 | Jammu and Kashmir Bank Ltd | FY2018
+bse:532210 | City Union Bank Ltd | FY2016
+bse:532210 | City Union Bank Ltd | FY2018
+bse:532218 | South Indian Bank Ltd | FY2016
+bse:532218 | South Indian Bank Ltd | FY2018
+bse:532388 | Indian Overseas Bank | FY2016
+bse:532388 | Indian Overseas Bank | FY2018
+bse:532401 | Vijaya Bank(Merged) | FY2016
+bse:532401 | Vijaya Bank(Merged) | FY2018
+bse:532418 | Andhra Bank(Merged) | FY2016
+bse:532418 | Andhra Bank(Merged) | FY2018
+bse:532461 | Punjab National Bank | FY2018
+bse:532477 | Union Bank of India | FY2016
+bse:532477 | Union Bank of India | FY2018
+bse:532480 | Allahabad Bank(Merged) | FY2016
+bse:532480 | Allahabad Bank(Merged) | FY2018
+bse:532483 | Canara Bank | FY2016
+bse:532483 | Canara Bank | FY2018
+bse:532498 | Shriram City Union Finance Ltd(Merged) | FY2016
+bse:532498 | Shriram City Union Finance Ltd(Merged) | FY2018
+bse:532505 | UCO Bank | FY2016
+bse:532505 | UCO Bank | FY2018
+bse:532525 | Bank of Maharashtra | FY2016
+bse:532525 | Bank of Maharashtra | FY2018
+bse:532636 | IIFL Finance Ltd | FY2016
+bse:532636 | IIFL Finance Ltd | FY2018
+bse:532652 | Karnataka Bank Ltd | FY2016
+bse:532652 | Karnataka Bank Ltd | FY2018
+bse:532659 | IDFC Ltd(Merged) | FY2016
+bse:532659 | IDFC Ltd(Merged) | FY2018
+bse:532772 | DCB Bank Ltd | FY2016
+bse:532772 | DCB Bank Ltd | FY2018
+bse:532814 | Indian Bank | FY2016
+bse:532814 | Indian Bank | FY2018
+bse:532885 | Central Bank of India | FY2016
+bse:532885 | Central Bank of India | FY2018
+bse:532900 | Paisalo Digital Ltd | FY2018
+bse:532955 | REC Ltd | FY2018
+bse:533171 | United Bank of India(Merged) | FY2016
+bse:533171 | United Bank of India(Merged) | FY2018
+bse:533228 | Bharat Financial Inclusion Ltd(Merged)) | FY2016
+bse:533228 | Bharat Financial Inclusion Ltd(Merged)) | FY2018
+bse:533295 | Punjab & Sind Bank | FY2016
+bse:533295 | Punjab & Sind Bank | FY2018
+bse:533344 | PTC India Financial Services Ltd | FY2016
+bse:533398 | Muthoot Finance Ltd | FY2016
+bse:533398 | Muthoot Finance Ltd | FY2018
+bse:533519 | L&T Finance Ltd | FY2016
+bse:534690 | Lakshmi Vilas Bank Ltd(Merged) | FY2016
+bse:534690 | Lakshmi Vilas Bank Ltd(Merged) | FY2018
+bse:535322 | Repco Home Finance Ltd | FY2016
+bse:535322 | Repco Home Finance Ltd | FY2018
+bse:539404 | Satin Creditcare Network Ltd | FY2016
+bse:539404 | Satin Creditcare Network Ltd | FY2018
+bse:539437 | IDFC First Bank Ltd | FY2018
+bse:539844 | Equitas Holdings Ltd (Merged) | FY2016
+bse:539844 | Equitas Holdings Ltd (Merged) | FY2018
+bse:539874 | Ujjivan Financial Services Ltd (Merged) | FY2016
+bse:540065 | RBL Bank Ltd | FY2016
+bse:540173 | PNB Housing Finance Ltd | FY2018
+bse:540530 | Housing & Urban Development Corporation Ltd | FY2018
+bse:540611 | AU Small Finance Bank Ltd | FY2018
+bse:540709 | Reliance Home Finance Ltd | FY2018
+bse:540749 | MAS Financial Services Ltd | FY2018
+bse:541336 | Indostar Capital Finance Ltd | FY2018
+bse:541770 | CreditAccess Grameen Ltd | FY2018
+bse:544597 | DHFL (screener page now 'Piramal Finance Ltd'; pre-2021 prices are DHFL's) | FY2016
+bse:544597 | DHFL (screener page now 'Piramal Finance Ltd'; pre-2021 prices are DHFL's) | FY2018
+bse:590003 | Karur Vysya Bank Ltd | FY2016
+bse:590003 | Karur Vysya Bank Ltd | FY2018
+bse:590071 | Sundaram Finance Ltd | FY2016
+bse:590071 | Sundaram Finance Ltd | FY2018
