@@ -1,0 +1,20 @@
+Completed the strict citation audit of [second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/ja1afdfad44/second_opinion.md) against all five source files in `./docs` (opening every cited page ±1) and wrote the requested outputs:
+
+- [citations_check.csv](file:///home/aditya/Desktop/money/agy-work/q/ja1afdfad44/citations_check.csv) — 112 page-cited claims audited with `claim, cited_page, quote_or_number, found, page_found, note`.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/ja1afdfad44/summary.md) — totals by result and a complete breakdown of every `no` and `partly` finding with the exact corrected page/number.
+
+### Totals by Result
+
+| Result | Count | Share |
+| --- | ---: | ---: |
+| `yes` | 96 | 85.7% |
+| `partly` | 15 | 13.4% |
+| `no` | 1 | 0.9% |
+| **Total** | **112** | **100.0%** |
+
+### Key Finding (`no`)
+- **Parveen Kumar Gupta committee count (`second_opinion.md`, Section 4B):** Claimed **24 committees** on `UTKARSHBNK_AR_2026-07-10.txt`, `PAGE 379` (Notice — Annexure B); the actual count listed on `PAGE 379` is **26 committees** (4 + 5 + 2 + 6 + 6 + 3).
+
+All 15 `partly` findings (missing cross-page citations, causal overstatement on Q1 FY27 credit-cost reduction from 5.1% → 2.3% omitting the ₹65 crore ARC deal, inferred `₹0 received` on CGFMU claims, ₹300 crore issued vs. ₹500 crore planned Tier 2 NCDs under `A (Negative)`, and minor quote paraphrases) are documented with exact source locations in [summary.md](file:///home/aditya/Desktop/money/agy-work/q/ja1afdfad44/summary.md).
+
+--stderr--
