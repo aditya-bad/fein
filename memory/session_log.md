@@ -157,3 +157,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 29-Nov-2026: agy citation checks complete for 6 second opinions: 606 claims, 82% exact, 17% partly, 0.8% wrong.
 
+- 29-Nov-2026: lender pilot check: 0/40 wrong; printed fields reliable → prereg lender AR-signals test + full blind extraction (107) sent to Pi.
+
