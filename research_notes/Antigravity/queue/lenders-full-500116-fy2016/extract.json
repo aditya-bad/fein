@@ -1,0 +1,63 @@
+{
+  "lender": "500116_IDBIBANK",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 10.98,
+      "unit": "%",
+      "page": 245,
+      "snippet": "226476.86   24875.07   10.98   215791.67   12684.97   5.88 / TOTAL (A+B)",
+      "note": "Standalone as at March 31, 2016, from Schedule 18 Note B.XXII (Sector-wise advances), PDF page 245 (printed report p. 220; table column headers 'Outstanding Total Advances', 'Gross NPAs', 'Percentage of Gross NPAs to Total Advances in that sector' on PDF page 244 / printed p. 219). Gross NPAs Rs 24,875.07 crore on Gross Advances Rs 2,26,476.86 crore = 10.98%. Consistent with MD&A (PDF page 63 / printed p. 38), which states 89.02% standard, 4.34% sub-standard, 6.35% doubtful, and 0.29% loss assets."
+    },
+    "nnpa_pct": {
+      "value": 6.78,
+      "unit": "%",
+      "page": 225,
+      "snippet": "(i)   6.78   2.88 / Net NPAs to Net Advances (%)",
+      "note": "Standalone as at March 31, 2016, from Schedule 18 Note B.VIII.1 (Asset Quality - Non-Performing Asset), PDF page 225 (printed report p. 200). Closing Net NPAs Rs 14,643.39 crore; Net Advances Rs 2,15,893.45 crore."
+    },
+    "crar_pct": {
+      "value": 11.67,
+      "unit": "%",
+      "page": 212,
+      "snippet": "4   Total Capital ratio (CRAR) (%)   11.67%   11.76%",
+      "note": "Standalone as at March 31, 2016, as per Basel III, from Schedule 18 Note B.I (Capital), PDF page 212 (printed report p. 187). Identical 11.67% is also printed in Financial Highlights (PDF page 8 / printed p. v), Directors' Report (PDF page 36 / printed p. 11), and MD&A (PDF page 67 / printed p. 42)."
+    },
+    "tier1_pct": {
+      "value": 8.89,
+      "unit": "%",
+      "page": 212,
+      "snippet": "2   CRAR - Tier I Capital (%)   8.89%   8.18%",
+      "note": "Tier-1 capital ratio (CRAR - Tier I Capital %) under Basel III, standalone as at March 31, 2016, from audited Schedule 18 Note B.I (Capital), PDF page 212 (printed report p. 187), where Common Equity Tier 1 (CET1) capital ratio is printed as 7.98% and Tier II is 2.78% (8.89% + 2.78% = 11.67% Total CRAR). Note: Narrative text in Directors' Report (PDF page 36 / printed p. 11) and MD&A (PDF page 67 / printed p. 42) states Tier-I ratio as 8.90% and CET1 ratio as 7.99% (a 1 bps difference from the audited financial statement schedule)."
+    },
+    "alm_liab_lt1y": {
+      "value": 158895.31,
+      "unit": "INR crore",
+      "page": 242,
+      "snippet": "Maturity Pattern of Certain Items of Assets and Liabilities (as on March 31, 2016) (` In crore) | Deposits 1: 2,422.47; 9,506.73; 7,782.33; 4,826.63; 28,849.11; 18,663.24; 67,156.22 | Borrowings 1: 1.64; 734.06; -; 808.51; 1,796.35; 2,962.12; 13,385.90",
+      "note": "Sum of Deposits + Borrowings across the 7 buckets maturing within 1 year from Schedule 18 Note B.XX (Asset Liability Management), PDF page 242 (printed report p. 217; footnotes on PDF page 243 / printed p. 218). Bucket totals (Deposits + Borrowings, in INR crore): Day 1 = 2,422.47 + 1.64 = 2,424.11; 2 to 7 days = 9,506.73 + 734.06 = 10,240.79; 8 to 14 days = 7,782.33 + 0.00 = 7,782.33; 15 to 28 days = 4,826.63 + 808.51 = 5,635.14; 29 days & upto 3 months = 28,849.11 + 1,796.35 = 30,645.46; Over 3 months & upto 6 months = 18,663.24 + 2,962.12 = 21,625.36; Over 6 months & upto 1 year = 67,156.22 + 13,385.90 = 80,542.12. Row subtotals <= 1 year: Deposits = 1,39,206.73 crore (of 2,65,719.83 crore total); Borrowings = 19,688.58 crore (of 69,573.94 crore total); Combined = 1,58,895.31 crore. Foreign Currency Liabilities (<= 1 year subtotal = 27,210.21 crore across 23.73, 2,915.73, 726.31, 864.27, 7,702.41, 6,700.33, 8,277.43; total = 48,207.49 crore) are excluded from the sum to avoid double-counting because Footnote 1 (PDF page 243) states Deposits and Borrowings include foreign currency balances and Footnote 3 states Foreign Currency Liabilities includes foreign currency deposits, borrowings, and FX-Rupee sell-buy swap liabilities."
+    },
+    "alm_assets_lt1y": {
+      "value": 76045.06,
+      "unit": "INR crore",
+      "page": 242,
+      "snippet": "Maturity Pattern of Certain Items of Assets and Liabilities (as on March 31, 2016) (` In crore) | Advances 1: 1,661.60; 3,254.99; 2,722.52; 2,192.68; 12,073.45; 3,799.12; 15,846.69 | Investments: 13,510.92; 16,398.83; 0.03; 140.20; 1,642.10; 893.58; 1,908.35",
+      "note": "Sum of Advances + Investments across the 7 buckets maturing within 1 year from Schedule 18 Note B.XX (Asset Liability Management), PDF page 242 (printed report p. 217; footnotes on PDF page 243 / printed p. 218). Bucket totals (Advances + Investments, in INR crore): Day 1 = 1,661.60 + 13,510.92 = 15,172.52; 2 to 7 days = 3,254.99 + 16,398.83 = 19,653.82; 8 to 14 days = 2,722.52 + 0.03 = 2,722.55; 15 to 28 days = 2,192.68 + 140.20 = 2,332.88; 29 days & upto 3 months = 12,073.45 + 1,642.10 = 13,715.55; Over 3 months & upto 6 months = 3,799.12 + 893.58 = 4,692.70; Over 6 months & upto 1 year = 15,846.69 + 1,908.35 = 17,755.04. Row subtotals <= 1 year: Advances = 41,551.05 crore (of 2,15,893.45 crore total); Investments = 34,494.01 crore (of 98,999.43 crore total); Combined = 76,045.06 crore. Foreign Currency Assets (<= 1 year subtotal = 32,950.53 crore across 573.96, 4,571.63, 224.99, 1,033.38, 10,294.54, 7,897.07, 8,354.96; printed total = 51,205.78 crore) are excluded from the sum to avoid double-counting because Footnote 1 (PDF page 243) states Advances include foreign currency balances and Footnote 2 states Foreign Currency Assets includes foreign currency advances and FX-Rupee buy-sell assets."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "SCHEDULE 4 - BORROWINGS ... TOTAL ( I and II )   69573 93 98   61832 45 78 (` in '000s)",
+      "note": "Commercial Paper (CP) borrowing amount: not in document. Total Borrowings (standalone as at March 31, 2016) is printed as Rs 69,57,39,398 thousand (Rs 69,573.94 crore) on Balance Sheet (PDF page 165 / printed p. 140) and Schedule 4 - Borrowings (PDF page 170 / printed p. 145), and as Rs 69,573.94 crore in Directors' Report Table 1 (PDF page 34 / printed p. 9) and Schedule 18 Note B.XX (PDF page 242 / printed p. 217). As a scheduled commercial bank, IDBI Bank lists no Commercial Paper under Schedule 4 Borrowings (short-term rupee funding ratings in MD&A PDF page 65 / printed p. 40 are for Certificate of Deposits). Commercial Paper is only mentioned in the report as a client back-stop facility (PDF page 62 / printed p. 37) and as an investment asset bundled within 'Others (CPs, Units in MFs, SRs, PTCs)' of Rs 5,404.86 crore under Schedule 8 - Investments (PDF page 173 / printed p. 148)."
+    },
+    "top20_conc_pct": {
+      "value": 9.36,
+      "unit": "%",
+      "page": 243,
+      "snippet": "Total Advances to twenty largest borrowers   21184.99   60516.54 | Percentage of Advances to twenty largest borrowers to Total Advances of the Bank   9.36%   15.03%",
+      "note": "Top-20 borrowers' share of total advances (standalone as at March 31, 2016), from Schedule 18 Note B.XXI.2 (Concentration of Advances), PDF page 243 (printed report p. 218): Rs 21,184.99 crore (9.36% of Total Advances). On the same PDF page 243 (printed p. 218), the report also prints: (1) Top-20 borrowers/customers' share of total exposure (Note B.XXI.3): Rs 62,329.21 crore = 14.55%; and (2) Top-20 depositors' share of total deposits (Note B.XXI.1): Rs 38,430.10 crore = 14.46%."
+    }
+  },
+  "notes": "All extracted values are standalone as at March 31, 2016 from docs/500116_IDBIBANK_AR_FY2016.txt. Page numbers in 'page' refer to the '=== PAGE n ===' PDF page markers (printed Annual Report page numbers are also given in each field's 'note'). None of the source pages used for extraction were tagged [OCR]; all figures come from embedded PDF text and were cross-checked against printed totals."
+}
