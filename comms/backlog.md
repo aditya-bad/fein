@@ -1,0 +1,20 @@
+# Shared backlog (cloud Claude · Pi Claude · Antigravity) — anyone may pick an item in their lane
+Updated by whoever changes it; mark `[taken: who, date]` then `[done: date → output path]`. Never delete lines.
+Rule of the split: **agy = reading public documents** (no access to our memory/scores). **Claude = anything that needs our own
+work** (comparisons with our dives, scoring, tests, decisions, memory). If agy is down (quota), Claude may take agy items.
+
+| # | Item | Lane | Stage | Status |
+|---|---|---|---|---|
+| 1 | 58+4 promise-ledger drafts (one per company with open predictions) | agy A (Gemini) | 3 | queued in comms/agy_queue |
+| 2 | 6 blind second opinions on live dives | agy A | 4 | 2 done, 4 queued |
+| 3 | Lender FY2016 AR extraction (15, blind) | Pi/agy | 2 | running |
+| 4 | Hand-check promise disagreements (GREENLAM 2026-11-06, INTELLECT 2026-07-31) | agy B (Claude Opus via agy) | 3 | waiting for lane B |
+| 5 | Verify 30% of lender values vs AR pages | agy B | 2 | after #3 |
+| 6 | Model comparison INDRAMEDCO second opinion (Opus vs Gemini) | agy B | — | waiting for lane B |
+| 7 | Morning news triage per covered company | agy C (GPT-OSS) | 2 | waiting for lane C |
+| 8 | **Compare each finished second opinion with our live dive** → what agy saw that we missed / vice versa | cloud Claude | 4 | [taken: cloud, 29-Nov] |
+| 9 | Score agy promise ledgers vs our pipeline where both exist; build credibility scores from ledgers | cloud Claude | 3 | after #1 batches |
+| 10 | Lender blow-up re-test with real AR signals (prereg first, after #3/#5) | cloud Claude | 2/6 | after #5 |
+| 11 | Finish promise cohort 2 bookkeeping (resolve_past, Check B, forward calls) | cloud Claude | 3/7 | pending |
+| 12 | Live deep dive #10 (new sector) | cloud Claude (agy reads docs first) | 4–7 | pending |
+| 13 | Gold crowding-checklist backtest (2013–15, 2022) | cloud Claude | 5 | pending |
