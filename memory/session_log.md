@@ -139,3 +139,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 
 - 29-Nov-2026 00:00-03:05 IST (Pi): agy queue fallback lane live (user rules: E reserved for Gemini, H for Opus, one Opus 5-h block ever; CLAUDE.md section). Gemini ran out ~00:10; Opus fallback started 00:23 and used the whole Claude 5-h pool + 50% of its weekly pool in ~4 min on one job (UTTAMSUGAR v2, ~1 MB AR) -> reserved for Opus after 05:24, fallback spent. Fixes: dateless agy work folders (path mix-up), quota.py, limit hits stay pending. Lender FY2016 job done (15/15, 137/150 values, research_notes/Antigravity/lenders-2026-11/). Gemini reset 02:49, queue resumed (64 pending). Morning: report Opus vs Gemini jobs to the user.
+- 29-Nov-2026: user: balance agy + Claude; why not 24/7? → shared backlog (comms/backlog.md), cloud mailbox watcher via Monitor; doing backlog #8 (compare 6 second opinions) with 1 subagent. Pi: lane A only (Gemini), Opus fallback disabled by user (burned 50% weekly in 4 min). Lender FY2016 extraction done (137/150 fields).
+

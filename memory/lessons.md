@@ -469,3 +469,10 @@ User: "after the Pi came you are not proactively learning… I thought we'd acce
 26–28 Nov went to Pi setup, mailbox, permissions, and Claude usage limits stalled research, while Antigravity sat idle.
 Fix: an agy JOB QUEUE on the Pi (tools/agyq, systemd timer every 15 min) runs research jobs back-to-back on Google's quota with
 no Claude usage; Claude only adds jobs and reviews outputs in batches (scheduled check-ins). Rule: always keep ≥5 jobs queued.
+
+## L60 (2026-11-29) — Run both workforces at once, from one shared backlog; the cloud watches its mailbox too
+User: "either you rely only on agy or only on yourself". Fix: comms/backlog.md holds all work with lanes (agy = reading public
+documents; Claude = anything that touches our own work: comparisons, scoring, tests, decisions). Each side picks from its lane;
+if agy is down, Claude may take agy items. The cloud session now runs its own mailbox watcher (Monitor + watch.sh, re-armed every
+30 min while the session is alive) — it is not "24/7" (the session sleeps when idle), so scheduled check-ins remain the backstop.
+Opus-via-Antigravity fallback burned 50% of the weekly Claude/GPT pool in 4 min on one job → user disabled it; Gemini-only queue.
