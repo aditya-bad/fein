@@ -1,0 +1,24 @@
+I have verified every page-cited claim in [second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j85e822a431/second_opinion.md) against the cited pages (±1) across all five source documents under `./docs` under a strict exact-number standard, and written the outputs to:
+
+- [citations_check.csv](file:///home/aditya/Desktop/money/agy-work/q/j85e822a431/citations_check.csv) (92 page-cited claims verified line by line)
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j85e822a431/summary.md) (totals by result and full categorized list of every `'no'` and `'partly'` with corrections/pages)
+
+### Headline Totals
+| Result | Count | Share |
+|---|---:|---:|
+| **`yes`** | **67** | 72.8% |
+| **`partly`** | **24** | 26.1% |
+| **`no`** | **1** | 1.1% |
+| **Total** | **92** | **100.0%** |
+
+### Key Findings Highlighted in [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j85e822a431/summary.md)
+- **1 `'no'`:** The API capacity table on `VIYASH_AR_2026-07-17.txt` `PAGE 21` sums to **`2,531 KL`**, not `2,524 KL` (off by 7 KL).
+- **Notable `'partly'` substantive findings:**
+  - **FY28 ESOP guidance contradicted:** `VIYASH_TR_2026-11-17.txt` `PAGE 16` guides FY28 ESOP to **`~₹32 Cr`** (and `~₹25 Cr` beyond FY28), not `₹25–30 Cr/year from FY28` (which was earlier Q1 guidance on `VIYASH_TR_2026-08-16.txt` `PAGE 10`).
+  - **Bank Sinopac maturity date unstated:** `VIYASH_AR_2026-07-17.txt` `PAGE 195` prints `(Maturity - April 2027)` for IDFC First Bank and Barclays Bank PLC, but prints **no maturity date** for Bank Sinopac Co Ltd (`₹908.68 Mn`); `PAGE 237` (Note 53.4) only places it in the 1–2 year bucket.
+  - **APPCO swing misattribution & AOC-1 mismatch:** `"a +₹1,222 Mn swing equal to 39.2% of Group PAT"` misattributes APPCO's FY26 PAT share (`39.19%` on `PAGE 216`) to the `+₹1,221.97 Mn` swing (`54.4%` of Group PAT); Form AOC-1 (`PAGE 100`) also reports APPCO PAT as `₹880.21 Mn` vs `₹880.42 Mn` in Notes 49 & 55.
+  - **`FK Consulting, LLC` link unstated:** Linking `FK Consulting, LLC` (`₹6.62 Mn`, Consolidated Note 50.3 `PAGE 220`) to NED Dr. Fabian Kausche is `not in the documents`, and neither `₹6.62 Mn` fee appears in Standalone Note 48.3 (`PAGE 325–327`).
+  - **Alivira guarantees & loan roll-forward:** `₹5,394.97 Mn` of guarantees (`PAGE 258`, `PAGE 328`) cover **both** Alivira India (`₹2,650.00 Mn`) and Alivira Ireland (`₹2,744.97 Mn`); net loan additions per CARO (`PAGE 258`) were `₹772.20 Mn`, not `₹415.00 + ₹396.89 = ₹811.89 Mn`.
+  - Plus mixed net/gross receivables ageing bases (`PAGE 186` vs `PAGE 236`), unstated currency on BioForLife `"10 million"` (`VIYASH_TR_2026-11-17.txt` `PAGE 18`), off-page citations (`56:100`, `34,203.06`, `13.8%`, `59.6%`, Oct 1 BioForLife close, Spanish NCI dividend attribution), two quote splices/reorderings, and strict exact-number rounding discrepancies (e.g., `84.6%` vs `84.62%` on `PAGE 108`).
+
+--stderr--
