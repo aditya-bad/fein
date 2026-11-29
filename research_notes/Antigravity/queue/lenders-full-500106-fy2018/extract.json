@@ -1,0 +1,63 @@
+{
+  "lender": "500106_IFCI",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 40.97,
+      "unit": "%",
+      "page": 20,
+      "snippet": "While the Gross NPA and Net NPA stood at 40.97% and 29.56% respectively at the end of the FY 2017-18",
+      "note": "Standalone, Board's Report (printed page 17, PDF page 20). In the audited financial statements, Note 43(xvii) on page 113 (printed page 110) reports Gross NPAs of INR 8,672.37 crore (versus Gross Loans of INR 21,170.44 crore in Note 13, page 103, i.e., 40.9645%) without a separate GNPA % line; Note 43(xviii) Sector-Wise NPA on page 113 prints 40.96% under 'Corporate Borrowers' (% of NPAs to Total Advances), with all other sectors nil."
+    },
+    "nnpa_pct": {
+      "value": 29.56,
+      "unit": "%",
+      "page": 113,
+      "snippet": "(i)   Net NPAs to Net Advances (%)   29.56%   27.03%",
+      "note": "Standalone, Note 43(xvii) Movement of NPA (printed page 110, PDF page 113). Matches Net NPAs of INR 5,126.95 crore / Net Advances of INR 17,345.21 crore = 29.56%. Also printed as 29.56% in Board's Report on page 20 (printed page 17)."
+    },
+    "crar_pct": {
+      "value": 14.02,
+      "unit": "%",
+      "page": 112,
+      "snippet": "(a) Capital to Risk Assets Ratio (CRAR)   14.02%   16.71%",
+      "note": "Standalone, Note 43(v) Capital to Risk Assets Ratio (CRAR) (printed page 109, PDF page 112). Also printed as 14.02% in Board's Report (page 19) and Chairman's Speech (page 9), and rounded to 14.0% in Financial Highlights (page 6)."
+    },
+    "tier1_pct": {
+      "value": 7.52,
+      "unit": "%",
+      "page": 112,
+      "snippet": "(i)   Core CRAR   7.52%   11.21%",
+      "note": "Tier-I CRAR (not CET1; CET1 is not separately printed). Printed as 'Core CRAR: 7.52%' in audited Note 43(v) (page 112, printed page 109) and explicitly as 'Tier-I capital at 7.52%' in Board's Report (page 19: 'The capital adequacy ratio was at 14.02% with Tier-I capital at 7.52%') and Chairman's Speech (page 9). Supplementary (Tier-II) CRAR is 6.50%."
+    },
+    "alm_liab_lt1y": {
+      "value": 3767.9,
+      "unit": "INR crore",
+      "page": 115,
+      "snippet": "LIABILITIES ... TOTAL   506.25   55.08   950.52   543.77   1,712.28   6,148.01   4,643.30   5,487.48   20,046.69",
+      "note": "Standalone, Note 43(xxxiv) Maturity Pattern of assets and liabilities (printed page 112, PDF page 115), unit INR crore ('` crore'). Sum of printed TOTAL liability buckets maturing within 1 year: 506.25 (1 day to 30 days) + 55.08 (1 month to 2 months) + 950.52 (2 months to 3 months) + 543.77 (3 months to 6 months) + 1,712.28 (6 months to 1 year) = 3,767.90 INR crore (Borrowing from Banks <=1y: 506.25 + 52.08 + 782.02 + 538.13 + 1,521.47 = 3,399.95; Market borrowings <=1y: 0 + 3 + 168.5 + 5.64 + 190.81 = 367.95). Grand total liabilities in table: 20,046.69 INR crore."
+    },
+    "alm_assets_lt1y": {
+      "value": 4607.86,
+      "unit": "INR crore",
+      "page": 115,
+      "snippet": "ASSETS ... TOTAL   369.84   286.88   890.85   1,143.27   1,917.02   4,335.25   2,350.31   12,688.35   23,981.77",
+      "note": "Standalone, Note 43(xxxiv) Maturity Pattern of assets and liabilities (printed page 112, PDF page 115), unit INR crore ('` crore'). Sum of printed TOTAL asset buckets maturing within 1 year: 369.84 (1 day to 30 days) + 286.88 (1 month to 2 months) + 890.85 (2 months to 3 months) + 1,143.27 (3 months to 6 months) + 1,917.02 (6 months to 1 year) = 4,607.86 INR crore (Advances <=1y: 163.2 + 286.88 + 350.28 + 1,061.85 + 1,599.03 = 3,461.24; Investments <=1y: 206.64 + 0 + 540.57 + 81.42 + 317.99 = 1,146.62). Grand total assets in table: 23,981.77 INR crore."
+    },
+    "cp_share_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "page": 112,
+      "snippet": "(e)   CBLO/ Commercial Paper   –   –   –   –",
+      "note": "Standalone. Commercial Paper borrowing outstanding as at 31.03.2018 is Nil ('–') per Note 43(vi)(e) 'Loans and advances availed' (page 112, printed page 109), corroborated by Note 6 Short-Term Borrowings (page 94: only Unsecured Loan from Banks of INR 200.00 crore) and 'Summary of Borrowing as on 31st March 2018' chart (page 20: sums to 100.00% with no CP). Total Borrowings as at 31.03.2018 is INR 20,046.69 crore in Note 43(xxxiv) Maturity Pattern (page 115, printed page 112; matches Balance Sheet Notes 3, 6 & 8 on pages 81, 90, 94: Long-term 16,105.17 + Current maturities 3,741.52 + Short-term 200.00 = 20,046.69 crore), printed rounded as INR 20,047 crore in Board's Report (page 20, printed page 17; also INR 20,046.68 crore principal in MGT-9 Indebtedness, page 44). Thus CP / Total Borrowings = 0 / 20,046.69 = 0.0%. (Note: INR 49.05 crore of Commercial Paper in Note 16 on pages 104-105 is a current investment asset in Tata Capital Financial Services Ltd, not a borrowing.)"
+    },
+    "top20_conc_pct": {
+      "value": 33.23,
+      "unit": "%",
+      "page": 113,
+      "snippet": "Total Advances to top twenty largest borrowers / customers   7,035.78   8,614.21 ... Percentage of Advances to twenty largest borrowers / customers to Total Exposure of the NBFC on borrowers / customers   33.23%   36.34%",
+      "note": "Standalone, Note 43(xiii) Concentration of Advances (printed page 110, PDF page 113). Represents top-20 borrowers' share of total advances (INR 7,035.78 crore / Gross Loans INR 21,170.44 crore = 33.23%; note that the printed row label says 'Total Exposure' though the ratio is over total advances). Separately, Note 43(xiv) Concentration of Exposures on the same page 113 prints top-20 borrowers' share of total exposures as 27.62% (INR 8,086.03 crore). IFCI does not accept public deposits (CARO clause (v), page 76), so top-20 depositors is not applicable."
+    }
+  },
+  "notes": "All figures are standalone for IFCI Limited as at 31 March 2018 from docs/500106_IFCI_AR_FY2018.txt. Page numbers refer to the '=== PAGE n ===' markers (PDF pages); none of the referenced pages are OCR-tagged. Monetary figures in the financial statements are in INR crore ('` crore')."
+}
