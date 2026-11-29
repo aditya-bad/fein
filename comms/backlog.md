@@ -12,9 +12,9 @@ work** (comparisons with our dives, scoring, tests, decisions, memory). If agy i
 | 5 | Verify 30% of lender values vs AR pages | agy A (Gemini; lane B declined) | 2 | queued: verify-lenders-fy2016-sample, inputs pre-placed by Pi 29-Nov |
 | 6 | Model comparison INDRAMEDCO second opinion (Opus vs Gemini) | agy B | — | waiting for lane B |
 | 7 | Morning news triage per covered company | agy C (GPT-OSS) | 2 | waiting for lane C |
-| 8 | **Compare each finished second opinion with our live dive** → what agy saw that we missed / vice versa | cloud Claude | 4 | [taken: cloud, 29-Nov] |
+| 8 | Compare second opinions with live dives | cloud Claude | 4 | [done: 29-Nov → research_notes/Antigravity/second_opinion_review_2026-11.md] |
 | 9 | Score agy promise ledgers vs our pipeline where both exist; build credibility scores from ledgers | cloud Claude | 3 | after #1 batches |
 | 10 | Lender blow-up re-test with real AR signals (prereg first, after #3/#5) | cloud Claude | 2/6 | after #5 |
-| 11 | Finish promise cohort 2 bookkeeping (resolve_past, Check B, forward calls) | cloud Claude | 3/7 | pending |
+| 11 | Finish promise cohort 2 bookkeeping | cloud Claude | 3/7 | [done: 29-Nov → forward_test_2026-11-c2/README.md, 28 calls] |
 | 12 | Live deep dive #10 (new sector) | cloud Claude (agy reads docs first) | 4–7 | pending |
 | 13 | Gold crowding-checklist backtest (2013–15, 2022) | cloud Claude | 5 | pending |

@@ -16,7 +16,7 @@ import json, os, sys
 ROOT = os.getcwd()
 HERE = os.path.join(ROOT, "research_notes", "Promise tracker pilot", "forward_test_2026-11-c2")
 C1 = os.path.join(ROOT, "research_notes", "Promise tracker pilot", "forward_test_2026-11", "ledger.json")
-MADE = "2026-11-26"
+MADE = "2026-11-29"
 K = 20
 sys.path.insert(0, HERE)
 from forward_c2 import FWD, SECTOR, NAME  # noqa: E402

@@ -147,3 +147,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 29-Nov-2026: OCR live on the Pi (tesseract 5.3.0; pages <20 words OCR'd, [OCR] tag); UTTAMSUGAR v4 second opinion queued.
 
+- 29-Nov-2026: promise cohort 2 complete: 6 cos all pass Check B (26-38 past promises each), 28 forward calls (pft2); pooled verdict ~Jun-2027.
+

@@ -1,4 +1,4 @@
-# Cohort 2 — pause state (2026-11-26, paused at the coordinator's request; user low on usage)
+# Cohort 2 — pause state → COMPLETE (2026-11-29; see the last section)
 
 **Done:** prereg.md (sha256 43f23229…4563, saved 07:21 UTC before the frame) plus the Check-A walk log; draw.py and
 selection_order.json (frame close 25-Nov-2026). All 6 drawn names pass Check A: INTELLECT and RATEGAIN (IT), SFL and GREENLAM (Consumer
@@ -48,3 +48,12 @@ table above; check run logs in /root/pt_cache_c2/<SYM>*.log (or restore the tgz)
 Agent's last status: "Extraction complete for all 6. Running resolvers for SFL and RATEGAIN." So all model extraction is DONE
 (cached; backed up in extraction_cache.tgz). Remaining = cheap steps: resolve_past.py per company, Check B (N>=10), forward calls
 (forward_c2.py FWD), build.py. Do these in a short cloud turn or on the Pi; no new model extraction needed.
+
+## COMPLETE (2026-11-29, cloud subagent; no new model extraction)
+Status: **complete**. All 6 pass Check B (INTELLECT 26, RATEGAIN 27, SFL 35, GREENLAM 27, SUPRAJIT 38, LANDMARK 34 scored past
+promises); no replacements drawn (AURUM / MAYURUNIQ / MMFL unused). SFL and RATEGAIN finalized from cached resolver output
+(`finalize_past.py`; 2 RATEGAIN rows excluded on review in `review_overrides.json`). RATEGAIN's last 2 resolver batches (26 heads,
+said Aug-2025+) were never run and are excluded — optional cheap follow-up for the Pi/Antigravity (descriptive only; published
+probabilities do not change). Forward calls: 28 in `forward_c2.py` (SFL 5 and RATEGAIN 4 added; GREENLAM quote corrected to the
+transcript wording) → build.py → memdb seed `memdb/seeds/2026-11-26_promise_forward_test_c2.json` (28 thesis records, `-pft2`), 28
+spec lines appended to tools/scoreboard/specs.json (tests 37/37 pass). README.md written and ingested. Not committed.
