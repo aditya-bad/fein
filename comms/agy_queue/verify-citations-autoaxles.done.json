@@ -1,0 +1,19 @@
+{
+ "id": "verify-citations-autoaxles",
+ "status": "done",
+ "started": "2026-11-29T08:32:42",
+ "finished": "2026-11-29T08:54:38",
+ "minutes": 21.9,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 0,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "citations_check.csv",
+  "second_opinion.md",
+  "summary.md"
+ ],
+ "error": ""
+}

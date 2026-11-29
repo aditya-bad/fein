@@ -1,0 +1,25 @@
+I audited every page-cited claim in [second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/second_opinion.md) against the cited pages (±1) across all five source files under `./docs` and wrote the results to [citations_check.csv](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/citations_check.csv) and [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/summary.md).
+
+### Totals by Result
+
+| Result | Count | Share |
+|---|---:|---:|
+| **yes** | 96 | 85.7% |
+| **partly** | 16 | 14.3% |
+| **no** | 0 | 0.0% |
+| **Total** | **112** | **100.0%** |
+
+### Key Findings (Highlights from the 16 `partly` items in [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/summary.md))
+- **Unsupported/unprinted assertions (not in the documents):**
+  - *"Dr. Kalyani's dual chairmanship"* ([second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/second_opinion.md#L52)): [AUTOAXLES_AR_2026-07-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/docs/AUTOAXLES_AR_2026-07-18.txt) PAGE 77 lists Dr. B.N. Kalyani as **Executive Director** of Bharat Forge Limited, not Chairman.
+  - *"2nd Consecutive Year"* on the SAP audit-trail modification ([second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/second_opinion.md#L115)): AR PAGE 101 & 160 only state prior-year preservation *"to the extent it was enabled and recorded in the prior year"*.
+  - *`~6.5–6.9%` pre-tax treasury yield* ([second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/second_opinion.md#L42)) and *`~414k` FY25 industry volume* ([second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/second_opinion.md#L56)): neither figure is printed in the documents (only 6.88% mutual fund ROI on AR PAGE 159, and ~480,000 / +16% YoY on Q4 transcript PAGE 3).
+- **Precision/attribution discrepancies:**
+  - *Management's `₹4,500–5,000 Cr` target* ([second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/second_opinion.md#L80)): analyst Samarth quotes `INR4,500 crores to INR5,000 crores` on [AUTOAXLES_TR_2026-05-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/docs/AUTOAXLES_TR_2026-05-22.txt) PAGE 5, while management (Kishan) states `INR4,000 crores to INR5,000 crores` on PAGE 6.
+  - *BRSR `82.03%` attributed to MHVSIL* ([second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/second_opinion.md#L29)): AR PAGE 38 reports `82.03%` for **all related parties** combined (MHVSIL alone was 81.99% of product sales / 80.32% of revenue from operations).
+  - *Ashok Leyland `60–70%` cited to `AUTOAXLES_TR_2026-08-10.txt` PAGE 13* ([second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/second_opinion.md#L24)): only `TR_2026-02-09` PAGE 5 & 9 contain the 60–70% / 60% figures; `TR_2026-08-10` PAGE 13 only discusses 30%–50% single-source supply.
+- **Facts located on different pages than cited (±1):** `Cummins Drivetrain and Braking Systems` / `CDBS` (AR PAGE 172; `TR_2026-08-10` PAGE 7, 14), `₹284.99 mn` MHVSIL sales (AR PAGE 145, 149), Total Equity `₹10,987.70 mn` (AR PAGE 4, 29, 107, 158), `₹4,574 mn` cash pile (AR PAGE 126, 128–130), `66.15%` Customer A share (AR PAGE 145), `Oct 2026` low-floor rule date (`TR_2026-02-09` PAGE 8, 17), `China+1` (AR PAGE 69), `4.8%` sales growth (AR PAGE 108), and unquantified Phase 2 capex (`TR_2026-05-22` PAGE 6).
+
+Full details and exact page/section references for all 112 claims are in [citations_check.csv](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/citations_check.csv) and [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j638d371db9/summary.md).
+
+--stderr--
