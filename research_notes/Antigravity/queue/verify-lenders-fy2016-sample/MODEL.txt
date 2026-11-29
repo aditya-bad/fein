@@ -1,0 +1,6 @@
+model: gemini-4-neon-high
+effort: high
+lane: gemini
+status: done
+minutes: 9.7
+agy_cmd: agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {"permissions":{"allow":["command(grep)"]}}

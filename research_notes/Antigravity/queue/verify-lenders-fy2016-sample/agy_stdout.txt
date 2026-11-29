@@ -1,0 +1,34 @@
+Completed the 40-row random verification audit (seed 29) of [lenders.csv](file:///home/aditya/Desktop/money/agy-work/q/j7f766e563e/lenders.csv) against the FY2016 annual report text files under `./docs/` and wrote [verify.csv](file:///home/aditya/Desktop/money/agy-work/q/j7f766e563e/verify.csv) and [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j7f766e563e/summary.md).
+
+### Summary of Findings
+
+- **Sample:** 40 distinct `(lender, field)` rows sampled without replacement (seed 29) from the 145 cited entries in [lenders.csv](file:///home/aditya/Desktop/money/agy-work/q/j7f766e563e/lenders.csv), covering 14 of 15 lenders and all 10 fields; each was checked against `=== PAGE n ===` (±1 page).
+- **Overall results:**
+  - **`match`:** 27 / 40 (67.5%)
+  - **`wrong`:** 0 / 40 (**0.0% hard error rate**)
+  - **`not on page`:** 9 / 40 (22.5%)
+  - **`ambiguous`:** 4 / 40 (10.0%)
+
+| Field | `n` | `match` | `wrong` | `not on page` | `ambiguous` | Hard Error Rate | Non-Match Rate |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `gnpa_pct` | 7 | 7 | 0 | 0 | 0 | 0.0% | 0.0% |
+| `nnpa_pct` | 1 | 1 | 0 | 0 | 0 | 0.0% | 0.0% |
+| `crar_pct` | 1 | 1 | 0 | 0 | 0 | 0.0% | 0.0% |
+| `tier1_pct` | 5 | 5 | 0 | 0 | 0 | 0.0% | 0.0% |
+| `alm_liab_lt1y` | 5 | 5 | 0 | 0 | 0 | 0.0% | 0.0% |
+| `cp_share_pct` | 3 | 3 | 0 | 0 | 0 | 0.0% | 0.0% |
+| `top20_conc_pct` | 3 | 3 | 0 | 0 | 0 | 0.0% | 0.0% |
+| `alm_liquid_lt1y` | 5 | 2 | 0 | 0 | 3 | 0.0% | 60.0% |
+| `credit_cost_pct` | 3 | 0 | 0 | 3 | 0 | 0.0% | 100.0% |
+| `restructured_pct` | 7 | 0 | 0 | 6 | 1 | 0.0% | 100.0% |
+| **Total** | **40** | **27** | **0** | **9** | **4** | **0.0%** | **32.5%** |
+
+### Key Takeaways
+
+- **Zero transcription or arithmetic errors (`0/40 wrong`)** across directly reported ratios (`gnpa_pct`, `nnpa_pct`, `crar_pct`, `tier1_pct`, `top20_conc_pct`), single-page ALM liability sums (`alm_liab_lt1y`), `cp_share_pct`, and font-shifted PDF decoding in [UJJIVAN_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j7f766e563e/docs/UJJIVAN_AR_FY2016.txt).
+- **All 9 `not on page` cases** (`credit_cost_pct` 3/3; bank `restructured_pct` 6/6) are multi-page computed ratios whose numerator is verbatim on the cited page, but whose percentage and denominator are outside ±1 page.
+- **All 4 `ambiguous` cases** stem from definitional choices: 3 `alm_liquid_lt1y` rows (`RELCAPITAL`, `DENABANK`, `VIJAYABANK`) add off-page Balance Sheet cash/RBI/bank balances on top of the cited ALM table while other lenders (`REPCO`, `UJJIVAN`) use the ALM table alone, and `REPCO` `restructured_pct` (`2.72%`, pp. 83–84) uses Tamil Nadu flood-rephased performing advances (`Rs. 209.49 crore`) in the absence of a formal restructured-accounts table.
+
+See [verify.csv](file:///home/aditya/Desktop/money/agy-work/q/j7f766e563e/verify.csv) for all 40 audited rows and [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j7f766e563e/summary.md) for the full field-level breakdown and citations.
+
+--stderr--
