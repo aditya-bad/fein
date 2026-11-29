@@ -144,6 +144,35 @@ def work_name(jid):
     import hashlib
     return "j" + hashlib.sha1(jid.encode()).hexdigest()[:10]
 
+OCR_MIN_WORDS = 20      # a page with fewer words than this from pdftotext is OCR'd (image-only pages, 29-Nov-2026)
+OCR_MAX_PAGES = 150     # cap per document (~4 s/page on the Pi)
+
+def ocr_fill(pdf, t):
+    """Replace near-empty pages of the pdftotext output t with tesseract OCR of that page (marked [OCR]). Returns #pages OCR'd."""
+    if not shutil.which("tesseract") or not shutil.which("pdftoppm") or not os.path.exists(t):
+        return 0
+    import tempfile
+    pages = open(t, errors="replace").read().split("\f")
+    n = 0
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, pg in enumerate(pages):
+            if n >= OCR_MAX_PAGES or len(pg.split()) >= OCR_MIN_WORDS or i == len(pages) - 1 and not pg.strip():
+                continue
+            base = os.path.join(tmp, "p")
+            subprocess.run(["pdftoppm", "-r", "200", "-f", str(i + 1), "-l", str(i + 1), "-png", pdf, base],
+                           capture_output=True, timeout=120)
+            pngs = glob.glob(base + "*.png")
+            if not pngs:
+                continue
+            r = subprocess.run(["tesseract", pngs[0], "-"], capture_output=True, text=True, timeout=180)
+            for f in pngs: os.remove(f)
+            txt = r.stdout.strip()
+            if len(txt.split()) > len(pg.split()):
+                pages[i] = "[OCR]\n" + txt + "\n"; n += 1
+    if n:
+        open(t, "w").write("\f".join(pages))
+    return n
+
 def add_page_markers(t):
     """'=== PAGE n ===' at each form feed (prompts ask for page citations) and squeeze layout padding (Pi, 28-Nov-2026)."""
     pages = open(t, errors="replace").read().split("\f")
@@ -176,6 +205,8 @@ def fetch(step, docs):
         t = os.path.join(docs, f"{step['symbol']}_{tag}_{stamp}.txt")
         subprocess.run(["pdftotext", "-layout", p, t], capture_output=True, timeout=300)
         if os.path.exists(t):
+            k = ocr_fill(p, t)
+            if k: log("ocr:", os.path.basename(t), k, "page(s)")
             add_page_markers(t)
             out.append("docs/" + os.path.basename(t))
     return out
@@ -256,6 +287,14 @@ def selftest():
     reserve_for_fallback("job-h"); assert reserved_fb("job-h") and not reserved("job-h"); unreserve_fb("job-h"); assert not reserved_fb("job-h")
     json.dump({"pid": 999999999}, open(os.path.join(STATE, "job-dead.claim"), "w")); assert not claimed("job-dead")
     shutil.rmtree(STATE); STATE = keep
+    tdir = tempfile.mkdtemp()
+    try:  # page split/replace logic (no PDF needed)
+        txtf = os.path.join(tdir, "a.txt"); open(txtf, "w").write("plenty of words here " * 10 + "\f" + "" + "\f")
+        pages = open(txtf).read().split("\f")
+        assert len(pages[0].split()) >= OCR_MIN_WORDS and len(pages[1].split()) < OCR_MIN_WORDS
+        assert ocr_fill("/nonexistent.pdf", txtf) == 0          # no PDF -> nothing replaced, no crash
+    finally:
+        shutil.rmtree(tdir)
     print("selftest ok")
 
 if __name__ == "__main__":

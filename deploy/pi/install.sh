@@ -32,7 +32,7 @@ while [ $# -gt 0 ]; do
 done
 DATA="$(realpath -m "$DATA")"
 UNIT_DIR="$HOME/.config/systemd/user"
-APT_PKGS=(git python3 python3-venv poppler-utils sqlite3 curl util-linux logrotate ca-certificates)
+APT_PKGS=(git python3 python3-venv poppler-utils tesseract-ocr sqlite3 curl util-linux logrotate ca-certificates)
 
 say()  { printf '\033[1m==>\033[0m %s\n' "$*"; }
 warn() { printf 'WARN: %s\n' "$*" >&2; }

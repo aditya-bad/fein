@@ -60,7 +60,7 @@ deploy/pi/install.sh               # asks for your password once (sudo) for apt,
 ```
 What it does:
 1. Checks: Linux, ARM64, Debian/Raspberry Pi OS, Python 3.11+, not running as root, right repo and branch.
-2. Installs any missing packages: `git python3 python3-venv poppler-utils sqlite3 curl util-linux logrotate ca-certificates`.
+2. Installs any missing packages: `git python3 python3-venv poppler-utils tesseract-ocr sqlite3 curl util-linux logrotate ca-certificates` (tesseract: OCR of image-only PDF pages in the agy queue, added 29-Nov-2026).
    (The tools use only the Python standard library, so no `pip install` is needed.)
 3. Sets the clock to `Asia/Kolkata`.
 4. Creates `~/fein-data/{raw,logs,alerts,solvency,secrets}`. `~/fein-data` and `secrets/` are `chmod 700`.
