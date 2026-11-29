@@ -1,0 +1,8 @@
+{
+ "id": "verify-citations-uttamsugar",
+ "status": "skipped:replaced",
+ "note": "cloud-20261129-0850-4: drop the v3 check; replaced by verify-citations-uttamsugar-v4 after second-opinion-uttamsugar-2026-11-v4 (OCR) finishes",
+ "finished": "2026-11-29T08:55:11",
+ "lane": "-",
+ "model": "-"
+}
