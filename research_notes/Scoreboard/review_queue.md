@@ -1,4 +1,4 @@
-# Review queue (2026-11-28)
+# Review queue (2026-11-29)
 
 Calls a human must decide. For each, read the evidence, apply the WRITTEN rule strictly, then append one line to `research_notes/Scoreboard/review_decisions.jsonl`, e.g.
 

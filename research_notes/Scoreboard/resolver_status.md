@@ -1,6 +1,6 @@
-# Resolver status (2026-11-28)
+# Resolver status (2026-11-29)
 
-Counts: not_due 237, waiting_data 9
+Counts: not_due 274, waiting_data 9
 
 | Call | Type | State | Check from | Resolve by | Reason |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Counts: not_due 237, waiting_data 9
 | `NAVINFLUOR:chemours-plant-commissioned-q3fy27` | c/assisted | waiting_data | 2026-11-21 | 2027-02-28 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
 | `PERSISTENT:nagarro-deal-closes-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 2 docs scanned since 2026-11-21, no match yet |
 | `SKIPPER:450kt-commissioned-by-q4-start` | c/assisted | waiting_data | 2026-11-21 | 2027-03-15 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
-| `TATASTEEL:nl-binding-decarb-agreement-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 5 docs scanned since 2026-11-21, no match yet |
+| `TATASTEEL:nl-binding-decarb-agreement-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 6 docs scanned since 2026-11-21, no match yet |
 | `US-AAPL:buyback-authorization-100bn-may27` | c/assisted | waiting_data | 2026-11-21 | 2027-05-31 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
 | `US-CAT:dividend-raise-7pct-by-jun27` | c/structured | waiting_data | 2026-11-21 | 2027-06-30 | latest dividend seen None; need >= 1.745 |
 | `US-NEE:virginia-scc-approves-dominion-merger-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
@@ -17,6 +17,7 @@ Counts: not_due 237, waiting_data 9
 | `GOLD:gold-touch-3070-or-less-by-2027-12-31` | b/structured | not_due | 2026-11-30 | 2027-12-31 | check from 2026-11-30 (resolve by 2027-12-31) |
 | `GOLD:gold-touch-3200-or-less-by-2027-06-30` | b/structured | not_due | 2026-11-30 | 2027-06-30 | check from 2026-11-30 (resolve by 2027-06-30) |
 | `GOLD:gold-touch-3200-or-less-by-2027-06-30-v2` | b/structured | not_due | 2026-11-30 | 2027-06-30 | check from 2026-11-30 (resolve by 2027-06-30) |
+| `INDIACEM:merger-scheme-by-sep27` | c/assisted | not_due | 2026-12-01 | 2027-10-15 | check from 2026-12-01 (resolve by 2027-10-15) |
 | `SUNFLAG:lmel-stake-reduced-by-sep27` | c/assisted | not_due | 2026-12-01 | 2027-09-30 | check from 2026-12-01 (resolve by 2027-09-30) |
 | `US-UNH:2027-initial-eps-guide-22-50` | c/assisted | not_due | 2026-12-01 | 2027-01-31 | check from 2026-12-01 (resolve by 2027-01-31) |
 | `SONACOMS:jv1-denso-closed-by-jan27-cred` | c/assisted | not_due | 2027-01-01 | 2027-02-28 | check from 2027-01-01 (resolve by 2027-02-28) |
@@ -51,14 +52,18 @@ Counts: not_due 237, waiting_data 9
 | `US-PG:q2fy27-organic-sales-3pct-plus` | a/assisted | not_due | 2027-01-15 | 2027-01-31 | check from 2027-01-15 (resolve by 2027-01-31) |
 | `AUTOAXLES:q3fy27-revenue-675cr-plus` | a/structured | not_due | 2027-01-20 | 2027-02-28 | check from 2027-01-20 (resolve by 2027-02-28) |
 | `HARSHA:q3fy27-revenue-450cr-plus` | a/structured | not_due | 2027-01-20 | 2027-02-28 | check from 2027-01-20 (resolve by 2027-02-28) |
+| `INDIACEM:q3fy27-opm-13pct-plus` | a/structured | not_due | 2027-01-20 | 2027-03-15 | check from 2027-01-20 (resolve by 2027-03-15) |
+| `INDIACEM:q3fy27-revenue-1200cr-plus` | a/structured | not_due | 2027-01-20 | 2027-03-15 | check from 2027-01-20 (resolve by 2027-03-15) |
 | `INDRAMEDCO:q3fy27-revenue-400cr-plus` | a/structured | not_due | 2027-01-20 | 2027-02-28 | check from 2027-01-20 (resolve by 2027-02-28) |
 | `JASH:q3fy27-129cr-orders-finalised-pft` | c/assisted | not_due | 2027-01-20 | 2027-03-15 | check from 2027-01-20 (resolve by 2027-03-15) |
 | `SHK:q3fy27-revenue-650cr-plus` | a/structured | not_due | 2027-01-20 | 2027-02-28 | check from 2027-01-20 (resolve by 2027-02-28) |
+| `SUPRAJIT:ev-2w-drum-brake-production-by-dec26-pft2` | c/assisted | not_due | 2027-01-20 | 2027-03-15 | check from 2027-01-20 (resolve by 2027-03-15) |
 | `TATVA:hybrid-battery-commercial-supply-by-dec26-pft` | c/assisted | not_due | 2027-01-20 | 2027-03-15 | check from 2027-01-20 (resolve by 2027-03-15) |
 | `TATVA:two-pharma-products-commercial-by-dec26-pft` | c/assisted | not_due | 2027-01-20 | 2027-03-15 | check from 2027-01-20 (resolve by 2027-03-15) |
 | `US-PNC:q4-2026-nii-4250m-plus` | a/structured | not_due | 2027-01-20 | 2027-01-31 | check from 2027-01-20 (resolve by 2027-01-31) |
 | `UTTAMSUGAR:q3fy27-opm-12pct-plus` | a/structured | not_due | 2027-01-20 | 2027-03-15 | check from 2027-01-20 (resolve by 2027-03-15) |
 | `UTTAMSUGAR:q3fy27-revenue-550cr-plus` | a/structured | not_due | 2027-01-20 | 2027-03-15 | check from 2027-01-20 (resolve by 2027-03-15) |
+| `INTELLECT:quarterly-revenue-900cr-by-q4fy27-pft2` | a/assisted | not_due | 2027-01-25 | 2027-06-15 | check from 2027-01-25 (resolve by 2027-06-15) |
 | `US-AMD:q4-2026-revenue-above-top-of-guide` | a/structured | not_due | 2027-01-25 | 2027-02-20 | check from 2027-01-25 (resolve by 2027-02-20) |
 | `US-XOM:q4-2026-adj-eps-above-q3` | a/assisted | not_due | 2027-01-25 | 2027-02-15 | check from 2027-01-25 (resolve by 2027-02-15) |
 | `UTKARSHBNK:q3fy27-net-profit-positive` | a/structured | not_due | 2027-01-25 | 2027-02-28 | check from 2027-01-25 (resolve by 2027-02-28) |
@@ -77,6 +82,7 @@ Counts: not_due 237, waiting_data 9
 | `US-AOS:fy26-sales-growth-ex-china-3-5pct-plus-cred` | a/structured | not_due | 2027-02-10 | 2027-03-31 | check from 2027-02-10 (resolve by 2027-03-31) |
 | `US-LECO:fy26-adj-op-margin-above-17-6-cred` | a/assisted | not_due | 2027-02-10 | 2027-03-15 | check from 2027-02-10 (resolve by 2027-03-15) |
 | `US-O:initial-2027-affo-guide-midpoint-4-59-plus` | c/assisted | not_due | 2027-02-10 | 2027-03-15 | check from 2027-02-10 (resolve by 2027-03-15) |
+| `LANDMARK:mumbai-workshops-merged-by-feb27-pft2` | c/assisted | not_due | 2027-02-15 | 2027-05-14 | check from 2027-02-15 (resolve by 2027-05-14) |
 | `US-AAON:fy2026-sales-growth-72pct-plus` | a/structured | not_due | 2027-02-15 | 2027-03-15 | check from 2027-02-15 (resolve by 2027-03-15) |
 | `US-HIMS:q4-2026-adj-ebitda-80m-plus` | a/assisted | not_due | 2027-02-15 | 2027-03-10 | check from 2027-02-15 (resolve by 2027-03-10) |
 | `US-KEX:jones-act-waiver-extended-past-feb27` | c/assisted | not_due | 2027-02-15 | 2027-03-15 | check from 2027-02-15 (resolve by 2027-03-15) |
@@ -115,6 +121,8 @@ Counts: not_due 237, waiting_data 9
 | `COFORGE:fy27-ebit-16pct-plus-cred` | a/assisted | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `COFORGE:fy27-ebitda-20-5pct-plus-cred` | a/assisted | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `DIXON:vivo-jv-production-starts-q4fy27` | c/assisted | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
+| `GREENLAM:ap-laminate-lines-commercial-by-mar27-pft2` | c/assisted | not_due | 2027-04-15 | 2027-06-14 | check from 2027-04-15 (resolve by 2027-06-14) |
+| `GREENLAM:fy27-revenue-growth-15p2pct-plus-pft2` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
 | `HAPPYFORGE:fy27-opm-30pct-plus-cred` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `HAPPYFORGE:fy27-revenue-growth-17pct-plus-cred` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `HAPPYFORGE:orders-500cr-by-mar27-cred` | a/assisted | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
@@ -124,6 +132,7 @@ Counts: not_due 237, waiting_data 9
 | `ICICIBANK:q4fy27-nim-above-q3fy27` | a/assisted | not_due | 2027-04-15 | 2027-05-15 | check from 2027-04-15 (resolve by 2027-05-15) |
 | `INDRAMEDCO:fy27-net-profit-210cr-plus` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `INDRAMEDCO:fy27-opm-18pct-plus` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
+| `INTELLECT:fy27-revenue-growth-11p4pct-plus-pft2` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
 | `IOLCP:fy27-opm-14pct-plus` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `JASH:fy27-pat-100cr-plus-pft` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
 | `JASH:fy27-revenue-831cr-plus-pft` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
@@ -139,6 +148,7 @@ Counts: not_due 237, waiting_data 9
 | `NEOGEN:fy27-standalone-revenue-1000cr-plus-pft` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
 | `PERSISTENT:fy27-ebit-16pct-plus-cred` | a/assisted | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `PERSISTENT:q4fy27-organic-revenue-500mn-cred` | a/assisted | not_due | 2027-04-15 | 2027-06-30 | check from 2027-04-15 (resolve by 2027-06-30) |
+| `RATEGAIN:fy27-revenue-2945cr-plus-pft2` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
 | `SANSERA:fy27-opm-above-fy26-cred` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `SANSERA:fy27-revenue-growth-17pct-plus-cred` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `SANSERA:nichidai-jv-production-by-mar27-cred` | c/assisted | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
@@ -157,6 +167,7 @@ Counts: not_due 237, waiting_data 9
 | `SUNFLAG:fy27-net-profit-240cr-plus` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `SUNFLAG:fy27-opm-11pct-plus` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `SUNFLAG:fy27-revenue-4300cr-plus` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
+| `SUPRAJIT:fy27-revenue-growth-9p5pct-plus-pft2` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
 | `SYNGENE:fy27-revenue-decline-3p5pct-or-better-pft` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
 | `TATVA:fy27-revenue-growth-23p75pct-plus-pft` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
 | `TRANSRAILL:fy27-order-intake-10000cr` | a/assisted | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
@@ -168,6 +179,7 @@ Counts: not_due 237, waiting_data 9
 | `UTTAMSUGAR:fy27-revenue-2200cr-plus` | a/structured | not_due | 2027-04-15 | 2027-05-31 | check from 2027-04-15 (resolve by 2027-05-31) |
 | `YASHO:fy27-opm-20pct-plus-pft` | a/structured | not_due | 2027-04-15 | 2027-06-15 | check from 2027-04-15 (resolve by 2027-06-15) |
 | `AUBANK:fy27-credit-cost-within-90bps` | d/human | not_due | 2027-04-20 | 2027-05-15 | check from 2027-04-20 (resolve by 2027-05-15) |
+| `INTELLECT:quarterly-cost-base-735cr-or-less-q4fy27-pft2` | a/assisted | not_due | 2027-04-25 | 2027-06-15 | check from 2027-04-25 (resolve by 2027-06-15) |
 | `SYNGENE:fy27-ebitda-margin-ex-fx-23p7pct-plus-pft` | a/assisted | not_due | 2027-04-25 | 2027-06-30 | check from 2027-04-25 (resolve by 2027-06-30) |
 | `UTKARSHBNK:crar-mar27-16pct-plus` | a/assisted | not_due | 2027-04-25 | 2027-05-31 | check from 2027-04-25 (resolve by 2027-05-31) |
 | `UTKARSHBNK:fy27-glp-growth-25pct-plus` | a/assisted | not_due | 2027-04-25 | 2027-05-31 | check from 2027-04-25 (resolve by 2027-05-31) |
@@ -180,18 +192,38 @@ Counts: not_due 237, waiting_data 9
 | `ENDURANCE:fy27-driveshaft-revenue-100cr-cred` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `GALAXYSURF:fy27-ebitda-per-mt-22800-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `GALAXYSURF:fy27-volume-growth-5p5pct-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `GREENLAM:fy27-chipboard-ebitda-breakeven-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `GREENLAM:fy27-laminate-revenue-growth-9p5pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `GREENLAM:fy27-net-debt-down-95cr-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `GREENLAM:fy27-plywood-ebitda-breakeven-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `INDIACEM:fy27-net-profit-260cr-plus` | a/structured | not_due | 2027-05-01 | 2027-06-15 | check from 2027-05-01 (resolve by 2027-06-15) |
+| `INTELLECT:fy27-gross-margin-55p7pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `JASH:fy27-rodney-hunt-usd33mn-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `KRSNAA:fy27-cash-based-revenue-380cr-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `KRSNAA:fy27-rajasthan-revenue-95cr-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `KRSNAA:receivable-days-120-or-less-mar27-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `KRSNAA:retail-ebitda-positive-q4fy27-pft` | c/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `LANDMARK:fy27-capex-76cr-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `LANDMARK:q4fy27-new-car-proforma-ebitda-1p2pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `NEOGEN:fy27-battery-revenue-285cr-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `NEOGEN:fy27-working-capital-180-days-or-less-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `NTPC:fy27-re-addition-4-8gw` | d/human | not_due | 2027-05-01 | 2027-05-31 | check from 2027-05-01 (resolve by 2027-05-31) |
 | `ORCHPHARMA:fy27-ebitda-margin-11p7pct-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `RATEGAIN:fy27-adjusted-ebitda-margin-22p2pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `RATEGAIN:fy27-daas-growth-9p5pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `RATEGAIN:fy27-organic-growth-11p4pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `RISHABH:fy27-alucast-adj-ebitda-breakeven-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `RISHABH:fy27-eei-adj-ebitda-133cr-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `RISHABH:fy27-eei-revenue-growth-19pct-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SFL:fy27-ebitda-ex-furlenco-428cr-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SFL:fy27-furlenco-ebitda-margin-39p7pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SFL:fy27-furlenco-revenue-475cr-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SFL:fy27-net-debt-ex-furlenco-578cr-or-less-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SFL:fy27-revenue-ex-furlenco-4085cr-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SUPRAJIT:fy27-capex-190cr-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SUPRAJIT:fy27-gcm-ebitda-margin-9p7pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SUPRAJIT:fy27-gcm-revenue-growth-9p5pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SUPRAJIT:fy27-operational-ebitda-margin-11p7pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `TATAPOWER:fy27-capacity-addition-2-5gw` | d/human | not_due | 2027-05-01 | 2027-05-31 | check from 2027-05-01 (resolve by 2027-05-31) |
 | `YASHO:fy27-capex-237cr-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `YASHO:fy27-utilisation-69p7pct-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
@@ -211,6 +243,7 @@ Counts: not_due 237, waiting_data 9
 | `AUTOAXLES:fy27-technical-fee-le-4p75pct` | c/assisted | not_due | 2027-07-10 | 2027-08-31 | check from 2027-07-10 (resolve by 2027-08-31) |
 | `AUTOAXLES:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
 | `HARSHA:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
+| `INDIACEM:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-10-15 | check from 2027-10-02 (resolve by 2027-10-15) |
 | `INDRAMEDCO:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
 | `SHK:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
 | `SUNFLAG:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
@@ -223,6 +256,7 @@ Counts: not_due 237, waiting_data 9
 | `UTKARSHBNK:equity-raise-approved-by-nov27` | c/assisted | not_due | 2027-11-30 | 2027-11-30 | check from 2027-11-30 (resolve by 2027-11-30) |
 | `GOLD:gold-close-4500-plus-2027-12-31` | b/structured | not_due | 2027-12-31 | 2027-12-31 | check from 2027-12-31 (resolve by 2027-12-31) |
 | `GOLD:gold-close-4500-plus-2027-12-31-v2` | b/structured | not_due | 2027-12-31 | 2027-12-31 | check from 2027-12-31 (resolve by 2027-12-31) |
+| `INDIACEM:fy28-net-profit-456cr-plus` | a/structured | not_due | 2028-05-01 | 2028-06-15 | check from 2028-05-01 (resolve by 2028-06-15) |
 | `SUNFLAG:card-2026-11-23-5y-blowup` | d/human | not_due | 2031-11-21 | 2031-11-20 | check from 2031-11-21 (resolve by 2031-11-20) |
 | `SUNFLAG:card-2026-11-23-5y-ge3x` | d/human | not_due | 2031-11-21 | 2031-11-20 | check from 2031-11-21 (resolve by 2031-11-20) |
 | `SUNFLAG:card-2026-11-23-5y-le0p5x` | d/human | not_due | 2031-11-21 | 2031-11-20 | check from 2031-11-21 (resolve by 2031-11-20) |
@@ -250,3 +284,6 @@ Counts: not_due 237, waiting_data 9
 | `VIYASH:card-2026-11-26-5y-blowup` | d/human | not_due | 2031-11-26 | 2031-11-25 | check from 2031-11-26 (resolve by 2031-11-25) |
 | `VIYASH:card-2026-11-26-5y-ge3x` | d/human | not_due | 2031-11-26 | 2031-11-25 | check from 2031-11-26 (resolve by 2031-11-25) |
 | `VIYASH:card-2026-11-26-5y-le0p5x` | d/human | not_due | 2031-11-26 | 2031-11-25 | check from 2031-11-26 (resolve by 2031-11-25) |
+| `INDIACEM:card-2026-11-29-5y-blowup` | d/human | not_due | 2031-11-28 | 2031-11-27 | check from 2031-11-28 (resolve by 2031-11-27) |
+| `INDIACEM:card-2026-11-29-5y-ge3x` | d/human | not_due | 2031-11-28 | 2031-11-27 | check from 2031-11-28 (resolve by 2031-11-27) |
+| `INDIACEM:card-2026-11-29-5y-le0p5x` | d/human | not_due | 2031-11-28 | 2031-11-27 | check from 2031-11-28 (resolve by 2031-11-27) |

@@ -1,4 +1,4 @@
-# Paper-call calendar (generated 2026-11-28 by tools/scoreboard/calls.py)
+# Paper-call calendar (generated 2026-11-29 by tools/scoreboard/calls.py)
 
 Every open call's resolve-by date. `check from` = first day the nightly resolver looks for data (results/filings can arrive before the resolve-by date; events can happen any time in their window). Not recommendations.
 
@@ -46,9 +46,12 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-03-01 | 2027-02-15 | `thesis:paper-call:US-WMT:fy27-adj-eps-at-or-above-2-89` | a | assisted | 0.58 | 0.35 |
 | 2027-03-10 | 2027-02-15 | `thesis:paper-call:US-HIMS:q4-2026-adj-ebitda-80m-plus` | a | assisted | 0.4 | 0.5 |
 | 2027-03-10 | 2027-02-20 | `thesis:paper-call:US-NVDA:q4fy27-revenue-above-top-of-guide` | a | structured | 0.72 | 0.85 |
+| 2027-03-15 | 2027-01-20 | `thesis:paper-call:INDIACEM:q3fy27-opm-13pct-plus` | a | structured | 0.55 | 0.5 |
+| 2027-03-15 | 2027-01-20 | `thesis:paper-call:INDIACEM:q3fy27-revenue-1200cr-plus` | a | structured | 0.5 | 0.33 |
 | 2027-03-15 | 2027-01-20 | `thesis:paper-call:JASH:q3fy27-129cr-orders-finalised-pft` | c | assisted | 0.32 | 0.36 |
 | 2027-03-15 | 2027-01-15 | `thesis:paper-call:ORCHPHARMA:cefiderocol-plant-commissioned-by-dec26-pft` | c | assisted | 0.21 | 0.26 |
 | 2027-03-15 | 2026-11-21 | `thesis:paper-call:SKIPPER:450kt-commissioned-by-q4-start` | c | assisted | 0.3 | - |
+| 2027-03-15 | 2027-01-20 | `thesis:paper-call:SUPRAJIT:ev-2w-drum-brake-production-by-dec26-pft2` | c | assisted | 0.41 | 0.37 |
 | 2027-03-15 | 2027-01-20 | `thesis:paper-call:TATVA:hybrid-battery-commercial-supply-by-dec26-pft` | c | assisted | 0.22 | 0.22 |
 | 2027-03-15 | 2027-01-20 | `thesis:paper-call:TATVA:two-pharma-products-commercial-by-dec26-pft` | c | assisted | 0.22 | 0.22 |
 | 2027-03-15 | 2027-02-15 | `thesis:paper-call:US-AAON:fy2026-sales-growth-72pct-plus` | a | structured | 0.72 | 0.8 |
@@ -87,6 +90,7 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-04-30 | 2027-04-03 | `thesis:paper-call:GODREJPROP:fy27-bookings-40000cr-plus` | a | assisted | 0.58 | 0.5 |
 | 2027-04-30 | 2027-04-10 | `thesis:paper-call:HCLTECH:fy27-cc-growth-above-midpoint` | a | assisted | 0.62 | 0.5 |
 | 2027-04-30 | 2027-04-01 | `thesis:paper-call:INDOTECH:promoter-pledge-reduced-by-mar27` | a | structured | 0.2 | 0.3 |
+| 2027-05-14 | 2027-02-15 | `thesis:paper-call:LANDMARK:mumbai-workshops-merged-by-feb27-pft2` | c | assisted | 0.39 | 0.44 |
 | 2027-05-15 | 2027-04-20 | `thesis:paper-call:AUBANK:fy27-credit-cost-within-90bps` | d | human | 0.72 | 0.8 |
 | 2027-05-15 | 2027-04-05 | `thesis:paper-call:BAJFINANCE:fy27-aum-growth-26pct-plus` | a | assisted | 0.6 | 0.55 |
 | 2027-05-15 | 2027-04-10 | `thesis:paper-call:HDFCLIFE:fy27-vnb-growth-12pct-plus` | a | assisted | 0.52 | 0.45 |
@@ -143,6 +147,7 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-05-31 | 2027-04-01 | `thesis:paper-call:UTTAMSUGAR:udl-160klpd-by-mar27` | c | assisted | 0.35 | 0.4 |
 | 2027-05-31 | 2027-04-01 | `thesis:paper-call:VIYASH:promoter-45pct-plus-mar27` | a | structured | 0.75 | 0.6 |
 | 2027-06-05 | 2027-05-20 | `thesis:paper-call:US-DECK:fy27-eps-at-or-above-7-95` | a | structured | 0.52 | 0.4 |
+| 2027-06-14 | 2027-04-15 | `thesis:paper-call:GREENLAM:ap-laminate-lines-commercial-by-mar27-pft2` | c | assisted | 0.32 | 0.36 |
 | 2027-06-14 | 2027-04-15 | `thesis:paper-call:SHILPAMED:aflibercept-india-launch-by-mar27-pft` | c | assisted | 0.22 | 0.22 |
 | 2027-06-14 | 2027-04-15 | `thesis:paper-call:SHILPAMED:nor-udca-global-phase2-start-by-mar27-pft` | c | assisted | 0.22 | 0.22 |
 | 2027-06-14 | 2027-04-15 | `thesis:paper-call:SHILPAMED:peptide-block-commissioned-by-mar27-pft` | c | assisted | 0.22 | 0.22 |
@@ -153,15 +158,22 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:DIXON:vivo-jv-production-starts-q4fy27` | c | assisted | 0.45 | 0.55 |
 | 2027-06-15 | 2027-05-01 | `thesis:paper-call:ENDURANCE:chennai-disc-brake-sop-by-mar27-cred` | c | assisted | 0.33 | 0.47 |
 | 2027-06-15 | 2027-05-01 | `thesis:paper-call:ENDURANCE:fifth-forging-press-sop-by-mar27-cred` | c | assisted | 0.33 | 0.47 |
+| 2027-06-15 | 2027-04-15 | `thesis:paper-call:GREENLAM:fy27-revenue-growth-15p2pct-plus-pft2` | a | structured | 0.42 | 0.46 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:HAPPYFORGE:orders-500cr-by-mar27-cred` | a | assisted | 0.54 | 0.53 |
+| 2027-06-15 | 2027-05-01 | `thesis:paper-call:INDIACEM:fy27-net-profit-260cr-plus` | a | structured | 0.2 | 0.5 |
+| 2027-06-15 | 2027-04-15 | `thesis:paper-call:INTELLECT:fy27-revenue-growth-11p4pct-plus-pft2` | a | structured | 0.44 | 0.55 |
+| 2027-06-15 | 2027-04-25 | `thesis:paper-call:INTELLECT:quarterly-cost-base-735cr-or-less-q4fy27-pft2` | a | assisted | 0.56 | 0.67 |
+| 2027-06-15 | 2027-01-25 | `thesis:paper-call:INTELLECT:quarterly-revenue-900cr-by-q4fy27-pft2` | a | assisted | 0.44 | 0.55 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:JASH:fy27-pat-100cr-plus-pft` | a | structured | 0.52 | 0.56 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:JASH:fy27-revenue-831cr-plus-pft` | a | structured | 0.32 | 0.36 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:KIRLOSBROS:fy27-standalone-revenue-growth-9p5pct-plus-pft` | a | structured | 0.37 | 0.37 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:NEOGEN:fy27-revenue-1100cr-plus-pft` | a | structured | 0.36 | 0.37 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:NEOGEN:fy27-standalone-opm-16p2pct-plus-pft` | a | structured | 0.55 | 0.56 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:NEOGEN:fy27-standalone-revenue-1000cr-plus-pft` | a | structured | 0.36 | 0.37 |
+| 2027-06-15 | 2027-04-15 | `thesis:paper-call:RATEGAIN:fy27-revenue-2945cr-plus-pft2` | a | structured | 0.61 | 0.67 |
 | 2027-06-15 | 2027-02-01 | `thesis:paper-call:SANSERA:defence-facility-operational-by-mar27-cred` | c | assisted | 0.42 | 0.43 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:SANSERA:nichidai-jv-production-by-mar27-cred` | c | assisted | 0.42 | 0.43 |
+| 2027-06-15 | 2027-04-15 | `thesis:paper-call:SUPRAJIT:fy27-revenue-growth-9p5pct-plus-pft2` | a | structured | 0.62 | 0.58 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:SYNGENE:fy27-revenue-decline-3p5pct-or-better-pft` | a | structured | 0.36 | 0.37 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:TATVA:fy27-revenue-growth-23p75pct-plus-pft` | a | structured | 0.22 | 0.22 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:YASHO:fy27-opm-20pct-plus-pft` | a | structured | 0.5 | 0.58 |
@@ -176,19 +188,38 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-06-30 | 2027-06-30 | `thesis:paper-call:GOLD:gold-close-4000-plus-2027-06-30-v2` | b | structured | 0.14 | - |
 | 2027-06-30 | 2026-11-30 | `thesis:paper-call:GOLD:gold-touch-3200-or-less-by-2027-06-30` | b | structured | 0.35 | - |
 | 2027-06-30 | 2026-11-30 | `thesis:paper-call:GOLD:gold-touch-3200-or-less-by-2027-06-30-v2` | b | structured | 0.15 | - |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:GREENLAM:fy27-chipboard-ebitda-breakeven-pft2` | a | assisted | 0.54 | 0.58 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:GREENLAM:fy27-laminate-revenue-growth-9p5pct-plus-pft2` | a | assisted | 0.42 | 0.46 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:GREENLAM:fy27-net-debt-down-95cr-plus-pft2` | a | assisted | 0.42 | 0.47 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:GREENLAM:fy27-plywood-ebitda-breakeven-pft2` | a | assisted | 0.54 | 0.58 |
 | 2027-06-30 | 2027-07-02 | `thesis:paper-call:HINDALCO:peak-cycle-cheap-vs-nifty-to-jun27` | b | structured | 0.42 | 0.48 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:INTELLECT:fy27-gross-margin-55p7pct-plus-pft2` | a | assisted | 0.67 | 0.77 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:JASH:fy27-rodney-hunt-usd33mn-plus-pft` | a | assisted | 0.32 | 0.36 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:KRSNAA:fy27-cash-based-revenue-380cr-plus-pft` | a | assisted | 0.34 | 0.35 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:KRSNAA:fy27-rajasthan-revenue-95cr-plus-pft` | a | assisted | 0.34 | 0.35 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:KRSNAA:receivable-days-120-or-less-mar27-pft` | a | assisted | 0.43 | 0.45 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:KRSNAA:retail-ebitda-positive-q4fy27-pft` | c | assisted | 0.58 | 0.59 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:LANDMARK:fy27-capex-76cr-plus-pft2` | a | assisted | 0.39 | 0.44 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:LANDMARK:q4fy27-new-car-proforma-ebitda-1p2pct-plus-pft2` | a | assisted | 0.58 | 0.63 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:NEOGEN:fy27-battery-revenue-285cr-plus-pft` | a | assisted | 0.36 | 0.37 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:NEOGEN:fy27-working-capital-180-days-or-less-pft` | a | assisted | 0.43 | 0.44 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:ORCHPHARMA:fy27-ebitda-margin-11p7pct-plus-pft` | a | assisted | 0.54 | 0.59 |
 | 2027-06-30 | 2027-04-15 | `thesis:paper-call:PERSISTENT:q4fy27-organic-revenue-500mn-cred` | a | assisted | 0.65 | 0.62 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:RATEGAIN:fy27-adjusted-ebitda-margin-22p2pct-plus-pft2` | a | assisted | 0.5 | 0.56 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:RATEGAIN:fy27-daas-growth-9p5pct-plus-pft2` | a | assisted | 0.61 | 0.67 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:RATEGAIN:fy27-organic-growth-11p4pct-plus-pft2` | a | assisted | 0.61 | 0.67 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:RISHABH:fy27-alucast-adj-ebitda-breakeven-pft` | a | assisted | 0.57 | 0.52 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:RISHABH:fy27-eei-adj-ebitda-133cr-plus-pft` | a | assisted | 0.57 | 0.52 |
 | 2027-06-30 | 2027-05-01 | `thesis:paper-call:RISHABH:fy27-eei-revenue-growth-19pct-plus-pft` | a | assisted | 0.41 | 0.36 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:SFL:fy27-ebitda-ex-furlenco-428cr-plus-pft2` | a | assisted | 0.51 | 0.57 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:SFL:fy27-furlenco-ebitda-margin-39p7pct-plus-pft2` | a | assisted | 0.51 | 0.57 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:SFL:fy27-furlenco-revenue-475cr-plus-pft2` | a | assisted | 0.42 | 0.47 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:SFL:fy27-net-debt-ex-furlenco-578cr-or-less-pft2` | a | assisted | 0.39 | 0.45 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:SFL:fy27-revenue-ex-furlenco-4085cr-plus-pft2` | a | assisted | 0.42 | 0.47 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:SUPRAJIT:fy27-capex-190cr-plus-pft2` | a | assisted | 0.41 | 0.37 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:SUPRAJIT:fy27-gcm-ebitda-margin-9p7pct-plus-pft2` | a | assisted | 0.59 | 0.55 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:SUPRAJIT:fy27-gcm-revenue-growth-9p5pct-plus-pft2` | a | assisted | 0.62 | 0.58 |
+| 2027-06-30 | 2027-05-01 | `thesis:paper-call:SUPRAJIT:fy27-operational-ebitda-margin-11p7pct-plus-pft2` | a | assisted | 0.59 | 0.55 |
 | 2027-06-30 | 2027-04-25 | `thesis:paper-call:SYNGENE:fy27-ebitda-margin-ex-fx-23p7pct-plus-pft` | a | assisted | 0.55 | 0.56 |
 | 2027-06-30 | 2027-07-02 | `thesis:paper-call:TITAN:cooler-valuation-beats-nifty-to-jun27` | b | structured | 0.45 | 0.48 |
 | 2027-06-30 | 2027-07-02 | `thesis:paper-call:US-ADBE:cold-valuation-beats-spy-to-jun27` | b | structured | 0.52 | 0.48 |
@@ -214,6 +245,8 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-09-30 | 2026-12-01 | `thesis:paper-call:SUNFLAG:lmel-stake-reduced-by-sep27` | c | assisted | 0.08 | 0.15 |
 | 2027-09-30 | 2027-10-02 | `thesis:paper-call:US-KEX:beats-spy-to-sep27` | b | structured | 0.42 | 0.45 |
 | 2027-09-30 | 2027-10-02 | `thesis:paper-call:UTKARSHBNK:beats-nifty500-to-sep27` | b | structured | 0.4 | 0.44 |
+| 2027-10-15 | 2027-10-02 | `thesis:paper-call:INDIACEM:beats-nifty500-to-sep27` | b | structured | 0.4 | 0.5 |
+| 2027-10-15 | 2026-12-01 | `thesis:paper-call:INDIACEM:merger-scheme-by-sep27` | c | assisted | 0.1 | 0.15 |
 | 2027-10-15 | 2027-10-02 | `thesis:paper-call:UTTAMSUGAR:beats-nifty500-to-sep27` | b | structured | 0.4 | 0.5 |
 | 2027-10-15 | 2027-10-02 | `thesis:paper-call:VIYASH:beats-nifty500-to-sep27` | b | structured | 0.42 | 0.5 |
 | 2027-11-30 | 2027-11-30 | `thesis:paper-call:INDRAMEDCO:handover-or-nonrenewal-by-nov27` | c | assisted | 0.1 | 0.05 |
@@ -222,6 +255,7 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-12-31 | 2027-12-31 | `thesis:paper-call:GOLD:gold-close-4500-plus-2027-12-31` | b | structured | 0.3 | - |
 | 2027-12-31 | 2027-12-31 | `thesis:paper-call:GOLD:gold-close-4500-plus-2027-12-31-v2` | b | structured | 0.12 | - |
 | 2027-12-31 | 2026-11-30 | `thesis:paper-call:GOLD:gold-touch-3070-or-less-by-2027-12-31` | b | structured | 0.25 | - |
+| 2028-06-15 | 2028-05-01 | `thesis:paper-call:INDIACEM:fy28-net-profit-456cr-plus` | a | structured | 0.15 | 0.5 |
 | 2028-12-31 | 2026-11-30 | `thesis:paper-call:GOLD:gold-new-record-by-2028-12-31` | b | structured | 0.2 | - |
 | 2031-11-20 | 2031-11-21 | `thesis:paper-call:SUNFLAG:card-2026-11-23-5y-blowup` | d | human | 0.02 | - |
 | 2031-11-20 | 2031-11-21 | `thesis:paper-call:SUNFLAG:card-2026-11-23-5y-ge3x` | d | human | 0.0641 | 0.444 |
@@ -250,6 +284,9 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2031-11-25 | 2031-11-26 | `thesis:paper-call:VIYASH:card-2026-11-26-5y-blowup` | d | human | 0.07 | 0.1537 |
 | 2031-11-25 | 2031-11-26 | `thesis:paper-call:VIYASH:card-2026-11-26-5y-ge3x` | d | human | 0.0204 | 0.2129 |
 | 2031-11-25 | 2031-11-26 | `thesis:paper-call:VIYASH:card-2026-11-26-5y-le0p5x` | d | human | 0.2678 | 0.1127 |
+| 2031-11-27 | 2031-11-28 | `thesis:paper-call:INDIACEM:card-2026-11-29-5y-blowup` | d | human | 0.0612 | 0.1537 |
+| 2031-11-27 | 2031-11-28 | `thesis:paper-call:INDIACEM:card-2026-11-29-5y-ge3x` | d | human | 0.0002 | 0.2129 |
+| 2031-11-27 | 2031-11-28 | `thesis:paper-call:INDIACEM:card-2026-11-29-5y-le0p5x` | d | human | 0.5028 | 0.1127 |
 
 ## Due per month
 
@@ -257,15 +294,16 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 |---|---|
 | 2027-01 | 6 |
 | 2027-02 | 33 |
-| 2027-03 | 37 |
+| 2027-03 | 40 |
 | 2027-04 | 7 |
-| 2027-05 | 55 |
-| 2027-06 | 60 |
+| 2027-05 | 56 |
+| 2027-06 | 87 |
 | 2027-07 | 2 |
 | 2027-08 | 1 |
 | 2027-09 | 9 |
-| 2027-10 | 2 |
+| 2027-10 | 4 |
 | 2027-11 | 3 |
 | 2027-12 | 3 |
+| 2028-06 | 1 |
 | 2028-12 | 1 |
-| 2031-11 | 27 |
+| 2031-11 | 30 |
