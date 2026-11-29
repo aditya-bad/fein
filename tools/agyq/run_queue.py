@@ -224,10 +224,14 @@ def run_job(j, dry=False, cmd=None, lane="gemini"):
             fetched += fetch(s, docs)
         except Exception as e:
             log("fetch failed", s, e)
+    if not fetched and os.path.isdir(docs):   # pre-placed inputs (no fetch step): list them so agy needn't run ls (29-Nov)
+        fetched = sorted("docs/" + f for f in os.listdir(docs) if os.path.isfile(os.path.join(docs, f)))
+    pre = sorted(f for f in os.listdir(wdir) if os.path.isfile(os.path.join(wdir, f)) and f != "PROMPT.md")
     prompt = (j["prompt"].strip() + "\n\nThe documents are text files under ./docs (list below; open them with exactly these relative paths). Work only in this folder. "
               "Write your outputs as files in this folder (" + ", ".join(j.get("outputs", ["*.md"])) + "). "
               "Quote page/section for every claim; write 'not in the documents' instead of guessing.\n" + GREP_RULE + "\nFiles:\n- " +
-              "\n- ".join(fetched or ["(none fetched)"]))
+              "\n- ".join(fetched or ["(none fetched)"]) +
+              ("\nAlso in this folder (inputs, do not overwrite): " + ", ".join(pre) if pre else ""))
     open(os.path.join(wdir, "PROMPT.md"), "w").write(prompt)
     t0 = time.time(); rc = None; err = ""
     try:
@@ -245,7 +249,9 @@ def run_job(j, dry=False, cmd=None, lane="gemini"):
             if os.path.isfile(f) and os.path.getsize(f) <= MAX_OUT_BYTES:
                 shutil.copy2(f, rdir); copied.append(os.path.basename(f))
     open(os.path.join(rdir, "docs_list.txt"), "w").write("\n".join(fetched) + "\n")
-    produced = [c for c in copied if c not in ("PROMPT.md", "agy_stdout.txt")]
+    # only files written DURING this run count as output (pre-placed inputs like second_opinion.md matched *.md, 29-Nov)
+    produced = [c for c in copied if c not in ("PROMPT.md", "agy_stdout.txt")
+                and os.path.getmtime(os.path.join(wdir, c)) >= t0 - 1]
     so = open(os.path.join(wdir, "agy_stdout.txt"), errors="replace").read() if os.path.exists(os.path.join(wdir, "agy_stdout.txt")) else ""
     if not produced and re.search(r"quota|rate.?limit|RESOURCE_EXHAUSTED|limit reached|exceeded your", so, re.I):
         log("job", wid, lane, "hit the agy usage limit: left PENDING for a retry"); return "limit"

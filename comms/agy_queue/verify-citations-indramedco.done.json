@@ -1,6 +1,6 @@
 {
  "id": "verify-citations-indramedco",
- "status": "done",
+ "status": "failed:no_output",
  "started": "2026-11-29T09:31:32",
  "finished": "2026-11-29T09:31:48",
  "minutes": 0.3,
@@ -13,5 +13,6 @@
   "agy_stdout.txt",
   "second_opinion.md"
  ],
- "error": ""
+ "error": "",
+ "note": "mis-marked done: the pre-placed second_opinion.md matched *.md; agy produced nothing (ls denied: inputs were not listed in the prompt). Runner fixed; re-queued as -v2"
 }
