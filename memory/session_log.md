@@ -153,3 +153,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 29-Nov-2026: first citation check (AUTOAXLES second opinion): 112 page-cited claims, 96 yes / 16 partly / 0 no (Gemini self-check; partly = right fact, wrong page or extra sub-claim). INDIACEM promise ledger done; INDIACEM second opinion next in queue.
 
+- 29-Nov-2026: live dive #10 INDIACEM done (agy read first; card size 0, EV 0.65x; 9 calls) → L64. 10/10 live cards size 0.
+

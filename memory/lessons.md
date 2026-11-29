@@ -500,3 +500,12 @@ lags: at the 2015, 2018 and 2022 lows real yields were at their 24-month peak �
 (below 2012 peak since 2013). Only clean marker: CFTC managed money net short (4 episodes, all near lows, no false alarms) — tiny n,
 post-hoc → score it forward, don't trust it yet. I had told the user "every recovery began when real yields fell" (true for the
 sustained rally, misleading for timing the low) — corrected in MY_MEMORY.
+
+## L64 (2026-11-29) — Live dive #10 (INDIACEM), the first "agy reads first" dive: it works; captive subsidiaries hide the parent's take
+Antigravity's blind read arrived before our write-up: 11/11 checked numbers exact, 5/5 promise quotes verbatim, ~10 points we'd
+have missed (write-back inside revenue, inconsistent EBITDA/t across calls, supplier's credit, statutory net worth, KMP pay missing
+from Ind AS 24, audit-committee interlocks with the parent). It missed everything filed after the AR (results, votes, notices,
+consensus) and overstated one CFO quote. INDIACEM: all sales via UltraTech with ~Rs 200/t kept inside the transfer price (visible only
+on the PARENT's calls); group ROIC 1.5%; 79x trailing; card size 0 (10/10). **Rules:** for captive subsidiaries, read the parent's
+calls for the per-unit take; state the survival-flag period (FY vs TTM — here 0.97x vs 2.44x); count only promises about the listed
+company when transcripts are the parent's; add an exhaustion rule to selection preregs; the worksheet needs a capex step-change input.

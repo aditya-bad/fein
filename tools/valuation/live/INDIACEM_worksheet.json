@@ -1,0 +1,675 @@
+{
+ "input": {
+  "company": "The India Cements Ltd (75%-owned subsidiary of UltraTech Cement; 14.75 MTPA cement, South India + Banswara; all volumes sold under the UltraTech brand since Mar-2026)",
+  "ticker": "INDIACEM",
+  "market": "india",
+  "practice": false,
+  "currency": "INR",
+  "units": "INR cr",
+  "as_of": "2026-11-27",
+  "price": 312.85,
+  "shares": 30.99,
+  "net_debt": 1568.0,
+  "non_operating_value": 0.0,
+  "other_income_recurring_post_tax": 0.0,
+  "treasury_income_post_tax": 0.0,
+  "base": {
+   "fy": "TTM Sep-2026 (Q3 FY26..Q2 FY27), consolidated (no minorities: NCI nil in FY26)",
+   "revenue": 4504.4,
+   "ebitda": 532.2,
+   "ebit": 238.0,
+   "pat": 122.5,
+   "fcf": -250.0,
+   "eps": 3.95,
+   "eps_normalised": 11.9,
+   "eps_forward": null,
+   "pe_trailing": 79.2,
+   "sbc": 0.0,
+   "exceptional_items_cr": -44.69,
+   "other_income_cr": 56.67,
+   "core_eps": 3.6629557921910294
+  },
+  "tax_rate": 0.25,
+  "cash_tax_rate": 0.1,
+  "cash_tax_rate_end": 0.25,
+  "roiic": 0.08,
+  "terminal_roic": 0.08,
+  "incremental_roic_5y": null,
+  "years": 10,
+  "coe": 0.125,
+  "terminal_growth": 0.05,
+  "payout_of_fcf": 0.0,
+  "dispersion": 0.35,
+  "base_case": {
+   "name": "base",
+   "growth": 0.09,
+   "growth_end": 0.05,
+   "margin_end": 0.075,
+   "roiic": 0.08,
+   "exit_pe": 22.0,
+   "prob": 0.0
+  },
+  "scenarios": [
+   {
+    "name": "bear",
+    "prob": 0.30612244897959184,
+    "growth": 0.05,
+    "growth_end": 0.03,
+    "margin_end": 0.05,
+    "roiic": 0.05,
+    "exit_pe": 15.0
+   },
+   {
+    "name": "base",
+    "prob": 0.45918367346938777,
+    "growth": 0.09,
+    "growth_end": 0.05,
+    "margin_end": 0.075,
+    "roiic": 0.08,
+    "exit_pe": 22.0
+   },
+   {
+    "name": "bull",
+    "prob": 0.17346938775510207,
+    "growth": 0.12,
+    "growth_end": 0.06,
+    "margin_end": 0.1,
+    "roiic": 0.12,
+    "exit_pe": 28.0
+   }
+  ],
+  "blowup": {
+   "prob": 0.061224489795918366,
+   "multiple": 0.4,
+   "note": "Captive subsidiary of an AAA parent (CARE AAA/Stable is parent-linked; no UltraTech guarantee or ICD was outstanding in FY26 per AR Note 37.8). Blow-up path: parent re-prices the tolling margin or caps ICL's capacity while building its own South plants, a South price war on ~100 MTPA of industry additions (AR MD&A p.26), and contingent liabilities (Rs 1,183.52 cr incl. CCI Rs 187.48 cr, AR Note 37.2) crystallising, ending in a merger at a low swap ratio. Raw 6% below the India class 15% because the parent has every reason to keep the subsidiary solvent until a merger (reputational and legal), and S2 hard flags all pass."
+  },
+  "twin_engine": {
+   "targets": [
+    2,
+    3,
+    5
+   ],
+   "horizon": 5,
+   "exit_pes": null,
+   "hist_eps_cagr": null,
+   "hist_eps_note": "Own history not comparable (control change 25-Dec-2024; all sales via UltraTech since FY26). FY17-FY26 EPS 5.41, 2.11, 0.68, 1.62, 6.67, 2.53, -4.09, -7.34, -4.64, -2.17 [screener]: 10-yr average 0.78 - a different business model; not used."
+  },
+  "pe_history": [],
+  "sector_pes": {
+   "JK Lakshmi Cement": 20.2,
+   "Birla Corporation": 12.6,
+   "Star Cement": 20.6,
+   "Nuvoco Vistas": 29.0
+  },
+  "market_pe": {
+   "index": "Nifty 50",
+   "pe": 20.6,
+   "as_of": "2026-11 (insight:india-valuation-forward-returns)"
+  },
+  "notes": [
+   "RUN LOG: run 1 = these inputs as written before any output (adopted).",
+   "Price Rs 312.85 = NSE bhavcopy close 27-Nov-2026 (sec_bhavdata_full_27112026.csv, DATE1 27-Nov-2026) = Yahoo v8 INDIACEM.NS close 27-Nov-2026 (two sources). screener 29-Nov-2026: Rs 313, mcap Rs 9,695 cr.",
+   "Shares 30.99 cr: 309,897,201 (AR26 p.17 Directors' Report; postal-ballot result 27-Nov-2026 total shares 309,897,201). No ESOPs, warrants or convertibles (AR26 Corporate Governance; agy agrees).",
+   "Net debt 1,568 = Sep-2026 borrowings 1,059.41 non-current + 564.21 current = 1,623.62 (Q2 FY27 consolidated XBRL; screener 1,624) - cash 8.21 - other bank 47.27. Mar-2026 standalone net debt 1,268.23 (AR26 Note 37.12A p.161). Excludes Rs 252.93 cr interest-bearing supplier's credit inside trade payables (AR26 Note 22.1 p.144; agy flagged): economic net debt ~1,821.",
+   "Base TTM consolidated [XBRL Q3 FY26..Q2 FY27 = screener quarterlies to the crore]: revenue 1,114.26 + 1,228.65 + 1,019.42 + 1,142.03 = 4,504.36; EBITDA ex other income 79.06 + 153.10 + 155.72 + 144.31 = 532.19; D&A 294.17; EBIT ex OI 238.0; finance 97.69; other income 56.67 (23.70 + 25.85 + 3.45 + 3.67); exceptional -44.69 (-8.47, -10.94, -25.28, 0); PAT -2.67 + 59.50 + 26.85 + 38.82 = 122.50; EPS -0.09 + 1.92 + 0.87 + 1.25 = 3.95 (Yahoo trailing 3.99).",
+   "L44 core EPS: exceptional -44.69 and other income 56.67 (pre-tax, gains positive) stripped once from reported PAT by the worksheet. My own formula (EBIT ex OI - interest) x 0.75 / 30.99 = 3.39 -> core P/E 92x.",
+   "eps_normalised 11.9 [EST] = post-capex mid-cycle: 17.55 MTPA x 80% = 14.0 MT x Rs 700/t (between today's Rs 500-603/t in ICL books and the Rs 800/t FY28 target) = EBITDA 983; D&A ~400 (299 FY26 + new capex); interest ~90; PBT ~493; tax 25% -> PAT ~370 / 30.99. It is a FY29-30 number, not today's: it shows the price already capitalises most of the plan (26x).",
+   "Scenarios (written before outputs; tails started from the India class 21%/11%/15%): bear 30% = South oversupply + fuel inflation hold ICL at Rs 450-550/t, capex late, UltraTech keeps the Rs 200/t and caps ICL at 17.55 MTPA, revenue growth 5% -> 3%, NOPAT margin 5%, ROIIC 5%, exit 15x (Birla Corp 12.6x + a captive discount); base 45% = plan mostly delivered a year late (Rs 650-750/t by FY29-30), growth 9% -> 5% (volume 10.9 MT TTM -> ~14 MT + 1-2% price), NOPAT margin 7.5%, ROIIC 8%, exit 22x (peer median 20.4x of 4 earning peers); bull 17% = Rs 800-1,000/t in ICL books on a South price up-cycle + land sales >= Rs 500 cr, growth 12% -> 6%, margin 10%, ROIIC 12%, exit 28x (a merger at a fair swap into UltraTech would also cap this).",
+   "ROIIC 8% [EST]: no comparable full-cycle window (L38/L53). Capex check: Rs 1,574 cr efficiency capex for ~Rs 200/t savings (May-2026 call p.13) x ~14 MT = ~Rs 280 cr EBITDA; less ~Rs 63 cr extra D&A, after 25% tax -> ~10% post-tax on the efficiency capex; the 2.80 MTPA grinding addition (Rs 440 cr, 'IRR > 20%', Oct-2025 call) at today's Rs 500/t and 70% utilisation pays ~Rs 98 cr EBITDA a year (4.5-yr payback) vs ~Rs 200 cr at management's 800/t and 90% (2.2 yrs).",
+   "Group ROIC: TTM EBIT ex OI 238.0 x 0.75 = 178.5 on Sep-2026 capital (equity 10,189.24 + net debt 1,568 = 11,757) = 1.5%; ex the Rs 5,313.87 cr revaluation surplus (AR26 p.141; FY25 land/PPE revaluation) 2.8%. FY26 (EBIT ex OI 97.4) 0.6%. All far below the 12.5% CoE.",
+   "Tax: FY26 effective 3% consolidated (DTA recognised on merged subsidiaries' losses, AR26 Note 37.16); TTM 19.6% (29.81 / 152.3). Large carried-forward losses (3-yr average Sec 135 profit -Rs 638.54 cr, AR26 Annexure G) -> cash tax ~10% fading to 25%.",
+   "FCF -250 [EST]: FY26 CFO -26.73 consolidated (AR26 p.189), capex ~Rs 89 cr net [SCR FCF -115]; H1 FY27 CFO +307.56 (XBRL) but CWIP 344 -> 952 cr in six months [SCR / XBRL 951.59] and borrowings +319 cr; Rs 1,728 cr of the ~Rs 2,000 cr programme committed by Sep-2026 (Q2 FY27 deck p.5).",
+   "Exit P/Es: own P/E history not usable (loss years FY23-FY26; control change); peers screener 29-Nov-2026 consolidated: JK Lakshmi 20.2x, Birla Corp 12.6x, Star Cement 20.6x, Nuvoco 29.0x, Ramco 130x (depressed EPS, excluded); median of 4 = 20.4x.",
+   "Dispersion 0.35: 1-yr close range Rs 478.55 (16-Jan-2026) -> Rs 294.35 (19-Oct-2026) [YH]."
+  ],
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29876_INDIACEM_2025_2026_A_2407224_17072026210449.pdf",
+   "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1740981_17102026071130_WEB.xml",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_17102026174545_SEsltrdt17102026InvestorPresentationsd.pdf",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_02052026125434_SELETTEREARNINGSCALLTRANSCRIPT.pdf",
+   "https://www.screener.in/company/INDIACEM/consolidated/",
+   "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_27112026.csv"
+  ],
+  "_warnings": [
+   "scenario + blow-up probabilities summed to 0.980; rescaled to 1.0"
+  ],
+  "non_operating_growth": null,
+  "hurdle_cagr": 0.12,
+  "_cash_tax_method": "given",
+  "_inc_roic_method": null,
+  "nopat_margin": 0.03962791936772934,
+  "_nopat_margin_method": "base.ebit x (1 - tax) / revenue",
+  "_eps_method": "given",
+  "_core_eps_method": "(PAT 122.5 - (exceptional -44.7 + other income 56.7) x (1 - tax 25%)) / shares"
+ },
+ "snapshot": {
+  "mcap": 9695.2215,
+  "ev": 11263.2215,
+  "pe": 79.2,
+  "ev_ebitda": 21.163512777151443,
+  "p_fcf": -38.780885999999995,
+  "fcf_yield": -0.025785898754350275,
+  "ev_sales": 2.500493184441879
+ },
+ "base": {
+  "rows": [
+   {
+    "t": 1,
+    "g": 0.09,
+    "revenue": 4909.796,
+    "margin": 0.04316512743095641,
+    "nopat": 211.93197000000006,
+    "reinv_rate": 1.125,
+    "fcf": 15.894897750000002,
+    "eps": 4.6898111008403385,
+    "tax_shield": 42.38639400000001
+   },
+   {
+    "t": 2,
+    "g": 0.08555555555555555,
+    "revenue": 5329.856324444445,
+    "margin": 0.04670233549418347,
+    "nopat": 248.91673820000005,
+    "reinv_rate": 1.0694444444444444,
+    "fcf": 26.965979971666677,
+    "eps": 5.508241545602242,
+    "tax_shield": 44.2518645688889
+   },
+   {
+    "t": 3,
+    "g": 0.0811111111111111,
+    "revenue": 5762.1668929827165,
+    "margin": 0.05023954355741053,
+    "nopat": 289.4886346050741,
+    "reinv_rate": 1.0138888888888888,
+    "fcf": 41.010889902385514,
+    "eps": 6.406051017871388,
+    "tax_shield": 45.031565383011525
+   },
+   {
+    "t": 4,
+    "g": 0.07666666666666666,
+    "revenue": 6203.933021444725,
+    "margin": 0.0537767516206376,
+    "nopat": 333.6273651653047,
+    "reinv_rate": 0.9583333333333333,
+    "fcf": 58.384788903928346,
+    "eps": 7.382790433629992,
+    "tax_shield": 44.48364868870729
+   },
+   {
+    "t": 5,
+    "g": 0.07222222222222222,
+    "revenue": 6651.994850771288,
+    "margin": 0.05731395968386467,
+    "nopat": 381.252164694381,
+    "reinv_rate": 0.9027777777777777,
+    "fcf": 79.42753431132941,
+    "eps": 8.436672552060532,
+    "tax_shield": 42.361351632708995
+   },
+   {
+    "t": 6,
+    "g": 0.06777777777777778,
+    "revenue": 7102.852279545786,
+    "margin": 0.06085116774709173,
+    "nopat": 432.2168555454535,
+    "reinv_rate": 0.8472222222222223,
+    "fcf": 104.45240675681788,
+    "eps": 9.564462629717319,
+    "tax_shield": 38.41927604848475
+   },
+   {
+    "t": 7,
+    "g": 0.06333333333333334,
+    "revenue": 7552.699590583685,
+    "margin": 0.0643883758103188,
+    "nopat": 486.3060596209432,
+    "reinv_rate": 0.7916666666666667,
+    "fcf": 133.73416639575933,
+    "eps": 10.761394596653926,
+    "tax_shield": 32.42040397472954
+   },
+   {
+    "t": 8,
+    "g": 0.05888888888888889,
+    "revenue": 7997.469677584725,
+    "margin": 0.06792558387354586,
+    "nopat": 543.232797360921,
+    "reinv_rate": 0.7361111111111112,
+    "fcf": 167.49677918628396,
+    "eps": 12.021117924793492,
+    "tax_shield": 24.1436798827076
+   },
+   {
+    "t": 9,
+    "g": 0.05444444444444445,
+    "revenue": 8432.887471142116,
+    "margin": 0.07146279193677293,
+    "nopat": 602.6376827764483,
+    "reinv_rate": 0.6805555555555556,
+    "fcf": 205.90120828195313,
+    "eps": 13.335679814941013,
+    "tax_shield": 13.391948506143292
+   },
+   {
+    "t": 10,
+    "g": 0.05,
+    "revenue": 8854.531844699222,
+    "margin": 0.075,
+    "nopat": 664.0898883524417,
+    "reinv_rate": 0.625,
+    "fcf": 249.03370813216563,
+    "eps": 14.695546548975601,
+    "tax_shield": 0.0
+   }
+  ],
+  "pv_fcf": 468.22733237192,
+  "pv_tv": 1073.6455947860632,
+  "tv_share": 0.6963256023731036,
+  "pv_oi": 0.0,
+  "ev": 1541.8729271579832,
+  "equity": -26.127072842016787,
+  "value_ps": -0.843080762891797,
+  "cum_dist_ps_5y": 0.0,
+  "value5_ps": 37.79667210213822,
+  "dcf_pe5": 4.480044931091576,
+  "max_reinv_rate": 1.125
+ },
+ "reverse": {
+  "g_flat_margin": null,
+  "g_base_margin": null,
+  "g_fade_start": null,
+  "m_needed_base_growth": 0.5839147911071777,
+  "implied_coe_base": 0.0633792227935791,
+  "gordon_g_on_fcf": null,
+  "path_case": "flat-growth",
+  "path": null
+ },
+ "scenarios": {
+  "scenarios": [
+   {
+    "name": "bear",
+    "prob": 0.30612244897959184,
+    "growth": 0.05,
+    "growth_end": 0.03,
+    "margin_end": 0.05,
+    "roiic": 0.05,
+    "exit_pe": 15.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 0.2909886455058205,
+    "value_ps": -20.456194673301543,
+    "value_vs_price": -1.0653865899737942,
+    "eps5": 5.581294060788834,
+    "eps_cagr5": 0.07158730969225191,
+    "dist_ps_5y": 0.0,
+    "mult5": 0.26760240022960685,
+    "tv_share": 0.5769214427751511,
+    "nonop5_ps": 0.0
+   },
+   {
+    "name": "base",
+    "prob": 0.45918367346938777,
+    "growth": 0.09,
+    "growth_end": 0.05,
+    "margin_end": 0.075,
+    "roiic": 0.08,
+    "exit_pe": 22.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 4.480044931091576,
+    "value_ps": -0.843080762891797,
+    "value_vs_price": -1.0026948402202072,
+    "eps5": 8.436672552060532,
+    "eps_cagr5": 0.16389772568197025,
+    "dist_ps_5y": 0.0,
+    "mult5": 0.593277277114693,
+    "tv_share": 0.6963256023731036,
+    "nonop5_ps": 0.0
+   },
+   {
+    "name": "bull",
+    "prob": 0.17346938775510207,
+    "growth": 0.12,
+    "growth_end": 0.06,
+    "margin_end": 0.1,
+    "roiic": 0.12,
+    "exit_pe": 28.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 9.21615183940884,
+    "value_ps": 38.30460334274145,
+    "value_vs_price": -0.8775623994158815,
+    "eps5": 11.548974800847663,
+    "eps_cagr5": 0.2393365776961376,
+    "dist_ps_5y": 0.0,
+    "mult5": 1.033630476022805,
+    "tv_share": 0.624790857425261,
+    "nonop5_ps": 0.0
+   }
+  ],
+  "blowup": {
+   "prob": 0.061224489795918366,
+   "multiple": 0.4,
+   "note": "Captive subsidiary of an AAA parent (CARE AAA/Stable is parent-linked; no UltraTech guarantee or ICD was outstanding in FY26 per AR Note 37.8). Blow-up path: parent re-prices the tolling margin or caps ICL's capacity while building its own South plants, a South price war on ~100 MTPA of industry additions (AR MD&A p.26), and contingent liabilities (Rs 1,183.52 cr incl. CCI Rs 187.48 cr, AR Note 37.2) crystallising, ending in a merger at a low swap ratio. Raw 6% below the India class 15% because the parent has every reason to keep the subsidiary solvent until a merger (reputational and legal), and S2 hard flags all pass."
+  },
+  "pw_value": 7.657079411198242,
+  "pw_vs_price": -0.975524758155032,
+  "bear_value": -20.456194673301543,
+  "downside_bear": -1.0653865899737942,
+  "p_value_below_price": 1.0,
+  "dcf_below_net_debt": {
+   "today": [
+    "bear",
+    "base"
+   ],
+   "year5": []
+  },
+  "p_ge_3x": 0.00020306439732061405,
+  "p_ge_2x": 0.005262493413210217,
+  "p_ge_5x": 5.789666954350968e-07,
+  "p_le_half": 0.5028042060255954,
+  "p_blowup": 0.061224489795918366,
+  "ev_mult5": 0.5581353833616028,
+  "ev_cagr5": -0.11008626213754735,
+  "median_mult5": 0.4974899030925201,
+  "hurdle_mult5": 1.7623416832000007,
+  "exit_bet": {
+   "own_median": null,
+   "n_hist": 0,
+   "rows": [
+    {
+     "name": "bear",
+     "prob": 0.30612244897959184,
+     "exit_pe": 15.0,
+     "dcf_pe5": 0.2909886455058205,
+     "own_median": null,
+     "mult_stated": 0.26760240022960685,
+     "mult_dcf": 0.005191283998461318,
+     "mult_own": null,
+     "stated_vs_dcf": 51.54840311355023,
+     "stated_vs_own": null
+    },
+    {
+     "name": "base",
+     "prob": 0.45918367346938777,
+     "exit_pe": 22.0,
+     "dcf_pe5": 4.480044931091576,
+     "own_median": null,
+     "mult_stated": 0.593277277114693,
+     "mult_dcf": 0.12081403900315875,
+     "mult_own": null,
+     "stated_vs_dcf": 4.910665035370446,
+     "stated_vs_own": null
+    },
+    {
+     "name": "bull",
+     "prob": 0.17346938775510207,
+     "exit_pe": 28.0,
+     "dcf_pe5": 9.21615183940884,
+     "own_median": null,
+     "mult_stated": 1.033630476022805,
+     "mult_dcf": 0.3402176933166646,
+     "mult_own": null,
+     "stated_vs_dcf": 3.0381443891006934,
+     "stated_vs_own": null
+    }
+   ],
+   "ev_stated": 0.5581353833616028,
+   "ev_dcf": 0.14057215368856413,
+   "ev_own": null,
+   "hurdle": 1.7623416832000007
+  }
+ },
+ "twin": {
+  "pe0": 26.289915966386555,
+  "eps0": 11.9,
+  "horizon": 5.0,
+  "exit_pes": [
+   13.1,
+   19.7,
+   20.4,
+   26.3
+  ],
+  "table": [
+   {
+    "target": 2,
+    "cells": [
+     {
+      "exit_pe": 13.1,
+      "eps_cagr": 0.3204123557523644,
+      "rerating_share": -1.004942718741307
+     },
+     {
+      "exit_pe": 19.7,
+      "eps_cagr": 0.21694399911451434,
+      "rerating_share": -0.41631390082238084
+     },
+     {
+      "exit_pe": 20.4,
+      "eps_cagr": 0.20847537494359902,
+      "rerating_share": -0.36594037830726167
+     },
+     {
+      "exit_pe": 26.3,
+      "eps_cagr": 0.14861025393400884,
+      "rerating_share": 0.0005532690135453501
+     }
+    ]
+   },
+   {
+    "target": 3,
+    "cells": [
+     {
+      "exit_pe": 13.1,
+      "eps_cagr": 0.4319499261540922,
+      "rerating_share": -0.6340482618888832
+     },
+     {
+      "exit_pe": 19.7,
+      "eps_cagr": 0.31974141416812807,
+      "rerating_share": -0.2626648268542369
+     },
+     {
+      "exit_pe": 20.4,
+      "eps_cagr": 0.31055743031388783,
+      "rerating_share": -0.23088267270724647
+     },
+     {
+      "exit_pe": 26.3,
+      "eps_cagr": 0.24563539649965294,
+      "rerating_share": 0.000349073882374891
+     }
+    ]
+   },
+   {
+    "target": 5,
+    "cells": [
+     {
+      "exit_pe": 13.1,
+      "eps_cagr": 0.5859795434251469,
+      "rerating_share": -0.432805271168424
+     },
+     {
+      "exit_pe": 19.7,
+      "eps_cagr": 0.46170117212352046,
+      "rerating_share": -0.1792966378842909
+     },
+     {
+      "exit_pe": 20.4,
+      "eps_cagr": 0.4515293007096284,
+      "rerating_share": -0.1576019425894468
+     },
+     {
+      "exit_pe": 26.3,
+      "eps_cagr": 0.3796238411217543,
+      "rerating_share": 0.00023827999444237284
+     }
+    ]
+   }
+  ],
+  "hist_eps_cagr": null,
+  "hist_eps_note": "Own history not comparable (control change 25-Dec-2024; all sales via UltraTech since FY26). FY17-FY26 EPS 5.41, 2.11, 0.68, 1.62, 6.67, 2.53, -4.09, -7.34, -4.64, -2.17 [screener]: 10-yr average 0.78 - a different business model; not used."
+ },
+ "temperature": {
+  "pes": {
+   "trailing (given)": 79.2,
+   "normalised EPS": 26.289915966386555,
+   "core EPS (ex exceptional, ex other income)": 85.40916618949038
+  },
+  "n_hist": 0,
+  "own_median": null,
+  "sector_median": 20.4,
+  "sector": {
+   "JK Lakshmi Cement": 20.2,
+   "Birla Corporation": 12.6,
+   "Star Cement": 20.6,
+   "Nuvoco Vistas": 29.0
+  },
+  "rows": [
+   {
+    "basis": "trailing (given)",
+    "pe": 79.2,
+    "vs_own": null,
+    "own_band": "INSUFFICIENT HISTORY (n=0 < 5)",
+    "vs_sector": 3.882352941176471,
+    "sector_band": "VERY HOT"
+   },
+   {
+    "basis": "normalised EPS",
+    "pe": 26.289915966386555,
+    "vs_own": null,
+    "own_band": "INSUFFICIENT HISTORY (n=0 < 5)",
+    "vs_sector": 1.288721370901302,
+    "sector_band": "WARM"
+   },
+   {
+    "basis": "core EPS (ex exceptional, ex other income)",
+    "pe": 85.40916618949038,
+    "vs_own": null,
+    "own_band": "INSUFFICIENT HISTORY (n=0 < 5)",
+    "vs_sector": 4.186723832818156,
+    "sector_band": "VERY HOT"
+   }
+  ],
+  "core": {
+   "core_eps": 3.6629557921910294,
+   "method": "(PAT 122.5 - (exceptional -44.7 + other income 56.7) x (1 - tax 25%)) / shares",
+   "trailing_pe": 79.2,
+   "core_pe": 85.40916618949038,
+   "gap": 0.07839856299861592,
+   "flag": false
+  },
+  "market": {
+   "index": "Nifty 50",
+   "pe": 20.6,
+   "as_of": "2026-11 (insight:india-valuation-forward-returns)",
+   "note": "around the long-run average"
+  }
+ },
+ "sensitivity": {
+  "coe_x_growth": {
+   "rows": [
+    [
+     0.105,
+     [
+      27.64689157070209,
+      25.762252207239452,
+      22.99928261273398,
+      15.936929928484805,
+      6.081537905766717
+     ]
+    ],
+    [
+     0.115,
+     [
+      16.48965035134225,
+      13.328787966608058,
+      9.162929990654433,
+      0.011007872940521276,
+      -12.22378248951594
+     ]
+    ],
+    [
+     0.125,
+     [
+      8.254675737645456,
+      4.245160190611123,
+      -0.843080762891797,
+      -11.274333572334225,
+      -24.925774642871932
+     ]
+    ],
+    [
+     0.135,
+     [
+      1.9143535654407138,
+      -2.673113284334701,
+      -8.380257375094764,
+      -19.588693441601453,
+      -34.06333016539632
+     ]
+    ],
+    [
+     0.145,
+     [
+      -3.1265567306543236,
+      -8.111620210792212,
+      -14.236080523819238,
+      -25.895805305222243,
+      -40.811115866602805
+     ]
+    ]
+   ],
+   "cols": [
+    -0.06,
+    -0.03,
+    0.0,
+    0.03,
+    0.06
+   ]
+  },
+  "tg_x_margin": {
+   "rows": [
+    [
+     0.04,
+     [
+      -8.97220720023154,
+      -2.0448297326181724,
+      4.882547734995187,
+      11.80992520260854,
+      18.737302670221908
+     ]
+    ],
+    [
+     0.05,
+     [
+      -13.17100143201533,
+      -7.007041097453553,
+      -0.843080762891797,
+      5.320879571669966,
+      11.48483990623173
+     ]
+    ],
+    [
+     0.060000000000000005,
+     [
+      -18.847858822314915,
+      -13.716054376898525,
+      -8.584249931482146,
+      -3.452445486065755,
+      1.6793589593506217
+     ]
+    ]
+   ],
+   "cols": [
+    0.05499999999999999,
+    0.065,
+    0.075,
+    0.08499999999999999,
+    0.095
+   ]
+  }
+ },
+ "version": "1.3 (2026-11-23; cash-tax input, reinvestment-realism check, exit-multiple bet line; 1.2 non-operating growth; 1.1 bank mode)",
+ "generated": "2026-11-29"
+}

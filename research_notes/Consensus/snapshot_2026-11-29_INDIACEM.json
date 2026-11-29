@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "INDIACEM.NS",
+  "as_of": "2026-11-29",
+  "source": "Yahoo quoteSummary (unofficial)",
+  "price_prev_close": 309.75,
+  "currency": "INR",
+  "trailing_pe": 78.44611,
+  "forward_pe": 21.292517,
+  "forward_eps": 14.7,
+  "trailing_eps": 3.99,
+  "analysts_next_fy": 2,
+  "trend": {
+   "0q": {
+    "end": "2026-12-31",
+    "eps_avg": null,
+    "eps_low": null,
+    "eps_high": null,
+    "analysts": null
+   },
+   "+1q": {
+    "end": "2027-03-31",
+    "eps_avg": null,
+    "eps_low": null,
+    "eps_high": null,
+    "analysts": null
+   },
+   "0y": {
+    "end": "2027-03-31",
+    "eps_avg": 8.4,
+    "eps_low": 8.4,
+    "eps_high": 8.4,
+    "analysts": 1
+   },
+   "+1y": {
+    "end": "2028-03-31",
+    "eps_avg": 14.7,
+    "eps_low": 14.7,
+    "eps_high": 14.7,
+    "analysts": 2
+   }
+  }
+ }
+]

@@ -1,0 +1,823 @@
+[
+ {
+  "type": "analysis",
+  "id": "analysis:indiacem-live-deepdive-2026-11",
+  "title": "The India Cements (INDIACEM) - LIVE deep dive #10, first Construction Materials draw and first L61-order dive (agy read first): method test, no verdict; card v1.5 size 0; 6 live calls + 3 card calls",
+  "body": "LIVE method test (L9, L21): random draw (seed 20261207) from 13 Construction Materials names in the India Rs 1,000-20,000 cr band at the 27-Nov-2026 close; walk #13 of 13 after 12 skips (8 PEAD, NUVOCO auditor resignation, 3 without transcripts). Governance ruling: 2015 PMLA attachment Rs 120.34 cr = soft flag, not disqualifier (decision:indiacem-governance-ruling-2026-11-29). S2: all hard rules pass (CARE AAA; unmodified opinions with EoM on PMLA and CCI Rs 187.48 cr; pledge 0). Survival: FY26 ICR 0.97x (solvency S2+S3 fired; US red) but TTM 2.44x -> card clear; no UltraTech guarantee/ICD in FY26 (support implicit). PEAD Q3 (SUE +0.01, 17-Oct-2026). FINDINGS: (1) captive tolling subsidiary: since Mar-2026 100% of output sold under the UltraTech brand; UltraTech keeps ~Rs 10/bag (Rs 200/t) inside the transfer price (calls Jul-2025 p8, Apr-2026 p6, p19); FY26 RPT sales Rs 2,472.70 cr (55% of revenue); Rs 1,000/t FY28 target = Rs 800 in ICL's books + 200 at UltraTech -> minority owns ~70-80% of the system margin on its tonnes; (2) FY26 earnings quality poor: standalone other income 96.28 = pre-exceptional PBT, PPE-sale gain 41.78, unclaimed liabilities 11.73 inside revenue, tax 0.75%; consolidated PAT -67.25; (3) TTM revenue 4,504, EBITDA ex OI 532, PAT 122.5, EPS 3.95 (XBRL = screener) -> 79x trailing, 85-92x core; (4) group ROIC 1.5% TTM (2.8% ex Rs 5,314 cr revaluation surplus) vs CoE 12.5%; (5) net debt 1,064 -> 1,268 -> 1,568 (Mar-25/Mar-26/Sep-26) + Rs 253 cr supplier's credit; 'under Rs 50 cr debt' promise became '~0.5x'; (6) legal tails ~Rs 1,322 cr incl. contingents 1,183.52, PMLA 120.34 (sub judice), EC demand 18.95 (Jul-2026); Zuari SC win +26.40; (7) registered office TN -> Maharashtra passed 26-Nov-2026 (non-promoter dissent 0.01%); merger only after legal cases and the capex end (~Q3-Q4 FY28 per CFO); (8) institutional dissent 16-18% net of promoter on UltraTech nominee directors; CEO/CFO pay absent from the Ind AS 24 note. CYCLE: mid-cycle (industry EBITDA/t ~925-1,000; peers' OPM 13-16%); normalised post-capex EPS ~11.9 [EST] -> 26x. CONSENSUS (Yahoo, 29-Nov-2026): FY27 8.4 (1 analyst), FY28 14.7 (2) -> 21.3x vs our ~6.0 / ~8.8. AGY (gemini-4-neon-high, effort high): 11/11 numbers and 5/5 promise quotes verified; ~10 AR-internal points we would have missed; 2 disputed (merger 'explicitly blocked' verb; FY26 valuation basis); missed all post-AR filings. P(3x): agy 8%, our judgement 3%, card 0.02%, base 21.3%. VALUATION: worksheet base IRR 6.3%; DCF below net debt (bear, base); EV 0.56x raw / 0.65x anchored vs 1.76x hurdle -> size 0 (10 of 10 live cards). Lesson candidates: parent take hidden in transfer price; survival-flag period (FY vs TTM) unwritten; worksheet cannot express a capex step-change (2nd time); parent transcripts != subsidiary transcripts for credibility; prereg exhaustion rule.",
+  "tickers": [
+   "INDIACEM",
+   "ULTRACEMCO"
+  ],
+  "tags": [
+   "deep-dive",
+   "live",
+   "method-test",
+   "india",
+   "sector-cement",
+   "stage-4",
+   "stage-5",
+   "stage-6",
+   "antigravity",
+   "l61"
+  ],
+  "date": "2026-11-29",
+  "data": {
+   "card_version": "1.5",
+   "worksheet_version": "1.3",
+   "size": 0,
+   "ev_anchored": 0.65,
+   "ev_raw": 0.56,
+   "hurdle": 1.76,
+   "base_irr": 0.063,
+   "p_ge3x_card": 0.0002,
+   "p_ge3x_judgement": 0.03,
+   "p_ge3x_agy": 0.08,
+   "p_le0p5x": 0.503,
+   "p_blowup": 0.061,
+   "price": 312.85,
+   "price_date": "2026-11-27",
+   "mcap_cr": 9695,
+   "net_debt_cr_sep26": 1568,
+   "ttm_eps": 3.95,
+   "core_eps": 3.66,
+   "eps_normalised_est": 11.9,
+   "consensus_fy27_eps": 8.4,
+   "consensus_fy28_eps": 14.7,
+   "consensus_analysts_fy28": 2,
+   "roic_ttm": 0.015,
+   "roic_ttm_ex_reval": 0.028,
+   "icr_fy26": 0.97,
+   "icr_ttm": 2.44,
+   "parent_take_rs_per_t": 200,
+   "seed": 20261207,
+   "walk_position": 13,
+   "skips": 12,
+   "agy_numbers_checked": 11,
+   "agy_numbers_matched": 11,
+   "agy_found_we_missed": 10,
+   "agy_disputed": 2
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md",
+   "tools/valuation/live/INDIACEM_worksheet.md",
+   "tools/decision/live/INDIACEM_card.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29876_INDIACEM_2025_2026_A_2407224_17072026210449.pdf"
+  ],
+  "links": [
+   {
+    "to": "decision:indiacem-governance-ruling-2026-11-29",
+    "rel": "follows"
+   },
+   {
+    "to": "theme:sector-cement",
+    "rel": "uses"
+   },
+   {
+    "to": "decision:card:INDIACEM:2026-11-29",
+    "rel": "produced"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:INDIACEM:variant-view-2026-11",
+  "title": "INDIACEM variant view (method test): no claimable mispricing; consensus FY28 EPS 14.7 vs our ~8.8 is a timing disagreement; minority upside capped by the parent's Rs 200/t take and swap control",
+  "body": "See decision:card:INDIACEM:2026-11-29 variant_view. Price 312.85 = 79x TTM, 21.3x consensus FY28; our bottom-up FY28 EPS ~8.8 and post-capex mid-cycle ~11.9 (26x). Checked by paper calls thesis:paper-call:INDIACEM:*.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "variant-view",
+   "live",
+   "method-test",
+   "india",
+   "sector-cement"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "insight",
+  "id": "insight:captive-subsidiary-parent-take-in-transfer-price",
+  "title": "Captive subsidiaries hide the parent's take inside the transfer price, not in a royalty line (INDIACEM live dive #10)",
+  "body": "India Cements sells ~100% of its output to/through UltraTech (FY26 RPT sales Rs 2,472.70 cr = 55% of revenue, ~100% from FY27). The AR's RPT note shows only gross sales; there is no royalty or brand-fee line. The parent's take - UltraTech's realisation less ~Rs 10/bag (Rs 200/t) kept for marketing - appears only on the parent's earnings calls (Jul-2025 p8; Apr-2026 p6, p19), and the FY28 'Rs 1,000/t' target is all-inclusive (Rs 800 in ICL's books). At FY27 volume that is ~Rs 230 cr/yr, ~30% of the system margin on ICL tonnes today. The ALP report behind it is not public. Rule candidate: for any subsidiary selling >25% to its parent, get the per-unit retention or cost-plus formula from the parent's calls/RPT annex and state the minority's share of the system margin before valuing.",
+  "tickers": [
+   "INDIACEM",
+   "ULTRACEMCO"
+  ],
+  "tags": [
+   "india",
+   "governance",
+   "related-party",
+   "transfer-pricing",
+   "lesson-candidate",
+   "sector-cement"
+  ],
+  "date": "2026-11-29",
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "derived_from"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "insight",
+  "id": "insight:survival-flag-period-unwritten",
+  "title": "The survival flag's period (FY vs TTM) is unwritten: INDIACEM ICR 0.97x FY26 vs 2.44x TTM",
+  "body": "L39's interest-cover flag (<1.5x) was tested on annual data; live cards have used TTM. For INDIACEM the choice flips the flag: FY26 EBIT ex OI 97.4 / finance 99.3 = 0.97x (solvency_screen S2 fired, US definition red) vs TTM 238.0 / 97.7 = 2.44x after an AAA refinancing cut interest 63%. The card used TTM (size 0 either way). Pre-register the period (FY, TTM, or the worse of the two) before the next scoring season.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "india",
+   "process",
+   "survival-cap",
+   "lesson-candidate",
+   "decision-card"
+  ],
+  "date": "2026-11-29",
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "derived_from"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "company",
+  "id": "company:INDIACEM",
+  "title": "The India Cements Ltd (INDIACEM) - 75% UltraTech subsidiary, captive tolling cement maker in South India",
+  "body": "14.75 MTPA (9 plants: TN, AP, Telangana, Banswara); FY26 volume 10.45 MT, ~70% utilisation. UltraTech took control 25-Dec-2024 (74.998%/75.00%). 100% UltraTech brand since Mar-2026; UltraTech keeps ~Rs 200/t. Rs ~2,000 cr capex (WHRS, RE to 86% green power, +2.8-3.1 MTPA grinding to 17.55) to Rs 1,000/t all-inclusive by Q4 FY28. CARE AAA. Legacy: PMLA attachment Rs 120.34 cr (2015), CCI Rs 187.48 cr (SC), contingents Rs 1,183.52 cr. Registered office moving Chennai -> Mumbai (approved 26-Nov-2026). No own earnings call (UltraTech's calls filed). Live deep dive #10 (29-Nov-2026): card size 0.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "india",
+   "sector-cement",
+   "company",
+   "subsidiary",
+   "live-dive"
+  ],
+  "date": "2026-11-29",
+  "data": {
+   "bse": "530005",
+   "parent": "ULTRACEMCO",
+   "shares_cr": 30.99,
+   "capacity_mtpa": 14.75,
+   "capacity_fy28_mtpa": 17.55
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "analysed_in"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:INDIACEM:q3fy27-revenue-1200cr-plus",
+  "title": "Paper call: The India Cements Ltd (INDIACEM) Q3 FY27 consolidated revenue >= Rs 1,200 cr",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #10, company drawn at random (seed 20261207) from Construction Materials names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.5 (naive base rate 0.33) that: The India Cements Q3 FY27 (quarter ended 31-Dec-2026) consolidated revenue from operations is >= Rs 1,200 cr. Our reasoning: needs ~3.0 MT at ~Rs 4,050/t on the ex-factory basis after Sep/Oct-2026 price hikes (Q2 FY27 2.83 MT, Rs 4,035/t revenue) - a coin flip. Naive base: last 4 quarters 1,114.26 / 1,228.65 / 1,019.42 / 1,142.03 -> 1 of 4 >= 1,200 (Laplace 2/6 = 0.33). Resolution: YES if consolidated revenue from operations for the quarter ended 31-Dec-2026, first reported, is >= Rs 1,200 cr. Source: NSE integrated-filing XBRL (consolidated) / screener consolidated. Resolve by 2027-03-15; score with Brier vs the base rate.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-cement",
+   "method-test",
+   "cat-revenue"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "data": {
+   "probability": 0.5,
+   "base_rate_probability": 0.33,
+   "method": "deep-dive protocol v1.5 (live #10, Construction Materials frame; L61 order)",
+   "made_on": "2026-11-29",
+   "resolve_by": "2027-03-15",
+   "resolution_rule": "YES if consolidated revenue from operations for the quarter ended 31-Dec-2026, first reported, is >= Rs 1,200 cr.",
+   "resolution_source": "NSE integrated-filing XBRL (consolidated) / screener consolidated",
+   "base_rate_reasoning": "last 4 quarters 1,114.26 / 1,228.65 / 1,019.42 / 1,142.03 -> 1 of 4 >= 1,200 (Laplace 2/6 = 0.33).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:INDIACEM:q3fy27-opm-13pct-plus",
+  "title": "Paper call: The India Cements Ltd (INDIACEM) Q3 FY27 OPM (resolver basis) >= 13.0%",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #10, company drawn at random (seed 20261207) from Construction Materials names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.55 (naive base rate 0.5) that: The India Cements Q3 FY27 consolidated OPM = (revenue - (expenses - finance - D&A)) / revenue is >= 13.0%. Our reasoning: Q2 FY27 12.6% at Rs 510/t; Sep/Oct price hikes land before the fuel lag ('marginal impact in the fourth quarter', CFO Oct-2026) but early kiln shutdowns cost volume. Naive base: last 4 quarters 7.1 / 12.5 / 15.3 / 12.6% -> 2 of 4 (Laplace 3/6 = 0.50). Resolution: YES if the resolver-basis OPM for the quarter ended 31-Dec-2026, first reported consolidated, is >= 13.0% (rounded to 1 decimal). Source: NSE integrated-filing XBRL (consolidated) / screener consolidated. Resolve by 2027-03-15; score with Brier vs the base rate.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-cement",
+   "method-test",
+   "cat-margin"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "data": {
+   "probability": 0.55,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #10, Construction Materials frame; L61 order)",
+   "made_on": "2026-11-29",
+   "resolve_by": "2027-03-15",
+   "resolution_rule": "YES if the resolver-basis OPM for the quarter ended 31-Dec-2026, first reported consolidated, is >= 13.0% (rounded to 1 decimal).",
+   "resolution_source": "NSE integrated-filing XBRL (consolidated) / screener consolidated",
+   "base_rate_reasoning": "last 4 quarters 7.1 / 12.5 / 15.3 / 12.6% -> 2 of 4 (Laplace 3/6 = 0.50).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:INDIACEM:fy27-net-profit-260cr-plus",
+  "title": "Paper call: The India Cements Ltd (INDIACEM) FY27 consolidated PAT >= Rs 260 cr (= consensus FY27 EPS 8.4)",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #10, company drawn at random (seed 20261207) from Construction Materials names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.2 (naive base rate 0.5) that: The India Cements FY27 consolidated profit for the period is >= Rs 260 cr (Yahoo consensus FY27 EPS 8.4 x 30.99 cr shares, 1 analyst, 29-Nov-2026). Our reasoning: H1 FY27 PAT 65.67; needs H2 ~194 vs our bottom-up H2 ~120 (FY27 ~186, EPS ~6.0); exceptionals have been negative 3 of the last 4 quarters. Naive base: coin flip around consensus. Resolution: YES if consolidated ProfitLossForPeriod for FY27 (1-Apr-2026..31-Mar-2027), first reported, is >= Rs 260 cr. Source: NSE integrated-filing XBRL (consolidated) / screener consolidated. Resolve by 2027-06-15; score with Brier vs the base rate.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-cement",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "data": {
+   "probability": 0.2,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #10, Construction Materials frame; L61 order)",
+   "made_on": "2026-11-29",
+   "resolve_by": "2027-06-15",
+   "resolution_rule": "YES if consolidated ProfitLossForPeriod for FY27 (1-Apr-2026..31-Mar-2027), first reported, is >= Rs 260 cr.",
+   "resolution_source": "NSE integrated-filing XBRL (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip around consensus.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:INDIACEM:fy28-net-profit-456cr-plus",
+  "title": "Paper call: The India Cements Ltd (INDIACEM) FY28 consolidated PAT >= Rs 456 cr (= consensus FY28 EPS 14.7)",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #10, company drawn at random (seed 20261207) from Construction Materials names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.15 (naive base rate 0.5) that: The India Cements FY28 consolidated profit for the period is >= Rs 456 cr (Yahoo consensus FY28 EPS 14.7 x 30.99 cr, 2 analysts, 29-Nov-2026). VOID if INDIACEM ceases to be listed (merger) before the FY28 results. Our reasoning: needs ~Rs 800/t in ICL's books for the whole year; management says full capex benefit only from Q4 FY28 with kiln shutdowns before that; our FY28 bottom-up PAT ~273 (EPS ~8.8): a >40% dated disagreement with consensus. Naive base: coin flip around consensus. Resolution: YES if consolidated ProfitLossForPeriod for FY28 (1-Apr-2027..31-Mar-2028), first reported, is >= Rs 456 cr; void if no FY28 result is filed by INDIACEM because it was merged. Source: NSE integrated-filing XBRL (consolidated) / screener consolidated. Resolve by 2028-06-15; score with Brier vs the base rate.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-cement",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "data": {
+   "probability": 0.15,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #10, Construction Materials frame; L61 order)",
+   "made_on": "2026-11-29",
+   "resolve_by": "2028-06-15",
+   "resolution_rule": "YES if consolidated ProfitLossForPeriod for FY28 (1-Apr-2027..31-Mar-2028), first reported, is >= Rs 456 cr; void if no FY28 result is filed by INDIACEM because it was merged.",
+   "resolution_source": "NSE integrated-filing XBRL (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip around consensus.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:INDIACEM:merger-scheme-by-sep27",
+  "title": "Paper call: The India Cements Ltd (INDIACEM) merger scheme into UltraTech announced by 30-Sep-2027",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #10, company drawn at random (seed 20261207) from Construction Materials names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.1 (naive base rate 0.15) that: A scheme of amalgamation/arrangement merging The India Cements into UltraTech Cement is approved by ICL's board and disclosed under Reg-30 on or before 30-Sep-2027. Our reasoning: CFO (Jul-2026 call): capex and land disposal complete 'Q4 28 or maybe a quarter earlier' before the next step; legal cases (ED/PMLA, CCI) must close first; the 26-Nov-2026 registered-office move to Maharashtra is a pre-step, not a scheme. Naive base: [EST] no measured base rate for parent-subsidiary merger timing; we use 0.15. Resolution: YES if an NSE/BSE Reg-30 announcement of ICL dated on or before 30-Sep-2027 discloses board approval of a scheme merging ICL into UltraTech. Source: NSE announcements (INDIACEM). Resolve by 2027-10-15; score with Brier vs the base rate.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-cement",
+   "method-test",
+   "cat-event"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "data": {
+   "probability": 0.1,
+   "base_rate_probability": 0.15,
+   "method": "deep-dive protocol v1.5 (live #10, Construction Materials frame; L61 order)",
+   "made_on": "2026-11-29",
+   "resolve_by": "2027-10-15",
+   "resolution_rule": "YES if an NSE/BSE Reg-30 announcement of ICL dated on or before 30-Sep-2027 discloses board approval of a scheme merging ICL into UltraTech.",
+   "resolution_source": "NSE announcements (INDIACEM)",
+   "base_rate_reasoning": "[EST] no measured base rate for parent-subsidiary merger timing; we use 0.15.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:INDIACEM:beats-nifty500-to-sep27",
+  "title": "Paper call: The India Cements Ltd (INDIACEM) total return beats Nifty 500 from 27-Nov-2026 to 30-Sep-2027",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #10, company drawn at random (seed 20261207) from Construction Materials names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.4 (naive base rate 0.5) that: The India Cements total return from the 27-Nov-2026 close (Rs 312.85) to the 30-Sep-2027 close beats the Nifty 500 (23,949.35 on 27-Nov-2026). Our reasoning: 79x trailing, ROIC < CoE, consensus already at the FY28 plan; a merger announcement (P 0.10) would be the main upside path. Naive base: coin flip. Resolution: YES if INDIACEM's total return (Yahoo adjusted close) from 2026-11-27 to 2027-09-30 exceeds ^CRSLDX's price return over the same dates. Source: Yahoo v8 INDIACEM.NS / ^CRSLDX. Resolve by 2027-10-15; score with Brier vs the base rate.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-cement",
+   "method-test",
+   "cat-price"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "data": {
+   "probability": 0.4,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #10, Construction Materials frame; L61 order)",
+   "made_on": "2026-11-29",
+   "resolve_by": "2027-10-15",
+   "resolution_rule": "YES if INDIACEM's total return (Yahoo adjusted close) from 2026-11-27 to 2027-09-30 exceeds ^CRSLDX's price return over the same dates.",
+   "resolution_source": "Yahoo v8 INDIACEM.NS / ^CRSLDX",
+   "base_rate_reasoning": "coin flip.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:INDIACEM:card-2026-11-29-5y-ge3x",
+  "title": "Paper call: The India Cements Ltd (75%-owned subsidiary of UltraTech Cement; 14.75 MTPA cement, South India + Banswara; all volumes sold under the UltraTech brand since Mar-2026) 5-year outcome ≥3.0x from 2026-11-27 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.00 (base rate 0.213, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-11-27 (entry INR 312.85) to the last close on or before 2031-11-27 is ≥ 3.0. Model: worksheet scenarios bear 31%→0.27x, base 46%→0.59x, bull 17%→1.03x with σ=0.35; reverse DCF base-case IRR 6.3%; card rule output: size 0: blocked by Expected value vs hurdle (EV 0.65x anchored (raw 0.56x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "data": {
+   "probability": 0.0002,
+   "base_rate_probability": 0.2129,
+   "anchored_probability": null,
+   "anchor_weight": null,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-11-29",
+   "resolve_by": "2031-11-27",
+   "entry_date": "2026-11-27",
+   "entry_price": 312.85,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-11-27 (entry INR 312.85) to the last close on or before 2031-11-27 is ≥ 3.0.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29876_INDIACEM_2025_2026_A_2407224_17072026210449.pdf",
+   "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1740981_17102026071130_WEB.xml",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_17102026174545_SEsltrdt17102026InvestorPresentationsd.pdf",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_02052026125434_SELETTEREARNINGSCALLTRANSCRIPT.pdf",
+   "https://www.screener.in/company/INDIACEM/consolidated/",
+   "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_27112026.csv"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:INDIACEM:card-2026-11-29-5y-le0p5x",
+  "title": "Paper call: The India Cements Ltd (75%-owned subsidiary of UltraTech Cement; 14.75 MTPA cement, South India + Banswara; all volumes sold under the UltraTech brand since Mar-2026) 5-year outcome ≤0.5x from 2026-11-27 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.50 (base rate 0.113, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple from 2026-11-27 (entry INR 312.85) to the last close on or before 2031-11-27 is ≤ 0.5, or the stock is delisted/suspended below that level. Model: worksheet scenarios bear 31%→0.27x, base 46%→0.59x, bull 17%→1.03x with σ=0.35; reverse DCF base-case IRR 6.3%; card rule output: size 0: blocked by Expected value vs hurdle (EV 0.65x anchored (raw 0.56x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "data": {
+   "probability": 0.5028,
+   "base_rate_probability": 0.1127,
+   "anchored_probability": 0.3078,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-11-29",
+   "resolve_by": "2031-11-27",
+   "entry_date": "2026-11-27",
+   "entry_price": 312.85,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple from 2026-11-27 (entry INR 312.85) to the last close on or before 2031-11-27 is ≤ 0.5, or the stock is delisted/suspended below that level.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29876_INDIACEM_2025_2026_A_2407224_17072026210449.pdf",
+   "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1740981_17102026071130_WEB.xml",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_17102026174545_SEsltrdt17102026InvestorPresentationsd.pdf",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_02052026125434_SELETTEREARNINGSCALLTRANSCRIPT.pdf",
+   "https://www.screener.in/company/INDIACEM/consolidated/",
+   "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_27112026.csv"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:INDIACEM:card-2026-11-29-5y-blowup",
+  "title": "Paper call: The India Cements Ltd (75%-owned subsidiary of UltraTech Cement; 14.75 MTPA cement, South India + Banswara; all volumes sold under the UltraTech brand since Mar-2026) 5-year outcome blow-up from 2026-11-27 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.06 (base rate 0.154, class india_nonfin_1000_20000cr_5y) that: YES if between 2026-11-27 and 2031-11-27: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples). Model: worksheet scenarios bear 31%→0.27x, base 46%→0.59x, bull 17%→1.03x with σ=0.35; reverse DCF base-case IRR 6.3%; card rule output: size 0: blocked by Expected value vs hurdle (EV 0.65x anchored (raw 0.56x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-11-29",
+  "status": "open",
+  "data": {
+   "probability": 0.0612,
+   "base_rate_probability": 0.1537,
+   "anchored_probability": 0.1075,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-11-29",
+   "resolve_by": "2031-11-27",
+   "entry_date": "2026-11-27",
+   "entry_price": 312.85,
+   "currency": "INR",
+   "resolution_rule": "YES if between 2026-11-27 and 2031-11-27: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples).",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29876_INDIACEM_2025_2026_A_2407224_17072026210449.pdf",
+   "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1740981_17102026071130_WEB.xml",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_17102026174545_SEsltrdt17102026InvestorPresentationsd.pdf",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_02052026125434_SELETTEREARNINGSCALLTRANSCRIPT.pdf",
+   "https://www.screener.in/company/INDIACEM/consolidated/",
+   "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_27112026.csv"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ]
+ },
+ {
+  "type": "decision",
+  "id": "decision:card:INDIACEM:2026-11-29",
+  "title": "Decision card INDIACEM 2026-11-29 (paper)",
+  "body": "Decision card v1 for The India Cements Ltd (75%-owned subsidiary of UltraTech Cement; 14.75 MTPA cement, South India + Banswara; all volumes sold under the UltraTech brand since Mar-2026). Rule output: size 0: blocked by Expected value vs hurdle (EV 0.65x anchored (raw 0.56x) vs hurdle 1.76x → below hurdle → size 0). Thesis: Method-test thesis: The India Cements Ltd (INDIACEM) is a 75%-owned captive subsidiary of UltraTech Cement (control 25-Dec-2024). 14.75 MTPA in Tamil Nadu, Andhra Pradesh, Telangana and Banswara (Rajasthan); FY26 volume 10.45 MT at 70% utilisation. Since Mar-2026 100% of output carries the UltraTech brand and is sold to/through UltraTech, which passes on its realisation less ~Rs 10/bag (Rs 200/t) for marketing and distribution (CFO, Jul-2025 call p.8; May-2026 call p.6, p.19). FY26 RPT sales to UltraTech Rs 2,472.70 cr = 55% of revenue (AR26 Note 37.8B), ~100% from FY27. EBITDA in ICL's books rose from ~Rs 380/t (FY26) to Rs 603/t (Q1 FY27) and Rs 510/t (Q2 FY27 deck). UltraTech is spending ~Rs 2,000 cr (efficiency + 2.8 MTPA grinding) to reach Rs 1,000/t all-inclusive (Rs 800/t in ICL's books) in Q4 FY28; merger 'next phase of integration' only after inherited legal cases (2015 PMLA attachment Rs 120.34 cr) are closed. Group ROIC 1.5% TTM (2.8% ex revaluation) vs CoE 12.5%. Variant view: Market: at Rs 312.85 (mcap Rs 9,695 cr, EV ~Rs 11,263 cr incl. Sep-2026 net debt 1,568) the stock trades at 79x TTM EPS 3.95, ~85-92x core EPS, 21x TTM EBITDA, Rs ~763 cr/MT EV per tonne of capacity - and at 21.3x the 2 analysts' FY28 EPS 14.7 (Yahoo, 29-Nov-2026; FY27 8.4 from 1 analyst). So the price already discounts on-time delivery of the FY28 plan. Our read: no claimable mispricing. (1) Our bottom-up FY28 EPS ~8-9 (capex shutdowns in H2 FY27-FY28, full benefit only from Q4 FY28) is ~40% below that consensus: a dated, scoreable disagreement on timing, not on the end state; (2) even our post-capex mid-cycle EPS ~11.9 gives 26x; (3) the minority's upside is structurally capped by the parent: UltraTech keeps Rs 200/t of the system margin (~Rs 230 cr/yr at FY27 volume [EST]), controls dispatch and new capacity in the South, and decides the timing and swap ratio of any merger; (4) the blind reader and we both find FY26 profit came from other income, PPE-sale gains and a 0.75% tax rate (standalone core operating PBT ~ -Rs 12 cr). Evidence for the other side: ICL EBITDA/t has risen four quarters running in ICL's books (386 -> 400 -> 509 -> 603, then 500-510 in Q2 FY27 on fuel and the monsoon), interest cost fell 63% on the AAA parent rating, H1 FY27 CFO +Rs 308 cr, UltraTech's own promise record on ICL dates is good (brand migration a quarter early), and a merger at fair value would give minorities an exit at UltraTech's multiple. Departure from the outside view: raw P(blow-up) 6% < class 15% (AAA parent, no pledge, all S2 hard rules pass) and raw P(<=0.5x) far above 11% because entry is at 79x trailing; default w=0.5. Checked by paper calls thesis:paper-call:INDIACEM:*. Open soft flags: 6. P(≥3x) 0% vs base 21%; P(≤0.5x) 50% vs base 11.3%; EV 5-yr multiple 0.56x vs hurdle 1.76x. Review 2027-05-31.",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "tags": [
+   "decision-card",
+   "stage-6",
+   "india"
+  ],
+  "date": "2026-11-29",
+  "data": {
+   "gates": [
+    {
+     "gate": "Stage 2 hard filters",
+     "result": "passed (7 rules)",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 PEAD avoid flag",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 survival cap",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 4 soft flags",
+     "result": "6 open, variant view written",
+     "blocks": false
+    },
+    {
+     "gate": "Tail anchoring (v1.4 warning)",
+     "result": "anchoring lowered documented tails — check evidence note: P(≤0.5x)",
+     "blocks": false
+    },
+    {
+     "gate": "Expected value vs hurdle",
+     "result": "EV 0.65x anchored (raw 0.56x) vs hurdle 1.76x → below hurdle → size 0",
+     "blocks": true
+    }
+   ],
+   "size_after_gates": 0.0,
+   "survival_cap": {
+    "status": "clear",
+    "triggered": false,
+    "blocks": false,
+    "mode": null,
+    "cap_size": null,
+    "reasons": [],
+    "already_owned": false
+   },
+   "anchor_weight": 0.5,
+   "ev_mult5_raw": 0.5581353833616028,
+   "ev_mult5_anchored": 0.6518776825901653,
+   "p_blowup_anchored": 0.10746224489795919,
+   "p_le_half_anchored": 0.3077521030127977,
+   "anchor_lowered_tails": [
+    "P(≤0.5x)"
+   ],
+   "rule_size": 0.0,
+   "kelly_f_star": 0.0,
+   "open_soft_flags": 6,
+   "review_date": "2027-05-31",
+   "kill_criteria": [
+    {
+     "if": "Merger scheme announced with a swap ratio below the 30-day pre-announcement market value of INDIACEM shares",
+     "measure": "Reg-30 scheme filing + NSE closes",
+     "by": "2028-11-30"
+    },
+    {
+     "if": "ICL-book EBITDA below Rs 500/t for two consecutive quarters",
+     "measure": "ICL quarterly decks (operating EBITDA/t)",
+     "by": "2027-11-30"
+    },
+    {
+     "if": "Net debt above Rs 2,200 cr at any half-year",
+     "measure": "XBRL balance sheet",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "Adverse Supreme Court ruling on the CCI penalty (Rs 187.48 cr) or PMLA confiscation",
+     "measure": "Reg-30 litigation disclosures",
+     "by": "2028-11-30"
+    },
+    {
+     "if": "UltraTech raises the tolling margin above Rs 200/t or routes new South capacity away from ICL",
+     "measure": "UltraTech/ICL calls, RPT approvals",
+     "by": "2028-05-31"
+    }
+   ],
+   "override_log": [
+    {
+     "date": "2026-11-29",
+     "flag": "Survival cap core-asset threat (v1.4)",
+     "decision": "not set",
+     "why": "L40 government inputs: limestone mining leases (MMDR extensions flagged as a risk in BRSR A.26; EC-violation demand Rs 18.95 cr on 8 leases, Jul-2026; TN Rs 160/t levy) - contested at the margin, not expired or withdrawn. Weighed in the blow-up note and soft flags."
+    },
+    {
+     "date": "2026-11-29",
+     "flag": "Both-flags balance-sheet question (L39 addendum)",
+     "decision": "not triggered; balance-sheet answer written anyway",
+     "why": "Pledge 0%. Interest cover: FY26 0.97x (< 1.5x and < 1x) but TTM 2.44x and H1 FY27 3.1x; the card takes TTM (as for VIYASH). On FY26 the single-flag starter cap would apply - irrelevant at size 0. Balance-sheet answer: debt Rs 1,624 cr (Sep-2026; current 564), AAA/A1+ CP access at ~6.6%, H1 CFO +308 cr, capex ~Rs 1,700 cr to go; refinancing source = bank/CP market on the parent-linked rating; no covenant data disclosed; no UltraTech guarantee or ICD in FY26 (AR26 Note 37.8)."
+    },
+    {
+     "date": "2026-11-29",
+     "flag": "L44 core EPS",
+     "decision": "done",
+     "why": "TTM exceptional -44.69 and other income 56.67 stripped once (worksheet): core P/E 85x vs 79x trailing; own formula 92x. FY26 standalone: other income = 100% of pre-exceptional PBT."
+    },
+    {
+     "date": "2026-11-29",
+     "flag": "Credibility",
+     "decision": "not scored",
+     "why": "n=3 resolved ICL-specific promises (all met on dates), one moving goalpost on debt, restated EBITDA/t history; < 5 (L49). UltraTech-level promises not used for ICL."
+    },
+    {
+     "date": "2026-11-29",
+     "flag": "Scoreability vs merger",
+     "decision": "calls dated before plausible completion",
+     "why": "CFO (Jul-2026 call p.8): capex and land sales complete 'Q4 28 or maybe a quarter earlier' before the merger step; an Indian NCLT scheme then takes ~9-12 months [EST]. Short calls resolve by 30-Sep-2027; the card's 5-year calls continue through any swap into UltraTech shares (rule in specs)."
+    }
+   ],
+   "paper_calls": [
+    "thesis:paper-call:INDIACEM:card-2026-11-29-5y-ge3x",
+    "thesis:paper-call:INDIACEM:card-2026-11-29-5y-le0p5x",
+    "thesis:paper-call:INDIACEM:card-2026-11-29-5y-blowup"
+   ],
+   "practice": false
+  },
+  "sources": [
+   "research_notes/Deep dives/INDIACEM_live.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29876_INDIACEM_2025_2026_A_2407224_17072026210449.pdf",
+   "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1740981_17102026071130_WEB.xml",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_17102026174545_SEsltrdt17102026InvestorPresentationsd.pdf",
+   "https://nsearchives.nseindia.in/corporate/INDIACEM_02052026125434_SELETTEREARNINGSCALLTRANSCRIPT.pdf",
+   "https://www.screener.in/company/INDIACEM/consolidated/",
+   "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_27112026.csv"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "thesis:paper-call:INDIACEM:card-2026-11-29-5y-ge3x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:INDIACEM:card-2026-11-29-5y-le0p5x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:INDIACEM:card-2026-11-29-5y-blowup",
+    "rel": "about"
+   },
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ]
+ },
+ {
+  "id": "thesis:forecast:ANTIGRAVITY:INDIACEM:p3x-5y-2026-11",
+  "type": "thesis",
+  "tickers": [
+   "INDIACEM"
+  ],
+  "title": "Antigravity blind second opinion: P(INDIACEM triples in 5 years) = 8% (our judgement 3%, card 0.02%, class base 21.3%)",
+  "tags": [
+   "antigravity",
+   "model-comparison",
+   "forecast",
+   "stage-7",
+   "l61"
+  ],
+  "body": "Parallel forecaster record (not a paper-call; scored by hand alongside the card's 5-year P(>=3x) call thesis:paper-call:INDIACEM:card-2026-11-29-5y-ge3x at its resolve date 2031-11-27). First dive where agy's forecast was made BEFORE our write-up (L61). Agy: gemini-4-neon-high, effort high; range 6-10%. Source: research_notes/Antigravity/queue/second-opinion-indiacem-2026-11/second_opinion.md section 3; INDIACEM_live.md section 9.",
+  "data": {
+   "made": "2026-11-29",
+   "p_agy": 0.08,
+   "p_ours": 0.03,
+   "p_card": 0.0002,
+   "p_base": 0.213,
+   "entry_price": 312.85,
+   "entry_date": "2026-11-27",
+   "resolution": "human, with the card's 5y call (total-return multiple continues through any swap into UltraTech shares)"
+  },
+  "links": [
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "unverified"
+ }
+]
