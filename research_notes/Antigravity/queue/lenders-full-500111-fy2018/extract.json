@@ -1,0 +1,63 @@
+{
+  "lender": "500111_RELIANCECAPITAL",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No Gross NPA % of gross advances is printed for Reliance Capital Limited (standalone or consolidated) as at March 31, 2018. As a CIC-ND-SI applicant reporting under RBI Core Investment Companies Directions, 2016, Standalone Note 40(7)(a) (PDF page 100 / printed p. 99) prints only absolute Gross Non-Performing Assets in Rs crore: Related parties = Rs 29 crore, Other than related parties = Nil (Total Rs 29 crore), and Note 40(7)(c) states this includes both loans & advances and bonds & debentures (while Note 40(2)(b) on PDF page 98 states NPA & doubtful debts provision on loans & advances is Nil). Separately, MD&A (PDF page 34 / printed p. 33) prints a Gross NPA ratio of 2.6% of total AUM only for the subsidiary Reliance Commercial Finance Limited ('Reliance Money'), not for Reliance Capital Limited."
+    },
+    "nnpa_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No Net NPA % is printed for Reliance Capital Limited (standalone or consolidated) as at March 31, 2018. Standalone Note 40(7)(b) (PDF page 100 / printed p. 99) prints absolute Net Non-Performing Assets (including loans & advances and bonds & debentures) in Rs crore as Nil ('-') for Related parties and Nil ('-') for Other than related parties as at March 31, 2018 (previous year Rs 3 crore), implying 0% if derived, though no Net NPA percentage is printed in the document."
+    },
+    "crar_pct": {
+      "value": 47,
+      "unit": "%",
+      "page": 97,
+      "snippet": "(c) Capital Adequacy Ratio (%) [Adjusted Net worth / Risk Weighted Assets]   47%   38%",
+      "note": "Printed in Standalone Note 38(ii)(c) 'Core Investment Company (CIC) - Compliance Ratios' on PDF page 97 (printed p. 96) for FY 2017-18 (as at March 31, 2018; FY 2016-17 was 38%). Computed under RBI Master Direction - Core Investment Companies (Reserve Bank) Directions, 2016 as Adjusted Net worth / Risk Weighted Assets."
+    },
+    "tier1_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "Neither Tier-1 % nor CET1 % is printed in the report. As a CIC-ND-SI applicant complying with RBI CIC Directions, 2016, Reliance Capital Limited reports only the CIC Capital Adequacy Ratio (Adjusted Net worth / Risk Weighted Assets = 47%, Standalone Note 38(ii)(c), PDF page 97 / printed p. 96) without a Tier-1 / Tier-2 split. Standalone Note 28(i)(c) (PDF page 87 / printed p. 86) mentions Rs 1,423 crore of unsecured NCDs as Tier II subordinate debts, but no Tier-1 or Tier-2 capital adequacy percentage is printed."
+    },
+    "alm_liab_lt1y": {
+      "value": 2594,
+      "unit": "Rs crore",
+      "page": 100,
+      "snippet": "Liabilities: Borrowings from bank / financial institution: -, -, -, -, 5 (Total 615); Market Borrowings: 458, 758, 116, 673, 584 (Total 20 092)",
+      "note": "From Standalone Note 41(i) 'Maturity pattern of asset and liabilities (At Book Values)' (Rs in crore) on PDF page 100 (printed p. 99). Sum of the five <=1 year buckets across both Liability rows: [1 day to 30/31 days: 0 + 458 = 458] + [Over 1 month to 2 months: 0 + 758 = 758] + [Over 2 months to 3 months: 0 + 116 = 116] + [Over 3 months to 6 months: 0 + 673 = 673] + [Over 6 months to 1 year: 5 + 584 = 589] = 2,594 Rs crore (Borrowings from bank/FI <=1y: 5; Market Borrowings <=1y: 2,589). Reconciles exactly with Short-term borrowings Rs 467 crore (Note 10, PDF p. 77) + Current maturities of long-term debt Rs 2,127 crore (Note 12, PDF p. 78) = Rs 2,594 crore."
+    },
+    "alm_assets_lt1y": {
+      "value": 4791,
+      "unit": "Rs crore",
+      "page": 100,
+      "snippet": "Assets: Loans / Advances / Security Deposit: 415, 140, 25, -, 2 768 (Total 9 978); Investments: 1 443, -, -, -, - (Total 21 108)",
+      "note": "From Standalone Note 41(i) 'Maturity pattern of asset and liabilities (At Book Values)' (Rs in crore) on PDF page 100 (printed p. 99). Sum of the five <=1 year buckets across both Asset rows: [1 day to 30/31 days: 415 + 1,443 = 1,858] + [Over 1 month to 2 months: 140 + 0 = 140] + [Over 2 months to 3 months: 25 + 0 = 25] + [Over 3 months to 6 months: 0 + 0 = 0] + [Over 6 months to 1 year: 2,768 + 0 = 2,768] = 4,791 Rs crore (Loans/Advances/Security Deposit <=1y: 3,348; Investments <=1y: 1,443). Per Note 41(i)(c) on PDF page 101 (printed p. 100), 'Assets does not include Cash and Bank Balances amounting to Rs 2,982 crore (Previous year Rs 4,211 crore)'; excluded here as it is not in the maturity table."
+    },
+    "cp_share_pct": {
+      "value": 1.65,
+      "unit": "%",
+      "page": 77,
+      "snippet": "Note 10 Short-term borrowings: Commercial papers (Refer Note below) -Others (Unsecured) 342 [p. 77]; Note 41(i) Total Borrowings: Borrowings from bank / financial institution 615 + Market Borrowings 20 092 [p. 100]",
+      "note": "Computed from printed standalone figures as at March 31, 2018 (the percentage itself is not directly printed): Commercial papers = Rs 342 crore (Note 10 'Short-term borrowings', PDF page 77 / printed p. 76; also Note 40(1)(e), PDF page 98 / printed p. 97). Total borrowings (principal) = Rs 20,707 crore, equal to Long-term borrowings Rs 18,113 crore (Balance Sheet PDF p. 67 / Note 6 PDF p. 76) + Short-term borrowings Rs 467 crore (Balance Sheet PDF p. 67 / Note 10 PDF p. 77) + Current maturities of long-term debt Rs 2,127 crore (NCDs Rs 2,122 crore + Term loans Rs 5 crore in Note 12 'Other current liabilities', PDF p. 78); equivalently, from Note 41(i) ALM table (PDF page 100 / printed p. 99), Borrowings from bank/FI Rs 615 crore + Market Borrowings Rs 20,092 crore = Rs 20,707 crore (which also matches Debt:Equity 20,707 / 14,006 = 1.48:1 printed on PDF pp. 9 & 16). CP share = 342 / 20,707 * 100 = 1.6516% (~1.65%). Note: If total borrowings inclusive of accrued interest from Note 40(1) (Rs 21,603 crore, PDF p. 98) or MGT-9 Total Indebtedness (Rs 21,602 crore; principal Rs 20,695 crore, PDF p. 27) were used, CP share would be 1.58% (or 1.65% on Rs 20,695 crore principal)."
+    },
+    "top20_conc_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No top-20 borrowers' share of advances/exposures or top-20 depositors' share of deposits is printed in the report. Reliance Capital Limited is a non-deposit-taking entity (Directors' Report, PDF page 16 / printed p. 15: 'The Company has neither accepted nor renewed any fixed deposits during the year') and reports RBI disclosures under Core Investment Companies (Reserve Bank) Directions, 2016 (Standalone Notes 38, 40, 41, PDF pages 97–101), which do not include top-20 borrower, exposure, or depositor concentration tables."
+    }
+  },
+  "notes": "All extracted values are Standalone as at March 31, 2018 from Reliance Capital Limited Annual Report FY2017-18 (docs/500111_RELIANCECAPITAL_AR_FY2018.txt). Page numbers in 'page' fields correspond to the '=== PAGE n ===' markers in the text file (PDF page n = printed page + 1 throughout the financial statements; printed page numbers are also cited in notes). Reliance Capital Limited applied on June 7, 2017 for registration with RBI as a Systemically Important Core Investment Company (CIC-ND-SI) and prepares its regulatory disclosures under Master Direction - Core Investment Companies (Reserve Bank) Directions, 2016 (Standalone Notes 38, 40, 41 on PDF pages 97–101), rather than standard NBFC-ND-SI disclosures; consequently GNPA %, NNPA %, Tier-1 / CET1 %, and top-20 borrower/depositor concentration % are not printed in the annual report. Only page 2 (cover page) was tagged [OCR]; all financial statement and disclosure pages are native text."
+}
