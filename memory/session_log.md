@@ -155,3 +155,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 29-Nov-2026: live dive #10 INDIACEM done (agy read first; card size 0, EV 0.65x; 9 calls) → L64. 10/10 live cards size 0.
 
+- 29-Nov-2026: agy citation checks complete for 6 second opinions: 606 claims, 82% exact, 17% partly, 0.8% wrong.
+

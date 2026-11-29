@@ -289,3 +289,17 @@ six companies show the same add/miss split, and about 45 shared numbers matched 
 
 Links: `analysis:antigravity-eval-gold-2026-11-28` (gold study: same verdict, first-pass researcher plus scored second opinion, never final);
 `decision:antigravity-first-2026-11-28`; HARSHA/SHK second opinions in `research_notes/Antigravity/second-opinion-2026-11/` (not scored here).
+
+## Addendum 29-Nov-2026 — page-citation checks (Gemini re-reading each cited page ±1)
+| Company | Claims | yes | partly | no |
+|---|---|---|---|---|
+| AUTOAXLES | 112 | 96 | 16 | 0 |
+| INDRAMEDCO | 80 | 61 | 18 | 1 |
+| SUNFLAG | 131 | 117 | 13 | 1 |
+| UTKARSHBNK | 112 | 96 | 15 | 1 |
+| UTTAMSUGAR (v4, OCR) | 79 | 58 | 20 | 1 |
+| VIYASH | 92 | 67 | 24 | 1 |
+| **Total** | **606** | **495 (82%)** | **106 (17%)** | **5 (0.8%)** |
+"partly" = right fact but wrong page/extra sub-claim; "no" = mostly small arithmetic/sum errors (e.g., VIYASH capacity sum off by 7 KL).
+Self-check by the same model family — a floor on errors, not proof. Combined with our 45/45 number matches: agy is reliable enough
+to be a standing second reader; anything entering a card still needs our own page check (L62).
