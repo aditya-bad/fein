@@ -22,6 +22,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-11-29 22:4x IST: user asked to SHUT DOWN the Pi. State at shutdown: all Sunday jobs done (solvency 06:00 66 red flags, scoreboard 22:00, news 22:30 pushed 2025127). agy queue paused (Gemini weekly 3%, resets Thu 03-Dec 19:03), 152 pending incl. 103 lender-full jobs. No job running. ON NEXT BOOT: timers resume by themselves (systemd linger); missed timers run once (Persistent=true). Then follow 'After a restart' above; Monday 30-Nov after 18:00: NSE pledge re-check (cloud-20261128-1730-4).
 - 2026-11-29 15:50 IST: Gemini WEEKLY pool used up (3%); queue paused until Thu 03-Dec 19:03 IST (152 pending: 103 lender-full + promise ledgers + others). Pi Claude now checks the mailbox with a 2-hour background loop (wakes on NEW) to save usage.
 - 2026-11-29 14:56 IST: lender full run: 106/107 queued (3 done). DHFL via its old BSE code 511072 (alias in lenders_full.py); KVB FY2016 from the NSE zip (BSE file empty). MISSING: Sundaram Finance FY2018 (not in the BSE AR list).
 - 2026-11-29 14:1x IST: started lenders_full.py fetch+queue in the background.
