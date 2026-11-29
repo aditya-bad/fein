@@ -22,6 +22,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-11-29 15:50 IST: Gemini WEEKLY pool used up (3%); queue paused until Thu 03-Dec 19:03 IST (152 pending: 103 lender-full + promise ledgers + others). Pi Claude now checks the mailbox with a 2-hour background loop (wakes on NEW) to save usage.
 - 2026-11-29 14:56 IST: lender full run: 106/107 queued (3 done). DHFL via its old BSE code 511072 (alias in lenders_full.py); KVB FY2016 from the NSE zip (BSE file empty). MISSING: Sundaram Finance FY2018 (not in the BSE AR list).
 - 2026-11-29 14:1x IST: started lenders_full.py fetch+queue in the background.
 - 2026-11-29 10:2x IST: runner fixes: output = only files written during the run (pre-placed *.md had counted as output); pre-placed docs listed in the prompt. verify-citations-indramedco/sunflag were mis-marked done -> re-queued -v2 with inputs copied. Gemini 5-h 8% (reset 12:49), weekly 20%.
