@@ -1,0 +1,112 @@
+{
+ "seed": 20261207,
+ "sector_pick": "Construction Materials",
+ "sectors_used": [
+  "Construction Materials"
+ ],
+ "bhav_file": "sec_bhavdata_full_27112026.csv",
+ "DATE1": [
+  "27-Nov-2026"
+ ],
+ "n_universe": 1547,
+ "n_unpriced": 1,
+ "n_band": 807,
+ "inband_unmapped": [],
+ "excluded_present": [],
+ "n_eligible": 13,
+ "eligible": [
+  "BIRLACORPN",
+  "HEIDELBERG",
+  "INDIACEM",
+  "JKLAKSHMI",
+  "KCP",
+  "MANGLMCEM",
+  "NUVOCO",
+  "ORIENTCEM",
+  "PRSMJOHNSN",
+  "RAMCOCEM",
+  "RAMCOIND",
+  "SAGCEM",
+  "STARCEMENT"
+ ],
+ "order": [
+  [
+   "JKLAKSHMI",
+   6561.7,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "SAGCEM",
+   1831.5,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "NUVOCO",
+   12850.6,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "ORIENTCEM",
+   2627.5,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "PRSMJOHNSN",
+   5384.4,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "BIRLACORPN",
+   6346.8,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "RAMCOCEM",
+   19492.4,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "KCP",
+   1927.8,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "MANGLMCEM",
+   2428.7,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "RAMCOIND",
+   2739.2,
+   "Other Construction Materials",
+   "Other Construction Materials"
+  ],
+  [
+   "STARCEMENT",
+   7139.0,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "HEIDELBERG",
+   2697.0,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ],
+  [
+   "INDIACEM",
+   9695.2,
+   "Cement & Cement Products",
+   "Cement & Cement Products"
+  ]
+ ]
+}
