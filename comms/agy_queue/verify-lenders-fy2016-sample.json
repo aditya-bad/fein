@@ -1,0 +1,13 @@
+{
+ "id": "verify-lenders-fy2016-sample",
+ "title": "Re-check 40 lender values against the annual-report pages (B2)",
+ "priority": 55,
+ "fetch": [],
+ "prompt": "The folder ../../../fein/research_notes/Antigravity/lenders-2026-11 is NOT available to you; instead the Pi will place two inputs here before this job runs: lenders.csv (values extracted earlier, with page numbers) and the FY2016 annual-report text files (docs/). Pick 40 rows at random (seed 29), and for each re-read the cited page (\u00b11) and write verify.csv: lender, field, value_in_csv, value_found, page_found, verdict (match | wrong | not on page | ambiguous), note. Then summary.md with the error rate by field.",
+ "outputs": [
+  "*.md",
+  "*.csv"
+ ],
+ "timeout_min": 90,
+ "needs_inputs": "Pi: copy lenders.csv + the 15 AR .txt files into this job's agy folder before running (no fetch step needed)."
+}
