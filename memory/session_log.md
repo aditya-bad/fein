@@ -145,3 +145,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 29-Nov-2026: Pi verified all 5 agy-flagged errors in our dives (L62); corrections appended. UTTAMSUGAR AR pp3-13 are images (OCR needs tesseract = user decision). MODEL.txt now in every queue folder.
 
+- 29-Nov-2026: OCR live on the Pi (tesseract 5.3.0; pages <20 words OCR'd, [OCR] tag); UTTAMSUGAR v4 second opinion queued.
+
