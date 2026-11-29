@@ -225,6 +225,9 @@ def run_job(j, dry=False, cmd=None, lane="gemini"):
             "agy_cmd": " ".join(cmd[:-1] if cmd and cmd[-1] == "-p" else cmd), "docs": len(fetched),
             "files": sorted(set(copied)), "error": err}
     json.dump(done, open(os.path.join(Q, wid + ".done.json"), "w"), indent=1)
+    model = done["model"]; effort = model.rsplit("-", 1)[-1] if model.split("-")[-1] in ("low", "medium", "high", "xhigh") else "n/a"
+    open(os.path.join(rdir, "MODEL.txt"), "w").write(  # 29-Nov: model + effort in every result folder (cloud review)
+        f"model: {model}\neffort: {effort}\nlane: {lane}\nstatus: {status}\nminutes: {done['minutes']}\nagy_cmd: {done['agy_cmd']}\n")
     log("job", wid, done["status"], done["minutes"], "min")
     return done
 
