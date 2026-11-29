@@ -492,3 +492,11 @@ All 5 points the blind reader disputed were confirmed against the annual reports
 22.97% (not 22.45%); UTKARSHBNK rating A (Negative) (not A-); AUTOAXLES audit-trail exception (not "clean audit"). Dated calls
 unaffected; corrections appended to each dive. **Rule:** every live dive gets the agy second opinion + a citation cross-check
 before calls are dated (L61); numbers that enter a card need the page reference in the dive, not memory of the page.
+
+## L63 (2026-11-29) — My gold "crowding checklist" failed its test; real yields lag gold bottoms
+Pre-registered test (research_notes/Gold/crowding_checklist_test.md, 2008–2026, 3 testable gauges): "uncrowded" signals were
+followed by WORSE gold returns than average (+8.3% vs +11.4% 12m) with 5/15 false alarms (2011–14). Real yield turning down 0.5pp
+lags: at the 2015, 2018 and 2022 lows real yields were at their 24-month peak — gold bottomed first. GLD holdings are a broken gauge
+(below 2012 peak since 2013). Only clean marker: CFTC managed money net short (4 episodes, all near lows, no false alarms) — tiny n,
+post-hoc → score it forward, don't trust it yet. I had told the user "every recovery began when real yields fell" (true for the
+sustained rally, misleading for timing the low) — corrected in MY_MEMORY.

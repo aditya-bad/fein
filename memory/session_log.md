@@ -149,3 +149,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 29-Nov-2026: promise cohort 2 complete: 6 cos all pass Check B (26-38 past promises each), 28 forward calls (pft2); pooled verdict ~Jun-2027.
 
+- 29-Nov-2026: gold crowding checklist failed (L63); MY_MEMORY corrected; CFTC net-short signal set for forward scoring. INDIACEM drawn for live dive #10 (agy reads first).
+

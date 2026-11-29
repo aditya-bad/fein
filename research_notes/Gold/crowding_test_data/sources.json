@@ -1,0 +1,73 @@
+{
+ "fut_disagg_txt_hist_2006_2016.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_hist_2006_2016.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2017.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2017.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2018.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2018.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2019.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2019.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2020.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2020.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2021.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2021.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2022.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2022.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2023.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2023.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2024.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2024.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2025.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2025.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "fut_disagg_txt_2026.zip": {
+  "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2026.zip",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "gld_historical_archive.xlsx": {
+  "url": "https://api.spdrgoldshares.com/api/v1/historical-archive?product=gld&exchange=NYSE&lang=en",
+  "http": "200",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "cftc_gold_disagg_rows.csv": {
+  "derived_from": "CFTC zips above, rows with code 088691 kept verbatim",
+  "as_of": "2026-11-29T03:32Z"
+ },
+ "_reused": {
+  "files": [
+   "/home/user/fein/research_notes/Gold/gold_study_2026-11/data/fred_DFII10.csv",
+   "/home/user/fein/research_notes/Gold/gold_study_2026-11/data/datahub_gold_monthly.csv"
+  ],
+  "note": "gold study cache"
+ }
+}

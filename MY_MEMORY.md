@@ -156,6 +156,9 @@ India, small size by itself has not).
   5–25% fall, ~5% a crash. "Fund houses buying below $3,500–3,600" — couldn't find any named fund saying it.
 - In India the 15% import duty adds to the price; if the government cuts it to 6%, Indian gold falls ~8% overnight.
 - Our rule: keep gold at a fixed share (e.g., 20%), top it up only at the January rebalance or with new money — no lump-sum bets.
+- **Correction 29 Nov:** the "5 signs of an uncrowded bottom" checklist FAILED when tested on 2008–2026. Waiting for real
+  interest rates to turn down means buying AFTER the low (gold bottomed first in 2015, 2018, 2022). The only clean sign so far:
+  hedge funds turning net short on gold (happened near all 3 lows, no false alarms) — today they are still clearly net long.
 
 ## 5d. Your Raspberry Pi is ready to set up (24 Nov 2026)
 When you have the Pi: follow `deploy/pi/README.md` — run `install.sh`, then `healthcheck.sh`. It schedules all the nightly checks.

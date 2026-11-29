@@ -264,7 +264,7 @@ Sources (as of 28-Nov-2026):
   Edgen, FXStreet, Investing.com (buy-zone claims); CBS, Nasdaq, Nation Thailand (record); TradeArabia, Engineering News
   (ETF tonnes); Finimize (Fed odds).
 
-## Addendum 28-Nov-2026 — "Catch the train before it gets crowded": is gold uncrowded yet? (judgment + checklist)
+## ~~Addendum 28-Nov-2026 — "Catch the train before it gets crowded"~~ (SUPERSEDED 29-Nov-2026: checklist failed its pre-registered test — see research_notes/Gold/crowding_checklist_test.md; real yields turn AFTER gold bottoms; hedge funds net short is the only clean marker, to be scored forward): is gold uncrowded yet? (judgment + checklist)
 Crowding gauges today (sources: our study, Antigravity's verified items, L56):
 | Gauge | Bottom-like (uncrowded) reading | Today | Uncrowded? |
 |---|---|---|---|

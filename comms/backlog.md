@@ -17,4 +17,4 @@ work** (comparisons with our dives, scoring, tests, decisions, memory). If agy i
 | 10 | Lender blow-up re-test with real AR signals (prereg first, after #3/#5) | cloud Claude | 2/6 | after #5 |
 | 11 | Finish promise cohort 2 bookkeeping | cloud Claude | 3/7 | [done: 29-Nov → forward_test_2026-11-c2/README.md, 28 calls] |
 | 12 | Live deep dive #10 (new sector) | cloud Claude (agy reads docs first) | 4–7 | pending |
-| 13 | Gold crowding-checklist backtest (2013–15, 2022) | cloud Claude | 5 | pending |
+| 13 | Gold crowding-checklist backtest | cloud Claude | 5 | [done: 29-Nov → research_notes/Gold/crowding_checklist_test.md — FAILED (L63)] |
