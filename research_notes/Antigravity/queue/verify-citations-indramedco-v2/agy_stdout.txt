@@ -1,0 +1,20 @@
+Completed a strict page-by-page citation audit of all 80 page-cited claims in [second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/jed8b38f84c/second_opinion.md) against [INDRAMEDCO_AR_2026-09-01.txt](file:///home/aditya/Desktop/money/agy-work/q/jed8b38f84c/docs/INDRAMEDCO_AR_2026-09-01.txt) (±1 page around every citation).
+
+### Outputs Written
+- [citations_check.csv](file:///home/aditya/Desktop/money/agy-work/q/jed8b38f84c/citations_check.csv) — 80 checked claims with `claim, cited_page, quote_or_number, found, page_found, note`.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jed8b38f84c/summary.md) — Totals by result and a detailed breakdown of the 1 `no` and 18 `partly` items with exact corrected pages/numbers (or `not in the documents`).
+
+### Totals
+- **yes:** 61 (76.25%)
+- **partly:** 18 (22.50%)
+- **no:** 1 (1.25%)
+- **Total:** 80
+
+### Key Findings
+- **1 `no` (`L86`, `PAGE 86 / AR p. 166–167`):** Attributing `~₹82.5 crore/year` in RPT purchases/reimbursements solely to **AHEL** is incorrect — AHEL's own purchases + reimbursements total **₹35.84 crore** (`₹16.66 Cr` pharmacy consumables + `₹19.18 Cr` reimbursement of expenses; or `₹44.93 Cr` including `₹9.09 Cr` dividend), whereas **₹82.53 crore** is the sum across all 7 related-party entities combined.
+- **18 `partly` items** fall into three recurring buckets (all listed with exact pages/figures in [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jed8b38f84c/summary.md)):
+  1. **Imprecise/unverified numbers or wording:** e.g., `"~6.8% pre-tax (~5.1% post-tax)"` FD yield (`not in the documents`; implied yield on avg total FDs is `6.67%` pre-tax / `4.99%` post-tax), `"₹201 crore moved into non-current FDs"` in Q2 (ending balance is `₹200.77 Cr`; amount added in FY26 was `₹145.85 Cr`), `"₹464 crore in FDs"` in Q2 (FDs are `₹457.04 Cr`; `₹464.07 Cr` includes cash and unpaid dividend), `"NED pay hiked 25–33%"` in Q2 (total NED pay rose `18.18%–33.33%`), `"17 years"` since Nov 30, 2009 (`~16.3–16.8 years`), and `"direct CSR project spend"` for `₹310.00L` (`₹290L` was via implementing agencies, only `₹20L` direct).
+  2. **External characterizations `not in the documents`:** describing Family Health Plan Limited as `"Apollo's own TPA"`, *Apollo Hospitals North Limited* as `"wholly-owned"` / operated by AHEL, and SACHi / Billion Hearts Beating as Apollo-affiliated.
+  3. **Omitted/mismatched page citations:** e.g., Dr. Suneeta Reddy's AHEL Managing Director title (`PAGE 29 / AR p. 52`), `10% IPD / 25% OPD` cap request (`PAGE 19 / AR p. 32`), `₹281.28 Cr` FX earnings (`PAGE 27 / AR p. 49`), `₹112.16 Cr` Net Trade Receivables (`PAGE 74 / AR p. 143`), `₹464.07 Cr` cash/deposits (`PAGE 74 / AR p. 142–143`), and `₹310.00L` CSR total (`PAGE 25 / AR p. 44`).
+
+--stderr--
