@@ -1,0 +1,27 @@
+Inspected all 8 Bajaj Finance earnings call transcripts (769–1,069 lines each, spanning Q3 FY25 through Q2 FY27) and confirmed their exact call dates from the cover pages. Launching parallel extraction across all 8 transcripts next to capture every forward-looking, measurable management promise with verbatim quotes and page/line citations.
+Received the extraction from Q2 FY26 (28 promises). Waiting for the remaining 7 transcripts to finish processing.
+Received the Q3 FY25 extraction (32 promises). Waiting for the remaining 6 transcripts.
+Received the Q1 FY27 extraction (37 promises). Waiting for the remaining 5 transcripts.
+Received the Q4 FY25 extraction (32 promises). Waiting for the remaining 4 transcripts.
+Received the Q3 FY26 extraction (35 promises). Waiting for the remaining 3 transcripts.
+Received the Q1 FY26 (30 promises) and Q2 FY27 (35 promises) extractions. Waiting for the final transcript (Q4 FY26) to complete.
+Extracted **255** forward-looking, measurable management promises across all 8 Bajaj Finance Limited earnings call transcripts (Q3 FY25 through Q2 FY27), excluding vague statements lacking a concrete number or dated milestone.
+
+### Output Files
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/promises.jsonl) — 255 newline-delimited JSON objects with exact schema `{"call_date", "speaker", "quote", "category", "metric", "target", "deadline", "page_or_line"}`, verbatim quotes, and `PAGE X, lines Y-Z` citations.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/summary.md) — Per-call promise counts, category breakdown, the 3 most important promises per call with page/line citations, and a cross-call guidance trajectory summary.
+
+### Per-Call Counts
+| Quarter | Call Date | Transcript | Promises |
+|---|---|---|---:|
+| Q3 FY25 | 2025-01-29 | [BAJFINANCE_TR_2025-02-03.txt](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/docs/BAJFINANCE_TR_2025-02-03.txt) | 31 |
+| Q4 FY25 | 2025-04-29 | [BAJFINANCE_TR_2025-05-02.txt](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/docs/BAJFINANCE_TR_2025-05-02.txt) | 32 |
+| Q1 FY26 | 2025-07-24 | [BAJFINANCE_TR_2025-07-28.txt](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/docs/BAJFINANCE_TR_2025-07-28.txt) | 29 |
+| Q2 FY26 | 2025-11-10 | [BAJFINANCE_TR_2025-11-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/docs/BAJFINANCE_TR_2025-11-13.txt) | 28 |
+| Q3 FY26 | 2026-02-03 | [BAJFINANCE_TR_2026-02-07.txt](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/docs/BAJFINANCE_TR_2026-02-07.txt) | 34 |
+| Q4 FY26 | 2026-04-29 | [BAJFINANCE_TR_2026-05-04.txt](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/docs/BAJFINANCE_TR_2026-05-04.txt) | 29 |
+| Q1 FY27 | 2026-07-30 | [BAJFINANCE_TR_2026-08-04.txt](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/docs/BAJFINANCE_TR_2026-08-04.txt) | 37 |
+| Q2 FY27 | 2026-10-19 | [BAJFINANCE_TR_2026-10-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j65a48697ed/docs/BAJFINANCE_TR_2026-10-23.txt) | 35 |
+| **Total** | | **8 transcripts** | **255** |
+
+--stderr--
