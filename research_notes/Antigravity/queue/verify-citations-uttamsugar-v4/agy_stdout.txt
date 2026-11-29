@@ -1,0 +1,22 @@
+Verified all page-cited claims in [second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/jeecb8fde03/second_opinion.md) against [UTTAMSUGAR_AR_2026-10-07.txt](file:///home/aditya/Desktop/money/agy-work/q/jeecb8fde03/docs/UTTAMSUGAR_AR_2026-10-07.txt) (opening every cited page ±1) and wrote:
+
+- [citations_check.csv](file:///home/aditya/Desktop/money/agy-work/q/jeecb8fde03/citations_check.csv) — 79 audited claims (`claim, cited_page, quote_or_number, found, page_found, note`)
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jeecb8fde03/summary.md) — totals by result and an itemized breakdown of every `no` and `partly` with exact pages, sections, and numbers/quotes
+
+### Totals by Result
+
+| Result | Count | Share |
+|---|---:|---:|
+| **yes** | 58 | 73.4% |
+| **partly** | 20 | 25.3% |
+| **no** | 1 | 1.3% |
+| **Total** | **79** | **100.0%** |
+
+### Key Highlights
+- **Single `no` (strict arithmetic mismatch):** Consolidated finance costs (`₹5,184.29 Lakhs`) as a share of consolidated PBT before exceptional items (`₹13,661.90 Lakhs`, Page 110 / AR p. 217) is **37.95%** (rounds to **37.9%**), not `38.0%`.
+- **20 `partly` findings:** No fabricated numbers or quotes were found; discrepancies consist of:
+  - **Printed AR page off by 1 on two-page spreads:** Page 30 Section 186 and Section 188(1) disclosures are on **AR p. 56** (cited as `AR p. 57`), and Page 71 MD&A Key Financial Ratios is on **AR p. 138** (cited as `AR p. 139`).
+  - **Scope / classification nuances:** Consolidated finance costs (`₹5,184.29 Lakhs`, Page 110 / Note 29 Page 129) labeled as working-capital interest alone; `₹0.51 Lakhs` of the `₹90.13 Lakhs` preference dividend was paid to subsidiary UDL (Page 101) rather than promoter entities; `"zero ground water extraction"` is qualified in the AR as `"In Sugar units"` / `"for process requirement"`; neither son holds a board seat or disclosed executive title at parent USML (Jai draws `₹3.54 Lakhs` as `"Relative of KMP"`, Page 100/134).
+  - **Omitted supporting page citations, minor quote slips, and unflagged rounding** (e.g., `₹316 Cr` vs. `₹31,640 Lakhs` / `₹316.40 Cr`, `₹652L` vs. `₹652.08L`, `₹4,751L` vs. `₹4,751.11L`, and `"the provisions of"` omitted from the Page 25 quote without ellipsis). All 20 items are detailed in [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jeecb8fde03/summary.md).
+
+--stderr--
