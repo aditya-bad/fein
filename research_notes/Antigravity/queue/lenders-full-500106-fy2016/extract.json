@@ -1,0 +1,63 @@
+{
+  "lender": "500106_IFCI",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 13.05,
+      "unit": "%",
+      "page": 106,
+      "snippet": "(xviii) Sector-wise NPAs ... % of NPAs to Total Advances ... 3. Corporate Borrowers 13.05% 10.28%",
+      "note": "Standalone as at 31 March 2016 (Note 43(xviii), printed page 103). Corporate Borrowers is IFCI's only active lending sector (all other six sectors are nil '–'), so 13.05% is total Gross NPA % of gross advances (cross-check: Gross NPAs Rs 3,544.60 crore in Note 43(xvi)-(xvii) on page 105 / Gross Loans Rs 27,155.19 crore [Rs 23,269.63 crore non-current + Rs 3,885.56 crore current] in Note 13 on page 94 = 13.053%). MD&A on page 27 (printed page 24) also prints the rounded headline figure as 13.0%: 'Gross NPAs of your Company, however went up from 10.3% on March 31, 2015 to 13.0% on March 31, 2016'."
+    },
+    "nnpa_pct": {
+      "value": 9.54,
+      "unit": "%",
+      "page": 105,
+      "snippet": "(xvii) Movement of NPAs: ... (i) Net NPAs to Net Advances (%) 9.54% 7.18%",
+      "note": "Standalone as at 31 March 2016 (Note 43(xvii), printed page 102). Also printed as 9.54% in MD&A on page 27 (printed page 24). Cross-check: Net NPAs Rs 2,466.46 crore (page 105) / Net Loans Rs 25,843.07 crore (Note 13 page 94; Note 43(x) page 105) = 9.544%."
+    },
+    "crar_pct": {
+      "value": 16.91,
+      "unit": "%",
+      "page": 104,
+      "snippet": "(v) Capital to Risk Assets Ratio (CRAR) ... (a) Capital to Risk Assets Ratio (CRAR) 16.91% 18.75%",
+      "note": "Standalone as at 31 March 2016 (Note 43(v), printed page 101). Rounded to 16.9% in Financial Highlights on page 6 (printed page 3)."
+    },
+    "tier1_pct": {
+      "value": 11.52,
+      "unit": "%",
+      "page": 104,
+      "snippet": "(v) Capital to Risk Assets Ratio (CRAR) ... (i) Core CRAR 11.52% 12.69%",
+      "note": "Printed as 'Core CRAR' (Tier-1 capital adequacy ratio; Supplementary/Tier-II CRAR is 5.39%, summing to 16.91% total CRAR). CET1 % is not separately printed. Standalone as at 31 March 2016 (Note 43(v), printed page 101)."
+    },
+    "alm_liab_lt1y": {
+      "value": 5706.42,
+      "unit": "INR crore",
+      "page": 106,
+      "snippet": "(xxix) Maturity Pattern of Assets and Liabilities: ... LIABILITIES ... TOTAL 177.63 502.85 628.91 1,897.11 2,499.92 7,686.28 5,378.68 9,042.21 27,813.59",
+      "note": "Standalone as at 31 March 2016 (Note 43(xxix), printed page 103). Unit is INR crore (matching Note 43 tables and Balance Sheet total borrowings of Rs 27,813.59 crore). Sum of printed <=1 year liability bucket totals: 177.63 (1 Day to 30 Days) + 502.85 (1 Month to 2 Months) + 628.91 (2 Months to 3 Months) + 1,897.11 (3 Months to 6 Months) + 2,499.92 (6 Months to 1 Year) = 5,706.42 INR crore (Borrowing from Banks: 3.13 + 168.75 + 474.17 + 1,332.00 + 2,441.56 = 4,419.61; Market borrowings: 174.50 + 334.10 + 154.74 + 565.11 + 58.36 = 1,286.81)."
+    },
+    "alm_assets_lt1y": {
+      "value": 6264.29,
+      "unit": "INR crore",
+      "page": 106,
+      "snippet": "(xxix) Maturity Pattern of Assets and Liabilities: ... ASSETS ... TOTAL 672.24 248.65 1,367.55 1,788.73 2,187.12 9,600.43 5,525.22 12,641.29 34,031.23",
+      "note": "Standalone as at 31 March 2016 (Note 43(xxix), printed page 103). Unit is INR crore (matching Advances Rs 25,843.07 crore and Net Investments Rs 8,188.16 crore). Sum of printed <=1 year asset bucket totals: 672.24 (1 Day to 30 Days) + 248.65 (1 Month to 2 Months) + 1,367.55 (2 Months to 3 Months) + 1,788.73 (3 Months to 6 Months) + 2,187.12 (6 Months to 1 Year) = 6,264.29 INR crore (Advances: 228.75 + 189.79 + 339.18 + 1,788.73 + 2,137.58 = 4,684.03; Investments: 443.49 + 58.86 + 1,028.37 + 0 + 49.54 = 1,580.26)."
+    },
+    "cp_share_pct": {
+      "value": 0.89,
+      "unit": "%",
+      "page": 79,
+      "snippet": "6. SHORT-TERM BORROWINGS ... (D) Commercial Paper (Net of unamortised discount of ` 3.56 crore) 246.44 –",
+      "note": "Computed from printed standalone figures as at 31 March 2016: Commercial Paper borrowing = Rs 246.44 crore (net of unamortised discount of Rs 3.56 crore; Note 6(D), page 79 / printed page 76); Total Borrowings = Rs 27,813.59 crore (printed as LIABILITIES TOTAL in Note 43(xxix), page 106 / printed page 103, and exact sum of Long-term Borrowings Rs 22,088.56 crore on Balance Sheet page 67 & Note 3 page 75 + Current maturities of Long-term debt Rs 4,655.04 crore on Note 3 page 75 & Note 8(A) page 80 + Short-term Borrowings Rs 1,069.99 crore on Balance Sheet page 67 & Note 6 page 79). Ratio = 246.44 / 27,813.59 = 0.8860% (0.89%). MD&A on page 28 (printed page 25) prints total borrowings of Rs 27,763 crore (excluding Rs 50 crore bank overdraft), which also gives 246.44 / 27,763 = 0.8877% (0.89%)."
+    },
+    "top20_conc_pct": {
+      "value": 33.03,
+      "unit": "%",
+      "page": 105,
+      "snippet": "(xiii) Concentration of Advances | Total Advances to top twenty largest borrowers/customers 8,969.86 8,627.82 | Percentage of Advances to twenty largest borrowers/customers to Total Exposure of the NBFC on borrowers/customers 33.03% 33.88%",
+      "note": "Top-20 borrowers' share of total advances (Standalone as at 31 March 2016, Note 43(xiii), printed page 102; note that while the printed label says 'Total Exposure', mathematically Rs 8,969.86 crore / Rs 27,155.19 crore gross advances = 33.03%). Note 43(xiv) on the same page (page 105) also prints Concentration of Exposures: top twenty largest borrowers' exposure = Rs 9,780.65 crore, or 27.09% of Total Exposure. IFCI is a non-deposit-taking NBFC with nil public deposits (Board's Report page 17 / printed page 14), so no top-20 depositors share applies."
+    }
+  },
+  "notes": "All values extracted from standalone audited financial statements and accompanying RBI NBFC disclosures (Note 43) of IFCI Limited for FY2015-16 (as at 31 March 2016) in docs/500106_IFCI_AR_FY2016.txt. Page numbers correspond to '=== PAGE n ===' markers in the text file (which are offset by +3 from the printed annual report page numbers). No pages in this file were tagged [OCR]."
+}
