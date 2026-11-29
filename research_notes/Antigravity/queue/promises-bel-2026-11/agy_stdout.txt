@@ -1,0 +1,30 @@
+Launched parallel extraction across all 8 Bharat Electronics Limited (BEL) earnings call transcripts under `docs/`. Waiting for each transcript's extraction to complete before verifying quotes, standardizing entries, and generating `promises.jsonl` and `summary.md`.
+Received extraction for 1 of 8 transcripts (`docs/BEL_TR_2026-07-28.txt`); waiting for the remaining 7 transcripts to finish.
+Received 2 of 8 transcript extractions (`docs/BEL_TR_2026-07-28.txt`, `docs/BEL_TR_2026-11-06.txt`); waiting for the remaining 6 to complete.
+Received 3 of 8 transcript extractions (`docs/BEL_TR_2025-05-29.txt`, `docs/BEL_TR_2026-07-28.txt`, `docs/BEL_TR_2026-11-06.txt`); waiting for the remaining 5 to complete.
+Received 4 of 8 transcript extractions (`docs/BEL_TR_2025-05-29.txt`, `docs/BEL_TR_2026-05-22.txt`, `docs/BEL_TR_2026-07-28.txt`, `docs/BEL_TR_2026-11-06.txt`); waiting for the remaining 4 to complete.
+Received 5 of 8 transcript extractions (`docs/BEL_TR_2025-05-29.txt`, `docs/BEL_TR_2025-08-04.txt`, `docs/BEL_TR_2026-05-22.txt`, `docs/BEL_TR_2026-07-28.txt`, `docs/BEL_TR_2026-11-06.txt`); waiting for the remaining 3 to complete.
+Received 6 of 8 transcript extractions; waiting for the final 2 (`docs/BEL_TR_2025-02-03.txt`, `docs/BEL_TR_2026-01-29.txt`) to complete.
+Received 7 of 8 transcript extractions; waiting for the final transcript (`docs/BEL_TR_2026-01-29.txt`) to complete.
+Extracted **257** forward-looking, measurable management promises across all **8** Bharat Electronics Limited (BEL) earnings call transcripts and wrote both output files in the workspace:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/promises.jsonl) — 257 single-line JSON objects sorted chronologically by `call_date`, each containing `call_date`, `speaker`, `quote` (verbatim), `category`, `metric`, `target`, `deadline`, and `page_or_line` (`=== PAGE n ===` + 1-based line range). Vague statements without a number or date were skipped, and missing deadlines are explicitly marked `"not in the documents"`.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/summary.md) — Per-call promise counts, the 3 most important promises per call with verbatim quotes and page/line citations, a cross-call guidance trajectory table, and notes on source transcript transcription anomalies preserved verbatim.
+
+### Per-Call Promise Counts
+
+| Call Date | Source Transcript | Quarter | Promises |
+|---|---|---|---:|
+| `2025-01-30` | [BEL_TR_2025-02-03.txt](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/docs/BEL_TR_2025-02-03.txt) | Q3 FY25 | 28 |
+| `2025-05-20` | [BEL_TR_2025-05-29.txt](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/docs/BEL_TR_2025-05-29.txt) | Q4 FY25 | 32 |
+| `2025-07-30` | [BEL_TR_2025-08-04.txt](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/docs/BEL_TR_2025-08-04.txt) | Q1 FY26 | 34 |
+| `2025-10-31` | [BEL_TR_2025-11-04.txt](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/docs/BEL_TR_2025-11-04.txt) | Q2 FY26 | 35 |
+| `2026-01-28` | [BEL_TR_2026-01-29.txt](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/docs/BEL_TR_2026-01-29.txt) | Q3 FY26 | 39 |
+| `2026-05-20` | [BEL_TR_2026-05-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/docs/BEL_TR_2026-05-22.txt) | Q4 FY26 | 33 |
+| `2026-07-27` | [BEL_TR_2026-07-28.txt](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/docs/BEL_TR_2026-07-28.txt) | Q1 FY27 | 33 |
+| `2026-11-03` | [BEL_TR_2026-11-06.txt](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/docs/BEL_TR_2026-11-06.txt) | Q2 FY27 | 23 |
+| **Total** | | | **257** |
+
+> **Notable Source Filing Observation:** In [BEL_TR_2026-07-28.txt](file:///home/aditya/Desktop/money/agy-work/q/j79c6e76267/docs/BEL_TR_2026-07-28.txt#L1113-L1115) (Page 21), the closing remarks print `"EBITDA margin 21% to 23%, order inflow of more than INR20,000 crores including QRSAM"`, contradicting repeated explicit Q&A commitments in the same call (`28%` / `>28%` EBITDA margin on Pages 5 & 16; `INR 55,000+ cr` order inflow incl. QRSAM on Pages 5, 6 & 12). This transcription anomaly is preserved verbatim in `promises.jsonl` and documented in `summary.md`.
+
+--stderr--

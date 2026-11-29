@@ -1,0 +1,8 @@
+docs/BEL_TR_2025-02-03.txt
+docs/BEL_TR_2025-05-29.txt
+docs/BEL_TR_2025-08-04.txt
+docs/BEL_TR_2025-11-04.txt
+docs/BEL_TR_2026-01-29.txt
+docs/BEL_TR_2026-05-22.txt
+docs/BEL_TR_2026-07-28.txt
+docs/BEL_TR_2026-11-06.txt
