@@ -1,0 +1,25 @@
+# Pi resume log (read this first after a restart, power cut or new session)
+
+Keep this file current; push it after every state change. Newest entry on top of "Log".
+
+## Standing setup (29-Nov-2026)
+- Repo: ~/Desktop/money/fein, branch claude/focused-brahmagupta-g3hraq. Pi pushes with the deploy key.
+- Timers (systemd --user, `systemctl --user list-timers 'fein-*'`): nightly FEIN jobs + **fein-agyq** (Gemini queue, every 15 min).
+  **fein-agyq-fb is DISABLED** (Opus fallback skipped by the user). Do not re-enable without the user.
+- agy queue: `comms/agy_queue/*.json` (pending), `*.done.json` (finished: lane, model, status). Results:
+  `research_notes/Antigravity/queue/<id>/`. Runner: `tools/agyq/run_queue.py` (skips jobs while Gemini is exhausted; a
+  limit hit leaves the job pending). Quota: `python3 tools/agyq/quota.py`.
+- Mailbox: `tools/comms/watch.sh pi 300` under Monitor; on NEW: pull, ack, do, reply, done, sync (comms/README.md).
+- After a restart: (1) `git pull`; (2) `systemctl --user list-timers 'fein-*'` (re-run `deploy/pi/install.sh --no-sudo` if
+  timers are missing; that re-creates fein-agyq-fb too, so disable it again: `systemctl --user disable --now fein-agyq-fb.timer`);
+  (3) `python3 tools/comms/comms.py inbox --me pi`; (4) `python3 tools/agyq/run_queue.py --list`; (5) read the Log below.
+
+## Open items
+- Monday 30-Nov after 18:00 IST: NSE pledge-feed re-check (cloud-20261128-1730-4): pull, healthcheck, corporate-pledgedata
+  with/without symbol; report.
+- Morning report delivered 29-Nov 05:5x: Gemini 15 done / 3 failed (path bugs, fixed); Opus 0 done / 1 failed.
+- UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
+
+## Log
+- 2026-11-29 ~06:00 IST: Opus fallback disabled (user). Gemini 5-h 100% (resets 12:49 IST), weekly 43% (resets Thu 03-Dec
+  19:03). Claude/GPT 5-h 98%, weekly 49%. Queue: 54 pending. Lender FY2016 job done and pushed (lenders-2026-11).

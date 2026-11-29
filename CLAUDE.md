@@ -88,6 +88,11 @@ Example queue A B C D E F G H I:
 6. A run that hits a usage limit is never marked done/failed — it stays pending (reserved as above) and is retried after the reset.
    Claude sessions keep a quota watch (`quota.py --watch 600` under Monitor) and re-trigger missing work after a reset.
 Don't add lanes, workers, models or batch sizes without the user's OK.
+**UPDATE 29-Nov-2026 (user): Opus fallback SKIPPED.** `fein-agyq-fb.timer` is disabled (overnight test: Opus finished 0 jobs and used
+50% of the weekly Claude/GPT pool in 4 min). The queue runs on **Gemini only, continuously, without asking the user**: when the
+Gemini 5-h limit runs out it waits for the reset and continues. The Pi session also keeps listening to the cloud mailbox and
+helps with its tasks. **Resume log:** `memory/pi_resume.md` — read it first after any restart/power cut; update + push it after
+every change of state.
 
 ## Work-pacing rule
 Default to 2–3 subagents at a time, as a pipeline: finish tasks, then start the next (lesson L23). This is Claude's judgment call, not a hard cap: use more when tasks are small or the limit has headroom, fewer when tasks are heavy.
