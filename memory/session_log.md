@@ -151,3 +151,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 29-Nov-2026: gold crowding checklist failed (L63); MY_MEMORY corrected; CFTC net-short signal set for forward scoring. INDIACEM drawn for live dive #10 (agy reads first).
 
+- 29-Nov-2026: first citation check (AUTOAXLES second opinion): 112 page-cited claims, 96 yes / 16 partly / 0 no (Gemini self-check; partly = right fact, wrong page or extra sub-claim). INDIACEM promise ledger done; INDIACEM second opinion next in queue.
+
