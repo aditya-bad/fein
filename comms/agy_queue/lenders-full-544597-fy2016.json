@@ -1,0 +1,10 @@
+{
+ "id": "lenders-full-544597-fy2016",
+ "title": "Lender FY2016 AR extraction: 544597_DHFL (MISSING on BSE)",
+ "priority": 45,
+ "fetch": [],
+ "prompt": "missing",
+ "outputs": [
+  "extract.json"
+ ]
+}

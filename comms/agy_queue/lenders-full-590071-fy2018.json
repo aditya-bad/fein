@@ -1,0 +1,10 @@
+{
+ "id": "lenders-full-590071-fy2018",
+ "title": "Lender FY2018 AR extraction: 590071_SUNDARAMFINANCE (MISSING on BSE)",
+ "priority": 45,
+ "fetch": [],
+ "prompt": "missing",
+ "outputs": [
+  "extract.json"
+ ]
+}
