@@ -21,5 +21,6 @@ Keep this file current; push it after every state change. Newest entry on top of
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-11-29 08:2x IST: cloud-20261129-0818-1: inputs for verify-lenders-fy2016-sample pre-placed in agy-work/q/j7f766e563e (lenders.csv + docs/<SYM>_AR_FY2016.txt x15); runs next on the Gemini timer. Backlog #3 done, #5 queued.
 - 2026-11-29 ~06:00 IST: Opus fallback disabled (user). Gemini 5-h 100% (resets 12:49 IST), weekly 43% (resets Thu 03-Dec
   19:03). Claude/GPT 5-h 98%, weekly 49%. Queue: 54 pending. Lender FY2016 job done and pushed (lenders-2026-11).
