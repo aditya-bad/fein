@@ -1,0 +1,18 @@
+I verified every page-cited claim in [second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j64a6d9c2fe/second_opinion.md) against its cited page (±1) in [SUNFLAG_AR_2026-09-01.txt](file:///home/aditya/Desktop/money/agy-work/q/j64a6d9c2fe/docs/SUNFLAG_AR_2026-09-01.txt) and wrote the outputs to [citations_check.csv](file:///home/aditya/Desktop/money/agy-work/q/j64a6d9c2fe/citations_check.csv) and [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j64a6d9c2fe/summary.md).
+
+### Totals by Result
+- **yes:** `117` (89.31%)
+- **partly:** `13` (9.92%)
+- **no:** `1` (0.76%)
+- **Total claims checked:** `131`
+
+### Key Findings (`no` and substantive `partly`)
+- **`no` (L13a, repeated in `partly` L154):** LMEL's carrying value (`₹7,63,020 Lakh`, Page 112 / AR p. 108) is **67.65%** of Standalone Total Assets (`₹11,27,946 Lakh`, Page 97 / AR p. 93), not **68.2%** (`68.22%` is Total Non-Current Investments `₹7,69,538 Lakh / ₹11,27,946 Lakh`).
+- **`partly` (L29a):** `+₹6,464 Lakh` on Page 99 / AR p. 95 is the increase in **Total Other Current Assets** (`17,683 - 11,219`), not vendor advances (`Advance to vendors` in Note 12, Page 115 / AR p. 111, increased by **₹6,453 Lakh** gross or **₹6,445 Lakh** net; total Inventories on Page 99 were also a cash outflow of `-₹4,507 Lakh`).
+- **`partly` (L35):** Claims **"Four newer blocks"** while listing **five** blocks (`S.N. 6–10` on Page 21 / AR p. 17: Bhivkund, Bajna, Surjagad 6, Surajpura Phosphorite, and Tambia South).
+- **`partly` (L42b):** Claims IEPF holdings are `"up by 13,68,103 shares transferred in FY26"`; `13,68,103` on Page 77 / AR p. 73 is the **gross** transfer, whereas Page 77 notes shareholders also claimed shares during FY26 (net increase is `not in the documents`).
+- **`partly` (L52a):** Claims LMEL appears `"only"` on Pages 18, 112, 117, and 129; it also appears in three Consolidated Financial Statement notes (**Pages 159, 163, and 174** / AR pp. 155, 159, 170).
+- **`partly` (L80c):** Calls `9.0%` `"consolidated operating margins"` citing Page 38 / AR p. 34, which reports **Standalone** Key Ratios (`9.01%`).
+- **`partly` (L127b + 6 citation-omission rows — L29b, L52b, L60c, L138, L160d, L160h):** Underlying facts/numbers are accurate in the Annual Report, but required details fall outside ±1 of the cited page(s) (exact pages documented in [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j64a6d9c2fe/summary.md) and [citations_check.csv](file:///home/aditya/Desktop/money/agy-work/q/j64a6d9c2fe/citations_check.csv)).
+
+--stderr--
