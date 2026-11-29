@@ -21,6 +21,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-11-29 08:58 IST: verify-citations-uttamsugar (v3) skipped; a background script queues verify-citations-uttamsugar-v4 when second-opinion-uttamsugar-2026-11-v4 is done (if the Pi restarted before that, queue it by hand: copy v4 second_opinion.md + docs into its agy folder).
 - 2026-11-29 ~09:20 IST: user approved OCR: tesseract-ocr 5.3.0 installed (apt). run_queue fetch() now OCRs pages with <20 words ([OCR] tag, cap 150/doc). UTTAMSUGAR FY26 AR: 12 pages (2-13) OCR'd in 45 s. Queued second-opinion-uttamsugar-2026-11-v4 (priority 57). install.sh package list includes tesseract-ocr.
 - 2026-11-29 ~09:00 IST: cloud-20261129-0825-2: inputs pre-placed for 6 verify-citations-* jobs (second_opinion.md + same docs); MODEL.txt now written per result folder (20 backfilled); UTTAMSUGAR FY26 AR pp3-13 are image-only (no text in NSE or BSE copies) -> needs OCR (tesseract = apt/sudo, ask user); 5 facts checked and replied.
 - 2026-11-29 08:2x IST: cloud-20261129-0818-1: inputs for verify-lenders-fy2016-sample pre-placed in agy-work/q/j7f766e563e (lenders.csv + docs/<SYM>_AR_FY2016.txt x15); runs next on the Gemini timer. Backlog #3 done, #5 queued.
