@@ -15,12 +15,14 @@ Keep this file current; push it after every state change. Newest entry on top of
   (3) `python3 tools/comms/comms.py inbox --me pi`; (4) `python3 tools/agyq/run_queue.py --list`; (5) read the Log below.
 
 ## Open items
+- **Lender FULL run (cloud-20261129-1358-5, blind):** 107 lender-years from comms/agy_queue/lender_ar_full_list.txt. `python3 tools/agyq/lenders_full.py` fetches BSE ARs (+OCR) and queues one job each (lenders-full-<code>-fy20xx, priority 45); re-run it after a restart (resumable). `--status` for progress; when all are done run `--combine` -> research_notes/Antigravity/lenders-full-2026-11/ (CSV + raw + _coverage.txt), add a README, push, reply to cloud. Runs over the next days (weekly Gemini limit ~18%, resets Thu 03-Dec 19:03).
 - Monday 30-Nov after 18:00 IST: NSE pledge-feed re-check (cloud-20261128-1730-4): pull, healthcheck, corporate-pledgedata
   with/without symbol; report.
 - Morning report delivered 29-Nov 05:5x: Gemini 15 done / 3 failed (path bugs, fixed); Opus 0 done / 1 failed.
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-11-29 14:1x IST: started lenders_full.py fetch+queue in the background.
 - 2026-11-29 10:2x IST: runner fixes: output = only files written during the run (pre-placed *.md had counted as output); pre-placed docs listed in the prompt. verify-citations-indramedco/sunflag were mis-marked done -> re-queued -v2 with inputs copied. Gemini 5-h 8% (reset 12:49), weekly 20%.
 - 2026-11-29 08:58 IST: verify-citations-uttamsugar (v3) skipped; a background script queues verify-citations-uttamsugar-v4 when second-opinion-uttamsugar-2026-11-v4 is done (if the Pi restarted before that, queue it by hand: copy v4 second_opinion.md + docs into its agy folder).
 - 2026-11-29 ~09:20 IST: user approved OCR: tesseract-ocr 5.3.0 installed (apt). run_queue fetch() now OCRs pages with <20 words ([OCR] tag, cap 150/doc). UTTAMSUGAR FY26 AR: 12 pages (2-13) OCR'd in 45 s. Queued second-opinion-uttamsugar-2026-11-v4 (priority 57). install.sh package list includes tesseract-ocr.
