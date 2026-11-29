@@ -12,5 +12,6 @@
   "PROMPT.md",
   "agy_stdout.txt"
  ],
- "error": ""
+ "error": "",
+ "note": "Opus (owed job after the Claude reset) ran a non-grep shell command -> auto-denied; fallback block now fully finished; re-queued as -v3 for Gemini"
 }
