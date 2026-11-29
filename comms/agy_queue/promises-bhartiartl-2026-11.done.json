@@ -1,0 +1,18 @@
+{
+ "id": "promises-bhartiartl-2026-11",
+ "status": "done",
+ "started": "2026-11-29T14:01:31",
+ "finished": "2026-11-29T14:11:35",
+ "minutes": 9.5,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 8,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "promises.jsonl",
+  "summary.md"
+ ],
+ "error": ""
+}

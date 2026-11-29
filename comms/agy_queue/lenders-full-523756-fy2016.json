@@ -1,0 +1,13 @@
+{
+ "id": "lenders-full-523756-fy2016",
+ "title": "Lender FY2016 AR extraction: 523756_SREIINFRASTRUCTURE",
+ "priority": 45,
+ "fetch": [],
+ "prompt": "The file under ./docs is a public annual report of an Indian lender (523756_SREIINFRASTRUCTURE) for the financial year ending 31 March 2016.\nPage breaks are marked '=== PAGE n ==='; pages tagged [OCR] were read by OCR (check numbers carefully).\nExtract ONLY values PRINTED in the report, as at 31 March 2016 (standalone unless only consolidated is given), each with the\nPAGE number and a short verbatim snippet:\ngnpa_pct (gross NPA % of gross advances), nnpa_pct (net NPA %), crar_pct (capital adequacy ratio %), tier1_pct (Tier-1 %, or CET1 %\nif that is what is printed; say which), alm_liab_lt1y (total liabilities maturing within 1 year from the maturity-pattern / ALM\ntable: give the bucket totals you added, with unit), alm_assets_lt1y (total assets maturing within 1 year from the same table),\ncp_share_pct (commercial paper as % of total borrowings: give the printed CP amount and total borrowings, both with pages),\ntop20_conc_pct (top-20 borrowers' share of total advances/exposure, or top-20 depositors' share of deposits; say which).\nIf a value is not printed, write \"not in document\". Do not estimate.\nWrite extract.json in this folder: {\"lender\": \"523756_SREIINFRASTRUCTURE\", \"fy\": \"FY2016\", \"fields\": {<name>: {\"value\": ..., \"unit\": ...,\n\"page\": n, \"snippet\": \"...\", \"note\": \"...\"}}, \"notes\": \"...\"}.",
+ "outputs": [
+  "extract.json",
+  "*.md"
+ ],
+ "timeout_min": 60,
+ "needs_inputs": "pre-placed by Pi (tools/agyq/lenders_full.py): docs/<tag>_AR_<FY>.txt"
+}

@@ -1,0 +1,21 @@
+All 8 Bharti Airtel & Bharti Hexacom earnings call transcripts (Q3 FY2025 through Q2 FY2027) have been read in full, and **71 forward-looking, measurable management promises** have been extracted and verified.
+
+### Output Files Written
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/promises.jsonl) — 71 JSON objects (one per promise) using the exact required schema: `{"call_date","speaker","quote","category","metric","target","deadline","page_or_line"}`, with verbatim quotes, exact `=== PAGE n ===` and line citations, and `"not in the documents"` where no deadline is stated.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/summary.md) — Per-call promise counts, the 3 most important promises per call with page/line citations, and a cross-call execution summary.
+
+### Promise Counts by Call
+
+| Call Date | Quarter | Source Transcript | Promises |
+|-----------|---------|-------------------|---------:|
+| 2025-02-07 | Q3 FY2025 | [BHARTIARTL_TR_2025-02-14.txt](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/docs/BHARTIARTL_TR_2025-02-14.txt) | 8 |
+| 2025-05-14 | Q4 FY2025 | [BHARTIARTL_TR_2025-05-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/docs/BHARTIARTL_TR_2025-05-19.txt) | 13 |
+| 2025-08-06 | Q1 FY2026 | [BHARTIARTL_TR_2025-08-11.txt](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/docs/BHARTIARTL_TR_2025-08-11.txt) | 10 |
+| 2025-11-04 | Q2 FY2026 | [BHARTIARTL_TR_2025-11-11.txt](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/docs/BHARTIARTL_TR_2025-11-11.txt) | 7 |
+| 2026-02-06 | Q3 FY2026 | [BHARTIARTL_TR_2026-02-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/docs/BHARTIARTL_TR_2026-02-13.txt) | 6 |
+| 2026-05-14 | Q4 FY2026 | [BHARTIARTL_TR_2026-05-20.txt](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/docs/BHARTIARTL_TR_2026-05-20.txt) | 12 |
+| 2026-08-05 | Q1 FY2027 | [BHARTIARTL_TR_2026-08-10.txt](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/docs/BHARTIARTL_TR_2026-08-10.txt) | 6 |
+| 2026-11-06 | Q2 FY2027 | [BHARTIARTL_TR_2026-11-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j916585d077/docs/BHARTIARTL_TR_2026-11-12.txt) | 9 |
+| **Total** | | **8 transcripts** | **71** |
+
+--stderr--
