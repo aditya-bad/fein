@@ -50,8 +50,12 @@ def job_id(r):
     return f"lenders-full-{r['code']}-{r['fy'].lower()}"
 
 
+# Same company under its pre-merger / pre-rename BSE code (not a substitute; cloud rule for merged entities, 29-Nov-2026)
+CODE_ALIAS = {"544597": "511072"}   # DHFL: 544597 now lists only Piramal Finance's 2026 AR; DHFL's own ARs are under 511072
+
 def bse_ar_url(code, year):
     import bse_fetch as B
+    code = CODE_ALIAS.get(code, code)
     txt = B._curl(f"https://api.bseindia.com/BseIndiaAPI/api/AnnualReport_New/w?scripcode={code}")
     tab = json.loads(txt if isinstance(txt, str) else txt.decode()).get("Table", [])
     hit = [x for x in tab if str(x.get("Year")) == str(year)]
@@ -74,9 +78,12 @@ def fetch_and_queue():
     os.makedirs(DL, exist_ok=True)
     import bse_fetch as B
     for r in rows():
-        jid = job_id(r); jf = os.path.join(R.Q, jid + ".json")
-        if os.path.exists(jf):
+        jid = job_id(r); jf = os.path.join(R.Q, jid + ".json"); dj = os.path.join(R.Q, jid + ".done.json")
+        retry = (r["code"] in CODE_ALIAS and os.path.exists(dj) and json.load(open(dj)).get("status", "").startswith("missing"))
+        if os.path.exists(jf) and not retry:
             continue
+        if retry:
+            os.remove(dj)
         wdir = os.path.join(R.WORK, "q", R.work_name(jid)); docs = os.path.join(wdir, "docs"); os.makedirs(docs, exist_ok=True)
         tag = tag_of(r); txt = os.path.join(docs, f"{tag}_AR_{r['fy']}.txt")
         if not os.path.exists(txt):
