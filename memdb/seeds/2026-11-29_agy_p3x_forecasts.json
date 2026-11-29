@@ -1,0 +1,140 @@
+[
+ {
+  "id": "thesis:forecast:ANTIGRAVITY:AUTOAXLES:p3x-5y-2026-11",
+  "type": "thesis",
+  "tickers": [
+   "AUTOAXLES"
+  ],
+  "title": "Antigravity blind second opinion: P(AUTOAXLES triples in 5 years) = 15% (our card 5.6%, class base 21.3%)",
+  "tags": [
+   "antigravity",
+   "model-comparison",
+   "forecast",
+   "stage-7"
+  ],
+  "body": "Parallel forecaster record (not a paper-call; scored by hand alongside our card's 5-year P(>=3x) at the card's resolve date). Source: research_notes/Antigravity/queue/second-opinion-*/ and second_opinion_review_2026-11.md.",
+  "data": {
+   "made": "2026-11-29",
+   "p_agy": 0.15,
+   "p_ours": 0.056,
+   "p_base": 0.213,
+   "resolution": "human, with the card's 5y call"
+  },
+  "confidence": "unverified"
+ },
+ {
+  "id": "thesis:forecast:ANTIGRAVITY:INDRAMEDCO:p3x-5y-2026-11",
+  "type": "thesis",
+  "tickers": [
+   "INDRAMEDCO"
+  ],
+  "title": "Antigravity blind second opinion: P(INDRAMEDCO triples in 5 years) = 10% (our card 7.1%, class base 21.3%)",
+  "tags": [
+   "antigravity",
+   "model-comparison",
+   "forecast",
+   "stage-7"
+  ],
+  "body": "Parallel forecaster record (not a paper-call; scored by hand alongside our card's 5-year P(>=3x) at the card's resolve date). Source: research_notes/Antigravity/queue/second-opinion-*/ and second_opinion_review_2026-11.md.",
+  "data": {
+   "made": "2026-11-29",
+   "p_agy": 0.1,
+   "p_ours": 0.071,
+   "p_base": 0.213,
+   "resolution": "human, with the card's 5y call"
+  },
+  "confidence": "unverified"
+ },
+ {
+  "id": "thesis:forecast:ANTIGRAVITY:UTKARSHBNK:p3x-5y-2026-11",
+  "type": "thesis",
+  "tickers": [
+   "UTKARSHBNK"
+  ],
+  "title": "Antigravity blind second opinion: P(UTKARSHBNK triples in 5 years) = 12% (our card 7.4%, class base 21.3%)",
+  "tags": [
+   "antigravity",
+   "model-comparison",
+   "forecast",
+   "stage-7"
+  ],
+  "body": "Parallel forecaster record (not a paper-call; scored by hand alongside our card's 5-year P(>=3x) at the card's resolve date). Source: research_notes/Antigravity/queue/second-opinion-*/ and second_opinion_review_2026-11.md.",
+  "data": {
+   "made": "2026-11-29",
+   "p_agy": 0.12,
+   "p_ours": 0.074,
+   "p_base": 0.213,
+   "resolution": "human, with the card's 5y call"
+  },
+  "confidence": "unverified"
+ },
+ {
+  "id": "thesis:forecast:ANTIGRAVITY:SUNFLAG:p3x-5y-2026-11",
+  "type": "thesis",
+  "tickers": [
+   "SUNFLAG"
+  ],
+  "title": "Antigravity blind second opinion: P(SUNFLAG triples in 5 years) = 15% (our card 6.4%, class base 21.3%)",
+  "tags": [
+   "antigravity",
+   "model-comparison",
+   "forecast",
+   "stage-7"
+  ],
+  "body": "Parallel forecaster record (not a paper-call; scored by hand alongside our card's 5-year P(>=3x) at the card's resolve date). Source: research_notes/Antigravity/queue/second-opinion-*/ and second_opinion_review_2026-11.md.",
+  "data": {
+   "made": "2026-11-29",
+   "p_agy": 0.15,
+   "p_ours": 0.064,
+   "p_base": 0.213,
+   "resolution": "human, with the card's 5y call"
+  },
+  "confidence": "unverified"
+ },
+ {
+  "id": "thesis:forecast:ANTIGRAVITY:UTTAMSUGAR:p3x-5y-2026-11",
+  "type": "thesis",
+  "tickers": [
+   "UTTAMSUGAR"
+  ],
+  "title": "Antigravity blind second opinion: P(UTTAMSUGAR triples in 5 years) = 15% (our card 0.8%, class base 21.3%)",
+  "tags": [
+   "antigravity",
+   "model-comparison",
+   "forecast",
+   "stage-7"
+  ],
+  "body": "Parallel forecaster record (not a paper-call; scored by hand alongside our card's 5-year P(>=3x) at the card's resolve date). Source: research_notes/Antigravity/queue/second-opinion-*/ and second_opinion_review_2026-11.md.",
+  "data": {
+   "made": "2026-11-29",
+   "p_agy": 0.15,
+   "p_ours": 0.008,
+   "p_base": 0.213,
+   "resolution": "human, with the card's 5y call"
+  },
+  "confidence": "unverified"
+ },
+ {
+  "id": "thesis:forecast:ANTIGRAVITY:VIYASH:p3x-5y-2026-11",
+  "type": "thesis",
+  "tickers": [
+   "VIYASH"
+  ],
+  "title": "Antigravity blind second opinion: P(VIYASH triples in 5 years) = 15% (our card 2.0%, class base 21.3%)",
+  "tags": [
+   "antigravity",
+   "model-comparison",
+   "forecast",
+   "stage-7"
+  ],
+  "body": "Parallel forecaster record (not a paper-call; scored by hand alongside our card's 5-year P(>=3x) at the card's resolve date). Source: research_notes/Antigravity/queue/second-opinion-*/ and second_opinion_review_2026-11.md.",
+  "data": {
+   "made": "2026-11-29",
+   "p_agy": 0.15,
+   "p_ours": 0.02,
+   "p_base": 0.213,
+   "resolution": "human, with the card's 5y call"
+  },
+  "confidence": "unverified"
+ }
+]

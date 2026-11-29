@@ -1,0 +1,13 @@
+{
+ "id": "verify-citations-uttamsugar",
+ "title": "Check every page citation in agy's UTTAMSUGAR second opinion",
+ "priority": 56,
+ "fetch": [],
+ "needs_inputs": "Pi: copy research_notes/Antigravity/queue/second-opinion-uttamsugar-2026-11-v3/second_opinion.md and the same docs/*.txt that run used into this job's folder.",
+ "prompt": "second_opinion.md (in this folder) was written from the documents in ./docs. For EVERY claim that cites a page, open that page (\u00b11) in the docs and write citations_check.csv: claim (short), cited_page, quote_or_number, found (yes/no/partly), page_found, note. Then summary.md: totals by result, and a list of every 'no' or 'partly' with the correct page/number if you found it. Be strict: a number must match exactly.",
+ "outputs": [
+  "*.md",
+  "*.csv"
+ ],
+ "timeout_min": 90
+}

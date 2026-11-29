@@ -476,3 +476,12 @@ documents; Claude = anything that touches our own work: comparisons, scoring, te
 if agy is down, Claude may take agy items. The cloud session now runs its own mailbox watcher (Monitor + watch.sh, re-armed every
 30 min while the session is alive) — it is not "24/7" (the session sleeps when idle), so scheduled check-ins remain the backstop.
 Opus-via-Antigravity fallback burned 50% of the weekly Claude/GPT pool in 4 min on one job → user disabled it; Gemini-only queue.
+
+## L61 (2026-11-29) — A blind document reader finds what our deep dives skim: run it BEFORE we write
+Antigravity's blind second opinions (6 live dives) added ~35 material points we missed or under-weighted, all from documents we
+also had: one-offs inside operating lines, accounting-policy changes, contradictions between sections of the same report, pay
+mechanics, related-party round trips. It never invented numbers where both of us stated one (~45 matches). It misses news/filing-only
+facts, valuation and long promise histories, and over-reads "not in the documents" as "management avoids". It also flagged 5 places
+where OUR dives may be wrong. **Rules (protocol v1.6 candidate):** queue the agy second opinion as soon as documents are fetched,
+before our write-up and dated calls; give it price, date and the 21% base rate; add a fixed sweep list (one-offs, policy changes,
+section contradictions, pay, related parties); score its P(3x) as a parallel forecaster.
