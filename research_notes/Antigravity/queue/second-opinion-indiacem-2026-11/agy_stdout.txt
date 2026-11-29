@@ -1,0 +1,12 @@
+I have completed the skeptical long-term investor review of **The India Cements Limited (NSE: INDIACEM)** based strictly on the FY2025-26 Annual Report and the six earnings-call transcripts in `docs/`.
+
+### Outputs Written
+- [second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j33f2ecac55/second_opinion.md) — Full analysis covering all six required sections, model/effort metadata, the complete 7-part forensic sweep `(a)`–`(g)`, governance/capital-allocation red flags, and 3 management questions, with exact report/call and PDF page citations for every claim.
+- [facts.csv](file:///home/aditya/Desktop/money/agy-work/q/j33f2ecac55/facts.csv) — Structured table of 126 verified data points (`claim,value,unit,period,page,document`).
+
+### Headline Takeaways
+- **Valuation & 5-Year Triple Probability**: **8%** vs. the **21%** base rate (`-13 pp` net adjustment). At Rs 312.85 (Market Cap ~Rs 9,695 cr; Reported EV ~Rs 10,967 cr, or ~Rs 11,220 cr including Rs 253 cr interest-bearing Supplier's Credit), INDIACEM already trades at **27.6x FY26 core EBITDA** (Rs 397.95 cr ex-Other Income), **148x standalone P/E**, negative consolidated earnings (-Rs 67.25 cr), and **3.61x statutory Net Worth** (Rs 2,689 cr; 73% of book equity is revaluation/transition reserves).
+- **Structural Minority Value Leakage**: 100% of volumes have migrated to the UltraTech brand, with RPT sales to UltraTech jumping to **Rs 2,472.70 cr** (55.1% of FY26 revenue) and UltraTech retaining **Rs 200/tonne** in its own standalone books — explicitly capping ICL's FY28 book EBITDA target at **Rs 800/tonne** (not Rs 1,000/tonne), overseen by an Audit Committee whose all three members sit on UltraTech/Aditya Birla Group boards.
+- **Earnings Quality, Cash Burn & Forensic Findings**: FY26 standalone core revenue (Rs 4,484.69 cr) was below total expenses (Rs 4,485.20 cr), leaving 100%+ of standalone profit dependent on Other Income (Rs 96.28 cr, including Rs 41.78 cr profit on PPE sales) and Rs 11.73 cr unclaimed liabilities written back; Operating Cash Flow was negative (-Rs 32.95 cr standalone / -Rs 26.73 cr consolidated); ~Rs 5.58+ cr of CEO/CFO/CS pay (visible in BRSR/Annexure J) was omitted from Ind AS 24 Note 37.8(B)/38.8(B); contingent liabilities rose +9.6% YoY to **Rs 1,183.52 cr** (44% of statutory Net Worth); and the Rs 120.34 cr PMLA ED attachment continues to block a merger into UltraTech.
+
+--stderr--
