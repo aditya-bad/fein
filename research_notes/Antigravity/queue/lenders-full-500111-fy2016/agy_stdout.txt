@@ -1,0 +1,16 @@
+Extracted the requested standalone metrics as at **31 March 2016** from [500111_RELIANCECAPITAL_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jbbb9d7750a/docs/500111_RELIANCECAPITAL_AR_FY2016.txt) (no pages are tagged `[OCR]`) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jbbb9d7750a/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2016)
+
+| Field | Value | Unit | Page | Source / Details |
+| :--- | :--- | :--- | :--- | :--- |
+| `gnpa_pct` | `not in document` | `%` | — | Not printed in the report (Note 41(XIV), p. 101 prints only Net NPAs to Net Advances % and absolute Gross NPAs of ₹ 500 crore; Note 40(7), p. 96 splits Gross NPAs as ₹ 36 crore related parties + ₹ 464 crore others). |
+| `nnpa_pct` | `1.68` | `%` | 101 | Note 41(XIV), `i) Net NPAs to Net Advances (%) 1.68%` (including debentures and bonds; FY15: `1.62%`). |
+| `crar_pct` | `24.81` | `%` | 96 | Note 41(V) Capital, `i) CRAR (%) 24.81` (also printed as `24.81 per cent` in Directors' Report, p. 15). |
+| `tier1_pct` | `20.03` | `%` | 96 | Note 41(V) Capital, `ii) CRAR - Tier I Capital (%) 20.03` (Tier-1 Capital %; CET1 % is not separately printed). |
+| `alm_liab_lt1y` | `7929` | `INR crore` | 99 | Note 41(VIII) Maturity pattern of asset and liabilities: sum of `Borrowings from bank` (`23 + 70 + 795 + 780 + 1,352 = 3,020`) + `Market Borrowings` (`632 + 2,409 + 328 + 213 + 1,327 = 4,909`) across buckets `1 day to 30/31 days` (`655`), `Over 1–2 months` (`2,479`), `Over 2–3 months` (`1,123`), `Over 3–6 months` (`993`), and `Over 6 months–1 year` (`2,679`) = **₹ 7,929 crore** (reconciles exactly with Balance Sheet short-term borrowings `3,812` + current maturities of long-term debt `4,117`). |
+| `alm_assets_lt1y` | `6200` | `INR crore` | 99 | Note 41(VIII): sum of `Loans / Advances / Security Deposits` (`1,279 + 386 + 478 + 1,000 + 2,492 = 5,635`) + `Investments` (`439 + 9 + 7 + 15 + 95 = 565`) across the same five ≤1-year buckets (`1,718 + 395 + 485 + 1,015 + 2,587`) = **₹ 6,200 crore**. |
+| `cp_share_pct` | `13.11` | `%` | 67 | Computed from printed Commercial Paper of **₹ 2,824 crore** (Note 10, p. 67; Note 40(1)(e), p. 94) divided by Total Borrowings of **₹ 21,544 crore** (`13,615` long-term borrowings [p. 58, Note 6 p. 67] + `3,812` short-term borrowings [p. 58, Note 10 p. 67] + `4,117` current maturities of long-term debt [Note 12, p. 68: `2,084` NCDs + `2,033` term loans]; also equals ALM total borrowings `7,927 + 13,617 = 21,544` on p. 99). (`2,824 / 21,544 = 13.11%`). |
+| `top20_conc_pct` | `52.10` | `%` | 100 | Note 41(X) Concentration of Advances: top-20 borrowers' share of Total Advances (`52.10%`, ₹ 11,251 crore). Note 41(XI) (p. 101) separately prints top-20 borrowers' share of Total Exposure as `33.93%` (₹ 12,022 crore). Non-deposit taking NBFC (no deposit concentration table). |
+
+--stderr--

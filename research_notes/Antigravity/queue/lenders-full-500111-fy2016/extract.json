@@ -1,0 +1,63 @@
+{
+  "lender": "500111_RELIANCECAPITAL",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "",
+      "note": "Gross NPA % of gross advances is not printed in the report. Standalone Note 41(XIV) (page 101) prints only Net NPAs to Net Advances (%) of 1.68% alongside absolute Gross NPAs closing balance of Rs. 500 crore (including debentures and bonds; also broken down in Note 40(7), page 96 as Rs. 36 crore related parties and Rs. 464 crore other than related parties)."
+    },
+    "nnpa_pct": {
+      "value": 1.68,
+      "unit": "%",
+      "page": 101,
+      "snippet": "XIV. Movement of NPAs (including debentures and bonds) (` in crore) | Particulars March 31, 2016 March 31, 2015 | i) Net NPAs to Net Advances (%) 1.68% 1.62%",
+      "note": "Standalone as at March 31, 2016 (Note 41(XIV), page 101). Includes debentures and bonds; Net NPAs closing balance is Rs. 372 crore (March 31, 2015: 1.62%)."
+    },
+    "crar_pct": {
+      "value": 24.81,
+      "unit": "%",
+      "page": 96,
+      "snippet": "V. Capital (` in crore) | Items March 31, 2016 March 31, 2015 | i) CRAR (%) 24.81 23.87",
+      "note": "Standalone as at March 31, 2016 (Note 41(V), page 96). Also reported as 24.81 per cent in Directors' Report (page 15)."
+    },
+    "tier1_pct": {
+      "value": 20.03,
+      "unit": "%",
+      "page": 96,
+      "snippet": "V. Capital (` in crore) | ii) CRAR - Tier I Capital (%) 20.03 19.05",
+      "note": "Tier-1 Capital % (printed as 'CRAR - Tier I Capital (%)'; CET1 % is not separately printed). Standalone as at March 31, 2016 (Note 41(V), page 96)."
+    },
+    "alm_liab_lt1y": {
+      "value": 7929,
+      "unit": "INR crore",
+      "page": 99,
+      "snippet": "VIII. Maturity pattern of asset and liabilities (At Book Values) (` in crore) | Liabilities: Borrowings from bank: 1 day to 30/31 days 23, Over 1 month to 2 months 70, Over 2 months to 3 months 795, Over 3 months to 6 months 780, Over 6 months to 1 year 1 352 (Total 7 927); Market Borrowings: 632, 2 409, 328, 213, 1 327 (Total 13 617)",
+      "note": "Sum of standalone ALM liability buckets maturing within 1 year (INR crore) from Note 41(VIII) (page 99): 1 day to 30/31 days = 655 (23 + 632); Over 1 month to 2 months = 2,479 (70 + 2,409); Over 2 months to 3 months = 1,123 (795 + 328); Over 3 months to 6 months = 993 (780 + 213); Over 6 months to 1 year = 2,679 (1,352 + 1,327). Total <= 1 year = 3,020 (Borrowings from bank) + 4,909 (Market Borrowings) = 7,929 INR crore. Matches Balance Sheet Short-term borrowings (3,812) + Current maturities of long-term debt (4,117) = 7,929 INR crore."
+    },
+    "alm_assets_lt1y": {
+      "value": 6200,
+      "unit": "INR crore",
+      "page": 99,
+      "snippet": "VIII. Maturity pattern of asset and liabilities (At Book Values) (` in crore) | Assets: Loans / Advances / Security Deposits: 1 day to 30/31 days 1 279, Over 1 month to 2 months 386, Over 2 months to 3 months 478, Over 3 months to 6 months 1 000, Over 6 months to 1 year 2 492 (Total 21 586); Investments: 439, 9, 7, 15, 95 (Total 11 246)",
+      "note": "Sum of standalone ALM asset buckets maturing within 1 year (INR crore) from Note 41(VIII) (page 99): 1 day to 30/31 days = 1,718 (1,279 + 439); Over 1 month to 2 months = 395 (386 + 9); Over 2 months to 3 months = 485 (478 + 7); Over 3 months to 6 months = 1,015 (1,000 + 15); Over 6 months to 1 year = 2,587 (2,492 + 95). Total <= 1 year = 5,635 (Loans / Advances / Security Deposits) + 565 (Investments) = 6,200 INR crore. Per Note (a), all quoted investments are included in the 1 day to 30/31 days bucket."
+    },
+    "cp_share_pct": {
+      "value": 13.11,
+      "unit": "%",
+      "page": 67,
+      "snippet": "10 Short term borrowings | Commercial paper (Refer Note c. below) -Others (Unsecured) 2 824 [page 67]; Balance Sheet (page 58) & Notes 6, 10, 12 (pages 67-68): Long-term borrowings 13 615 + Short-term borrowings 3 812 + Current maturities of long-term debt (NCDs 2 084 + Term loans 2 033) = 21 544; ALM table (page 99): Borrowings from bank 7 927 + Market Borrowings 13 617 = 21 544",
+      "note": "Computed from printed standalone amounts as at March 31, 2016 (percentage itself is not directly printed): Commercial Paper = 2,824 INR crore (Note 10, page 67; also Note 40(1)(e), page 94); Total Borrowings = 21,544 INR crore (Long-term borrowings 13,615 [page 58, Note 6 page 67] + Short-term borrowings 3,812 [page 58, Note 10 page 67] + Current maturities of long-term debt 4,117 [Note 12, page 68: Secured NCDs 2,084 + Term loans 2,033], identically equal to ALM table total borrowings 7,927 + 13,617 = 21,544 on page 99 and consistent with printed Debt:Equity ratio 1.64:1 on Net Worth 13,131 crore on pages 8 and 15). 2,824 / 21,544 = 13.108% (13.11%). (If measured against Note 40(1) borrowings inclusive of accrued interest on page 94 [9,916 + 1,484 + 7,927 + 2,824 + 3 = 22,154 crore], CP share would be 12.75%.)"
+    },
+    "top20_conc_pct": {
+      "value": 52.1,
+      "unit": "%",
+      "page": 100,
+      "snippet": "X. Concentration of Advances (` in crore) | Particulars 2015-16 2014-15 | Total Advances to twenty largest borrowers 11 251 10 212 | Percentage of Advances to twenty largest borrowers to Total Advances of the Company 52.10% 50.38%",
+      "note": "Top-20 borrowers' share of Total Advances (standalone as at March 31, 2016, Note 41(X), page 100; Rs. 11,251 crore). Companion disclosure Note 41(XI) Concentration of Exposures (page 101) separately prints top-20 borrowers' share of Total Exposure on borrowers as 33.93% (Rs. 12,022 crore; FY2015: 35.38%). Reliance Capital is a non-deposit taking NBFC, so top-20 depositors concentration is not applicable."
+    }
+  },
+  "notes": "All extracted figures are standalone as at March 31, 2016 for Reliance Capital Limited (a Systemically Important Non-Deposit taking NBFC) from docs/500111_RELIANCECAPITAL_AR_FY2016.txt. No pages in the file are tagged [OCR]. All monetary values in the standalone financial statements and RBI disclosures are printed in INR crore (` in crore)."
+}
