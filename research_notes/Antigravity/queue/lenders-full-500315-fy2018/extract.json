@@ -1,0 +1,63 @@
+{
+  "lender": "500315_ORIENTALBANKOFCOMM",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 17.63,
+      "unit": "%",
+      "page": 173,
+      "snippet": "Total (A+B)   148206.01   26133.64   17.63%   166437.86 22859.27   13.73%",
+      "note": "Standalone Gross NPAs to Gross Advances as on 31 March 2018 from Schedule 18, Note 18.5.1 (Sector-wise Advances, PDF page 173 / printed page 170: Gross NPAs INR 26,133.64 crore on Outstanding Total Advances INR 1,48,206.01 crore = 17.63%; prior year 13.73%). Also printed identically in Basel III Pillar 3 DF-3(f) on PDF page 53 (printed page 50: 'Gross NPAs to gross advances   17.63%') and in MD&A on PDF page 30 (printed page 27: 'Gross NPA ratio has increased from 13.73% to 17.63%')."
+    },
+    "nnpa_pct": {
+      "value": 10.48,
+      "unit": "%",
+      "page": 173,
+      "snippet": "(i) Net NPAs to Net Advances (%)   10.48%   8.96%",
+      "note": "Standalone Net NPAs to Net Advances as on 31 March 2018 from Schedule 18, Note 18.5.2 (Non-Performing Assets, PDF page 173 / printed page 170; prior year 8.96%). Also printed identically in Basel III Pillar 3 DF-3(f) on PDF page 54 (printed page 51: 'Net NPAs to net advances   10.48%') and in MD&A on PDF page 30 (printed page 27)."
+    },
+    "crar_pct": {
+      "value": 10.50,
+      "unit": "%",
+      "page": 164,
+      "snippet": "iv) Total Capital Ratio (CRAR) (%)   10.50%   11.64%",
+      "note": "Standalone Basel III Total Capital Ratio (CRAR, including CCB) as on 31 March 2018 from Schedule 18, Note 18.1.1 (Capital Ratio, PDF page 164 / printed page 161; prior year 11.64%). Also printed identically on PDF page 13 (printed p. 10), PDF page 47 (printed p. 44, Pillar 3 DF-2: 'Total CRAR of the bank(Including CCB)   10.50%'), and PDF page 71 (printed p. 68, Table DF-11 row 63)."
+    },
+    "tier1_pct": {
+      "value": 7.61,
+      "unit": "%",
+      "page": 164,
+      "snippet": "ii)   Tier 1 capital ratio (%)   7.61%   8.88%",
+      "note": "Tier-1 capital ratio (including CCB) under Basel III as on 31 March 2018 from Schedule 18, Note 18.1.1 (Capital Ratio, PDF page 164 / printed page 161; prior year 8.88%). Both Tier-1 (7.61%) and CET1 (7.46%) are printed in Note 18.1.1 (row i: 'Common Equity Tier 1 capital ratio (%)   7.46%   7.59%'; row iii: 'Tier 2 capital ratio (%)   2.89%   2.76%'). Also printed identically on PDF pages 13, 47 (Pillar 3 DF-2), and 71 (Table DF-11 rows 61-62)."
+    },
+    "alm_liab_lt1y": {
+      "value": 129414.13,
+      "unit": "INR Crore",
+      "page": 183,
+      "snippet": "Deposits   2,325.03   4,292.69   4,999.72   12,408.47   28,606.28   25,806.84   46,122.43   35,508.21   9,717.97   37,558.41   2,07,346.05; Borrowings   3,354.62   -   -   -   -   3.33   1,494.72   808.82   1,032.56   3,000.00   9,694.05",
+      "note": "Sum of Deposits and Borrowings maturing within 1 year (7 buckets: Day 1 through Over 6 Month & up to 1 year) from Schedule 18, Note 18.5.20 (Asset Liability Management - Maturity pattern of certain items of assets and liabilities, PDF page 183 / printed page 180, unit: INR Crore). Bucket totals added (Deposits + Borrowings): Day 1 = 5,679.65 (2,325.03 + 3,354.62); 2-7 days = 4,292.69 (4,292.69 + 0); 8-14 days = 4,999.72 (4,999.72 + 0); 15-28 days = 12,408.47 (12,408.47 + 0); 29 days to 3 Month = 28,606.28 (28,606.28 + 0); Over 3m & up to 6m = 25,810.17 (25,806.84 + 3.33); Over 6m & up to 1y = 47,617.15 (46,122.43 + 1,494.72). By item (<=1y): Deposits = 124,561.46 crore; Borrowings = 4,852.67 crore; Total = 129,414.13 crore. The separate RBI memo row 'Foreign Currency liabilities' (<=1y = 6,360.58 crore: 401.52 + 1,205.79 + 31.62 + 713.70 + 1,540.96 + 1,194.70 + 1,272.29; total 6,667.88 crore) is excluded to avoid double-counting since Deposits (2,07,346.05 cr) and Borrowings (9,694.05 cr) already equal 100% of Balance Sheet Deposits and Borrowings (p. 145); if added, the sum would be 135,774.71 crore."
+    },
+    "alm_assets_lt1y": {
+      "value": 36233.77,
+      "unit": "INR Crore",
+      "page": 183,
+      "snippet": "Advances   2,021.68   2,978.22   512.76   2,412.55   9,032.39   5,784.75   7,514.83   19,208.41   33,914.18   64,826.25   1,48,206.02; Investments   -   916.97   585.6   911.14   994.04   437.59   2,131.25   8,543.77   12,637.71   43,698.90   70,856.97",
+      "note": "Sum of Advances (gross) and Investments (gross) maturing within 1 year (7 buckets: Day 1 through Over 6 Month & up to 1 year) from Schedule 18, Note 18.5.20 (PDF page 183 / printed page 180, unit: INR Crore; confirmed as on 31 March 2018 by Pillar 3 DF-3(e) on PDF page 53 / printed page 50). Bucket totals added (Advances + Investments): Day 1 = 2,021.68 (2,021.68 + 0); 2-7 days = 3,895.19 (2,978.22 + 916.97); 8-14 days = 1,098.36 (512.76 + 585.60); 15-28 days = 3,323.69 (2,412.55 + 911.14); 29 days to 3 Month = 10,026.43 (9,032.39 + 994.04); Over 3m & up to 6m = 6,222.34 (5,784.75 + 437.59); Over 6m & up to 1y = 9,646.08 (7,514.83 + 2,131.25). By item (<=1y): Advances = 30,257.18 crore; Investments = 5,976.59 crore; Total = 36,233.77 crore. The separate RBI memo row 'Foreign Currency assets' (<=1y = 6,565.53 crore: 795.55 + 984.38 + 83.90 + 471.31 + 1,882.42 + 1,346.60 + 1,001.37; total 6,699.27 crore) is excluded to avoid double-counting since Advances (1,48,206.02 cr) and Investments (70,856.97 cr) already represent 100% of Gross Advances and Gross Investments; if added, the sum would be 42,799.30 crore."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "SCHEDULE 4: BORROWINGS ... Total ( I & II)   9694,05,65   14592,18,56 (` in thousands, p. 148); no commercial paper borrowing printed",
+      "note": "Commercial paper borrowing amount is not printed in the document. Printed Total Borrowings as on 31 March 2018 = INR 9,694.06 crore (9694,05,65 in INR thousands on Balance Sheet PDF page 145 / printed page 142 and Schedule 4 Borrowings PDF page 148 / printed page 145; also printed as INR 9,694.06 crore in Basel III reconciliation on PDF page 77 / printed page 74). Schedule 4 (p. 148) breaks down borrowings into Reserve Bank of India (2919,00,00), Other Banks (533,73,73), Other Institutions & Agencies (5948,03,17, including Tier I Bonds INR 600.00 crore and Tier II Bonds INR 4,725.00 crore), and Borrowings Outside India (293,28,75), with no Commercial Paper line item. Commercial Papers mentioned in the report are exclusively on the Investments/asset side (e.g., Schedule 8 p. 151, Note 18.2.3 p. 168 reporting INR 679.14 crore of unlisted exempted CP investments held, Note 18.2.5 p. 169) or Merchant Banking arranger role (p. 31)."
+    },
+    "top20_conc_pct": {
+      "value": 11.76,
+      "unit": "%",
+      "page": 198,
+      "snippet": "Total Advances to twenty largest borrowers   17431.88   17408.95 | Percentage of Advances to twenty largest borrowers to Total Advances of the Bank   11.76%   10.46%",
+      "note": "Top-20 borrowers' share of Total Advances as on 31 March 2018 from Schedule 18, Note 18.9.6 (Concentration of Advances, PDF page 198 / printed page 195; Total Advances to twenty largest borrowers = INR 17,431.88 crore; prior year 10.46%). Also printed on the same PDF page 198 (printed page 195): (1) Note 18.9.7 Concentration of Exposures: Top-20 borrowers' share of Total Exposure = 10.77% (INR 24,742.11 crore; prior year 10.91%); (2) Note 18.9.5 Concentration of Deposits: Top-20 depositors' share of Total Deposits = 13.19% (INR 27,364.25 crore; prior year 12.16%)."
+    }
+  },
+  "notes": "Extracted from Oriental Bank of Commerce (BSE 500315) Annual Report for FY2017-18 (as at 31 March 2018). The Bank has no subsidiaries (confirmed in Schedule 18 Note 18.9.13(vii), PDF page 201 / printed page 198: 'The Bank is not having any subsidiary'), so all financial statements and disclosures are standalone. Page numbers in 'page' refer to the '=== PAGE n ===' PDF page markers (which equal printed report page number + 3 throughout; only pages 2-3 were tagged [OCR], and all extracted figures come from non-OCR native text pages)."
+}

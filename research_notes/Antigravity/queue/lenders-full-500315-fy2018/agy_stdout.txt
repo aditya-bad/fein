@@ -1,0 +1,18 @@
+Extracted the printed FY2018 (as at 31 March 2018, standalone) metrics from [500315_ORIENTALBANKOFCOMM_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j0c94dba8fb/docs/500315_ORIENTALBANKOFCOMM_AR_FY2018.txt) and saved the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j0c94dba8fb/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018, Standalone)
+
+| Field | Value | Unit | PDF Page (`=== PAGE n ===`) | Source Section / Details |
+| :--- | ---: | :--- | :---: | :--- |
+| `gnpa_pct` | `17.63` | `%` | 173 | Schedule 18, Note 18.5.1 (Gross NPAs ₹26,133.64 cr / Gross Advances ₹1,48,206.01 cr); also Pillar 3 DF-3(f) p. 53 & MD&A p. 30 |
+| `nnpa_pct` | `10.48` | `%` | 173 | Schedule 18, Note 18.5.2 `(i) Net NPAs to Net Advances (%)`; also Pillar 3 DF-3(f) p. 54 & MD&A p. 30 |
+| `crar_pct` | `10.50` | `%` | 164 | Schedule 18, Note 18.1.1 `iv) Total Capital Ratio (CRAR) (%)` (Basel III, incl. CCB); also pp. 13, 47, 71 |
+| `tier1_pct` | `7.61` | `%` | 164 | Schedule 18, Note 18.1.1 `ii) Tier 1 capital ratio (%)` (Basel III, incl. CCB; **CET1** is also printed at `7.46%` on the same page) |
+| `alm_liab_lt1y` | `129414.13` | `INR Crore` | 183 | Schedule 18, Note 18.5.20: 7 buckets ≤ 1y for **Deposits** (`124,561.46`) + **Borrowings** (`4,852.67`). Memo row *Foreign Currency liabilities* ≤ 1y (`6,360.58`) excluded to avoid double-counting (`135,774.71` if added). |
+| `alm_assets_lt1y` | `36233.77` | `INR Crore` | 183 | Schedule 18, Note 18.5.20 (confirmed as at 31 Mar 2018 by DF-3(e) p. 53): 7 buckets ≤ 1y for **Advances** (`30,257.18`) + **Investments** (`5,976.59`). Memo row *Foreign Currency assets* ≤ 1y (`6,565.53`) excluded to avoid double-counting (`42,799.30` if added). |
+| `cp_share_pct` | `"not in document"` | `%` | — | No Commercial Paper borrowing is printed. Printed **Total Borrowings** = ₹9,694.06 crore (`9694,05,65` ₹ thousands, Balance Sheet p. 145 & Schedule 4 p. 148; `9694.06` cr, p. 77). CPs appear only on the Investments (asset) side (pp. 79, 151, 168–169). |
+| `top20_conc_pct` | `11.76` | `%` | 198 | Schedule 18, Note 18.9.6: **Top-20 borrowers' share of Total Advances** (₹17,431.88 cr). Same page also prints Top-20 borrowers' share of Total Exposure (`10.77%`, Note 18.9.7) and Top-20 depositors' share of Total Deposits (`13.19%`, Note 18.9.5). |
+
+All extracted figures come from native-text (non-OCR) pages; Oriental Bank of Commerce had no subsidiaries in FY2018 (Note 18.9.13(vii), PDF p. 201), so all disclosures are standalone.
+
+--stderr--
