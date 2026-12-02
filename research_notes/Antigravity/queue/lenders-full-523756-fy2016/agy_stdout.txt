@@ -1,0 +1,16 @@
+Extracted the FY2016 (as at 31 March 2016) values from [523756_SREIINFRASTRUCTURE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j24dfec5c9a/docs/523756_SREIINFRASTRUCTURE_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j24dfec5c9a/extract.json).
+
+### Summary of Extracted Values (PDF `=== PAGE n ===`)
+
+| Field | Value | Unit | Page | Basis / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | **4.02** | `%` | 37 (also 41) | **Consolidated** (only consolidated Gross NPA % is printed; standalone Gross NPA % is not printed, though standalone Gross NPA amount is Rs. 80,426 Lacs on p. 204 / Rs. 80,425 Lacs on p. 170). |
+| `nnpa_pct` | **4.76** | `%` | 204 | **Standalone** (`Net NPAs to Net Advances (%)*`, footnote: `*Net NPA to Advances`, Annexure II item 21). |
+| `crar_pct` | **17.54** | `%` | 195 | **Standalone** (`CRAR (%)`, Annexure II item 1; also pp. 36, 41, 45, 58). |
+| `tier1_pct` | **12.51** | `%` | 195 | **Standalone Tier-1 CRAR** (`CRAR – Tier I Capital (%)`, not CET1; Annexure II item 1; also pp. 45, 58). |
+| `alm_liab_lt1y` | **4,12,902** | `Rs. in Lacs` | 196 | **Standalone** ALM maturity pattern (Annexure II item 3), buckets `<= 1 year`: `94,464 + 20,938 + 66,110 + 70,486 + 1,60,904` across Deposits (Unclaimed) `16`, Borrowings `3,90,595`, and Foreign Currency Liabilities `22,291`. |
+| `alm_assets_lt1y` | **5,16,924** | `Rs. in Lacs` | 196 | **Standalone** ALM maturity pattern (Annexure II item 3), buckets `<= 1 year`: `2,95,347 + 22,840 + 29,126 + 69,088 + 1,00,523` across Advances `3,55,921`, Investments `1,61,003`, and Foreign Currency Assets `0`. |
+| `cp_share_pct` | **3.07** | `%` | 161 (CP), 138 (Total Borrowings) | **Standalone** carrying value: Commercial Papers Rs. 44,819 Lacs (Note 8, p. 161; also Annexure II item 4(e), p. 196; face value Rs. 45,865 Lacs on p. 161) / Total Borrowings Rs. 14,59,917 Lacs (Balance Sheet p. 138: Long-Term Borrowings `4,73,136` + Short-Term Borrowings `8,27,305` + Current Maturities of Long-Term Borrowings `1,59,476`). |
+| `top20_conc_pct` | **51.16** | `%` | 203 | **Standalone** top-20 borrowers' share of total advances (Annexure II item 17, Rs. 6,87,386 Lacs). Top-20 borrowers/customers' share of total exposure is separately printed as **43.60%** (Rs. 7,06,526 Lacs, item 18 on p. 203). Non-deposit taking NBFC (no depositor concentration). |
+
+--stderr--
