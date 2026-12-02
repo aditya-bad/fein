@@ -1,0 +1,14 @@
+Extracted standalone FY2018 (as at 31 March 2018) values from [532121_DENABANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jef51dd82b9/docs/532121_DENABANK_AR_FY2018.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jef51dd82b9/extract.json). (Dena Bank has no subsidiaries and does not prepare Consolidated Financial Statements; see Schedule 18 AS-21/AS-23 on pages 221–222.)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | **22.04** | `%` | 224 (printed p. 219) | Schedule 18 Note 18.29 (`16,361.44` cr / `74,238.57` cr = `22.04%`); also on p. 174 (Basel III DF-3), p. 142 (MD&A), p. 136, p. 8 |
+| `nnpa_pct` | **11.95** | `%` | 214 (printed p. 209) | Schedule 18 Note 18.7(a) (`Net NPA to Net Advances (%) 11.95`); also on p. 174, p. 142, p. 136, p. 8 |
+| `crar_pct` | **11.09** | `%` | 210 (printed p. 205) | Schedule 18 Note 18.5(a) Basel III CRAR (`11.09%`; Basel II printed alongside is `11.70%`); also on p. 172 (DF-2), p. 180 (DF-11) |
+| `tier1_pct` | **8.81** | `%` | 210 (printed p. 205) | Schedule 18 Note 18.5(a) Basel III **Tier 1** (`8.81%`) and **CET1** (`8.81%`) are both printed and identical (nil AT1 after bond redemption; Basel II Tier 1 is `7.39%`); also on p. 172, p. 180 |
+| `alm_liab_lt1y` | **48,940.95** | `INR crore` | 216 (printed p. 211) | Schedule 18 Note 18.10: Deposits (`47,834.95`) + Borrowings (`1,106.00`) across the 8 buckets ≤ 1 year (`174.13 + 2,062.97 + 1,478.06 + 2,798.51 + 3,394.91 + 6,539.19 + 11,375.74 + 21,117.44`). Memo row `Foreign Currency Liabilities` (`613.91` cr ≤ 1y) excluded to avoid double-counting against total Balance Sheet Deposits/Borrowings |
+| `alm_assets_lt1y` | **17,109.16** | `INR crore` | 216 (printed p. 211) | Schedule 18 Note 18.10: Advances (`14,392.22`) + Investments (`2,716.94`) across the 8 buckets ≤ 1 year (`198.84 + 1,510.63 + 1,562.44 + 809.51 + 2,033.85 + 1,453.29 + 4,211.99 + 5,328.61`). Memo row `Foreign Currency Assets` (`1,233.35` cr ≤ 1y, row total `1,233.34` cr) excluded to avoid double-counting |
+| `cp_share_pct` | **not in document** | `%` | 203 (printed p. 198) | No Commercial Paper borrowing is printed. Total Borrowings = `₹ 35,610,000` thousand (`₹ 3,561.00 cr`) on Balance Sheet (p. 200) and Schedule 4 (p. 203), fully composed of RBI borrowings (`₹ 800.00 cr`) and Bonds (`₹ 2,761.00 cr`). (`Commercial Paper` of `₹ 975,543` thousand on p. 204 is an *asset* under Schedule 8 Investments, not a borrowing.) |
+| `top20_conc_pct` | **11.22** | `%` | 224 (printed p. 219) | Schedule 18 Note 18.26: **Top-20 borrowers' share of total advances** (`₹ 9,487.37 cr`, `11.22%`). Same page also prints Top-20 borrowers' share of total exposure (`14.40%`, Note 18.27) and Top-20 depositors' share of total deposits (`5.74%`, Note 18.25) |
+
+--stderr--
