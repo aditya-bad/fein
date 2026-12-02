@@ -1,0 +1,16 @@
+Extracted the FY2016 (as at 31 March 2016, standalone) values from [532218_SOUTHINDIANBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/docs/532218_SOUTHINDIANBANK_AR_FY2016.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2016, Standalone)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | :--- | :--- | :---: | :--- |
+| `gnpa_pct` | **3.77** | % | 12 | Directors' Report ([line 444](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/docs/532218_SOUTHINDIANBANK_AR_FY2016.txt#L444)); also p. 13, p. 98 (Schedule 18 Note A.21), and p. 116 (Basel III Pillar 3). |
+| `nnpa_pct` | **2.89** | % | 89 | Schedule 18 Note A.8 ([line 5255](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/docs/532218_SOUTHINDIANBANK_AR_FY2016.txt#L5255)); also p. 97 (Note A.19), p. 12, p. 13, and p. 116. |
+| `crar_pct` | **11.82** | % | 86 | Schedule 18 Note A.1, Basel III Total Capital Ratio ([line 5056](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/docs/532218_SOUTHINDIANBANK_AR_FY2016.txt#L5056)). |
+| `tier1_pct` | **9.83** | % | 86 | Schedule 18 Note A.1, Basel III ([lines 5053–5054](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/docs/532218_SOUTHINDIANBANK_AR_FY2016.txt#L5053-L5054)); both Tier I Capital Ratio (%) and CET1 Capital Ratio (%) are printed as 9.83% (AT1 is Nil). |
+| `alm_liab_lt1y` | **37,038.37** | INR crore | 96 | Schedule 18 Note A.15 ([lines 5628–5640](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/docs/532218_SOUTHINDIANBANK_AR_FY2016.txt#L5628-L5640)), sum of Deposits (35,540.21) + Borrowings (1,498.16) across 7 buckets ≤ 1 year: Day 1 (276.43), 2–7d (930.69), 8–14d (863.88), 15–28d (1,290.92), 29d–3m (9,637.45), 3–6m (7,196.34), 6m–1y (16,842.66). Excludes memo Foreign Currency Liabilities (1,518.45 ≤ 1y) already included in Deposits/Borrowings. |
+| `alm_assets_lt1y` | **23,051.15** | INR crore | 96 | Schedule 18 Note A.15 ([lines 5628–5639](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/docs/532218_SOUTHINDIANBANK_AR_FY2016.txt#L5628-L5639)), sum of Advances (21,848.81) + Investments (1,202.34) across 7 buckets ≤ 1 year: Day 1 (1,863.66), 2–7d (405.98), 8–14d (432.22), 15–28d (908.08), 29d–3m (5,591.48), 3–6m (4,862.30), 6m–1y (8,987.43). Excludes memo Foreign Currency Assets (1,033.75 ≤ 1y). |
+| `cp_share_pct` | **not in document** | % | 75 | Commercial Paper borrowing is not printed in the document. Total Borrowings = ₹23,149,560 thousand (₹2,314.96 crore) on p. 69 (Balance Sheet) and p. 75 (Schedule 4 - Borrowings, [lines 4415–4421](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/docs/532218_SOUTHINDIANBANK_AR_FY2016.txt#L4415-L4421)). The only mentions of "Commercial Papers" (pp. 125–126) are under Assets/Investments, not borrowings. |
+| `top20_conc_pct` | **13.28** | % | 97 | Schedule 18 Note A.20(ii) ([lines 5701–5702](file:///home/aditya/Desktop/money/agy-work/q/ja57f3bf3de/docs/532218_SOUTHINDIANBANK_AR_FY2016.txt#L5701-L5702)): top-20 borrowers' share of total advances (₹5,507.79 crore). Also printed on p. 97: top-20 borrowers' share of total exposure = **9.89%** (Note A.20(iii)) and top-20 depositors' share of total deposits = **9.10%** (Note A.20(i)). |
+
+--stderr--
