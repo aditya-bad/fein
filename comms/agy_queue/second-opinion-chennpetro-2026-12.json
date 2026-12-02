@@ -1,0 +1,26 @@
+{
+ "id": "second-opinion-chennpetro-2026-12",
+ "title": "Blind second opinion on CHENNPETRO (live dive #11, run BEFORE our write-up; L61 prompt v2)",
+ "priority": 58,
+ "lane": "gemini",
+ "fetch": [
+  {
+   "source": "nse",
+   "what": "annual_reports",
+   "symbol": "CHENNPETRO",
+   "keep": 1
+  },
+  {
+   "source": "nse",
+   "what": "transcripts",
+   "symbol": "CHENNPETRO",
+   "keep": 6
+  }
+ ],
+ "prompt": "Acting as a skeptical long-term investor, read ONLY the documents in this folder (the latest annual report, FY2025-26, and the recent earnings-call transcripts of Chennai Petroleum Corporation Ltd, NSE: CHENNPETRO, a subsidiary of Indian Oil Corporation). Context you may use: share price Rs 1,270.90 at the NSE close of 02-Dec-2026 (market cap about Rs 18,900 cr). Base rate: about 21% of Indian small/mid caps of this size triple within 5 years; start from that number and move it only for reasons you can cite.\nWrite second_opinion.md with these sections:\n(1) The 5 most important facts about this business.\n(2) The 3 biggest risks.\n(3) What would have to be true for the stock to triple in 5 years (from Rs 1,270.90), and your probability of that (0-100%), stated next to the 21% base rate, with the reasons for any move away from it.\n(4) SWEEP - go through each item below and write either a finding with its page/section or 'nothing found (searched: <sections>)': (a) one-off or non-recurring items sitting inside operating lines (revenue, other operating income, cost of crude/materials, inventory gains/losses, purchase of products, employee cost, other expenses, exchange differences) rather than in exceptional items; (b) accounting-policy or estimate changes (depreciation, useful lives, revenue recognition, inventory valuation, provisions, incentives/subsidies, deferred tax); (c) contradictions between sections of the same report or between the report and the calls (e.g. MD&A vs notes, directors' report vs financial statements, call guidance vs reported numbers); (d) pay and ESOP mechanics (KMP and director remuneration, its link to results, ESOP/ESAR terms, any deputation from the parent); (e) related-party flows - in particular crude purchases, product sales, services, deputation, loans, guarantees and equity/funds with Indian Oil Corporation, the Cauvery Basin Refinery & Petrochemicals JV and other group companies: amounts, pricing basis, and whether they round-trip; (f) contingent liabilities and pending litigation (tax, GST, customs/excise, environmental incl. TNPCB/NGT, land): amounts and change from the prior year; (g) auditor remarks - key audit matters, emphasis of matter, CARO annexure items, internal-financial-controls and audit-trail remarks.\n(5) Other red flags in governance, accounting or capital allocation not covered by the sweep.\n(6) The 3 questions you would ask management.\nRules: quote the page number or section for every claim. Do NOT write that management 'avoids' or 'dodges' a topic unless a participant actually asked about it on a call and the answer did not address it - quote the question and the answer. If a topic is simply not in the documents, write 'not covered in these documents'. Do not use outside knowledge or news; do not invent numbers.\nAlso write facts.csv with columns: claim, value, unit, period, page, document. At the top of second_opinion.md record the model name and reasoning effort you ran with.",
+ "outputs": [
+  "*.md",
+  "*.csv"
+ ],
+ "timeout_min": 90
+}

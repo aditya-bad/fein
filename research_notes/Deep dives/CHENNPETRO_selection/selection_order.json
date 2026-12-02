@@ -1,0 +1,1133 @@
+{
+ "seed": 20261208,
+ "sorted_sectors": [
+  "Construction",
+  "Media, Entertainment & Publication",
+  "Oil, Gas & Consumable Fuels",
+  "Power",
+  "Realty",
+  "Services",
+  "Telecommunication",
+  "Textiles"
+ ],
+ "sector_pick": "Oil, Gas & Consumable Fuels",
+ "sectors_used": [
+  "Oil, Gas & Consumable Fuels"
+ ],
+ "bhav_file": "sec_bhavdata_full_02122026.csv",
+ "DATE1": [
+  "02-Dec-2026"
+ ],
+ "n_universe": 1547,
+ "n_unpriced": 1,
+ "n_band": 813,
+ "inband_unmapped": [],
+ "excluded_present": [],
+ "financials_dropped": [],
+ "n_eligible": 16,
+ "eligible": [
+  "ANTELOPUS",
+  "ASIANENE",
+  "CASTROLIND",
+  "CHENNPETRO",
+  "CONFIPET",
+  "DEEPINDS",
+  "DOLPHIN",
+  "GANDHAR",
+  "GULFOILLUB",
+  "HINDOILEXP",
+  "JINDRILL",
+  "MGL",
+  "PANAMAPET",
+  "SINDHUTRAD",
+  "SOTL",
+  "VEEDOL"
+ ],
+ "order": [
+  [
+   "SINDHUTRAD",
+   2932.7,
+   "Consumable Fuels",
+   "Coal",
+   19.02
+  ],
+  [
+   "DOLPHIN",
+   2598.3,
+   "Oil",
+   "Offshore Support Solution Drilling",
+   649.5
+  ],
+  [
+   "CHENNPETRO",
+   18925.0,
+   "Petroleum Products",
+   "Refineries & Marketing",
+   1270.9
+  ],
+  [
+   "CASTROLIND",
+   18715.1,
+   "Petroleum Products",
+   "Lubricants",
+   189.21
+  ],
+  [
+   "HINDOILEXP",
+   2960.2,
+   "Oil",
+   "Oil Exploration & Production",
+   223.82
+  ],
+  [
+   "CONFIPET",
+   2227.7,
+   "Gas",
+   "LPG/CNG/PNG/LNG Supplier",
+   67.06
+  ],
+  [
+   "PANAMAPET",
+   2806.3,
+   "Petroleum Products",
+   "Lubricants",
+   463.85
+  ],
+  [
+   "GANDHAR",
+   2480.8,
+   "Petroleum Products",
+   "Lubricants",
+   253.4
+  ],
+  [
+   "ASIANENE",
+   1658.0,
+   "Oil",
+   "Oil Equipment & Services",
+   340.95
+  ],
+  [
+   "MGL",
+   10719.6,
+   "Gas",
+   "LPG/CNG/PNG/LNG Supplier",
+   1085.2
+  ],
+  [
+   "VEEDOL",
+   2264.7,
+   "Petroleum Products",
+   "Lubricants",
+   1332.2
+  ],
+  [
+   "SOTL",
+   4183.6,
+   "Petroleum Products",
+   "Lubricants",
+   610.2
+  ],
+  [
+   "GULFOILLUB",
+   5635.5,
+   "Petroleum Products",
+   "Lubricants",
+   1137.2
+  ],
+  [
+   "ANTELOPUS",
+   2968.4,
+   "Oil",
+   "Oil Exploration & Production",
+   844.25
+  ],
+  [
+   "JINDRILL",
+   1515.9,
+   "Oil",
+   "Offshore Support Solution Drilling",
+   523.1
+  ],
+  [
+   "DEEPINDS",
+   4042.6,
+   "Oil",
+   "Oil Equipment & Services",
+   631.65
+  ]
+ ],
+ "exhaustion_queue": [
+  {
+   "sector": "Power",
+   "order": [
+    [
+     "NAVA",
+     15393.3,
+     "Power",
+     "Power Generation"
+    ],
+    [
+     "GIPCL",
+     2423.5,
+     "Power",
+     "Power Generation"
+    ],
+    [
+     "PTC",
+     4053.8,
+     "Power",
+     "Power Trading"
+    ],
+    [
+     "GREENPOWER",
+     1010.0,
+     "Power",
+     "Power Generation"
+    ],
+    [
+     "JPPOWER",
+     8936.9,
+     "Power",
+     "Power Generation"
+    ],
+    [
+     "RTNPOWER",
+     3442.2,
+     "Power",
+     "Power Generation"
+    ],
+    [
+     "RPOWER",
+     7204.5,
+     "Power",
+     "Power Generation"
+    ],
+    [
+     "KPIGREEN",
+     6174.3,
+     "Power",
+     "Power Generation"
+    ],
+    [
+     "CESC",
+     16703.5,
+     "Power",
+     "Integrated Power Utilities"
+    ],
+    [
+     "GMRP&UI",
+     6951.9,
+     "Power",
+     "Power Generation"
+    ],
+    [
+     "RELINFRA",
+     2307.4,
+     "Power",
+     "Integrated Power Utilities"
+    ]
+   ]
+  },
+  {
+   "sector": "Realty",
+   "order": [
+    [
+     "SUNTECK",
+     4941.2,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "DBREALTY",
+     4336.5,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "ABREL",
+     14600.1,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "ALEMBICLTD",
+     2801.0,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "SIGNATURE",
+     12202.0,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "TARC",
+     3956.1,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "MANINFRA",
+     4620.4,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "OMAXE",
+     1728.0,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "ARVSMART",
+     2994.2,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "SHRIRAMPPS",
+     1146.8,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "RUSTOMJEE",
+     4984.0,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "UNITECH",
+     1190.4,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "MARATHON",
+     2920.7,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "GANESHHOU",
+     5325.5,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "HUBTOWN",
+     3395.5,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "EMBDL",
+     6922.4,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "MAXESTATES",
+     10053.1,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "ANANTRAJ",
+     16242.3,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "KOLTEPATIL",
+     3926.3,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "MAHLIFE",
+     6483.4,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "PVP",
+     1108.0,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "AJMERA",
+     3102.6,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "SOBHA",
+     14387.0,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "ASHIANA",
+     3485.3,
+     "Realty",
+     "Residential, Commercial Projects"
+    ],
+    [
+     "PURVA",
+     4784.9,
+     "Realty",
+     "Residential, Commercial Projects"
+    ]
+   ]
+  },
+  {
+   "sector": "Services",
+   "order": [
+    [
+     "GATEWAY",
+     2751.5,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "CMSINFO",
+     3321.6,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "UDS",
+     1439.9,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "KAPSTON",
+     1777.8,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "IBULLSLTD",
+     6371.5,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "RIIL",
+     1048.1,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "DREDGECORP",
+     2299.4,
+     "Engineering Services",
+     "Dredging"
+    ],
+    [
+     "MAHLOG",
+     3665.4,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "CNL",
+     1980.7,
+     "Commercial Services & Supplies",
+     "Trading & Distributors"
+    ],
+    [
+     "TVSSCS",
+     5682.5,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "SCI",
+     11592.8,
+     "Transport Services",
+     "Shipping"
+    ],
+    [
+     "TCIEXP",
+     1510.1,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "NESCO",
+     7924.2,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "ALLCARGO",
+     1350.0,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "ALLDIGI",
+     1266.1,
+     "Commercial Services & Supplies",
+     "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)"
+    ],
+    [
+     "HEMIPROP",
+     3118.5,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "HGS",
+     1540.5,
+     "Commercial Services & Supplies",
+     "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)"
+    ],
+    [
+     "SEAMECLTD",
+     3734.1,
+     "Transport Services",
+     "Shipping"
+    ],
+    [
+     "MMTC",
+     7777.5,
+     "Commercial Services & Supplies",
+     "Trading & Distributors"
+    ],
+    [
+     "FSL",
+     18986.0,
+     "Commercial Services & Supplies",
+     "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)"
+    ],
+    [
+     "VRLLOG",
+     5896.4,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "ONEPOINT",
+     2029.3,
+     "Commercial Services & Supplies",
+     "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)"
+    ],
+    [
+     "TEAMLEASE",
+     1567.7,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "SANGHVIMOV",
+     3544.9,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "RPSGVENT",
+     2780.9,
+     "Commercial Services & Supplies",
+     "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)"
+    ],
+    [
+     "KERNEX",
+     2610.1,
+     "Transport Services",
+     "Transport Related Services"
+    ],
+    [
+     "TCI",
+     5851.2,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "ECLERX",
+     14104.1,
+     "Commercial Services & Supplies",
+     "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)"
+    ],
+    [
+     "INOXGREEN",
+     4407.2,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "MSTCLTD",
+     4739.0,
+     "Commercial Services & Supplies",
+     "Trading & Distributors"
+    ],
+    [
+     "BLUEDART",
+     11020.2,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "NAVKARCORP",
+     1287.7,
+     "Transport Services",
+     "Logistics Solution Provider"
+    ],
+    [
+     "QUESS",
+     4790.0,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ],
+    [
+     "BFUTILITIE",
+     1673.6,
+     "Transport Infrastructure",
+     "Road Assets\u2013Toll, Annuity, Hybrid-Annuity"
+    ],
+    [
+     "GPPL",
+     8412.8,
+     "Transport Infrastructure",
+     "Port & Port services"
+    ],
+    [
+     "TEXINFRA",
+     1558.2,
+     "Commercial Services & Supplies",
+     "Diversified Commercial Services"
+    ]
+   ]
+  },
+  {
+   "sector": "Telecommunication",
+   "order": [
+    [
+     "RAILTEL",
+     7758.1,
+     "Telecom - Services",
+     "Other Telecom Services"
+    ],
+    [
+     "TTML",
+     6277.3,
+     "Telecom - Services",
+     "Telecom - Cellular & Fixed line services"
+    ],
+    [
+     "TEJASNET",
+     7977.5,
+     "Telecom -  Equipment & Accessories",
+     "Telecom -  Equipment & Accessories"
+    ],
+    [
+     "OPTIEMUS",
+     6652.5,
+     "Telecom -  Equipment & Accessories",
+     "Telecom -  Equipment & Accessories"
+    ],
+    [
+     "GTLINFRA",
+     1306.5,
+     "Telecom - Services",
+     "Telecom - Infrastructure"
+    ],
+    [
+     "MTNL",
+     1576.3,
+     "Telecom - Services",
+     "Telecom - Cellular & Fixed line services"
+    ],
+    [
+     "ROUTE",
+     2689.8,
+     "Telecom - Services",
+     "Other Telecom Services"
+    ]
+   ]
+  },
+  {
+   "sector": "Textiles",
+   "order": [
+    [
+     "GANECOS",
+     2408.8,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "CANTABIL",
+     2191.9,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "SPAL",
+     2499.6,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "IRISDOREME",
+     1081.8,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "ICIL",
+     13185.4,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "SPORTKING",
+     3430.6,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "DOLLAR",
+     1483.4,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "KITEX",
+     3196.0,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "CENTENKA",
+     1061.5,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "VTL",
+     14915.0,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "RUBYMILLS",
+     1525.2,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "SIYSIL",
+     2388.0,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "KKCL",
+     2584.2,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "ALOKINDS",
+     3967.3,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "ARVIND",
+     13387.5,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "GHCLTEXTIL",
+     1466.0,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "GOKEX",
+     5723.4,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "SANGAMIND",
+     3618.5,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "FILATEX",
+     5203.1,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "PDSL",
+     6573.7,
+     "Textiles & Apparels",
+     "Trading - Textile Products"
+    ],
+    [
+     "NITINSPIN",
+     4200.5,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "NAHARSPING",
+     1017.8,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "RSWM",
+     1012.2,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "RAJRILTD",
+     1142.7,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "JINDWORLD",
+     3682.6,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "SBC",
+     3447.1,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "FAZE3Q",
+     1414.6,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "INDORAMA",
+     2181.1,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "LUXIND",
+     3543.5,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "BOMDYEING",
+     2115.1,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "UNITEDPOLY",
+     1223.5,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "PGIL",
+     7083.7,
+     "Textiles & Apparels",
+     "Garments & Apparels"
+    ],
+    [
+     "AYMSYNTEX",
+     1579.1,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "GARFIBRES",
+     7113.7,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ],
+    [
+     "TRIDENT",
+     12225.3,
+     "Textiles & Apparels",
+     "Other Textile Products"
+    ]
+   ]
+  },
+  {
+   "sector": "Construction",
+   "order": [
+    [
+     "ISGEC",
+     7283.1,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "RAMKY",
+     2585.9,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "BGRENERGY",
+     2099.9,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "IRCON",
+     10106.6,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "POWERMECH",
+     7784.2,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "KNRCON",
+     2834.6,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "CAPACITE",
+     1492.4,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "AHLUCONT",
+     3501.4,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "SWSOLAR",
+     3995.7,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "VINDHYATEL",
+     2895.5,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "ENGINERSIN",
+     17212.6,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "RITES",
+     8905.0,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "PATELENG",
+     2430.7,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "SIMPLEXINF",
+     2313.6,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "HCC",
+     4094.3,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "GRINFRA",
+     7158.4,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "WELENT",
+     9763.9,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "GPTINFRA",
+     1477.8,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "JKIL",
+     3292.7,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "PNCINFRA",
+     3025.4,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "BLKASHYAP",
+     1198.4,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "HGINFRA",
+     2573.3,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "INDIANHUME",
+     1540.9,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "TECHNOE",
+     11382.3,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "NCC",
+     7959.3,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "ASHOKA",
+     3108.4,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "PSPPROJECT",
+     3014.6,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "DBL",
+     6384.1,
+     "Construction",
+     "Civil Construction"
+    ],
+    [
+     "MBECL",
+     1026.3,
+     "Construction",
+     "Civil Construction"
+    ]
+   ]
+  },
+  {
+   "sector": "Media, Entertainment & Publication",
+   "order": [
+    [
+     "NAZARA",
+     14930.2,
+     "Entertainment",
+     "Digital Entertainment"
+    ],
+    [
+     "DBCORP",
+     2565.0,
+     "Media",
+     "Print Media"
+    ],
+    [
+     "NETWORK18",
+     3737.3,
+     "Entertainment",
+     "Media & Entertainment"
+    ],
+    [
+     "HATHWAY",
+     1626.7,
+     "Entertainment",
+     "TV Broadcasting & Software Production"
+    ],
+    [
+     "JAGRAN",
+     1369.3,
+     "Media",
+     "Print Media"
+    ],
+    [
+     "PVRINOX",
+     16398.4,
+     "Entertainment",
+     "Film Production, Distribution & Exhibition"
+    ],
+    [
+     "TIPSMUSIC",
+     9992.6,
+     "Entertainment",
+     "Media & Entertainment"
+    ],
+    [
+     "MPSLTD",
+     3564.2,
+     "Printing & Publication",
+     "Printing & Publication"
+    ],
+    [
+     "ZEEL",
+     6432.0,
+     "Entertainment",
+     "TV Broadcasting & Software Production"
+    ],
+    [
+     "BALAJITELE",
+     1219.5,
+     "Entertainment",
+     "Media & Entertainment"
+    ],
+    [
+     "SAREGAMA",
+     11645.1,
+     "Entertainment",
+     "Media & Entertainment"
+    ],
+    [
+     "DEN",
+     1175.7,
+     "Entertainment",
+     "TV Broadcasting & Software Production"
+    ],
+    [
+     "PFOCUS",
+     17965.7,
+     "Entertainment",
+     "Media & Entertainment"
+    ]
+   ]
+  }
+ ]
+}

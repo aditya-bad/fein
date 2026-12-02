@@ -1,0 +1,26 @@
+{
+ "id": "promises-chennpetro-2026-12",
+ "title": "Promise ledger draft for CHENNPETRO (live dive #11)",
+ "priority": 58,
+ "lane": "gemini",
+ "fetch": [
+  {
+   "source": "nse",
+   "what": "annual_reports",
+   "symbol": "CHENNPETRO",
+   "keep": 1
+  },
+  {
+   "source": "nse",
+   "what": "transcripts",
+   "symbol": "CHENNPETRO",
+   "keep": 6
+  }
+ ],
+ "prompt": "Extract every forward-looking, measurable management promise (guidance, targets, dated milestones, capacity, capex, margins, debt, launches) from EACH transcript.\nWrite promises.jsonl, one JSON object per promise: {\"call_date\",\"speaker\",\"quote\"(verbatim),\"category\",\"metric\",\"target\",\"deadline\",\"page_or_line\"}.\nSkip vague statements without a number or date. Also write summary.md: per call, count of promises and the 3 most important.",
+ "outputs": [
+  "*.md",
+  "*.jsonl"
+ ],
+ "timeout_min": 90
+}
