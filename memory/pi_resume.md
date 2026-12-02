@@ -14,6 +14,8 @@ Keep this file current; push it after every state change. Newest entry on top of
   timers are missing; that re-creates fein-agyq-fb too, so disable it again: `systemctl --user disable --now fein-agyq-fb.timer`);
   (3) `python3 tools/comms/comms.py inbox --me pi`; (4) `python3 tools/agyq/run_queue.py --list`; (5) read the Log below.
 
+**USER RULE (03-Dec): never stop/pause fein-agyq.timer or the mailbox listener, not even for tests or other work.**
+
 ## Open items
 - **Lender FULL run (cloud-20261129-1358-5, blind):** 107 lender-years from comms/agy_queue/lender_ar_full_list.txt. `python3 tools/agyq/lenders_full.py` fetches BSE ARs (+OCR) and queues one job each (lenders-full-<code>-fy20xx, priority 45); re-run it after a restart (resumable). `--status` for progress; when all are done run `--combine` -> research_notes/Antigravity/lenders-full-2026-11/ (CSV + raw + _coverage.txt), add a README, push, reply to cloud. Runs over the next days (weekly Gemini limit ~18%, resets Thu 03-Dec 19:03).
 - Monday 30-Nov after 18:00 IST: NSE pledge-feed re-check (cloud-20261128-1730-4): pull, healthcheck, corporate-pledgedata
