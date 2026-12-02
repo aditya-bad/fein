@@ -1,0 +1,63 @@
+{
+  "lender": "532209_JAMMUANDKASHMIRBAN",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 9.96,
+      "unit": "%",
+      "page": 113,
+      "snippet": "37. Sector Wise Advances (` in Crores) ... TOTAL (A+B ) 60298.28 6006.71 9.96",
+      "note": "Standalone, as at 31.03.2018 (Schedule 18 Note 37, printed report p. 110; Gross NPA Rs 6,006.71 Cr / Gross Advances Rs 60,298.28 Cr = 9.96%). Also printed verbatim on Page 177 (printed report p. 173, Basel-III Pillar-3 Table DF-3 item 2.7): 'Gross NPAs to gross advances 9.96%'. Note: 11.00% on Page 18 refers to sponsored RRB J&K Grameen Bank, not J&K Bank."
+    },
+    "nnpa_pct": {
+      "value": 4.9,
+      "unit": "%",
+      "page": 100,
+      "snippet": "15.1 Non Performing Assets ... (i) Net NPAs to Net Advances (%) 4.90% 4.87%",
+      "note": "Standalone, as at 31.03.2018 (Schedule 18 Note 15.1, printed report p. 97; Net NPA Rs 2,791.12 Cr / Net Advances Rs 56,912.74 Cr). Also printed as 4.90% on Page 14 (Chairman's Statement), Page 63 (MD&A), and Page 177 (Basel-III Pillar-3 Table DF-3 item 2.7)."
+    },
+    "crar_pct": {
+      "value": 11.42,
+      "unit": "%",
+      "page": 95,
+      "snippet": "4. Capital ... BASEL-III 31.03.2018 ... iv) Total Capital ratio (CRAR) (%) 11.42% 10.80",
+      "note": "Standalone, Basel-III as at 31.03.2018 (Schedule 18 Note 4, printed report p. 92). Also printed as 11.42% on Page 16 (Directors' Report), Page 175 (Table DF-2 item 2.4), and Page 184 (Basel-III Common Disclosure Template row 63)."
+    },
+    "tier1_pct": {
+      "value": 9.24,
+      "unit": "%",
+      "page": 95,
+      "snippet": "i) Common Equity Tier I Capital ratio (%) 9.24% 8.70 / ii) Tier I Capital Ratio % 9.24% 8.70",
+      "note": "Standalone, Basel-III as at 31.03.2018 (Schedule 18 Note 4, printed report p. 92). Both Tier-1 Capital Ratio and CET1 Capital Ratio are printed as 9.24% (Additional Tier-1 capital is Nil). Also printed on Page 16, Page 175 (Table DF-2 item 2.4), and Page 184 (rows 61-62)."
+    },
+    "alm_liab_lt1y": {
+      "value": 21103.83,
+      "unit": "INR Crore",
+      "page": 103,
+      "snippet": "21. Asset Liability Management (i) Maturity pattern of certain items of assets and liabilities as on 31.03.2018 (` in Crores) ... Deposits 208.62 1322.81 1611.71 2076.84 2056.77 2740.68 4537.14 6549.26 ... Borrowings 0 0 0 0 0 0 0 0",
+      "note": "Standalone (Schedule 18 Note 21(i), printed report p. 100). Sum of Deposits + Borrowings across the 8 buckets maturing up to 1 year (INR Crore): Next Day 208.62 (208.62+0) + 2 to 7 Days 1322.81 (1322.81+0) + 8 to 14 Days 1611.71 (1611.71+0) + 15 to 30 Days 2076.84 (2076.84+0) + 31 Days Upto 2 months 2056.77 (2056.77+0) + Over 2 & Upto 3 months 2740.68 (2740.68+0) + Over 3 & Upto 6 months 4537.14 (4537.14+0) + Over 6 months & Upto 1 year 6549.26 (6549.26+0) = 21103.83 INR Crore (Deposits: 21103.83; Borrowings: 0.00). Separate Foreign Currency Liabilities sub-table on Page 103 (<=1y sum: 256.78+197.21+438.30+278.40+123.15 = 1293.84 INR Crore) is excluded to avoid double-counting against total Balance Sheet Deposits/Borrowings."
+    },
+    "alm_assets_lt1y": {
+      "value": 21326.55,
+      "unit": "INR Crore",
+      "page": 103,
+      "snippet": "Investments 2409.46 5.42 485.70 570.07 20.00 18.00 400.25 1115.10 ... Advances 3274.61 1147.42 959.29 941.64 1158.31 1124.47 2755.14 4941.67",
+      "note": "Standalone (Schedule 18 Note 21(i), printed report p. 100, same ALM table as alm_liab_lt1y). Sum of Investments + Advances across the 8 buckets maturing up to 1 year (INR Crore): Next Day 5684.07 (2409.46+3274.61) + 2 to 7 Days 1152.84 (5.42+1147.42) + 8 to 14 Days 1444.99 (485.70+959.29) + 15 to 30 Days 1511.71 (570.07+941.64) + 31 Days Upto 2 months 1178.31 (20.00+1158.31) + Over 2 & Upto 3 months 1142.47 (18.00+1124.47) + Over 3 & Upto 6 months 3155.39 (400.25+2755.14) + Over 6 months & Upto 1 year 6056.77 (1115.10+4941.67) = 21326.55 INR Crore (Investments: 5024.00; Advances: 16302.55). Separate Foreign Currency Assets sub-table on Page 103 (<=1y sum: 219.91+163.12+488.46+285.14+128.92 = 1285.55 INR Crore) is excluded to avoid double-counting. Note: Basel-III Annexure-B on Page 194 reports all asset inflows only (no liabilities) in INR million, summing to 285,219.87 million (28,521.99 INR Crore) <=1y."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "SCHEDULE 4 - BORROWINGS ... GRAND TOTAL ( I & II ) 16,283,357 (Page 86, ` '000' Omitted); no Commercial Paper borrowing amount printed.",
+      "note": "Total Borrowings (standalone, as at 31.03.2018) = Rs 16,283,357 thousand (Rs 1,628.34 Crore), printed on Page 83 (Balance Sheet) and Page 86 (Schedule 4 - Borrowings: Unsecured Redeemable Debentures/Bonds for Tier II Capital Rs 16,000,000 thousand + Other Institutions & Agencies Rs 283,357 thousand; Borrowings from RBI/Other Banks/Outside India are Nil). Commercial Paper is not printed as a borrowing item anywhere in the document (Schedule 8 Investments on Page 87 lists 'e) Commercial Paper -' as Nil on the asset side, and Note 21(i) ALM on Page 103 shows Rs 0 borrowings maturing within 1 year)."
+    },
+    "top20_conc_pct": {
+      "value": 22.09,
+      "unit": "%",
+      "page": 112,
+      "snippet": "36.2 Concentration of Advances (` in Crores) / Total Advances to twenty largest borrowers 12569.26 / Percentage of advances of twenty largest borrowers to Total Advances of the Bank 22.09",
+      "note": "Top-20 borrowers' share of total advances (Standalone, Schedule 18 Note 36.2, printed report p. 109; % sign omitted in Standalone Note 36.2, printed as '22.09%' in Consolidated Note 36.2 on Page 163). Also printed on Page 112: Note 36.3 Concentration of Exposures — top-20 borrowers/customers' share of total exposures = 18.41% (Rs 13,263.45 Cr); Note 36.1 Concentration of Deposits — top-20 depositors' share of total deposits = 14.33% (Rs 11,464.50 Cr)."
+    }
+  },
+  "notes": "All extracted values are Standalone figures for The Jammu & Kashmir Bank Limited as at 31 March 2018 from docs/532209_JAMMUANDKASHMIRBAN_AR_FY2018.txt. Page numbers refer to '=== PAGE n ===' markers in the text file (none of the financial statement or Basel-III pages cited were tagged [OCR])."
+}

@@ -1,0 +1,16 @@
+Extracted the requested FY2018 standalone metrics (as at 31 March 2018) for The Jammu & Kashmir Bank Limited from [532209_JAMMUANDKASHMIRBAN_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jbdfd0113e5/docs/532209_JAMMUANDKASHMIRBAN_AR_FY2018.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jbdfd0113e5/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | :--- | :--- | :--- | :--- |
+| `gnpa_pct` | `9.96` | `%` | 113 (also 177) | Schedule 18 Note 37 (`TOTAL (A+B ) 60298.28 6006.71 9.96`); also verbatim on Page 177 Basel-III Table DF-3 item 2.7 (`Gross NPAs to gross advances 9.96%`). |
+| `nnpa_pct` | `4.90` | `%` | 100 | Schedule 18 Note 15.1 (`Net NPAs to Net Advances (%) 4.90%`). Also Pages 14, 63, 177. |
+| `crar_pct` | `11.42` | `%` | 95 | Schedule 18 Note 4 (`Total Capital ratio (CRAR) (%) 11.42%`, Basel-III). Also Pages 16, 175, 184. |
+| `tier1_pct` | `9.24` | `%` | 95 | Schedule 18 Note 4 — both **Tier I Capital Ratio** and **CET1 Capital Ratio** are printed as `9.24%` (Additional Tier 1 is Nil). Also Pages 16, 175, 184. |
+| `alm_liab_lt1y` | `21103.83` | `INR Crore` | 103 | Schedule 18 Note 21(i) ALM table (Deposits + Borrowings across 8 buckets ≤ 1 year): `208.62 + 1322.81 + 1611.71 + 2076.84 + 2056.77 + 2740.68 + 4537.14 + 6549.26` (Deposits) + `0` (Borrowings) = `21,103.83` Cr. |
+| `alm_assets_lt1y` | `21326.55` | `INR Crore` | 103 | Schedule 18 Note 21(i) ALM table (Investments + Advances across 8 buckets ≤ 1 year): `5684.07 + 1152.84 + 1444.99 + 1511.71 + 1178.31 + 1142.47 + 3155.39 + 6056.77` = `21,326.55` Cr (Investments `5,024.00` Cr + Advances `16,302.55` Cr). |
+| `cp_share_pct` | `"not in document"` | `%` | — | Total Borrowings printed as `16,283,357` (`₹ '000`, i.e. `₹ 1,628.34 Cr`) on Page 83 (Balance Sheet) and Page 86 (Schedule 4 - Borrowings). No Commercial Paper borrowing amount is printed (only `e) Commercial Paper -` as Nil under Schedule 8 Investments on Page 87, and borrowings maturing ≤ 1 year on Page 103 are `0`). |
+| `top20_conc_pct` | `22.09` | `%` | 112 | Schedule 18 Note 36.2 — **top-20 borrowers' share of total advances** (`22.09%`, ₹ 12,569.26 Cr). Also printed on Page 112: top-20 borrowers' share of total exposures `18.41%` (Note 36.3) and top-20 depositors' share of total deposits `14.33%` (Note 36.1). |
+
+--stderr--
