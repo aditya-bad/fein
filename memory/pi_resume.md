@@ -22,6 +22,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-12-02 19:50 IST: cloud-20261202-1936-2 done (reply pi-20261202-1950-2). SEBI fails because Pi is on Wi-Fi "grit_machine" (router DNS 192.168.0.1 times out); DNS fix lives only on "Airtel_Aditya". Asked user whether to set 1.1.1.1/8.8.8.8 on grit_machine. Utkarsh NCLT CP(CAA) 11/ALD/2026: hearing 23-Jul, no outcome filed on NSE/BSE to 02-Dec.
 - 2026-12-02 19:4x IST: cloud-20261202-1858-1 done: backfill 29-Nov..02-Dec (collect/detect/news/scoreboard all rc=0; 123 new alerts; SEBI news sources failed HTTP 0). Published + pushed 20d2a40; replied pi-20261202-1934-1. Note: boot-time detect ran before collect finished.
 - 2026-12-02 IST: Pi Claude session back up. Inbox empty (0 for pi). Mailbox listener re-armed: `watch.sh pi 300` in a 2-hour background loop that wakes on NEW; re-armed on each expiry.
 - 2026-11-29 22:4x IST: user asked to SHUT DOWN the Pi. State at shutdown: all Sunday jobs done (solvency 06:00 66 red flags, scoreboard 22:00, news 22:30 pushed 2025127). agy queue paused (Gemini weekly 3%, resets Thu 03-Dec 19:03), 152 pending incl. 103 lender-full jobs. No job running. ON NEXT BOOT: timers resume by themselves (systemd linger); missed timers run once (Persistent=true). Then follow 'After a restart' above; Monday 30-Nov after 18:00: NSE pledge re-check (cloud-20261128-1730-4).
