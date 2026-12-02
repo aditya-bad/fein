@@ -1,0 +1,63 @@
+{
+  "lender": "511243_CHOLAMANDALAMINVES",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 2.94,
+      "unit": "% of AUM",
+      "page": 82,
+      "snippet": "% of AUM | Particulars | March 2018 | March 2017 ... Non-Performing Assets (NPA) recognition timeline: 3 months overdue ... Gross Non-Performing Assets (GNPA): 2.94 | 4.66",
+      "note": "Printed in MD&A Result of Operations (PDF page 82, report page 70) as % of AUM on a 3 months overdue basis (also stated as 2.9% in MD&A Financial Review on PDF page 79, report page 67). Standalone on-book Gross NPA % of Gross Advances is not printed in Note 36 (audited standalone Note 36(7) on PDF page 151 and Note 36 A.xiii on PDF page 155 print Gross NPA amount of ₹ 1,20,977.10 lakhs, without printing a Gross NPA %)."
+    },
+    "nnpa_pct": {
+      "value": 1.78,
+      "unit": "%",
+      "page": 155,
+      "snippet": "xiii. Movement of NPAs ... (i) Net NPAs to Net Advances(%) 1.78% 3.70%",
+      "note": "Audited standalone statutory RBI disclosure in Note 36 A.xiii (PDF page 155, report page 143; Net NPA ₹ 65,411.10 lakhs as at 31.03.2018). Separately, MD&A Result of Operations (PDF page 82, report page 70) prints Net Non-Performing Assets (NNPA) as 1.66% of AUM (rounded to 1.7% on PDF page 79, report page 67)."
+    },
+    "crar_pct": {
+      "value": 18.36,
+      "unit": "%",
+      "page": 151,
+      "snippet": "i. Capital Adequacy Ratio ... Total Capital 7,01,434.79 ... Total Risk Weighted Assets 38,19,963.68 ... Capital Ratios ... Total (%) 18.36% 18.64%",
+      "note": "Audited standalone CRAR in Note 36 A.i (PDF page 151, report page 139). Also printed identically as 18.36% in Board's Report (PDF page 47, report page 35) and MD&A (PDF page 78, report page 66)."
+    },
+    "tier1_pct": {
+      "value": 13.24,
+      "unit": "%",
+      "page": 151,
+      "snippet": "Tier I Capital 5,05,680.37 ... Tier I Capital as a Percentage of Total Risk Weighted Assets (%) 13.24% 13.61%",
+      "note": "Printed as Tier I Capital % (not CET1) in audited standalone Note 36 A.i (PDF page 151, report page 139; Tier I Capital ₹ 5,05,680.37 lakhs / Total Risk Weighted Assets ₹ 38,19,963.68 lakhs = 13.2378%, with Tier II at 5.12% and Total at 18.36%). Note: MD&A on PDF page 78 (report page 66) states '(Tier I: 13.23% and Tier II: 5.13%)'."
+    },
+    "alm_liab_lt1y": {
+      "value": 1135712,
+      "unit": "INR lakhs",
+      "page": 152,
+      "snippet": "iii. Asset Liability Management Maturity pattern of certain items of assets and liabilities – As at March 31, 2018 (` in lakhs) ... Liabilities: Borrowing from Banks: 1,38,133 | 9,000 | 71,395 | 1,04,397 | 1,21,233 ... Market Borrowings: 7,100 | 1,64,754 | 86,562 | 1,08,338 | 3,24,800",
+      "note": "Standalone ALM table in Note 36 A.iii (PDF page 152, report page 140), sum of the five <=1 year maturity buckets (₹ in lakhs): Upto 1 month = 1,45,233 (Banks 1,38,133 + Market 7,100); Over 1m to 2m = 1,73,754 (Banks 9,000 + Market 1,64,754); Over 2m to 3m = 1,57,957 (Banks 71,395 + Market 86,562); Over 3m to 6m = 2,12,735 (Banks 1,04,397 + Market 1,08,338); Over 6m to 1y = 4,46,033 (Banks 1,21,233 + Market 3,24,800). Row subtotals <=1y: Borrowing from Banks 4,44,158 + Market Borrowings 6,91,554 = 11,35,712 ₹ lakhs (₹ 11,357.12 crores). Ties to Standalone Balance Sheet Short-term borrowings (3,68,237.31) + Current maturities of long-term borrowings (7,67,474.44) = 11,35,711.75 ₹ lakhs (PDF page 109)."
+    },
+    "alm_assets_lt1y": {
+      "value": 1129240,
+      "unit": "INR lakhs",
+      "page": 152,
+      "snippet": "Assets: Advances (Net of Provision for Non Performing Assets): 94,605 | 77,893 | 73,505 | 3,17,417 | 5,57,748 ... Investment (Net of Provision for Diminution in Value of Investments): 1,001 | 665 | 669 | 1,987 | 3,750",
+      "note": "Standalone ALM table in Note 36 A.iii (PDF page 152, report page 140), sum of the five <=1 year maturity buckets (₹ in lakhs): Upto 1 month = 95,606 (Advances 94,605 + Investment 1,001); Over 1m to 2m = 78,558 (Advances 77,893 + Investment 665); Over 2m to 3m = 74,174 (Advances 73,505 + Investment 669); Over 3m to 6m = 3,19,404 (Advances 3,17,417 + Investment 1,987); Over 6m to 1y = 5,61,498 (Advances 5,57,748 + Investment 3,750). Row subtotals <=1y: Advances 11,21,168 + Investment 8,072 = 11,29,240 ₹ lakhs (₹ 11,292.40 crores). Ties to Standalone Balance Sheet Current Receivables under financing activity (11,21,168.49) + Current Investments (8,071.98) = 11,29,240.47 ₹ lakhs (PDF page 109)."
+    },
+    "cp_share_pct": {
+      "value": 7.2,
+      "unit": "%",
+      "page": 78,
+      "snippet": "The borrowing profile as on 31 March, 2018, is given below: ... 7.2% Commercial Papers",
+      "note": "Printed as 7.2% in the MD&A borrowing profile chart as on 31 March 2018 (PDF page 78, report page 66). Printed Commercial Paper carrying amount: ₹ 2,30,103.94 lakhs in Note 5 Short-Term Borrowings (PDF page 121, report page 109) and Note 36(1)(e) (PDF page 148, report page 136); face value is ₹ 2,40,000 lakhs (Note 5.1, PDF page 121) / ₹ 2,400 crores (MD&A, PDF page 78). Printed Total Borrowings: ₹ 31,902 crores in MD&A Summarised Balance Sheet (PDF page 82, report page 70), ₹ 31,90,227.35 lakhs (principal) in MGT-9 Indebtedness (PDF page 66, report page 54), and ₹ 31,90,227 lakhs in Financial Highlights (PDF page 43 [OCR]); sum of Standalone Balance Sheet borrowing lines on PDF page 109 / Note 5 PDF page 121 is Long-term borrowings ₹ 20,54,515.59 lakhs + Current maturities of long-term borrowings ₹ 7,67,474.44 lakhs + Short-term borrowings ₹ 3,68,237.31 lakhs = ₹ 31,90,227.34 lakhs. Carrying-value ratio: 2,30,103.94 / 31,90,227.34 = 7.21%, matching the printed 7.2%."
+    },
+    "top20_conc_pct": {
+      "value": 0.73,
+      "unit": "%",
+      "page": 154,
+      "snippet": "ix. Concentration of Advances ... Total Advances to twenty largest borrowers 27,242.22 ... Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC 0.73% 0.86%",
+      "note": "Top-20 borrowers' share of Total Advances (0.73%; ₹ 27,242.22 lakhs) in audited standalone Note 36 A.ix (PDF page 154, report page 142). Note 36 A.x on the same page prints the identical figure for Concentration of Exposures: 'Percentage of Exposures to twenty largest borrowers /Customers to Total Exposure of the NBFC on borrowers/customers: 0.73%' (₹ 27,242.22 lakhs). Top-20 depositors' share is not applicable as the company is a non-deposit accepting NBFC-ND-SI (PDF page 46)."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2018 from Cholamandalam Investment and Finance Company Limited Annual Report 2017-18 (docs/511243_CHOLAMANDALAMINVES_AR_FY2018.txt). Page numbers in 'page' fields follow the '=== PAGE n ===' markers (PDF page numbers); corresponding printed report page numbers are noted in each field's note. None of the primary source pages used for extraction are tagged [OCR]. Note the distinction between MD&A AUM-based NPA ratios (GNPA 2.94%, NNPA 1.66% on page 82) and statutory Note 36 on-book Net NPA ratio (Net NPAs to Net Advances 1.78% on page 155; Gross NPA % of on-book Gross Advances is not printed in Note 36), as well as the 1 bps rounding difference in Tier I % between audited Note 36 (13.24%, page 151) and MD&A text (13.23%, page 78)."
+}

@@ -1,0 +1,16 @@
+Extracted the FY2018 standalone metrics as at 31 March 2018 from [511243_CHOLAMANDALAMINVES_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j8402c0d96d/docs/511243_CHOLAMANDALAMINVES_AR_FY2018.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j8402c0d96d/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018, Standalone)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `2.94` | `% of AUM` | 82 (report p. 70) | MD&A Result of Operations (`3 months overdue` basis; rounded to `2.9%` on p. 79). Standalone on-book Gross NPA % of Gross Advances is not printed in Note 36 (Gross NPA amount is printed as ₹ 1,20,977.10 lakhs on pp. 151 & 155). |
+| `nnpa_pct` | `1.78` | `%` | 155 (report p. 143) | Audited standalone Note 36 A.xiii (`Net NPAs to Net Advances(%)`). Separately, MD&A prints NNPA as `1.66%` of AUM on p. 82 (rounded to `1.7%` on p. 79). |
+| `crar_pct` | `18.36` | `%` | 151 (report p. 139) | Audited standalone Note 36 A.i (`Total (%)`; also `18.36%` in Board's Report p. 47 and MD&A p. 78). |
+| `tier1_pct` | `13.24` | `%` | 151 (report p. 139) | Printed as **Tier I** Capital % (not CET1) in audited standalone Note 36 A.i (`Tier II: 5.12%`). MD&A p. 78 prints `Tier I: 13.23%` and `Tier II: 5.13%`. |
+| `alm_liab_lt1y` | `1135712` | `INR lakhs` | 152 (report p. 140) | Note 36 A.iii ALM table, sum of 5 buckets ≤1y: Upto 1m `1,45,233` + 1–2m `1,73,754` + 2–3m `1,57,957` + 3–6m `2,12,735` + 6m–1y `4,46,033` = `11,35,712` ₹ lakhs (Banks `4,44,158` + Market Borrowings `6,91,554`). |
+| `alm_assets_lt1y` | `1129240` | `INR lakhs` | 152 (report p. 140) | Note 36 A.iii ALM table, sum of 5 buckets ≤1y: Upto 1m `95,606` + 1–2m `78,558` + 2–3m `74,174` + 3–6m `3,19,404` + 6m–1y `5,61,498` = `11,29,240` ₹ lakhs (Advances `11,21,168` + Investments `8,072`). |
+| `cp_share_pct` | `7.2` | `%` | 78 (report p. 66) | Printed as `7.2%` in MD&A borrowing profile chart (p. 78). Printed CP carrying value: `₹ 2,30,103.94 lakhs` (Note 5 p. 121; Note 36(1)(e) p. 148; face value `₹ 2,40,000 lakhs` / `₹ 2,400 crores`, pp. 121 & 78). Printed Total Borrowings: `₹ 31,902 crores` (MD&A p. 82), `₹ 31,90,227.35 lakhs` principal (MGT-9 p. 66), and Balance Sheet borrowing lines sum to `₹ 31,90,227.34 lakhs` (pp. 109 & 121; exact ratio `7.21%`). |
+| `top20_conc_pct` | `0.73` | `%` | 154 (report p. 142) | **Top-20 borrowers' share of Total Advances** (`0.73%`, ₹ 27,242.22 lakhs, Note 36 A.ix) and identically **Top-20 borrowers/customers' share of Total Exposure** (`0.73%`, Note 36 A.x, p. 154). Non-deposit accepting NBFC-ND-SI (p. 46). |
+
+--stderr--
