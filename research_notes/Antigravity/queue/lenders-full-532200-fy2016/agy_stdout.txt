@@ -1,0 +1,14 @@
+Extracted standalone values as at 31 March 2016 from [532200_STATEBANKOFMYSORE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jc2abeaa862/docs/532200_STATEBANKOFMYSORE_AR_FY2016.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jc2abeaa862/extract.json) (State Bank of Mysore had no subsidiaries as at 31 March 2016 per Table DF-1, PDF page 176; none of the cited pages are OCR).
+
+| Field | Value | Unit | PDF Page (Printed Page) | Source / Notes |
+| --- | --- | --- | --- | --- |
+| `gnpa_pct` | `6.56` | `%` | 180 (177) | Table DF-3 (`Gross NPAs to gross advances (%) 6.56%`); also on PDF pages 13, 183 (Rs. 3,635.56 cr / Rs. 55,417.91 cr), and 207. |
+| `nnpa_pct` | `4.18` | `%` | 125 (122) | Schedule 18 Note 4.1 (`Net NPAs to Net Advances (%) 4.18`); also on PDF pages 13, 180, 183 (Rs. 2,257.18 cr / Rs. 53,954.18 cr), and 207. |
+| `crar_pct` | `12.43` | `%` | 118 (115) | Schedule 18 Note 1 (`Total Capital Ratio (CRAR) (%) 12.43`, Basel III); also on PDF pages 44, 178, 193, 207. Basel II CRAR is 12.93% (PDF pages 44, 193). |
+| `tier1_pct` | `9.28` | `%` | 118 (115) | Schedule 18 Note 1 (`Tier 1 capital ratio (%) 9.28`, Basel III); CET1 is also printed as `9.01%` (row i, PDF page 118) and AT1 as `0.27%` (PDF page 44). |
+| `alm_liab_lt1y` | `20876` | `INR crore` | 131 (128) | Schedule 18 Note 6 (8 buckets up to 1 year): Deposits `19,034` (`326+1640+730+1236+1881+2714+4025+6482`) + Borrowings `1,842` (`4+1038+0+166+0+331+232+71`). Memo Foreign Currency Liabilities ≤1y (`1,369` cr) excluded to avoid double-counting. |
+| `alm_assets_lt1y` | `16351` | `INR crore` | 131 (128) | Same Schedule 18 Note 6 table (8 buckets up to 1 year): Loans & advances `13,492` (`250+640+774+781+2162+3335+1800+3750`) + Investments `2,859` (`0+65+84+83+451+350+619+1207`). Memo Foreign Currency Assets ≤1y (`1,687` cr) excluded to avoid double-counting. |
+| `cp_share_pct` | `not in document` | `%` | 86 (83) | No Commercial Paper borrowing is printed in Schedule 4 – Borrowings (PDF page 86) or elsewhere. Total Borrowings is Rs. `4294,74,90` thousand (`4,294.75` cr) on PDF pages 82 and 86 (and `4,294.75` cr on PDF page 195). The `48,36,04` thousand Commercial Paper on PDF page 88 is in Schedule 8 – Investments (asset), not borrowings. |
+| `top20_conc_pct` | `20.29` | `%` | 157 (154) | Schedule 18 Note 11.8.3: top-20 borrowers/customers' share of Total Exposure (`20.29%`, Rs. 11,252.17 cr). Same page also reports Concentration of Advances `20.23%` (Note 11.8.2, Rs. 11,208.67 cr, with a copy-paste typo in the English row label) and Concentration of Deposits `8.06%` (Note 11.8.1, Rs. 5,689.21 cr). |
+
+--stderr--
