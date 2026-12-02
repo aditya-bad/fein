@@ -1,0 +1,18 @@
+Extracted all requested FY2016 (as at 31 March 2016, standalone) metrics from [511196_CANFINHOMES_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j48a55bf94f/docs/511196_CANFINHOMES_AR_FY2016.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j48a55bf94f/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2016, Standalone)
+
+| Field | Value | Unit | PDF Page (`=== PAGE n ===`) | Source / Verification |
+|---|---|---|---|---|
+| `gnpa_pct` | `0.19` | `%` | 46 (also pp. 9, 41) | Report of Directors, Sec. 3.d (printed p. 41): `"The gross NPA percentage as on March 31, 2016 stood at 0.19% compared to 0.17% as on March 31, 2015."` |
+| `nnpa_pct` | `0.0` | `%` | 9 (also pp. 41, 43, 46) | Operational & Financial Highlights (printed p. 04): `"iii. Net NPA %   NIL"`; 100% NPA Provision Coverage Ratio confirmed in Note 13.2 (p. 126) & Note 24 (p. 132). |
+| `crar_pct` | `20.69` | `%` | 132 (also pp. 10, 43, 49) | Note 26(a) NHB Disclosures (printed p. 127): `"i) CRAR (%) 20.69% 18.39%"` |
+| `tier1_pct` | `17.64` | `%` | 132 | Printed as **Tier I Capital (%)** (not CET1), Note 26(a) (printed p. 127): `"ii) CRAR – Tier I Capital (%) 17.64% 15.60%"` (Tier II: `3.05%`). |
+| `alm_liab_lt1y` | `200073` | `INR Lakh` | 133 | Note 26(c) Maturity Pattern (printed p. 128). Sum of the six ≤1Y buckets across all 4 liability rows (Banks, NHB, Deposits, NCD/CP): `12,568 + 323 + 20,999 + 8,841 + 57,174 + 1,00,168 = 2,00,073` INR Lakh (`₹2,000.73 Cr`). |
+| `alm_assets_lt1y` | `69196` | `INR Lakh` | 133 | Note 26(c) Maturity Pattern (printed p. 128). Sum of the six ≤1Y buckets across both asset rows (Advances, Investments): `5,330 + 0 + 5,352 + 6,212 + 16,950 + 35,352 = 69,196` INR Lakh (`₹691.96 Cr`). |
+| `cp_share_pct` | `10.55` | `%` | 122 (and pp. 9, 38, 113, 121, 123) | Printed CP = `₹1,00,000.00 Lakh` (`₹1,000 Cr`, Note 7 p. 122, Note 7.2 p. 123, pp. 38 & 48); printed Total Borrowings = `₹9,477.67 Cr` (p. 9; = `₹9,47,767.16 Lakh` across Notes 5, 7 & 8 on pp. 113, 121–123; rounded `₹9,478 Cr` on pp. 37 & 43). Exact ratio = `10.55%` (printed rounded as `11%` in MD&A "Funding mix – 2015-16" on p. 38). |
+| `top20_conc_pct` | `not in document` | — | — | Not disclosed in the FY2015-16 report (Note 26 on pp. 132–133 follows NHB circular `NHB/ND/DRS/Pol-No.35/2010-11`, which covers CRAR, Real Estate Exposure, and ALM Maturity Pattern only). |
+
+None of the pages containing extracted data were `[OCR]`-tagged (only PDF pages 1, 2, 3, and 147 carry `[OCR]`).
+
+--stderr--

@@ -1,0 +1,63 @@
+{
+  "lender": "511196_CANFINHOMES",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 0.19,
+      "unit": "%",
+      "page": 46,
+      "snippet": "The gross NPA percentage as on March 31, 2016 stood at 0.19% compared to 0.17% as on March 31, 2015.",
+      "note": "Standalone as at 31 March 2016 (Report of Directors, printed p. 41). Also printed as 0.19% in Operational & Financial Highlights (PDF p. 9, printed p. 04: 'ii. Gross NPA % ... 0.19%') and MD&A (PDF p. 41, printed p. 36: 'The Gross NPA stood at H19.76 Crore (0.19%) as on March 31, 2016'). Cross-check with Note 13.2 (PDF p. 126, printed p. 121): Gross NPA = INR 1,975.73 Lakh (Sub-standard 898.29 + Doubtful 1,041.38 + Loss 36.06) / Total Loans INR 10,64,313.81 Lakh = 0.1856% (rounds to 0.19%)."
+    },
+    "nnpa_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "page": 9,
+      "snippet": "iii. Net NPA %   NIL   NIL   NIL   NIL   NIL   NIL   NIL",
+      "note": "Standalone as at 31 March 2016 (Operational & Financial Highlights, printed p. 04, column 2015-16). Also printed as '0.0%' in MD&A Asset Quality Y-o-Y chart (PDF p. 41, printed p. 36), 'NIL' in MD&A (PDF p. 43, printed p. 38), and 'Nil, with the NPA Provision Coverage Ratio at 100%' in Report of Directors (PDF p. 46, printed p. 41). Note 13.2 (PDF p. 126) and Note 24 (PDF p. 132) confirm 100% provisioning (INR 1,975.73 Lakh against Gross NPA of INR 1,975.73 Lakh)."
+    },
+    "crar_pct": {
+      "value": 20.69,
+      "unit": "%",
+      "page": 132,
+      "snippet": "i)   CRAR (%)   20.69%   18.39%",
+      "note": "Standalone as at 31 March 2016 (Audited Financial Statements, Note 26(a) Disclosure required as per NHB, printed p. 127). Also printed as 20.69% in Operational & Financial Highlights (PDF p. 10, printed p. 05), MD&A (PDF p. 43, printed p. 38), and Report of Directors (PDF p. 49, printed p. 44)."
+    },
+    "tier1_pct": {
+      "value": 17.64,
+      "unit": "%",
+      "page": 132,
+      "snippet": "ii)   CRAR – Tier I Capital (%)   17.64%   15.60%",
+      "note": "Printed as Tier I Capital (%) ('CRAR – Tier I Capital (%)'), not CET1. Standalone as at 31 March 2016 (Audited Financial Statements, Note 26(a), printed p. 127). Tier II Capital (%) is printed alongside as 3.05% (17.64% + 3.05% = 20.69%)."
+    },
+    "alm_liab_lt1y": {
+      "value": 200073,
+      "unit": "INR Lakh",
+      "page": 133,
+      "snippet": "Maturity Pattern of Certain items of Assets & Liabilities as on March 31, 2016 (H in Lakh) | Liabilities | Borrowings from Banks: 0, 5, 5, 505, 516, 2,282 | Borrowings from NHB: 10,747, 0, 0, 0, 12,039, 24,004 | Market Borrowings - Deposits: 1,821, 318, 994, 836, 2,119, 8,882 | NCD/CP: 0, 0, 20,000, 7,500, 42,500, 65,000",
+      "note": "Sum of all 4 Liability rows across the six <=1 year buckets in Note 26(c) Asset Liability Management (printed p. 128, unit: INR in Lakh; 'H' in extracted text represents the Rupee symbol). Bucket totals added (INR Lakh): [1-14 days: 0 + 10,747 + 1,821 + 0 = 12,568] + [15-30 days: 5 + 0 + 318 + 0 = 323] + [30-60 days: 5 + 0 + 994 + 20,000 = 20,999] + [>2M=3M: 505 + 0 + 836 + 7,500 = 8,841] + [>3M=6M: 516 + 12,039 + 2,119 + 42,500 = 57,174] + [>6M=12M: 2,282 + 24,004 + 8,882 + 65,000 = 1,00,168] = 2,00,073 INR Lakh (= INR 2,000.73 Crore). Equivalent sum by row <=1Y: Borrowings from Banks 3,313 + Borrowings from NHB 46,790 + Deposits 14,970 + NCD/CP 1,35,000 = 2,00,073 INR Lakh. Each row sums exactly to its printed Total column (2,02,031; 3,53,505; 22,097; 3,19,000)."
+    },
+    "alm_assets_lt1y": {
+      "value": 69196,
+      "unit": "INR Lakh",
+      "page": 133,
+      "snippet": "Assets | Advances: 5,330, 0, 5,352, 5,692, 16,605, 34,812 | Investments: 0, 0, 0, 520, 345, 540",
+      "note": "Sum of both Asset rows (Advances and Investments) across the six <=1 year buckets in Note 26(c) Asset Liability Management (printed p. 128, unit: INR in Lakh). Bucket totals added (INR Lakh): [1-14 days: 5,330 + 0 = 5,330] + [15-30 days: 0 + 0 = 0] + [30-60 days: 5,352 + 0 = 5,352] + [>2M=3M: 5,692 + 520 = 6,212] + [>3M=6M: 16,605 + 345 = 16,950] + [>6M=12M: 34,812 + 540 = 35,352] = 69,196 INR Lakh (= INR 691.96 Crore). Equivalent sum by row <=1Y: Advances 67,791 + Investments 1,405 = 69,196 INR Lakh. Both rows sum exactly to their printed Total column (10,64,314 and 2,899)."
+    },
+    "cp_share_pct": {
+      "value": 10.55,
+      "unit": "%",
+      "page": 122,
+      "snippet": "Commercial Paper (Refer Note 7.2)   1,00,000.00   97,500.00 [PDF p. 122]; 5   Borrowings (H in Cr) ... 9477.67 [PDF p. 9]; 11%   Commercial papers   H1,000 Cr [PDF p. 38]",
+      "note": "Computed from printed audited/highlight amounts: Commercial Paper = INR 1,00,000.00 Lakh (INR 1,000.00 Crore) as at 31 March 2016 (Note 7 Short Term Borrowings, PDF p. 122, printed p. 117; Note 7.2 schedule, PDF p. 123, printed p. 118; also printed as 'H1,000 Crore' on PDF p. 38 and PDF p. 48). Total Borrowings = INR 9,477.67 Crore (Operational & Financial Highlights, PDF p. 9, printed p. 04), which reconciles exactly to INR 9,47,767.16 Lakh from the Balance Sheet & Notes: Note 5 Long Term Borrowings INR 6,96,544.72 Lakh (PDF pp. 113, 121) + Note 7 Short Term Borrowings INR 1,65,961.67 Lakh (PDF pp. 113, 122) + Note 8 Current maturities of Long term debts INR 85,260.77 Lakh (PDF p. 123) = INR 9,47,767.16 Lakh (also printed rounded as INR 9,478 Crore on PDF p. 37 and PDF p. 43). Exact CP share = 1,00,000.00 / 9,47,767.16 = 10.5511% (10.55%). Note: The MD&A 'Funding mix – 2015-16' chart on PDF p. 38 (printed p. 33) prints this share rounded to the nearest integer as 11% ('11% Commercial papers H1,000 Cr'). Unamortised CP discount of INR 3,863.46 Lakh is recorded under Current Assets (Note 7.2, PDF p. 122; Note 15.1, PDF p. 128), so CP carrying value in borrowings is face value INR 1,00,000.00 Lakh."
+    },
+    "top20_conc_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "Neither top-20 borrowers' share of advances/exposures nor top-20 depositors' share of deposits is printed in this FY2015-16 annual report. Note 26 (PDF pp. 132-133, printed pp. 127-128) provides NHB disclosures per circular NHB/ND/DRS/Pol-No.35/2010-11 (CRAR, Exposure to Real Estate Sector, and ALM Maturity Pattern only)."
+    }
+  },
+  "notes": "All extracted figures are standalone as at 31 March 2016 (Can Fin Homes Ltd. has no subsidiaries; PDF p. 87 / printed p. 82, item 18 'The Company has no subsidiaries'). Page numbers in the 'page' field refer to the '=== PAGE n ===' markers in docs/511196_CANFINHOMES_AR_FY2016.txt; printed report page numbers are also given in each field's note. None of the pages containing extracted data were tagged [OCR] (only PDF pages 1, 2, 3, and 147 carry [OCR]). In the source text, the character 'H' before currency figures represents the Indian Rupee symbol (₹)."
+}
