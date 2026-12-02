@@ -171,3 +171,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 03-Dec-2026: promise ground truth (L67): Neon recall 87% / 0 invented, our pipeline 47% (speaker bug). Pending agy promise prompts → v2. Cohort-2 INTELLECT flagged.
 
+- 03-Dec-2026: promise ground truth (L67): Neon recall 87% / 0 invented, our pipeline 47% (speaker bug). Pending agy promise prompts → v2. Cohort-2 INTELLECT flagged.
+
