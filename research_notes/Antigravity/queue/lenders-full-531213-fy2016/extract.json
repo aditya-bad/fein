@@ -1,0 +1,63 @@
+{
+  "lender": "531213_MANAPPURAMFINANCE",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 1.0,
+      "unit": "%",
+      "page": 13,
+      "snippet": "Manappuram's Gross NPA's stood at 1.0% and its Net NPA's was a low 0.7% in FY16.",
+      "note": "Printed as 1.0% in Key Financial Indicators (PAGE 13, report p. 10), MD&A overview chart (PAGE 36, report p. 33), and MD&A standalone 'Robust Asset Quality' chart (PAGE 38, report p. 35, alongside 3,293 standalone branches and standalone return ratios). Business Snapshot (PAGE 12, report p. 9, marked '* Consolidated') also prints '1.01% Non Performing Assets as on 31st March 2016'. Standalone financial statement Note 39(v) (PAGE 170) does not print a Gross NPA %, only Gross NPA Rs. 996.41 million (and Note 31(a) PAGES 166-167 prints Gross Loan Outstanding Rs. 103,055.98 million; 996.41 / 103,055.98 = 0.97%)."
+    },
+    "nnpa_pct": {
+      "value": 0.77,
+      "unit": "%",
+      "page": 170,
+      "snippet": "I) Net NPAs to Net Advances (%)   0.77%   0.98%",
+      "note": "Audited standalone financial statements Note 39(v) 'Movement of NPAs' (PAGE 170, report p. 167; 31-Mar-16: 0.77%, 31-Mar-15: 0.98%). Also printed rounded/truncated as 0.7% in narrative/charts on PAGES 13, 14, 36, and 38."
+    },
+    "crar_pct": {
+      "value": 24.0,
+      "unit": "%",
+      "page": 164,
+      "snippet": "CRAR (%)   24.00   25.64",
+      "note": "Audited standalone financial statements Note 28(a) 'Capital to Risk Assets Ratio' as at March 31, 2016 (PAGE 164, report p. 161; printed as 24.00%). Also cited as 24.0% / 24% on PAGES 12, 14 (labeled Standalone), 36, 40, and 53 (Board's Report). Subsidiary CRARs (24.84% for Asirvad Microfinance on PAGE 94 and 112.85% for Manappuram Home Finance on PAGE 95) are excluded."
+    },
+    "tier1_pct": {
+      "value": 23.48,
+      "unit": "%",
+      "page": 164,
+      "snippet": "CRAR - Tier I Capital (%)   23.48   25.07",
+      "note": "Tier-1 capital ratio (printed as 'CRAR - Tier I Capital (%)'; CET1 % is not printed). Audited standalone financial statements Note 28(a) as at March 31, 2016 (PAGE 164, report p. 161; Tier II Capital is 0.52%)."
+    },
+    "alm_liab_lt1y": {
+      "value": 72991.18,
+      "unit": "INR million",
+      "page": 165,
+      "snippet": "Borrowings from banks   17,392.63   3,802.63   8,080.10 18,095.39   16,123.86   4,248.85   -   -   67,743.46 | Market borrowings #   46.22   9,354.86   0.07   47.86   47.56   -   -   -   9,496.57",
+      "note": "Standalone Note 28(b) 'Asset liability management - Maturity pattern of certain items of assets and liabilities as at March 31, 2016' (PAGE 165, report p. 162; amounts in INR million). Sum of the five <=1 year buckets across Borrowings from banks (subtotal 63,494.61) and Market borrowings # (subtotal 9,496.57): [1 day to 30/31 days: 17,392.63 + 46.22 = 17,438.85] + [Over 1m to 2m: 3,802.63 + 9,354.86 = 13,157.49] + [Over 2m upto 3m: 8,080.10 + 0.07 = 8,080.17] + [Over 3m to 6m: 18,095.39 + 47.86 = 18,143.25] + [Over 6m to 1y: 16,123.86 + 47.56 = 16,171.42] = 72,991.18 INR million. Per table footnote, this RBI circular disclosure covers only certain balance sheet liability items (bank borrowings, WCDL from others, CPs, vehicle loans; debentures and subordinate debt are omitted)."
+    },
+    "alm_assets_lt1y": {
+      "value": 101035.53,
+      "unit": "INR million",
+      "page": 165,
+      "snippet": "Advances (net)   30,093.90   25,431.10   29,994.90  6,847.60   8,668.03   1,015.80   814.20   190.50 103,056.03 | Investments   -   -   -   -   -   50.00   -   3,191.92   3,241.92",
+      "note": "Standalone Note 28(b) 'Asset liability management - Maturity pattern of certain items of assets and liabilities as at March 31, 2016' (PAGE 165, report p. 162; amounts in INR million). Sum of the five <=1 year buckets across Advances (net) and Investments (all <=1y investment buckets are nil): [1 day to 30/31 days: 30,093.90] + [Over 1m to 2m: 25,431.10] + [Over 2m upto 3m: 29,994.90] + [Over 3m to 6m: 6,847.60] + [Over 6m to 1y: 8,668.03] = 101,035.53 INR million."
+    },
+    "cp_share_pct": {
+      "value": 10.61,
+      "unit": "%",
+      "page": 147,
+      "snippet": "Commercial Papers (unsecured)   9,338.57   906.14 [PAGE 147]; The Borrowings increased by 5% from Rs 83,918.5 million to Rs 88,003.4 million as at the end of March 2016 [PAGE 45]",
+      "note": "Computed from printed standalone figures (the percentage itself is not printed): Commercial Papers (unsecured) = Rs. 9,338.57 million in Note 7 'Short-term borrowings' (PAGE 147, report p. 144); Total standalone borrowings = printed as Rs. 88,003.4 million in MD&A 'Financial Review(standalone)' (PAGE 45, report p. 42), matching the exact audited Balance Sheet sum of Rs. 88,003.42 million = Long-term borrowings Rs. 11,151.34 million (Balance Sheet PAGE 129, Note 5 PAGE 140) + Short-term borrowings Rs. 67,672.41 million (Balance Sheet PAGE 129, Note 7 PAGE 147) + Current maturities of long-term borrowings Rs. 9,179.67 million (Note 5 PAGE 140, Note 8 PAGE 147). Ratio: 9,338.57 / 88,003.42 = 10.61% (identical 10.61% using printed 88,003.4). Note: NBFC Balance Sheet Schedule (PAGE 173, report p. 170) separately prints Commercial Paper inclusive of accrued interest as Rs. 9,380.49 million (no total borrowings line is printed there; un-totaled sum of Schedule item (1) borrowings is Rs. 89,594.47 million, giving 10.47%)."
+    },
+    "top20_conc_pct": {
+      "value": 0.67,
+      "unit": "%",
+      "page": 169,
+      "snippet": "i) Concentration of Advances: Total advances to twenty largest borrowers 2,419.41; Percentage of advances to twenty largest borrowers to total advances of the Company 0.67% | ii) Concentration of Exposures: Total exposure to twenty largest borrowers/customers 492.79; Percentage of exposures to twenty largest borrowers/customers to total exposure of the Company on borrowers/customers 0.48%",
+      "note": "Top-20 borrowers' share of total advances (0.67%) from audited standalone Note 39(i) 'Concentration of Advances' as at March 31, 2016 (PAGE 169, report p. 166; Rs. 2,419.41 million). Note 39(ii) 'Concentration of Exposures' on the same page also prints top-20 borrowers/customers' share of total exposure as 0.48% (Rs. 492.79 million). Manappuram Finance is a non-deposit taking NBFC (stopped accepting public deposits in 2007, Board's Report item 24, PAGE 53), so there is no top-20 depositors disclosure."
+    }
+  },
+  "notes": "All extracted values are standalone Manappuram Finance Limited figures as at 31 March 2016 from docs/531213_MANAPPURAMFINANCE_AR_FY2016.txt. Page numbers in 'page' refer to the '=== PAGE n ===' markers in the text file (printed report page numbers, which are 3 lower in the financial statements, are noted in each field's note). None of the pages cited are tagged [OCR]. Monetary units in standalone financial statements and ALM tables are in millions of Indian Rupees (INR million)."
+}
