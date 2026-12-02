@@ -1,0 +1,16 @@
+Extracted the FY2018 standalone values as at 31 March 2018 from [511196_CANFINHOMES_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j29d98ca5cd/docs/511196_CANFINHOMES_AR_FY2018.txt) (Note 28k on PDF page 149 confirms AS 21 Consolidated Financial Statements is not applicable; none of the cited pages are `[OCR]`) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j29d98ca5cd/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Verification |
+|---|---:|---|---:|---|
+| `gnpa_pct` | **0.43** | `%` | 21 (also 9, 33, 38) | Operational & Financial Highlights (`ii. Gross NPA % ... 0.43%`, p. 21) and Directors' Report §3d (p. 38); matches Note 28n(vi) / Note 14.3 (₹6,748.51 lakh / ₹1,574,299.19 lakh = 0.4287%). |
+| `nnpa_pct` | **0.20** | `%` | 151 (also 3, 9, 21) | Note 28n(vi) Movement of NPAs (`1 Net NPAs to Net Advances (%) 0.20`). |
+| `crar_pct` | **19.08** | `%` | 147 (also 22, 42) | Note 28a (`i) CRAR (%) 19.08%`). |
+| `tier1_pct` | **16.96** | `%` | 147 | Note 28a (`ii) CRAR – Tier I Capital (%) 16.96%`; reported as **Tier-1 Capital %** (not CET1). |
+| `alm_liab_lt1y` | **520,231.10** | `INR Lakh` | 148 | Note 28g ALM table (`H in Lakh`). Bucket totals added (≤1Y): `[1–14d]` 1,106.32 + `[15–30d]` 20,361.46 + `[30–60d]` 32,129.26 + `[>2M=3M]` 37,929.92 + `[>3M=6M]` 167,008.46 + `[>6M=12M]` 261,695.68 = **520,231.10 INR Lakh** (₹5,202.31 Cr). |
+| `alm_assets_lt1y` | **169,697.18** | `INR Lakh` | 148 | Note 28g ALM table (`H in Lakh`). Bucket totals added (≤1Y): `[1–14d]` 5,693.74 + `[15–30d]` 4,457.41 + `[30–60d]` 12,493.50 + `[>2M=3M]` 13,366.82 + `[>3M=6M]` 42,050.53 + `[>6M=12M]` 91,635.18 = **169,697.18 INR Lakh** (₹1,696.97 Cr). |
+| `cp_share_pct` | **14.91** | `%` | 136 (CP) / 21, 34, 91, 123, 133, 136, 137 (Borrowings) | Printed CP carrying value: **₹207,561.56 lakh** (Note 7, p. 136; also ₹2,075.62 Cr in Directors' Report §7c, p. 40; maturity/face value ₹215,000.00 lakh in Note 7.3, p. 136). Printed Total Borrowings: **₹13,924.75 Cr** (Highlights p. 21 & MD&A p. 34; MGT-9 p. 91 principal ₹1,39,24,74,64,975), reconciling identically to Balance Sheet Long Term Borrowings ₹872,125.34 lakh (p. 123 / Note 5 p. 133) + Short Term Borrowings ₹324,535.17 lakh (p. 123 / Note 7 p. 136) + Current maturities of LT debts ₹195,814.14 lakh (Note 9, p. 137) = **₹1,392,474.65 lakh**. Share = 207,561.56 / 1,392,474.65 = **14.91%**. |
+| `top20_conc_pct` | **0.23** | `%` | 150 | **Top-20 borrowers' share of Total Advances** (Note 28n(ii), ₹3,686.00 lakh, **0.23%**) — identically **0.23%** of Total Exposure including off-balance sheet exposure (Note 28n(iii), ₹3,686.00 lakh). Also printed on p. 150: **top-20 depositors' share of Total Public Deposits = 25.97%** (Note 28n(i), ₹6,158.83 lakh). |
+
+--stderr--

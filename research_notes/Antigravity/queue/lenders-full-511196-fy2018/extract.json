@@ -1,0 +1,63 @@
+{
+  "lender": "511196_CANFINHOMES",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 0.43,
+      "unit": "%",
+      "page": 21,
+      "snippet": "ii. Gross NPA %   0.71%   0.39%   0.21%   0.17%   0.19%   0.21%   0.43%",
+      "note": "Standalone as at 31 March 2018 (PDF page 21 / report page 18, Operational and Financial Highlights, 2017-18 column). Also printed on PDF page 9 (report page 06: 'GNPA (%) 0.43'), PDF page 33 (report page 30, MD&A: 'Gross NPA as on March 31, 2018 stood at H67 Crore (0.43%)' and '3. Gross NPA continues to remain low at 0.43%.'), and PDF page 38 (report page 35, Directors' Report 3d: 'The gross NPA percentage as on March 31, 2018 stood at 0.43% compared to 0.21% as on March 31, 2017.'). Cross-checks with audited Note 28n(vi) (PDF page 151, Gross NPA ₹6,748.51 lakh) / Note 14.3 (PDF page 141, Total Loans ₹1,574,299.19 lakh) = 0.4287%."
+    },
+    "nnpa_pct": {
+      "value": 0.20,
+      "unit": "%",
+      "page": 151,
+      "snippet": "1 Net NPAs to Net Advances (%)   0.20   0.00",
+      "note": "Standalone audited NHB disclosure as at 31 March 2018 (PDF page 151 / report page 148, Note 28n(vi) Movement of NPAs; Current Year FY2017-18 = 0.20%, Previous Year FY2016-17 = 0.00%). Also printed on PDF page 3 ('0.20% Net Non-Performing Assets (NPA)'), PDF page 9 ('Net NPA (%) 0.20'), and PDF page 21 (report page 18: 'iii. Net NPA % ... 0.20%'). Cross-checks with Net NPA ₹3,161.68 lakh / Net Advances ₹1,570,712.36 lakh = 0.2013%."
+    },
+    "crar_pct": {
+      "value": 19.08,
+      "unit": "%",
+      "page": 147,
+      "snippet": "i) CRAR (%)   19.08%   18.50%",
+      "note": "Standalone audited NHB disclosure as at 31 March 2018 (PDF page 147 / report page 144, Note 28a Capital to Risk Assets Ratio (CRAR); Current Year FY2017-18 = 19.08%, Previous Year FY2016-17 = 18.50%; sum of Tier I 16.96% + Tier II 2.12%). Also printed on PDF page 22 (report page 19, Highlights row 42, Note 5: after considering dividend cost in Net Owned Funds) and PDF page 42 (report page 39, Directors' Report Section 10)."
+    },
+    "tier1_pct": {
+      "value": 16.96,
+      "unit": "%",
+      "page": 147,
+      "snippet": "ii) CRAR – Tier I Capital (%)   16.96%   16.01%",
+      "note": "Printed as Tier-1 Capital % ('CRAR – Tier I Capital (%)'), not CET1 % (CET1 is not reported by NHB-regulated HFCs). Standalone audited NHB disclosure as at 31 March 2018 (PDF page 147 / report page 144, Note 28a; Current Year FY2017-18 = 16.96%, Previous Year FY2016-17 = 16.01%)."
+    },
+    "alm_liab_lt1y": {
+      "value": 520231.10,
+      "unit": "INR Lakh",
+      "page": 148,
+      "snippet": "Maturity Pattern of Certain items of Assets & Liabilities as on March 31, 2018 (H in Lakh) | Liabilities <=1Y: Borrowings from Banks [-, -, 1,071.00, 2,236.00, 37,301.00, 90,344.19]; Borrowings from NHB [-, -, -, -, 8,648.95, 17,294.90]; Deposits [1,106.32, 361.46, 1,284.26, 1,030.92, 2,884.51, 4,105.59]; NCD/CP [-, 20,000.00, 29,774.00, 34,663.00, 118,174.00, 149,951.00]; Foreign Currency Liabilities [-]",
+      "note": "Sum of all Liabilities maturing within 1 year (buckets 1-14 days through >6M =12M) from Note 28g Asset Liability Management (PDF page 148 / report page 145), unit INR Lakh ('H in Lakh' in PDF font). Bucket totals added: [1-14 days] 1,106.32 + [15-30 days] 20,361.46 + [30-60 days] 32,129.26 + [>2M =3M] 37,929.92 + [>3M =6M] 167,008.46 + [>6M =12M] 261,695.68 = 520,231.10 INR Lakh (INR 5,202.31 Crore). Equivalent sum by row: Borrowings from Banks 130,952.19 + Borrowings from NHB 25,943.85 + Deposits 10,773.06 + NCD/CP 352,562.00 + Foreign Currency Liabilities 0.00 = 520,231.10 INR Lakh."
+    },
+    "alm_assets_lt1y": {
+      "value": 169697.18,
+      "unit": "INR Lakh",
+      "page": 148,
+      "snippet": "Assets <=1Y (H in Lakh): Advances [5,693.74, 4,457.41, 12,493.50, 13,346.82, 41,155.53, 90,973.71]; Investments [-, -, -, 20.00, 895.00, 661.47]; Foreign Currency Assets [-]",
+      "note": "Sum of all Assets maturing within 1 year (buckets 1-14 days through >6M =12M) from Note 28g Asset Liability Management (PDF page 148 / report page 145), unit INR Lakh ('H in Lakh' in PDF font). Bucket totals added: [1-14 days] 5,693.74 + [15-30 days] 4,457.41 + [30-60 days] 12,493.50 + [>2M =3M] 13,366.82 + [>3M =6M] 42,050.53 + [>6M =12M] 91,635.18 = 169,697.18 INR Lakh (INR 1,696.97 Crore). Equivalent sum by row: Advances 168,120.71 + Investments 1,576.47 + Foreign Currency Assets 0.00 = 169,697.18 INR Lakh."
+    },
+    "cp_share_pct": {
+      "value": 14.91,
+      "unit": "%",
+      "page": 136,
+      "snippet": "Commercial Paper (Refer Note 7.3)   207,561.56   232,061.75 [page 136, H in Lakh]; 5   Borrowings (H in Crore) ... 13924.75 [page 21]",
+      "note": "CP share % is not directly printed; computed from printed audited figures: CP carrying value INR 207,561.56 lakh (Note 7 Short Term Borrowings, PDF page 136 / report page 133; also printed as INR 2,075.62 crore in Directors' Report 7c, PDF page 40 / report page 37) divided by Total Borrowings INR 1,392,474.65 lakh = 14.9059% (14.91%). Printed Total Borrowings: INR 13,924.75 crore on PDF page 21 (report page 18, Operational and Financial Highlights) and PDF page 34 (report page 31, MD&A 'Loan funds'), INR 1,39,24,74,64,975 (Principal) in MGT-9 Section VI Indebtedness on PDF page 91 (report page 88), reconciling identically to Balance Sheet Long Term Borrowings INR 872,125.34 lakh (PDF page 123 / Note 5 page 133) + Short Term Borrowings INR 324,535.17 lakh (PDF page 123 / Note 7 page 136) + Current maturities of Long term debts INR 195,814.14 lakh (Note 9, PDF page 137) = INR 1,392,474.65 lakh. Note 7.3 (PDF page 136) also discloses CP maturity/face value of INR 215,000.00 lakh (gross of unamortised discount)."
+    },
+    "top20_conc_pct": {
+      "value": 0.23,
+      "unit": "%",
+      "page": 150,
+      "snippet": "Percentage of Loans & Advances to twenty largest borrowers to Total Advances of the HFC   0.23%   0.32%",
+      "note": "Top-20 borrowers' share of Total Advances (Note 28n(ii), INR 3,686.00 lakh, 0.23%; Previous Year 0.32%), and identically top-20 borrowers'/customers' share of Total Exposure including off-balance sheet exposure (Note 28n(iii), INR 3,686.00 lakh, 0.23%; Previous Year 0.32%), both on PDF page 150 (report page 147). On the same page (PDF page 150), Note 28n(i) also prints top-20 depositors' share of Total Public Deposits as 25.97% (INR 6,158.83 lakh; Previous Year 26.98%)."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2018 for Can Fin Homes Limited (Note 28k on PDF page 149 confirms AS 21 Consolidated Financial Statements is not applicable). Page numbers in 'page' refer to the '=== PAGE n ===' markers in docs/511196_CANFINHOMES_AR_FY2018.txt (which are +3 relative to the printed report page numbers). None of the cited pages are tagged [OCR] (only cover page 2 has [OCR]). The character 'H' in the extracted text represents the Indian Rupee symbol (₹) from the source PDF font."
+}
