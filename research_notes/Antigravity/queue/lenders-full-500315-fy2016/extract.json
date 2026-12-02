@@ -1,0 +1,63 @@
+{
+  "lender": "500315_ORIENTALBANKOFCOMM",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 9.57,
+      "unit": "%",
+      "page": 170,
+      "snippet": "Total (A+B) 153639.38 14701.78 9.57% 148039.02 7666.22 5.18%",
+      "note": "Standalone Gross NPAs to Gross Advances as on 31.03.2016 (Schedule 18, Note 13(e) Sector-wise Advances, PDF page 170 / printed page 167; Gross NPAs INR 14,701.78 crore / Gross Advances INR 153,639.38 crore = 9.57%; FY2015: 5.18%). Also printed verbatim on PDF page 35 / printed page 32 (MD&A Section 8 Recovery: 'Gross NPA ratio has increased from 5.18% to 9.57%'), PDF page 5 / printed page 2 (MD & CEO's Message), and PDF page 56 / printed page 53 (Pillar III DF-3 Section 3.7)."
+    },
+    "nnpa_pct": {
+      "value": 6.70,
+      "unit": "%",
+      "page": 35,
+      "snippet": "Gross NPA ratio has increased from 5.18% to 9.57% and Net NPA ratio has also increased from 3.34% to 6.70%.",
+      "note": "Standalone Net NPAs to Net Advances as on 31.03.2016 (MD&A Section 8 Recovery, PDF page 35 / printed page 32; Net NPA = INR 9,932.15 crore; FY2015: 3.34%). Also printed in audited Schedule 18, Note 9 Asset Quality on PDF page 160 / printed page 157 ('6.70% 3.34%', Net NPA closing balance INR 9,932.15 crore), PDF page 5 / printed page 2 (MD & CEO's Message), and PDF page 56 / printed page 53 (Pillar III DF-3 Section 3.7)."
+    },
+    "crar_pct": {
+      "value": 11.76,
+      "unit": "%",
+      "page": 49,
+      "snippet": "The total capital adequacy ratio of the Bank on standalone basis as on March 31st 2016 is 11.76% with Tier-1 capital adequacy ratio of 9.10%.",
+      "note": "Standalone Capital Adequacy Ratio (CRAR) under Basel III as on 31.03.2016 (Pillar III DF-2 Capital Adequacy, PDF page 49 / printed page 46; FY2015: 11.41%). Also printed in audited Schedule 18, Note 6 Capital on PDF page 151 / printed page 148 ('11.76% 11.41%'), Directors' Report on PDF page 22 / printed page 19 ('under Basel III guidelines stood at 11.76%'), MD&A on PDF page 36 / printed page 33, MD & CEO's Message on PDF page 5 / printed page 2, and Pillar III DF-11 on PDF page 76 / printed page 73 (Total Capital INR 19,825.22 crore / Total RWA INR 168,598.94 crore = 11.76%). Note: Directors' Report (PDF page 22 / printed page 19) also separately prints Basel II CRAR as 12.80% (FY2015: 12.28%)."
+    },
+    "tier1_pct": {
+      "value": 9.10,
+      "unit": "%",
+      "page": 49,
+      "snippet": "The total capital adequacy ratio of the Bank on standalone basis as on March 31st 2016 is 11.76% with Tier-1 capital adequacy ratio of 9.10%.",
+      "note": "Tier-1 Capital Adequacy Ratio (Basel III, standalone) as on 31.03.2016 (Pillar III DF-2, PDF page 49 / printed page 46; FY2015: 8.73%). Also printed in audited Schedule 18, Note 6 Capital on PDF page 151 / printed page 148 ('9.10% 8.73%'), MD&A on PDF page 36 / printed page 33 ('Total Tier I ratio at 9.10% as on 31.03.2016'), MD & CEO's Message on PDF page 5 / printed page 2, and Pillar III DF-11 on PDF page 76 / printed page 73 (Tier-1 Capital INR 15,341.39 crore / Total RWA INR 168,598.94 crore = 9.10%). CET1 ratio is also separately printed as 8.52% (FY2015: 8.09%) on PDF page 151 (Schedule 18 Note 6), PDF page 50 (DF-2), and PDF page 76 (DF-11: CET1 INR 14,368.51 crore / RWA INR 168,598.94 crore)."
+    },
+    "alm_liab_lt1y": {
+      "value": 146421,
+      "unit": "INR crore",
+      "page": 165,
+      "snippet": "Deposits 2068 7264 5324 11318 19062 21112 27822 50740 ... 208915; Borrowings 3 306 113 500 225 225 0 339 ... 7897",
+      "note": "Sum of Deposits and Borrowings maturing within 1 year across the first 8 maturity buckets (Day 1 to Over 6 months to 1 year) from Schedule 18, Note 11 Maturity Pattern of certain items of Assets and Liabilities (PDF page 165 / printed page 162, unit verified as INR crore against Balance Sheet totals and Pillar III DF-3 Section 3.6 on PDF page 56). Deposits (<=1y) = 2068 (Day 1) + 7264 (2-7d) + 5324 (8-14d) + 11318 (15-30d) + 19062 (31d-2m) + 21112 (>2m-3m) + 27822 (>3m-6m) + 50740 (>6m-1y) = 144,710 INR crore (total Deposits = 208,915 INR crore). Borrowings (<=1y) = 3 (Day 1) + 306 (2-7d) + 113 (8-14d) + 500 (15-30d) + 225 (31d-2m) + 225 (>2m-3m) + 0 (>3m-6m) + 339 (>6m-1y) = 1,711 INR crore (total Borrowings = 7,897 INR crore). Combined bucket totals (Deposits + Borrowings): Day 1 = 2,071; 2-7d = 7,570; 8-14d = 5,437; 15-30d = 11,818; 31d-2m = 19,287; >2m-3m = 21,337; >3m-6m = 27,822; >6m-1y = 51,079; Total = 146,421 INR crore. Memorandum row 'Foreign Currency liabilities' (<=1y = 379 + 797 + 91 + 1436 + 102 + 743 + 1740 + 1050 = 6,338 INR crore; total 6,748 INR crore) is excluded to avoid double-counting since Deposits (208,915) and Borrowings (7,897) already match 100% of total Balance Sheet Deposits (INR 208,914.82 crore) and Borrowings (INR 7,897.42 crore); mechanically adding it would yield 152,759 INR crore."
+    },
+    "alm_assets_lt1y": {
+      "value": 65204,
+      "unit": "INR crore",
+      "page": 165,
+      "snippet": "Loan & Advances 5282 1564 1657 9234 4797 6379 12105 13906 ... 153639; Investments 1650 2383 1180 1608 708 727 334 1690 ... 65805",
+      "note": "Sum of Loan & Advances and Investments maturing within 1 year across the first 8 maturity buckets (Day 1 to Over 6 months to 1 year) from the same Schedule 18, Note 11 Maturity Pattern table (PDF page 165 / printed page 162, unit: INR crore). Loan & Advances (<=1y) = 5282 (Day 1) + 1564 (2-7d) + 1657 (8-14d) + 9234 (15-30d) + 4797 (31d-2m) + 6379 (>2m-3m) + 12105 (>3m-6m) + 13906 (>6m-1y) = 54,924 INR crore (total Loan & Advances = 153,639 INR crore). Investments (<=1y) = 1650 (Day 1) + 2383 (2-7d) + 1180 (8-14d) + 1608 (15-30d) + 708 (31d-2m) + 727 (>2m-3m) + 334 (>3m-6m) + 1690 (>6m-1y) = 10,280 INR crore (total Investments = 65,805 INR crore). Combined bucket totals (Loan & Advances + Investments): Day 1 = 6,932; 2-7d = 3,947; 8-14d = 2,837; 15-30d = 10,842; 31d-2m = 5,505; >2m-3m = 7,106; >3m-6m = 12,439; >6m-1y = 15,596; Total = 65,204 INR crore. Cross-verified against unrounded Pillar III DF-3 Section 3.6 (PDF page 56 / printed page 53, in INR crore): Loan & Advances <=1y = 54,924.16 crore, Investments <=1y = 10,279.69 crore (sum = 65,203.85 crore). Memorandum row 'Foreign Currency assets' (<=1y = 578 + 864 + 82 + 963 + 411 + 679 + 1910 + 1021 = 6,508 INR crore; total 6,598 INR crore) is excluded to avoid double-counting since Loan & Advances (153,639) and Investments (65,805) already match 100% of Gross Advances (INR 153,639.38 crore) and Gross Investments (INR 65,805.00 crore); mechanically adding it would yield 71,712 INR crore."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "7897,41,61 (Balance Sheet p. 133 & Schedule 4 Borrowings p. 136, in INR thousands = INR 7,897.42 crore); Commercial Paper borrowing: not in document",
+      "note": "Commercial Paper issued/borrowed by the Bank is not in document (Indian scheduled commercial banks do not issue CP). Total Borrowings as on 31.03.2016 IS printed: 7897,41,61 (INR in thousands, i.e., INR 7,897.42 crore; FY2015: 6545,01,54 thousand) on the Balance Sheet (PDF page 133 / printed page 130) and Schedule 4 Borrowings (PDF page 136 / printed page 133), and as 7,897.42 INR crore in DF-12 (PDF pages 83-84) and 7,897 INR crore in ALM Note 11 (PDF page 165). Schedule 4 (PDF page 136) breaks Total Borrowings into Borrowings in India of 7334,24,86 thousand (INR 7,334.25 crore, including Perpetual Debt Instruments / Tier I Bonds of INR 1,350.00 crore and Debt Capital Instruments / Tier II Bonds of INR 5,225.00 crore) and Borrowings outside India of 563,16,75 thousand (INR 563.17 crore), with no Commercial Paper borrowing line. Note: the only CP amount printed in the report is INR 1,642.98 crore on PDF page 155 / printed page 152 (Schedule 18, Note 7(b)(i) footnote 4: 'Total investment in unlisted securities include exempted investments in CD `2607.38 crore, CP ` 1642.98 crore'), which is an investment asset held by the Bank, not a borrowing."
+    },
+    "top20_conc_pct": {
+      "value": 9.60,
+      "unit": "%",
+      "page": 168,
+      "snippet": "b. Concentration of Advances ... 14746.93 24210.72 ... 9.60% 12.27%",
+      "note": "Top-20 borrowers' share of total advances = 9.60% as on 31.03.2016 (Schedule 18, Note 13(b) Concentration of Advances, PDF page 168 / printed page 165; Total Advances to twenty largest borrowers = INR 14,746.93 crore / Gross Advances INR 153,639.38 crore = 9.60%; FY2015: 12.27% / INR 24,210.72 crore). The other two top-20 concentration ratios are also printed in Schedule 18 Note 13: (1) Top-20 borrowers' share of total exposure (Note 13(c) Concentration of Exposure, PDF page 169 / printed page 166) = 13.02% (INR 28,571.35 crore; FY2015: 12.10% / INR 25,893.76 crore); (2) Top-20 depositors' share of total deposits (Note 13(a) Concentration of Deposits, PDF page 168 / printed page 165) = 12.21% (INR 25,499.43 crore / Total Deposits INR 208,914.82 crore = 12.21%; FY2015: 12.06% / INR 24,595.00 crore)."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2016 from Oriental Bank of Commerce Annual Report FY2015-16 (docs/500315_ORIENTALBANKOFCOMM_AR_FY2016.txt). The Bank has no subsidiaries (explicitly stated on PDF page 174 / printed page 171: 'The Bank is not having any subsidiary') and reports standalone financial statements only. Page numbers in the 'page' field refer to the '=== PAGE n ===' markers in the text file; printed Annual Report page numbers are also cited in each field's 'note' (offset is generally -3 pages from PDF page numbers). None of the pages used for the extracted values are tagged [OCR]."
+}
