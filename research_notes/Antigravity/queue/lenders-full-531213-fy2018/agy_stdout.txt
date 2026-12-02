@@ -1,0 +1,14 @@
+Extracted all standalone FY2018 (as at 31 March 2018) values from [531213_MANAPPURAMFINANCE_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jb78d84b547/docs/531213_MANAPPURAMFINANCE_AR_FY2018.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jb78d84b547/extract.json). None of the cited pages are `[OCR]`-tagged. Page numbers below follow the `=== PAGE n ===` markers.
+
+| Field | Value | Unit | Page | Source / Key Notes |
+| --- | ---: | --- | ---: | --- |
+| `gnpa_pct` | `0.5` | `%` | 19 | Printed under `ASSET QUALITY METRICS` (`Gross NPA (%) 2017-18 0.5`; also Page 28 `0.5% Gross NPA`). Cross-checks to standalone closing Gross NPAs Rs. 694.58 mn (Note 40(v), Page 176) / Gross Loan Portfolio Rs. 129,233.84 mn (Note 32(A), Page 171) = 0.54%. |
+| `nnpa_pct` | `0.33` | `%` | 176 | Standalone Note 40(v) `Movement of NPAs`: `Net NPAs to Net Advances (%) 0.33%` (printed rounded as `0.3%` on Pages 19 and 28). |
+| `crar_pct` | `26.98` | `%` | 169 | Standalone Note 29(a) `Capital to Risk Assets Ratio`: `CRAR (%) 26.98` (also Pages 19, 24, 45, 46). Board's Report Section 26 (Page 68) prints `26.60%`. |
+| `tier1_pct` | `26.59` | `%` | 169 | Standalone Note 29(a): `CRAR - Tier I Capital (%) 26.59` (Tier-1 ratio; CET1 not printed for NBFCs; Tier II is `0.39%`). |
+| `alm_liab_lt1y` | `90,136.12` | `INR million` | 169 | Note 29(b) ALM table (`<= 1 year` buckets across Borrowings from banks + Foreign Currency liabilities + Market borrowings): 1–30/31d `3,910.81` + >1–2m `33,037.61` + >2–3m `37,464.70` + >3–6m `7,143.80` + >6m–1y `8,579.20` = `90,136.12`. |
+| `alm_assets_lt1y` | `120,135.34` | `INR million` | 169 | Note 29(b) ALM table (`<= 1 year` buckets across Advances (net) + Investments): 1–30/31d `33,554.54` + >1–2m `31,661.20` + >2–3m `46,211.20` + >3–6m `6,131.60` + >6m–1y `2,576.80` = `120,135.34`. |
+| `cp_share_pct` | `28.27` | `%` | 152 | Standalone Commercial Papers Rs. `28,952.90` mn (Note 7, Page 152) / Total Borrowings Rs. `102,406.42` mn (LT `13,785.91` on Pages 135/146 + ST `77,975.10` on Pages 135/152 + Current maturities `10,645.41` on Pages 146/153; also matches ALM table total on Page 169). Matches Page 8 Liability side chart (`Commercial Paper 28%`). |
+| `top20_conc_pct` | `3.31` | `%` | 175 | Standalone Note 40(ii) `Concentration of Exposures`: top-20 borrowers/customers' share of total exposure = `3.31%` (Rs. `4,282.66` mn / Rs. `129,233.84` mn). Note 40(i) `Concentration of Advances` on the same page prints `0.77%` (Rs. `4,845.00` mn). Non-deposit-taking NBFC (Page 68). |
+
+--stderr--
