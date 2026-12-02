@@ -1,0 +1,16 @@
+Extracted all printed FY2016 (as at 31 March 2016, standalone; the Bank has no subsidiaries per Table DF-1, p. 110) figures from [532191_STATEBANKOFTRAVANC_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jd2e638cd05/docs/532191_STATEBANKOFTRAVANC_AR_FY2016.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jd2e638cd05/extract.json). No pages in the document are tagged `[OCR]`.
+
+### Summary of Extracted Values
+
+| Field | Value | Unit | Page | Source / Key Details |
+|---|---:|---|---:|---|
+| `gnpa_pct` | `4.78` | `%` | 114 | Table DF-3, item (h) *NPA Ratios*: `Gross NPA to Gross Advance 4.78` (also p. 12, Section 2.18 and p. 79, Note 10.9: `3,199.96 / 67,004.42` ₹ crore). |
+| `nnpa_pct` | `2.77` | `%` | 59 | Schedule 18, Note 4.1 *Non-Performing Assets*: `i. Net NPAs to Net Advances (%) 2.77` (also pp. 12, 114, 155). |
+| `crar_pct` | `11.60` | `%` | 52 | Schedule 18, Note 1.1 *Capital Adequacy Ratio* (Basel III): `iv) Total Capital ratio (CRAR) 11.60%` (also pp. 9, 112, 130, 155; Basel II CRAR separately printed as `12.50%` on pp. 9, 155). |
+| `tier1_pct` | `9.19` | `%` | 52 | Schedule 18, Note 1.1 (Basel III): **Tier 1 capital ratio** `9.19%` (also pp. 112, 130, 155; CET1 ratio separately printed as `8.90%` on pp. 52, 112, 130). |
+| `alm_liab_lt1y` | `17576.46` | `INR Crore` | 63 | Schedule 18, Note 6 *ALM Maturity Pattern*: Deposits (`480.36 + 1091.89 + 1026.65 + 879.82 + 1428.92 + 1449.94 + 3580.34 + 7638.54 = 17576.46`) + Borrowings (`0.00` across all 8 buckets ≤ 1 year). Excludes overlapping memo row *Foreign Currency Liabilities* (`1232.74` ≤ 1 year) to avoid double-counting with total Balance Sheet Deposits (`101118.80`). |
+| `alm_assets_lt1y` | `45798.84` | `INR Crore` | 63 | Same ALM table (p. 63): Advances (`147.08 + 408.23 + 500.69 + 2584.42 + 4284.06 + 5245.30 + 4917.89 + 12163.36 = 30251.03`) + Investments (`7161.81 + 191.65 + 460.17 + 496.19 + 1829.23 + 1829.23 + 1498.27 + 2081.26 = 15547.81`). Excludes overlapping memo row *Foreign Currency Assets* (`3382.28` ≤ 1 year). (Pillar 3 Table B on p. 116, assets-only including Cash/RBI/Bank balances, totals `49222.19` ₹ crore ≤ 1 year.) |
+| `cp_share_pct` | `"not in document"` | `%` | 39 | No Commercial Paper borrowing amount is printed in the report (CP is only mentioned on the investment/asset side on pp. 45 and 134). Total Borrowings is printed as `29,494,375` ₹ thousand on p. 36 (Balance Sheet) and p. 39 (Schedule 4: `8,844,375` Other Institutions & Agencies + `20,650,000` Capital Instruments), and as `2,949.44` ₹ crore on pp. 63 and 133. |
+| `top20_conc_pct` | `13.24` | `%` | 78 | Schedule 18, Note 10.8 *Concentration of Advances\**: **top-20 borrowers' share of total advances** (`13.24%`, ₹11,258.99 crore). Also printed on p. 78: top-20 borrowers' share of total exposures `9.38%` (₹11,401.26 crore) and top-20 depositors' share of total deposits `7.86%` (₹7,943.03 crore; also p. 84). |
+
+--stderr--
