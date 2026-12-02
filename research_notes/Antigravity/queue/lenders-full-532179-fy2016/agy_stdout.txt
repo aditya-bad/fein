@@ -1,0 +1,14 @@
+Extracted the FY2016 standalone figures as at 31 March 2016 from [532179_CORPORATIONBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j28b6d6f147/docs/532179_CORPORATIONBANK_AR_FY2016.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j28b6d6f147/extract.json).
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Summary / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | `9.98` | `%` | 154 (printed p. 147) | Gross NPAs to Gross Advances (Schedule 18, Note A.4.2; Gross NPAs ₹14,544.25 cr). |
+| `nnpa_pct` | `6.53` | `%` | 154 (printed p. 147) | Net NPAs to Net Advances (Schedule 18, Note A.4.2; Net NPAs ₹9,160.14 cr). |
+| `crar_pct` | `10.56` | `%` | 147 (printed p. 140) | Basel III Total Capital ratio (CRAR), Schedule 18, Note A.1.0(c). (Basel II CRAR also printed as `10.88%`.) |
+| `tier1_pct` | `7.93` | `%` | 147 (printed p. 140) | **Tier-1 capital ratio (Basel III)**, Schedule 18, Note A.1.0(c). (Basel III CET1 is also printed as `7.27%`; Basel II Tier-1 is `7.33%`, CET1 `6.45%`.) |
+| `alm_liab_lt1y` | `98612.93` | `INR crore` | 160 (printed p. 153) | Deposits (`91,070.60`) + Borrowings (`7,542.33`) maturing ≤1Y (Schedule 18, Note A.6.0, first table). Bucket totals (INR cr): Day 1 `1,962.36`, 2–7D `9,472.71`, 8–14D `3,210.84`, 15–28D `3,234.40`, 29D–3M `18,384.08`, >3M–6M `17,618.52`, >6M–1Y `44,730.02`. Excludes memorandum Foreign Currency Liabilities (`2,111.62` cr ≤1Y) to avoid double-counting. |
+| `alm_assets_lt1y` | `76647.33` | `INR crore` | 160 (printed p. 153) | Net Loans & Advances (`38,964.63`) + Investments (`37,682.70`) maturing ≤1Y (Schedule 18, Note A.6.0, first table). Bucket totals (INR cr): Day 1 `17,744.28`, 2–7D `7,067.29`, 8–14D `2,925.70`, 15–28D `4,013.59`, 29D–3M `14,716.24`, >3M–6M `11,314.55`, >6M–1Y `18,865.68`. Excludes memorandum Foreign Currency Assets (`6,753.13` cr ≤1Y) to avoid double-counting. |
+| `cp_share_pct` | `"not in document"` | `%` | 129 (printed p. 122) | No commercial paper borrowing is printed in Schedule 4 – Borrowings (banks in India do not issue CP). Printed Standalone Total Borrowings = `₹13112,19,44` thousand (`₹13,112.19 crore`, pages 125 & 129). Note: the `₹122,16,57` thousand (`₹122.17 cr`) "Commerical Paper" on page 131 (Schedule 8 – Investments) is an investment asset, not a borrowing. |
+| `top20_conc_pct` | `20.69` | `%` | 177 (printed p. 170) | **Top-20 borrowers' share of total advances** (`₹35,975.33 cr`, Schedule 18, Note C.8(b)). Also printed: top-20 borrowers' share of total exposures `18.89%` (p. 178, Note C.8(c)) and top-20 depositors' share of total deposits `16.91%` (p. 177, Note C.8(a)). |
+
+--stderr--
