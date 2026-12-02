@@ -1,0 +1,14 @@
+Extracted all requested FY2018 (as at 31 March 2018, standalone) metrics from [511766_MUTHOOTCAPITALSERV_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j8b7c9f6a20/docs/511766_MUTHOOTCAPITALSERV_AR_FY2018.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j8b7c9f6a20/extract.json). None of the source pages were `[OCR]`-tagged, and Muthoot Capital Services Limited has no subsidiaries/JVs/associates (page 25, Section 6).
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Notes |
+|---|---:|---|---:|---|
+| `gnpa_pct` | **4.59** | `%` | 16 | 5-Year Summary table (`GNPA (%) 4.59` with superscript footnote `4` for 3-month norm; printed report p. 9) |
+| `nnpa_pct` | **3.02** | `%` | 133 | RBI Disclosure Note 10.L.vi `Net NPAs to Net Advances (%) 3.02%` (also p. 16 as `3.02` with footnote `4`) |
+| `crar_pct` | **22.04** | `%` | 125 | RBI Disclosure Note 10.1.A `Capital to Risk Weighted Asset Ratio (%) 22.04%` (also pp. 16, 21, 22, 58) |
+| `tier1_pct` | **19.69** | `%` | 125 | Tier-1 capital (`Capital to Risk Weighted Asset Ratio - Tier I Capital (%) 19.69%`; CET1 not separately printed; also pp. 22, 58) |
+| `alm_liab_lt1y` | **13,575,841** | `INR thousands` | 129 | Note 10.1.E Borrowings Total (incl. accrued interest): `1,039,442 + 75,578 + 1,121,469 + 4,515,252 + 6,824,100` (₹1,357.58 crore) |
+| `alm_assets_lt1y` | **10,886,398** | `INR thousands` | 129 | Note 10.1.E Total Assets (Advances + Investments, incl. accrued interest): `2,056,520 + 823,884 + 865,570 + 2,530,959 + 4,609,465` (₹1,088.64 crore) |
+| `cp_share_pct` | **10.1** | `%` | 58 | Printed directly in MD&A Borrowing Profile (excl. interest accrued, pp. 58–59): CP `₹14,523 lakhs` / Total Borrowings `₹144,452 lakhs`. Audited FS CP is `1,452,309` INR thousands (pp. 104, 105, 129, 134); Total Borrowings incl. interest accrued is `14,588,176` INR thousands (pp. 129, 134; 9.96% if computed on that basis) |
+| `top20_conc_pct` | **11.16** | `%` | 132 | Top-20 borrowers' share of Total Advances (Note 10.L.ii) and Total Exposures (Note 10.L.iii), both `11.16%` (`2,137,705` INR thousands). Top-20 depositors' share of Total Deposits (Note 10.L.i, p. 131) is separately printed as `7.81%` (`68,773` INR thousands) |
+
+--stderr--
