@@ -1,0 +1,16 @@
+Extracted the standalone FY2018 (as at 31 March 2018) figures from [500469_FEDERALBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j0bb5063c27/docs/500469_FEDERALBANK_AR_FY2018.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j0bb5063c27/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Section / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `3.00` | `%` | 148 (printed p. 147) | Schedule 18, Note 3.9 (*Sector wise advances and NPA*: Gross Advances ₹93,172.60 Cr, Gross NPA ₹2,795.62 Cr); also printed as `3.00%` on p. 170 (Basel III Pillar 3) |
+| `nnpa_pct` | `1.69` | `%` | 126 (printed p. 125) | Schedule 18, Note 1.4.1 (*Net non-performing assets*); also printed as `1.69%` on p. 170 and p. 17 |
+| `crar_pct` | `14.70` | `%` | 119 (printed p. 118) | Schedule 18, Note 1.1 (*Capital Adequacy Ratio*, Basel III Total CRAR); also p. 16, p. 17, and p. 163 (Consolidated: `14.87%`) |
+| `tier1_pct` | `14.18` | `%` | 119 (printed p. 118) | Schedule 18, Note 1.1 — **both Tier 1 Capital ratio and CET1 ratio** are printed as `14.18%` (AT1 capital is nil); also p. 17 and p. 163 |
+| `alm_liab_lt1y` | `46,907.34` | `Rs. Crore` | 136 (printed p. 135) | Schedule 18, Note 1.6 (*Maturity Pattern*): Deposits ≤1Y (`40,242.93`) + Borrowings ≤1Y (`6,664.41`); excludes overlapping Foreign Currency Liabilities memo column (`3,488.93`) |
+| `alm_assets_lt1y` | `47,454.39` | `Rs. Crore` | 136 (printed p. 135) | Same table (Note 1.6): Advances ≤1Y (`33,633.94`) + Investments ≤1Y (`13,820.45`); excludes overlapping Foreign Currency Assets memo column (`5,339.85`) |
+| `cp_share_pct` | `not in document` | `%` | 105 (printed p. 104) | No Commercial Paper is reported under Borrowings (Schedule 4 Total Borrowings = ₹115,334,992 thousand / ₹11,533.50 Cr on p. 105 and p. 99 `[OCR]`). Note: Commercial Paper of ₹8,409,729 thousand on p. 107 is an investment asset under Schedule 8, not a borrowing |
+| `top20_conc_pct` | `10.57` | `%` | 147 (printed p. 146) | Schedule 18, Note 3.8.2 — **top-20 borrowers' share of total advances** (₹12,396.68 Cr). Same page also reports top-20 borrowers' share of total exposure (`10.46%`, Note 3.8.3) and top-20 depositors' share of total deposits (`4.32%`, Note 3.8.1) |
+
+--stderr--
