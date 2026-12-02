@@ -1,0 +1,1053 @@
+{
+ "input": {
+  "company": "Refiner-like illustrative case (CHENNPETRO-shaped, v1.4 demo)",
+  "ticker": "CHENNPETRO-ILLUS",
+  "market": "india",
+  "practice": true,
+  "currency": "INR",
+  "units": "INR cr",
+  "as_of": "2026-12-03",
+  "price": 1270.9,
+  "shares": 14.8911,
+  "net_debt": 2221.0,
+  "non_operating_value": 700.0,
+  "nopat_margin": 0.02,
+  "nopat_margin_basis": "normalised",
+  "base": {
+   "fy": "TTM Sep-2026 (illustrative)",
+   "revenue": 91307.9,
+   "ebitda": 8270.0,
+   "ebit": 7646.8,
+   "pat": 5701.8,
+   "fcf": 2042.0,
+   "eps": 120.0,
+   "eps_basis": "normalised",
+   "eps_normalised": 120.0,
+   "pe_trailing": 3.31,
+   "exceptional_items_cr": 1694.0,
+   "other_income_cr": 86.45,
+   "eps_forward": null,
+   "sbc": null,
+   "core_eps": 293.2263231057477
+  },
+  "tax_rate": 0.25,
+  "roiic": 0.11,
+  "years": 10,
+  "coe": 0.125,
+  "terminal_growth": 0.04,
+  "payout_of_fcf": 0.3,
+  "dispersion": 0.5,
+  "capex_step": {
+   "year": 1,
+   "years": 3,
+   "per_share": 50.9,
+   "note": "illustrative JV equity calls ~Rs 2,272 cr over 3 years, no EPS uplift"
+  },
+  "scenarios": [
+   {
+    "name": "bear",
+    "prob": 0.33,
+    "growth": 0.02,
+    "growth_end": 0.02,
+    "margin_end": 0.01,
+    "roiic": 0.06,
+    "exit_pe": 7.0,
+    "eps_path": [
+     170.0,
+     90.0,
+     75.0
+    ],
+    "capex_step": [
+     {
+      "year": 1,
+      "years": 3,
+      "per_share": 50.9,
+      "note": "illustrative JV equity calls ~Rs 2,272 cr over 3 years, no EPS uplift"
+     }
+    ]
+   },
+   {
+    "name": "base",
+    "prob": 0.45,
+    "growth": 0.03,
+    "growth_end": 0.04,
+    "margin_end": 0.02,
+    "roiic": 0.11,
+    "exit_pe": 9.0,
+    "eps_path": [
+     230.0,
+     150.0,
+     125.0
+    ],
+    "excess_cash_path": [
+     25.9
+    ],
+    "capex_step": [
+     {
+      "year": 1,
+      "years": 3,
+      "per_share": 50.9,
+      "note": "illustrative JV equity calls ~Rs 2,272 cr over 3 years, no EPS uplift"
+     }
+    ]
+   },
+   {
+    "name": "bull",
+    "prob": 0.14,
+    "growth": 0.05,
+    "growth_end": 0.04,
+    "margin_end": 0.03,
+    "roiic": 0.15,
+    "exit_pe": 10.0,
+    "eps_path": [
+     300.0,
+     230.0,
+     190.0
+    ],
+    "capex_step": [
+     {
+      "year": 1,
+      "years": 3,
+      "per_share": 50.9,
+      "eps_uplift": 10.0,
+      "uplift_from": 4,
+      "note": "illustrative: JV earns from year 4"
+     }
+    ]
+   }
+  ],
+  "blowup": {
+   "prob": 0.08,
+   "multiple": 0.35,
+   "note": "illustrative"
+  },
+  "twin_engine": {
+   "targets": [
+    2,
+    3,
+    5
+   ],
+   "horizon": 5
+  },
+  "pe_history": [
+   {
+    "date": "FY17",
+    "pe": 5.5
+   },
+   {
+    "date": "FY18",
+    "pe": 5.2
+   },
+   {
+    "date": "FY21",
+    "pe": 6.9
+   },
+   {
+    "date": "FY22",
+    "pe": 3.1
+   },
+   {
+    "date": "FY23",
+    "pe": 1.3
+   },
+   {
+    "date": "FY24",
+    "pe": 5.6
+   },
+   {
+    "date": "FY25",
+    "pe": 52.6
+   },
+   {
+    "date": "FY26",
+    "pe": 4.7
+   }
+  ],
+  "sector_pes": {},
+  "market_pe": {
+   "index": "Nifty 50",
+   "pe": 20.6,
+   "as_of": "2026-11"
+  },
+  "notes": [
+   "ILLUSTRATIVE (v1.4 demo). eps_path = reported EPS fading from the peak-GRM level to normalised over 3 years [EST, made up]; after year 3 the margin moves from the path's year-3 margin to margin_end.",
+   "excess_cash_path (base) 25.9/sh in year 1 = a one-off retrospective price true-up of ~Rs 385 cr received in cash: counted 1:1, not capitalised at the exit P/E.",
+   "capex_step (top level, default for every case) = ~Rs 2,272 cr of JV equity calls spread over years 1-3 (50.9/sh a year); bull overrides it with an EPS uplift of 10/sh from year 4.",
+   "Net debt 2,221 = Sep-2026 net debt 1,849 + interim dividend 372 (live/CHENNPETRO.json note), WITHOUT the Rs 1,700 cr above-normal-earnings credit the live file used, because the eps_path now carries those earnings."
+  ],
+  "_warnings": [],
+  "non_operating_growth": null,
+  "other_income_recurring_post_tax": 0.0,
+  "treasury_income_post_tax": 0.0,
+  "hurdle_cagr": 0.12,
+  "cash_tax_rate": null,
+  "cash_tax_rate_end": null,
+  "_inc_roic_method": null,
+  "incremental_roic_5y": null,
+  "terminal_roic": 0.11,
+  "_nopat_margin_method": "given",
+  "_eps_method": "given",
+  "_core_eps_method": "(PAT 5701.8 - (exceptional 1694.0 + other income 86.5) x (1 - tax 25%)) / shares",
+  "base_case": {
+   "name": "base",
+   "prob": 0.45,
+   "growth": 0.03,
+   "growth_end": 0.04,
+   "margin_end": 0.02,
+   "roiic": 0.11,
+   "exit_pe": 9.0,
+   "eps_path": [
+    230.0,
+    150.0,
+    125.0
+   ],
+   "excess_cash_path": [
+    25.9
+   ],
+   "capex_step": [
+    {
+     "year": 1,
+     "years": 3,
+     "per_share": 50.9,
+     "note": "illustrative JV equity calls ~Rs 2,272 cr over 3 years, no EPS uplift"
+    }
+   ]
+  }
+ },
+ "snapshot": {
+  "mcap": 18925.098990000002,
+  "ev": 21146.098990000002,
+  "pe": 3.31,
+  "ev_ebitda": 2.556964811366385,
+  "p_fcf": 9.267923109696378,
+  "fcf_yield": 0.10789903931699328,
+  "ev_sales": 0.23159112179778535
+ },
+ "base": {
+  "rows": [
+   {
+    "t": 1,
+    "g": 0.03,
+    "revenue": 94047.137,
+    "margin": 0.0372168284789644,
+    "nopat": 3500.1361666666667,
+    "reinv_rate": 0.2727272727272727,
+    "fcf": 2173.2760757575757,
+    "eps": 230.0,
+    "fcf_normal": 2545.553575757576,
+    "excess_cash": 385.67949,
+    "capex_step": 757.95699
+   },
+   {
+    "t": 2,
+    "g": 0.03111111111111111,
+    "revenue": 96973.04792888889,
+    "margin": 0.023539504519584864,
+    "nopat": 2282.6974999999998,
+    "reinv_rate": 0.2828282828282828,
+    "fcf": 879.1290958585856,
+    "eps": 150.0,
+    "fcf_normal": 1637.0860858585856,
+    "excess_cash": 0.0,
+    "capex_step": 757.95699
+   },
+   {
+    "t": 3,
+    "g": 0.03222222222222222,
+    "revenue": 100097.73502881975,
+    "margin": 0.019003905693959797,
+    "nopat": 1902.2479166666667,
+    "reinv_rate": 0.29292929292929293,
+    "fcf": 587.0667894612794,
+    "eps": 125.0,
+    "fcf_normal": 1345.0237794612794,
+    "excess_cash": 0.0,
+    "capex_step": 757.95699
+   },
+   {
+    "t": 4,
+    "g": 0.03333333333333333,
+    "revenue": 103434.32619644709,
+    "margin": 0.01914620488053697,
+    "nopat": 1980.3748010374682,
+    "reinv_rate": 0.30303030303030304,
+    "fcf": 1380.2612249655083,
+    "eps": 130.13385267019402,
+    "fcf_normal": 1380.2612249655083,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 5,
+    "g": 0.034444444444444444,
+    "revenue": 106997.06409876916,
+    "margin": 0.019288504067114142,
+    "nopat": 2063.8133060383816,
+    "reinv_rate": 0.31313131313131315,
+    "fcf": 1417.5687354607064,
+    "eps": 135.61674111692736,
+    "fcf_normal": 1417.5687354607064,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 6,
+    "g": 0.035555555555555556,
+    "revenue": 110801.40415561429,
+    "margin": 0.019430803253691314,
+    "nopat": 2152.9602843804764,
+    "reinv_rate": 0.3232323232323232,
+    "fcf": 1457.0539298332517,
+    "eps": 141.47474321808804,
+    "fcf_normal": 1457.0539298332517,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 7,
+    "g": 0.03666666666666667,
+    "revenue": 114864.1223079868,
+    "margin": 0.019573102440268483,
+    "nopat": 2248.247232645754,
+    "reinv_rate": 0.3333333333333333,
+    "fcf": 1498.831488430503,
+    "eps": 147.73621336022978,
+    "fcf_normal": 1498.831488430503,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 8,
+    "g": 0.03777777777777778,
+    "revenue": 119203.43359517741,
+    "margin": 0.019715401626845656,
+    "nopat": 2350.1435686279488,
+    "reinv_rate": 0.3434343434343434,
+    "fcf": 1543.0235551597643,
+    "eps": 154.43199779830323,
+    "fcf_normal": 1543.0235551597643,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 9,
+    "g": 0.03888888888888889,
+    "revenue": 123839.12267943432,
+    "margin": 0.019857700813422828,
+    "nopat": 2459.1602471649726,
+    "reinv_rate": 0.35353535353535354,
+    "fcf": 1589.7601597834164,
+    "eps": 161.59567225825845,
+    "fcf_normal": 1589.7601597834164,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 10,
+    "g": 0.04,
+    "revenue": 128792.6875866117,
+    "margin": 0.02,
+    "nopat": 2575.8537517322343,
+    "reinv_rate": 0.36363636363636365,
+    "fcf": 1639.17966019324,
+    "eps": 169.26380423154413,
+    "fcf_normal": 1639.17966019324,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   }
+  ],
+  "pv_fcf": 7719.899310453125,
+  "pv_tv": 6176.120284022768,
+  "tv_share": 0.4444524737485237,
+  "pv_oi": 0.0,
+  "ev": 13896.019594475893,
+  "equity": 12375.019594475893,
+  "value_ps": 831.034617622331,
+  "cum_dist_ps_5y": 167.72757018964995,
+  "value5_ps": 1403.634258222492,
+  "dcf_pe5": 10.35000728274611,
+  "max_reinv_rate": 0.36363636363636365,
+  "extra5_ps": -126.80000000000001
+ },
+ "reverse": {
+  "g_flat_margin": null,
+  "g_base_margin": null,
+  "g_fade_start": null,
+  "m_needed_base_growth": 0.03513679885864257,
+  "implied_coe_base": 0.09728896339416504,
+  "gordon_g_on_fcf": 0.025929782946385472,
+  "path_case": "flat-growth",
+  "path": null
+ },
+ "scenarios": {
+  "scenarios": [
+   {
+    "name": "bear",
+    "prob": 0.33,
+    "growth": 0.02,
+    "growth_end": 0.02,
+    "margin_end": 0.01,
+    "roiic": 0.06,
+    "exit_pe": 7.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 8.453546272928694,
+    "value_ps": 302.70610683419795,
+    "value_vs_price": -0.7618175255061783,
+    "eps5": 74.66281376914284,
+    "eps_cagr5": -0.09053786662852203,
+    "dist_ps_5y": 99.02960930603305,
+    "mult5": 0.36900566975374377,
+    "tv_share": 0.4426762359426294,
+    "nonop5_ps": 0.0,
+    "extra5_ps": -152.7,
+    "path_rows": [
+     {
+      "t": 1,
+      "eps": 170.0,
+      "margin": 0.02777777777777778,
+      "nopat": 2587.0571666666665,
+      "fcf_normal": 1724.7047777777775,
+      "excess_cash": 0.0,
+      "capex_step": 757.95699,
+      "fcf": 966.7477877777775
+     },
+     {
+      "t": 2,
+      "eps": 90.0,
+      "margin": 0.01441753171856978,
+      "nopat": 1369.6185,
+      "fcf_normal": 913.079,
+      "excess_cash": 0.0,
+      "capex_step": 757.95699,
+      "fcf": 155.12200999999993
+     },
+     {
+      "t": 3,
+      "eps": 75.0,
+      "margin": 0.011779029181838055,
+      "nopat": 1141.3487499999999,
+      "fcf_normal": 760.8991666666666,
+      "excess_cash": 0.0,
+      "capex_step": 757.95699,
+      "fcf": 2.942176666666569
+     },
+     {
+      "t": 4,
+      "eps": 74.84941851428572,
+      "margin": 0.01152488215586119,
+      "nopat": 1139.0572034600914,
+      "fcf_normal": 759.3714689733943,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 759.3714689733943
+     },
+     {
+      "t": 5,
+      "eps": 74.66281376914284,
+      "margin": 0.011270735129884324,
+      "nopat": 1136.2174555585864,
+      "fcf_normal": 757.4783037057242,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 757.4783037057242
+     },
+     {
+      "t": 6,
+      "eps": 74.43880506678856,
+      "margin": 0.01101658810390746,
+      "nopat": 1132.8084948596372,
+      "fcf_normal": 755.2056632397581,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 755.2056632397581
+     },
+     {
+      "t": 7,
+      "eps": 74.17597089083247,
+      "margin": 0.010762441077930595,
+      "nopat": 1128.808688750507,
+      "fcf_normal": 752.5391258336713,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 752.5391258336713
+     },
+     {
+      "t": 8,
+      "eps": 73.8728478258114,
+      "margin": 0.010508294051953731,
+      "nopat": 1124.1957669990675,
+      "fcf_normal": 749.4638446660449,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 749.4638446660449
+     },
+     {
+      "t": 9,
+      "eps": 73.52792944983314,
+      "margin": 0.010254147025976865,
+      "nopat": 1118.9468049020697,
+      "fcf_normal": 745.9645366013798,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 745.9645366013798
+     },
+     {
+      "t": 10,
+      "eps": 73.13966519968544,
+      "margin": 0.01,
+      "nopat": 1113.038206014393,
+      "fcf_normal": 742.0254706762619,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 742.0254706762619
+     }
+    ]
+   },
+   {
+    "name": "base",
+    "prob": 0.45,
+    "growth": 0.03,
+    "growth_end": 0.04,
+    "margin_end": 0.02,
+    "roiic": 0.11,
+    "exit_pe": 9.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 10.35000728274611,
+    "value_ps": 831.034617622331,
+    "value_vs_price": -0.34610542322579985,
+    "eps5": 135.61674111692736,
+    "eps_cagr5": 0.024770020256023706,
+    "dist_ps_5y": 167.72757018964995,
+    "mult5": 0.992586545158546,
+    "tv_share": 0.4444524737485237,
+    "nonop5_ps": 0.0,
+    "extra5_ps": -126.80000000000001,
+    "path_rows": [
+     {
+      "t": 1,
+      "eps": 230.0,
+      "margin": 0.0372168284789644,
+      "nopat": 3500.1361666666667,
+      "fcf_normal": 2545.553575757576,
+      "excess_cash": 385.67949,
+      "capex_step": 757.95699,
+      "fcf": 2173.2760757575757
+     },
+     {
+      "t": 2,
+      "eps": 150.0,
+      "margin": 0.023539504519584864,
+      "nopat": 2282.6974999999998,
+      "fcf_normal": 1637.0860858585856,
+      "excess_cash": 0.0,
+      "capex_step": 757.95699,
+      "fcf": 879.1290958585856
+     },
+     {
+      "t": 3,
+      "eps": 125.0,
+      "margin": 0.019003905693959797,
+      "nopat": 1902.2479166666667,
+      "fcf_normal": 1345.0237794612794,
+      "excess_cash": 0.0,
+      "capex_step": 757.95699,
+      "fcf": 587.0667894612794
+     },
+     {
+      "t": 4,
+      "eps": 130.13385267019402,
+      "margin": 0.01914620488053697,
+      "nopat": 1980.3748010374682,
+      "fcf_normal": 1380.2612249655083,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1380.2612249655083
+     },
+     {
+      "t": 5,
+      "eps": 135.61674111692736,
+      "margin": 0.019288504067114142,
+      "nopat": 2063.8133060383816,
+      "fcf_normal": 1417.5687354607064,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1417.5687354607064
+     },
+     {
+      "t": 6,
+      "eps": 141.47474321808804,
+      "margin": 0.019430803253691314,
+      "nopat": 2152.9602843804764,
+      "fcf_normal": 1457.0539298332517,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1457.0539298332517
+     },
+     {
+      "t": 7,
+      "eps": 147.73621336022978,
+      "margin": 0.019573102440268483,
+      "nopat": 2248.247232645754,
+      "fcf_normal": 1498.831488430503,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1498.831488430503
+     },
+     {
+      "t": 8,
+      "eps": 154.43199779830323,
+      "margin": 0.019715401626845656,
+      "nopat": 2350.1435686279488,
+      "fcf_normal": 1543.0235551597643,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1543.0235551597643
+     },
+     {
+      "t": 9,
+      "eps": 161.59567225825845,
+      "margin": 0.019857700813422828,
+      "nopat": 2459.1602471649726,
+      "fcf_normal": 1589.7601597834164,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1589.7601597834164
+     },
+     {
+      "t": 10,
+      "eps": 169.26380423154413,
+      "margin": 0.02,
+      "nopat": 2575.8537517322343,
+      "fcf_normal": 1639.17966019324,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1639.17966019324
+     }
+    ]
+   },
+   {
+    "name": "bull",
+    "prob": 0.14,
+    "growth": 0.05,
+    "growth_end": 0.04,
+    "margin_end": 0.03,
+    "roiic": 0.15,
+    "exit_pe": 10.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 10.807111909133113,
+    "value_ps": 1442.5347531935056,
+    "value_vs_price": 0.13504977039381982,
+    "eps5": 223.46400836176366,
+    "eps_cagr5": 0.132414098606618,
+    "dist_ps_5y": 240.9228332831787,
+    "mult5": 1.8277306766077703,
+    "tv_share": 0.45927007108377266,
+    "nonop5_ps": 0.0,
+    "extra5_ps": -152.7,
+    "path_rows": [
+     {
+      "t": 1,
+      "eps": 300.0,
+      "margin": 0.047619047619047616,
+      "nopat": 4565.3949999999995,
+      "fcf_normal": 3043.5966666666664,
+      "excess_cash": 0.0,
+      "capex_step": 757.95699,
+      "fcf": 2285.639676666666
+     },
+     {
+      "t": 2,
+      "eps": 230.0,
+      "margin": 0.034806295399515734,
+      "nopat": 3500.1361666666667,
+      "fcf_normal": 2359.3510456790123,
+      "excess_cash": 0.0,
+      "capex_step": 757.95699,
+      "fcf": 1601.3940556790121
+     },
+     {
+      "t": 3,
+      "eps": 190.0,
+      "margin": 0.027441913012666286,
+      "nopat": 2891.416833333333,
+      "fcf_normal": 1970.4470271604937,
+      "excess_cash": 0.0,
+      "capex_step": 757.95699,
+      "fcf": 1212.4900371604936
+     },
+     {
+      "t": 4,
+      "eps": 211.51495263492066,
+      "margin": 0.02780735401085682,
+      "nopat": 3218.8310239490115,
+      "fcf_normal": 2217.416927609319,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 2217.416927609319
+     },
+     {
+      "t": 5,
+      "eps": 223.46400836176366,
+      "margin": 0.028172795009047347,
+      "nopat": 3400.6715548491798,
+      "fcf_normal": 2367.8750085616507,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 2367.8750085616507
+     },
+     {
+      "t": 6,
+      "eps": 235.84329128939683,
+      "margin": 0.02853823600723788,
+      "nopat": 3589.0592761205194,
+      "fcf_normal": 2525.6343054181434,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 2525.6343054181434
+     },
+     {
+      "t": 7,
+      "eps": 248.64714730462248,
+      "margin": 0.028903677005428407,
+      "nopat": 3783.9081435626226,
+      "fcf_normal": 2690.779124311198,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 2690.779124311198
+     },
+     {
+      "t": 8,
+      "eps": 261.8680712600828,
+      "margin": 0.02926911800361894,
+      "nopat": 3985.103943968085,
+      "fcf_normal": 2863.3709819622536,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 2863.3709819622536
+     },
+     {
+      "t": 9,
+      "eps": 275.4966411584433,
+      "margin": 0.029634559001809467,
+      "nopat": 4192.503293538504,
+      "fcf_normal": 3043.4468353094326,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 3043.4468353094326
+     },
+     {
+      "t": 10,
+      "eps": 289.52146018564497,
+      "margin": 0.03,
+      "nopat": 4405.932755747475,
+      "fcf_normal": 3231.0173542148154,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 3231.0173542148154
+     }
+    ]
+   }
+  ],
+  "blowup": {
+   "prob": 0.08,
+   "multiple": 0.35,
+   "note": "illustrative"
+  },
+  "pw_value": 711.398658632425,
+  "pw_vs_price": -0.440240256013514,
+  "bear_value": 302.70610683419795,
+  "downside_bear": -0.7618175255061783,
+  "p_value_below_price": 0.86,
+  "p_ge_3x": 0.02858587143313427,
+  "p_ge_2x": 0.0963735760345526,
+  "p_ge_5x": 0.0033649654083049946,
+  "p_le_half": 0.3593019677602577,
+  "p_blowup": 0.08,
+  "ev_mult5": 0.8523181110651691,
+  "ev_cagr5": -0.031453795901841164,
+  "median_mult5": 0.7171881927179075,
+  "hurdle_mult5": 1.7623416832000007,
+  "exit_bet": {
+   "own_median": 5.35,
+   "n_hist": 8,
+   "rows": [
+    {
+     "name": "bear",
+     "prob": 0.33,
+     "exit_pe": 7.0,
+     "dcf_pe5": 8.453546272928694,
+     "own_median": 5.35,
+     "mult_stated": 0.36900566975374377,
+     "mult_dcf": 0.45439858397241295,
+     "mult_own": 0.27207149498068084,
+     "stated_vs_dcf": 0.8280548510648751,
+     "stated_vs_own": 1.3084112149532712
+    },
+    {
+     "name": "base",
+     "prob": 0.45,
+     "exit_pe": 9.0,
+     "dcf_pe5": 10.35000728274611,
+     "own_median": 5.35,
+     "mult_stated": 0.992586545158546,
+     "mult_dcf": 1.1366447623039908,
+     "mult_own": 0.6030979110592583,
+     "stated_vs_dcf": 0.8695646055248069,
+     "stated_vs_own": 1.6822429906542058
+    },
+    {
+     "name": "bull",
+     "prob": 0.14,
+     "exit_pe": 10.0,
+     "dcf_pe5": 10.807111909133113,
+     "own_median": 5.35,
+     "mult_stated": 1.8277306766077703,
+     "mult_dcf": 1.9696462186735513,
+     "mult_own": 1.0101150979767206,
+     "stated_vs_dcf": 0.9253165955974768,
+     "stated_vs_own": 1.869158878504673
+    }
+   ],
+   "ev_stated": 0.8523181110651691,
+   "ev_dcf": 0.9651921463619894,
+   "ev_own": 0.5305937670370318,
+   "hurdle": 1.7623416832000007
+  }
+ },
+ "twin": {
+  "pe0": 10.590833333333334,
+  "eps0": 120.0,
+  "horizon": 5.0,
+  "exit_pes": [
+   5.3,
+   7.9,
+   10.6
+  ],
+  "table": [
+   {
+    "target": 2,
+    "cells": [
+     {
+      "exit_pe": 5.3,
+      "eps_cagr": 0.3192796150119779,
+      "rerating_share": -0.9987518465972208
+     },
+     {
+      "exit_pe": 7.9,
+      "eps_cagr": 0.2180541831445193,
+      "rerating_share": -0.42289155298331715
+     },
+     {
+      "exit_pe": 10.6,
+      "eps_cagr": 0.14849961199377115,
+      "rerating_share": 0.0012481534027792072
+     }
+    ]
+   },
+   {
+    "target": 3,
+    "cells": [
+     {
+      "exit_pe": 5.3,
+      "eps_cagr": 0.4307215007970575,
+      "rerating_share": -0.6301422564526226
+     },
+     {
+      "exit_pe": 7.9,
+      "eps_cagr": 0.3209453774095028,
+      "rerating_share": -0.26681486331121523
+     },
+     {
+      "exit_pe": 10.6,
+      "eps_cagr": 0.24551540843875452,
+      "rerating_share": 0.0007874971188348611
+     }
+    ]
+   },
+   {
+    "target": 5,
+    "cells": [
+     {
+      "exit_pe": 5.3,
+      "eps_cagr": 0.5846189808445024,
+      "rerating_share": -0.4301390076619365
+     },
+     {
+      "exit_pe": 7.9,
+      "eps_cagr": 0.4630346412881754,
+      "rerating_share": -0.18212947847716698
+     },
+     {
+      "exit_pe": 10.6,
+      "eps_cagr": 0.37949094638391156,
+      "rerating_share": 0.0005375504114565424
+     }
+    ]
+   }
+  ],
+  "hist_eps_cagr": null,
+  "hist_eps_note": ""
+ },
+ "temperature": {
+  "pes": {
+   "trailing (given)": 3.31,
+   "normalised EPS": 10.590833333333334,
+   "core EPS (ex exceptional, ex other income)": 4.334194783534727
+  },
+  "n_hist": 8,
+  "own_median": 5.35,
+  "sector_median": null,
+  "sector": {},
+  "rows": [
+   {
+    "basis": "trailing (given)",
+    "pe": 3.31,
+    "vs_own": 0.6186915887850468,
+    "own_band": "COLD",
+    "pctile": 0.25
+   },
+   {
+    "basis": "normalised EPS",
+    "pe": 10.590833333333334,
+    "vs_own": 1.9795950155763242,
+    "own_band": "HOT",
+    "pctile": 0.875
+   },
+   {
+    "basis": "core EPS (ex exceptional, ex other income)",
+    "pe": 4.334194783534727,
+    "vs_own": 0.8101298660812575,
+    "own_band": "COOL",
+    "pctile": 0.25
+   }
+  ],
+  "core": {
+   "core_eps": 293.2263231057477,
+   "method": "(PAT 5701.8 - (exceptional 1694.0 + other income 86.5) x (1 - tax 25%)) / shares",
+   "trailing_pe": 3.31,
+   "core_pe": 4.334194783534727,
+   "gap": 0.30942440590173015,
+   "flag": true
+  },
+  "market": {
+   "index": "Nifty 50",
+   "pe": 20.6,
+   "as_of": "2026-11",
+   "note": "around the long-run average"
+  }
+ },
+ "sensitivity": {
+  "coe_x_growth": {
+   "rows": [
+    [
+     0.105,
+     [
+      1193.208836237102,
+      1148.4131721952172,
+      1110.81559037117,
+      1089.787021724137,
+      1080.8338348263287
+     ]
+    ],
+    [
+     0.115,
+     [
+      1065.5927536366426,
+      1006.358663430402,
+      952.2596518805074,
+      903.721593569525,
+      861.7764389938397
+     ]
+    ],
+    [
+     0.125,
+     [
+      966.1729540118847,
+      896.779070951305,
+      831.034617622331,
+      763.3301151092116,
+      698.4379445239201
+     ]
+    ],
+    [
+     0.135,
+     [
+      886.1584941592263,
+      809.4795460086181,
+      735.3517988926767,
+      654.0411124732999,
+      572.8855102519321
+     ]
+    ],
+    [
+     0.145,
+     [
+      820.0987577406883,
+      738.1442432166426,
+      657.9132140777004,
+      566.8474292305683,
+      474.0488825156712
+     ]
+    ]
+   ],
+   "cols": [
+    -0.06,
+    -0.03,
+    0.0,
+    0.03,
+    0.06
+   ]
+  },
+  "tg_x_margin": {
+   "rows": [
+    [
+     0.03,
+     [
+      249.8468833862593,
+      543.0794300913476,
+      836.3119767964359,
+      1129.544523501524,
+      1422.7770702066123
+     ]
+    ],
+    [
+     0.04,
+     [
+      249.8468833862593,
+      540.4407505042951,
+      831.034617622331,
+      1121.6284847403667,
+      1412.2223518584028
+     ]
+    ],
+    [
+     0.05,
+     [
+      249.8468833862593,
+      536.452746128409,
+      823.0586088705588,
+      1109.6644716127084,
+      1396.270334354858
+     ]
+    ]
+   ],
+   "cols": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04
+   ]
+  }
+ },
+ "version": "1.4 (2026-12-03; per-year EPS/cash path, capex step-change, basis-mismatch warning; 1.3 cash tax, reinvestment realism, exit-multiple bet; 1.2 non-operating growth; 1.1 bank mode)",
+ "generated": "2026-12-02",
+ "basis_check": {
+  "margin_basis": "normalised",
+  "margin_basis_how": "given",
+  "eps_basis": "normalised",
+  "eps_basis_how": "given",
+  "trailing_margin": 0.06281055637025931,
+  "warnings": []
+ }
+}

@@ -78,6 +78,37 @@ while the JSON keeps every old key with the same value.
   P/E), the worksheet prints in plain words "DCF value below net debt — EV above 1x is an exit-multiple bet (L21,
   L44)" next to the negative values / n/a cells, and the JSON carries `scenarios.dcf_below_net_debt`.
 
+## v1.4 (2026-12-03, backlog #15; L53, L64, L68): per-year EPS/cash path, capex step, basis warning
+All optional. Old inputs give the same numbers and the same Markdown/JSON apart from the version string; the only
+other change is the new basis warning, which fires on 4 stored live files (AUTOAXLES, HARSHA, INDIACEM, SHK: base EPS
+>25% from `eps_normalised`). Regression fixtures made by v1.3.1 before the change: `tests/fixtures/v131_baseline/`
+(`tests/test_worksheet_v14.py`). Example (illustrative, TEST MATERIAL): `examples/CHENNPETRO_v14_path.json`.
+- **`eps_path`** (per scenario, or `base_case`; an explicit `base_case` inherits the `base` scenario's v1.4 keys unless
+  it sets its own): EPS for years 1..L (L ≤ `years`), e.g. `[230, 150, 125]`. In those years NOPAT is backed out with
+  the model's own EPS↔NOPAT ratio `(NOPAT₀ + OI₀) ÷ (EPS₀ − treasury/share)`, so the EPS you type is the EPS shown.
+  After year L the margin moves linearly from the path's year-L margin to `margin_end` by year N (revenue keeps the
+  growth path), and the terminal value follows as before. Use it for abnormal start years (cycle peaks, one-off cost
+  bridges such as L53's ESOP/intangible costs) with base EPS and `nopat_margin` on the **normalised** basis.
+- **`excess_cash_path`** (per case): per-share cash beyond normal earnings in years 1..L (a peak-year windfall, a one-off
+  true-up; negative = a one-off outflow). Added to FCF in the DCF. In years 1–5 it counts **1:1 per share in the 5-year
+  multiple** (whether paid out or held), never multiplied by the exit P/E, and it is left out of the retained FCF behind
+  the DCF-consistent P/E so it is not counted twice. EPS is unchanged.
+- **`capex_step`** (per case, or top level = default for every case; `null` in a case opts out; a list is allowed):
+  `{"year": 1, "years": 3, "per_share": 50.9, "eps_uplift": 10, "uplift_from": 4}` = extra capex of 50.9/share in each
+  of years 1–3 (on top of the growth reinvestment g ÷ ROIIC), counted like negative excess cash (FCF and 1:1 in the
+  5-year multiple). Optional `eps_uplift` adds that EPS per share from `uplift_from` (default: the year after the
+  step) to year N and the terminal value; it is not applied inside `eps_path` years. The window must fit inside N.
+- **Basis check (warning only):** `nopat_margin_basis` (top level) and `base.eps_basis`: `"trailing"` or
+  `"normalised"`. When not given they are inferred (margin from `base.ebit` = trailing; a given margin >25% from the
+  trailing EBIT margin = normalised; base EPS within 5% of PAT/shares or price/`pe_trailing` = trailing, else within
+  5% of `eps_normalised` = normalised). The Input-notes section prints **"Warning (v1.4, L68): normalised margin ≠ base
+  EPS basis — check L68"** when the two bases differ, or when base EPS is >25% from `eps_normalised`; the JSON carries
+  `basis_check`. CHENNPETRO's run 1 (normalised 2% margin with TTM EPS 384.5) would have been caught.
+- Rows (a)4–5 (margin needed, IRR) and the implied ROIIC, the base projection and the sensitivity tables use the base
+  case's per-year inputs; the three growth questions in (a) do not. A "Per-year inputs" table under (b) shows each
+  case's explicit years. Known limit (unchanged since v1.0): with a stated exit P/E, retained normal FCF is not in the
+  5-year multiple, so above-normal EPS in path years reaches it only through `payout_of_fcf`.
+
 ## Bank / NBFC mode (v1.1, 2026-11-22)
 Lenders are valued on book and ROE, not revenue/EBIT/FCF. Put `"mode": "bank"` in the input
 (`worksheet.py --template --mode bank` prints the template); `bank.py` does the work and returns the same result

@@ -16,7 +16,9 @@ VAL = os.path.dirname(HERE)
 sys.path.insert(0, VAL)
 import worksheet as ws  # noqa: E402
 
-NEW_LINE_MARKERS = (ws.DCF_BELOW_NET_DEBT, "Trailing P/E **", "> **Warning (L44):**")
+NEW_LINE_MARKERS = (ws.DCF_BELOW_NET_DEBT, "Trailing P/E **", "> **Warning (L44):**", "(v1.4, L68)")
+# v1.4: files stored by v1.3/v1.3.1 still count as like-for-like (v1.4 adds only optional inputs and the basis warning)
+V13 = "1.3 (2026-11-23; cash-tax input, reinvestment-realism check, exit-multiple bet line; 1.2 non-operating growth; 1.1 bank mode)"
 
 
 def _base():
@@ -72,14 +74,16 @@ class LiveRegression(unittest.TestCase):
                 old = json.load(f)
             d = ws.load_input(inp)
             res = ws.run(d)
-            if old.get("version") != res["version"]:
+            if old.get("version") not in (res["version"], V13):
                 continue  # stored by an older worksheet version; not a like-for-like regression
+            old_ver = old.get("version")
+            old["version"] = res["version"]
             new = json.loads(json.dumps(ws._jsonable(res)))
             old.pop("generated", None)
             new.pop("generated", None)
             _subset(old, new, os.path.basename(stem))
             with open(stem + "_worksheet.md", encoding="utf-8") as f:
-                md_old = f.read()
+                md_old = f.read().replace(old_ver, res["version"])
             md_new = ws.render(res) + "\n"
             self.assertEqual(_strip_new(md_old), _strip_new(md_new), os.path.basename(stem))
             checked += 1

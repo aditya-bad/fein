@@ -23,6 +23,11 @@ Model (deliberately simple and transparent, so every number can be re-derived by
   v1.3 optional: cash tax (FCF_t += NOPAT_t * (t_book - t_cash,t) / (1 - t_book); EPS stays on book tax),
   a reinvestment-realism check (ROIIC used / implied by price vs the last-5y incremental ROIC), and an
   exit-multiple bet table (exit P/E used vs DCF-consistent P/E vs own median; 5-yr EV under each).
+  v1.4 optional, per case (L53, L64, L68): eps_path (explicit EPS for years 1..L; NOPAT_t is backed out with the model's
+  own EPS<->NOPAT ratio, then the margin moves linearly from the path's year-L margin to margin_end by year N),
+  excess_cash_path (per-share one-off cash added to FCF_t; counted 1:1 in the 5-yr multiple, never capitalised by the
+  exit P/E), capex_step (extra per-share capex in years k..k+n-1, optional EPS uplift afterwards); and a basis check
+  (normalised margin vs trailing base EPS, or base EPS >25% from eps_normalised) printed in the notes section.
 
 Usage:
   python3 worksheet.py input.json                 # Markdown to stdout
@@ -40,7 +45,7 @@ import math
 import os
 import sys
 
-VERSION = "1.3 (2026-11-23; cash-tax input, reinvestment-realism check, exit-multiple bet line; 1.2 non-operating growth; 1.1 bank mode)"
+VERSION = "1.4 (2026-12-03; per-year EPS/cash path, capex step-change, basis-mismatch warning; 1.3 cash tax, reinvestment realism, exit-multiple bet; 1.2 non-operating growth; 1.1 bank mode)"
 
 MARKET_DEFAULTS = {
     # cost of equity, terminal growth, hurdle CAGR (what an index fund is assumed to earn)
@@ -97,7 +102,17 @@ TEMPLATE = {
     "years": 10, "coe": None, "terminal_growth": None, "hurdle_cagr": None,
     "payout_of_fcf": 0.0,
     "dispersion": 0.30,
+    "# nopat_margin_basis": "v1.4 optional: 'trailing' or 'normalised' (what nopat_margin represents); base.eps_basis "
+                            "the same for base.eps. A mismatch, or base.eps >25% from base.eps_normalised, is warned (L68)",
     "base_case": {"growth": 0.15, "growth_end": 0.08, "margin_end": 0.12, "roiic": None, "exit_pe": 30},
+    "# eps_path": "v1.4 optional, per case (scenario or base_case; base_case inherits from the 'base' scenario): "
+                  "explicit EPS for years 1..L, e.g. [250, 160, 120]; after year L the model continues from the "
+                  "path's year-L margin, moving linearly to margin_end by year N",
+    "# excess_cash_path": "v1.4 optional, per case: per-share cash beyond normal earnings in years 1..L (windfall, "
+                          "one-off true-up; negative = one-off outflow). Added to FCF; 1:1 in the 5-yr multiple",
+    "# capex_step": "v1.4 optional, per case or top level (default for all cases): {\"year\": 2, \"years\": 3, "
+                    "\"per_share\": 40, \"eps_uplift\": 12} = extra capex of 40/share in each of years 2-4 (off FCF), "
+                    "and optionally +12 EPS/share from year 5 on. A list of such steps is accepted",
     "scenarios": [
         {"name": "bear", "prob": 0.30, "growth": 0.08, "growth_end": 0.05, "margin_end": 0.10, "exit_pe": 20},
         {"name": "base", "prob": 0.50, "growth": 0.15, "growth_end": 0.08, "margin_end": 0.12, "exit_pe": 30},
@@ -211,11 +226,17 @@ def normalise(d):
     # base case & scenarios
     bc = d.get("base_case")
     scen = d.get("scenarios") or []
+    named = [s for s in scen if str(s.get("name", "")).lower() == "base"]
     if not bc:
-        named = [s for s in scen if str(s.get("name", "")).lower() == "base"]
         if not named:
             raise ValueError("give base_case or a scenario named 'base'")
         bc = dict(named[0])
+    elif named:
+        # v1.4: an explicit base_case inherits the per-year inputs of the 'base' scenario unless it sets its own
+        bc = dict(bc)
+        for k in PATH_KEYS:
+            if k not in bc and k in named[0]:
+                bc[k] = named[0][k]
     d["base_case"] = _fill_case(bc, d)
     d["scenarios"] = [_fill_case(s, d) for s in scen]
     bl = d.get("blowup") or {"prob": 0.0, "multiple": 0.1}
@@ -234,6 +255,154 @@ def normalise(d):
     te.setdefault("horizon", 5)
     d["twin_engine"] = te
     return d
+
+
+# ----------------------------------------------------------------------------- v1.4 inputs
+
+PATH_KEYS = ("eps_path", "excess_cash_path", "capex_step")
+BASIS_GAP = 0.25      # v1.4 (L68): base EPS vs eps_normalised, or given margin vs trailing margin, beyond this = different basis
+BASIS_SAME = 0.05     # base EPS within this of a trailing EPS reference counts as "trailing"
+BASIS_WARNING = "normalised margin ≠ base EPS basis — check L68"
+_BASES = {"trailing": "trailing", "ttm": "trailing", "reported": "trailing",
+          "normalised": "normalised", "normalized": "normalised"}
+
+
+def _num_list(x, name, n):
+    if not isinstance(x, (list, tuple)) or not x:
+        raise ValueError("%s must be a non-empty list of numbers" % name)
+    if len(x) > n:
+        raise ValueError("%s has %d values but the explicit period is %d years" % (name, len(x), n))
+    out = [_num(v, "%s[%d]" % (name, i)) for i, v in enumerate(x)]
+    if any(v is None for v in out):
+        raise ValueError("%s: null values are not allowed" % name)
+    return out
+
+
+def _capex_steps(x, name, n):
+    steps = x if isinstance(x, (list, tuple)) else [x]
+    out = []
+    for i, st in enumerate(steps):
+        if not isinstance(st, dict):
+            raise ValueError("%s must be an object or a list of objects" % name)
+        y = int(st.get("year", 1))
+        k = int(st.get("years", 1))
+        ps = _num(st.get("per_share", 0.0), name + ".per_share") or 0.0
+        up = _num(st.get("eps_uplift"), name + ".eps_uplift")
+        if y < 1 or k < 1 or y + k - 1 > n:
+            raise ValueError("%s: year %d + years %d must fit inside the %d-year explicit period" % (name, y, k, n))
+        e = {"year": y, "years": k, "per_share": ps}
+        if up is not None:
+            e["eps_uplift"] = up
+            ufrom = int(st.get("uplift_from", y + k))
+            if ufrom < 1 or ufrom > n:
+                raise ValueError("%s.uplift_from must be within years 1..%d" % (name, n))
+            e["uplift_from"] = ufrom
+        if st.get("note"):
+            e["note"] = st["note"]
+        out.append(e)
+    return out
+
+
+def _fill_paths(c, d):
+    """v1.4: validate eps_path / excess_cash_path / capex_step on a case. Absent keys stay absent (old inputs unchanged).
+    A top-level capex_step is the default for every case that does not name its own (set it to null to opt out)."""
+    n = d["years"]
+    nm = c["name"]
+    if c.get("eps_path") is not None:
+        c["eps_path"] = _num_list(c["eps_path"], "%s.eps_path" % nm, n)
+    else:
+        c.pop("eps_path", None)
+    if c.get("excess_cash_path") is not None:
+        c["excess_cash_path"] = _num_list(c["excess_cash_path"], "%s.excess_cash_path" % nm, n)
+    else:
+        c.pop("excess_cash_path", None)
+    if "capex_step" not in c and d.get("capex_step") is not None:
+        c["capex_step"] = d["capex_step"]
+    if c.get("capex_step") is not None:
+        c["capex_step"] = _capex_steps(c["capex_step"], "%s.capex_step" % nm, n)
+    else:
+        c.pop("capex_step", None)
+    needs_map = c.get("eps_path") or any("eps_uplift" in st for st in c.get("capex_step", []))
+    if needs_map:
+        k = _eps_to_nopat(d)
+        if k is None:
+            raise ValueError("case %s: eps_path / eps_uplift need base EPS above treasury income per share and base "
+                             "NOPAT + other income > 0 (the EPS <-> NOPAT conversion)" % nm)
+
+
+def _eps_to_nopat(d):
+    """NOPAT (money units) per 1 unit of EPS in the model's own EPS formula: EPS_t - tre = (EPS_0 - tre) x (NOPAT_t +
+    OI_t) / (NOPAT_0 + OI_0). Using the same ratio both ways means an eps_path value is exactly the EPS shown."""
+    tre_ps = d["treasury_income_post_tax"] / d["shares"]
+    denom = d["base"]["revenue"] * d["nopat_margin"] + d["other_income_recurring_post_tax"]
+    e = d["base"]["eps"] - tre_ps
+    if denom <= 0 or e <= 0:
+        return None
+    return denom / e
+
+
+def _has_paths(c):
+    return bool(c) and any(c.get(k) for k in PATH_KEYS)
+
+
+def _basis_check(d):
+    """v1.4 (L68): flag a start EPS on a different basis from the margin that drives NOPAT, or far from normalised EPS.
+    Bases come from nopat_margin_basis / base.eps_basis when given, else are inferred:
+      margin: derived from base.ebit -> trailing; given and within 25% of the trailing EBIT margin -> trailing; given and
+              further away -> normalised (inferred); no base.ebit -> unknown.
+      EPS:    within 5% of PAT/shares or price/pe_trailing -> trailing; else within 5% of eps_normalised -> normalised.
+    Returns None when no warning fires and no basis was given; run() stores the result as res["basis_check"]."""
+    b = d["base"]
+    if b.get("eps_basis") is None and d.get("eps_basis") is not None:
+        b["eps_basis"] = d["eps_basis"]
+    given_m = d.get("nopat_margin_basis")
+    given_e = b.get("eps_basis")
+    for k, v in (("nopat_margin_basis", given_m), ("base.eps_basis", given_e)):
+        if v is not None and str(v).lower() not in _BASES:
+            raise ValueError("%s must be 'trailing' or 'normalised', got %r" % (k, v))
+    m_tr = None
+    if b.get("ebit") is not None and b.get("revenue"):
+        m_tr = b["ebit"] * (1 - d["tax_rate"]) / b["revenue"]
+    if given_m is not None:
+        mb, mb_how = _BASES[str(given_m).lower()], "given"
+    elif d.get("_nopat_margin_method") != "given":
+        mb, mb_how = "trailing", "derived from base.ebit"
+    elif m_tr:
+        gap = d["nopat_margin"] / m_tr - 1
+        mb = "trailing" if abs(gap) <= BASIS_GAP else "normalised"
+        mb_how = "inferred: given %s vs trailing EBIT margin %s" % (pct(d["nopat_margin"], 2), pct(m_tr, 2))
+    else:
+        mb, mb_how = None, "unknown"
+    eps = b["eps"]
+    refs = []
+    if b.get("pat") is not None:
+        refs.append(b["pat"] / d["shares"])
+    if b.get("pe_trailing"):
+        refs.append(d["price"] / b["pe_trailing"])
+    norm = b.get("eps_normalised")
+    if given_e is not None:
+        eb, eb_how = _BASES[str(given_e).lower()], "given"
+    elif eps and any(r and abs(eps / r - 1) <= BASIS_SAME for r in refs):
+        eb, eb_how = "trailing", "inferred: base.eps ≈ PAT/shares or price/trailing P/E"
+    elif eps and norm and abs(eps / norm - 1) <= BASIS_SAME:
+        eb, eb_how = "normalised", "inferred: base.eps ≈ eps_normalised"
+    else:
+        eb, eb_how = None, "unknown"
+    warns = []
+    if mb and eb and mb != eb:
+        warns.append("The NOPAT margin is on a %s basis (%s) but base EPS %s is %s (%s). The EPS path scales "
+                     "base EPS by NOPAT_t ÷ NOPAT_0, so every EPS, 5-year multiple and EPS CAGR inherits the gap. Put "
+                     "both on one basis (e.g. base.eps = normalised EPS, trailing EPS in pe_trailing), or give an "
+                     "eps_path." % (mb, mb_how, num(eps, 2), eb, eb_how))
+    if norm and eps and norm > 0 and abs(eps / norm - 1) > BASIS_GAP:
+        warns.append("Start EPS %s differs from normalised EPS %s by %+.0f%%: the DCF and EPS path start from "
+                     "base EPS (and the %s margin), while the twin engine uses the normalised EPS. If the start year is "
+                     "abnormal, use a normalised start with an eps_path / excess_cash_path for the abnormal years."
+                     % (num(eps, 2), num(norm, 2), 100 * (eps / norm - 1), mb or "given"))
+    if warns or given_m is not None or given_e is not None:
+        return {"margin_basis": mb, "margin_basis_how": mb_how, "eps_basis": eb, "eps_basis_how": eb_how,
+                "trailing_margin": m_tr, "warnings": warns}
+    return None
 
 
 CORE_PE_GAP = 0.25   # v1.3.1 (L44): trailing vs core P/E differing by more than this is flagged
@@ -328,13 +497,16 @@ def _fill_case(c, d):
     else:
         c["exit_pe"] = _num(c.get("exit_pe"), "exit_pe")
     c["prob"] = _num(c.get("prob", 0.0), "prob") or 0.0
+    _fill_paths(c, d)
     return c
 
 
 # ----------------------------------------------------------------------------- model
 
-def project(d, g_start, g_end, m_end, roiic=None, coe=None, tg=None, years=None):
-    """Run the DCF. Returns dict(rows, value_ps, ev, pv_fcf, pv_tv, ...)."""
+def project(d, g_start, g_end, m_end, roiic=None, coe=None, tg=None, years=None, case=None):
+    """Run the DCF. Returns dict(rows, value_ps, ev, pv_fcf, pv_tv, ...).
+    v1.4: `case` carries the optional per-year inputs (eps_path, excess_cash_path, capex_step). Without them the
+    arithmetic is exactly the v1.3.1 arithmetic."""
     roiic = roiic or d["roiic"]
     r = coe if coe is not None else d["coe"]
     tg = d["terminal_growth"] if tg is None else tg
@@ -347,6 +519,16 @@ def project(d, g_start, g_end, m_end, roiic=None, coe=None, tg=None, years=None)
     tb = d["tax_rate"]
     ct0 = d.get("cash_tax_rate")
     ct_end = d.get("cash_tax_rate_end")
+    ext = _has_paths(case)
+    if ext:   # v1.4 per-year inputs
+        sh = d["shares"]
+        eps_path = case.get("eps_path") or []
+        L = len(eps_path)
+        cash_path = case.get("excess_cash_path") or []
+        steps = case.get("capex_step") or []
+        k_np = _eps_to_nopat(d)
+        m_L = None
+        extra5 = 0.0
     rows = []
     rev = rev0
     pv = 0.0
@@ -354,8 +536,25 @@ def project(d, g_start, g_end, m_end, roiic=None, coe=None, tg=None, years=None)
     for t in range(1, n + 1):
         g = g_start + (g_end - g_start) * (t - 1) / (n - 1) if n > 1 else g_start
         rev = rev * (1 + g)
-        m = m0 + (m_end - m0) * t / n
-        nopat = rev * m
+        if not ext:
+            m = m0 + (m_end - m0) * t / n
+            nopat = rev * m
+        else:
+            tre_ps = d["treasury_income_post_tax"] / sh
+            if t <= L:     # explicit EPS year: back out NOPAT with the model's own EPS <-> NOPAT ratio
+                nopat = (eps_path[t - 1] - tre_ps) * k_np - oi0 * (1 + tg) ** t
+                m = nopat / rev
+                if t == L:
+                    m_L = m
+            else:          # after the path: margin moves linearly from the path's year-L margin to margin_end
+                if L:
+                    m = m_L + (m_end - m_L) * (t - L) / (n - L)
+                else:
+                    m = m0 + (m_end - m0) * t / n
+                nopat = rev * m
+                for st in steps:   # EPS uplift from a capex step (not inside the explicit EPS path)
+                    if "eps_uplift" in st and t >= st["uplift_from"]:
+                        nopat += st["eps_uplift"] * k_np
         reinv_rate = g / roiic if roiic else 0.0
         fcf = nopat * (1 - reinv_rate)
         tax_shield = 0.0
@@ -363,20 +562,33 @@ def project(d, g_start, g_end, m_end, roiic=None, coe=None, tg=None, years=None)
             ct = ct0 + (ct_end - ct0) * (t - 1) / (n - 1) if n > 1 else ct0
             tax_shield = nopat * (tb - ct) / (1 - tb)
             fcf += tax_shield
+        fcf_norm = fcf
+        if ext:
+            xc = cash_path[t - 1] * sh if t <= len(cash_path) else 0.0
+            cx = sum(st["per_share"] for st in steps if st["year"] <= t < st["year"] + st["years"]) * sh
+            fcf = fcf_norm + xc - cx
+            if t <= 5:
+                extra5 += (xc - cx) / sh
         oi = oi0 * (1 + tg) ** t
         disc = (1 + r) ** t
         pv += fcf / disc
         eps = None
         denom = nopat0 + oi0
         tre_ps = d["treasury_income_post_tax"] / d["shares"]
-        if denom > 0:
+        if ext and t <= L:
+            eps = eps_path[t - 1]
+        elif denom > 0:
             eps = (d["base"]["eps"] - tre_ps) * (nopat + oi) / denom + tre_ps
         if t <= 5:
-            cum_dist += max(fcf, 0.0) * d["payout_of_fcf"]
+            cum_dist += max(fcf_norm, 0.0) * d["payout_of_fcf"]
         row = {"t": t, "g": g, "revenue": rev, "margin": m, "nopat": nopat, "reinv_rate": reinv_rate,
                "fcf": fcf, "eps": eps}
         if ct0 is not None:
             row["tax_shield"] = tax_shield
+        if ext:
+            row["fcf_normal"] = fcf_norm
+            row["excess_cash"] = xc
+            row["capex_step"] = cx
         rows.append(row)
     nopat_n1 = rows[-1]["nopat"] * (1 + tg)
     if ct0 is None:
@@ -393,7 +605,10 @@ def project(d, g_start, g_end, m_end, roiic=None, coe=None, tg=None, years=None)
     pv5 += tv / (1 + r) ** (n - 5)
     oi5 = oi0 * (1 + tg) ** 5
     pv5 += oi5 * (1 + tg) / (r - tg) if oi0 else 0.0
-    retained = sum(max(rows[t - 1]["fcf"], 0.0) * (1 - d["payout_of_fcf"]) + min(rows[t - 1]["fcf"], 0.0)
+    # v1.4: one-off cash items of years 1-5 (excess cash, capex step) are left out here and added 1:1 to the
+    # 5-year multiple instead (extra5_ps), so neither the exit P/E nor the DCF-consistent P/E capitalises them.
+    fk = "fcf_normal" if ext else "fcf"
+    retained = sum(max(rows[t - 1][fk], 0.0) * (1 - d["payout_of_fcf"]) + min(rows[t - 1][fk], 0.0)
                    for t in range(1, 6))
     eq5 = pv5 + d["non_operating_value"] - d["net_debt"] + retained
     eps5 = rows[4]["eps"]
@@ -401,10 +616,13 @@ def project(d, g_start, g_end, m_end, roiic=None, coe=None, tg=None, years=None)
     # must leave the non-operating value out (it is added separately to the 5-year multiple).
     eq5_op = eq5 - d["non_operating_value"] if d.get("non_operating_growth") is not None else eq5
     dcf_pe5 = (eq5_op / d["shares"]) / eps5 if eps5 and eps5 > 0 else None
-    return {"rows": rows, "pv_fcf": pv, "pv_tv": pv_tv, "tv_share": pv_tv / ev if ev else None, "pv_oi": pv_oi,
-            "ev": ev, "equity": equity, "value_ps": equity / d["shares"], "cum_dist_ps_5y": cum_dist / d["shares"],
-            "value5_ps": eq5 / d["shares"], "dcf_pe5": dcf_pe5,
-            "max_reinv_rate": max(x["reinv_rate"] for x in rows)}
+    out = {"rows": rows, "pv_fcf": pv, "pv_tv": pv_tv, "tv_share": pv_tv / ev if ev else None, "pv_oi": pv_oi,
+           "ev": ev, "equity": equity, "value_ps": equity / d["shares"], "cum_dist_ps_5y": cum_dist / d["shares"],
+           "value5_ps": eq5 / d["shares"], "dcf_pe5": dcf_pe5,
+           "max_reinv_rate": max(x["reinv_rate"] for x in rows)}
+    if ext:
+        out["extra5_ps"] = extra5
+    return out
 
 
 RANGES = {"g": (-0.30, 0.80), "g_fade": (-0.30, 1.20), "m": (-0.05, 0.60), "r": (None, 0.40)}
@@ -458,17 +676,20 @@ def reverse_dcf(d):
     out["g_fade_start"] = _solve(lambda g: project(d, g, tg, bc["margin_end"])["value_ps"],
                                  RANGES["g_fade"][0], RANGES["g_fade"][1], price)
     # 4. base-case growth path, solve the end margin
-    out["m_needed_base_growth"] = _solve(lambda m: project(d, bc["growth"], bc["growth_end"], m)["value_ps"],
+    # v1.4: rows 4-5 and the implied ROIIC run on the base case, so they use its per-year inputs (eps_path etc.)
+    bcase = bc if _has_paths(bc) else None
+    out["m_needed_base_growth"] = _solve(lambda m: project(d, bc["growth"], bc["growth_end"], m, case=bcase)["value_ps"],
                                          RANGES["m"][0], RANGES["m"][1], price)
     # 5. expected return implied by the price on the base case (the IRR of buying at today's price)
     out["implied_coe_base"] = _solve(
-        lambda r: -project(d, bc["growth"], bc["growth_end"], bc["margin_end"], roiic=bc["roiic"], coe=r)["value_ps"],
+        lambda r: -project(d, bc["growth"], bc["growth_end"], bc["margin_end"], roiic=bc["roiic"], coe=r,
+                           case=bcase)["value_ps"],
         d["terminal_growth"] + 0.011, 0.40, -price)
     # v1.3: ROIIC the price implies on the base-case growth and margin path (only with a realism history)
     if d.get("incremental_roic_5y") is not None:
         if min(bc["growth"], bc["growth_end"]) > 0:
             out["roiic_implied_base"] = _solve(
-                lambda x: project(d, bc["growth"], bc["growth_end"], bc["margin_end"], roiic=x)["value_ps"],
+                lambda x: project(d, bc["growth"], bc["growth_end"], bc["margin_end"], roiic=x, case=bcase)["value_ps"],
                 0.01, 3.0, price, steps=300)
         else:
             out["roiic_implied_base"] = None
@@ -503,14 +724,18 @@ def scenario_analysis(d):
     price = d["price"]
     res = []
     for s in d["scenarios"]:
-        p = project(d, s["growth"], s["growth_end"], s["margin_end"], roiic=s["roiic"])
+        p = project(d, s["growth"], s["growth_end"], s["margin_end"], roiic=s["roiic"], case=s)
         eps5 = p["rows"][4]["eps"]
         mult5 = None
         exit_pe = p["dcf_pe5"] if s["exit_pe"] == "dcf" else s["exit_pe"]
         nog = s.get("nonop_growth", d.get("non_operating_growth"))
         nonop5_ps = (d["non_operating_value"] * (1 + nog) ** 5 / d["shares"]) if nog is not None else 0.0
+        extra5 = p.get("extra5_ps")
         if exit_pe and eps5:
-            mult5 = (eps5 * exit_pe + p["cum_dist_ps_5y"] + nonop5_ps) / price
+            if extra5 is None:
+                mult5 = (eps5 * exit_pe + p["cum_dist_ps_5y"] + nonop5_ps) / price
+            else:   # v1.4: one-off cash of years 1-5 counts 1:1 (paid out or held), never at the exit P/E
+                mult5 = (eps5 * exit_pe + p["cum_dist_ps_5y"] + nonop5_ps + extra5) / price
         res.append({"name": s["name"], "prob": s["prob"], "growth": s["growth"], "growth_end": s["growth_end"],
                     "margin_end": s["margin_end"], "roiic": s["roiic"], "exit_pe": exit_pe,
                     "exit_pe_is_dcf": s["exit_pe"] == "dcf", "dcf_pe5": p["dcf_pe5"],
@@ -518,6 +743,10 @@ def scenario_analysis(d):
                     "eps_cagr5": (eps5 / d["base"]["eps"]) ** 0.2 - 1 if eps5 and d["base"]["eps"] > 0 else None,
                     "dist_ps_5y": p["cum_dist_ps_5y"], "mult5": mult5, "tv_share": p["tv_share"],
                     "nonop5_ps": nonop5_ps})
+        if extra5 is not None:
+            res[-1]["extra5_ps"] = extra5
+            res[-1]["path_rows"] = [{k: x[k] for k in ("t", "eps", "margin", "nopat", "fcf_normal", "excess_cash",
+                                                        "capex_step", "fcf")} for x in p["rows"]]
     bl = d["blowup"]
     out = {"scenarios": res, "blowup": bl}
     if not res:
@@ -577,6 +806,8 @@ def exit_bet(d, res, bl):
         def m(pe):
             if not pe or not r["eps5"]:
                 return None
+            if "extra5_ps" in r:
+                return (r["eps5"] * pe + r["dist_ps_5y"] + r["nonop5_ps"] + r["extra5_ps"]) / price
             return (r["eps5"] * pe + r["dist_ps_5y"] + r["nonop5_ps"]) / price
         rows.append({"name": r["name"], "prob": r["prob"], "exit_pe": r["exit_pe"], "dcf_pe5": r["dcf_pe5"],
                      "own_median": own, "mult_stated": r["mult5"], "mult_dcf": m(r["dcf_pe5"]), "mult_own": m(own),
@@ -695,6 +926,7 @@ def temperature(d):
 
 def sensitivity(d):
     bc = d["base_case"]
+    bcase = bc if _has_paths(bc) else None
     r0 = d["coe"]
     rs = [r0 - 0.02, r0 - 0.01, r0, r0 + 0.01, r0 + 0.02]
     gs = [-0.06, -0.03, 0.0, 0.03, 0.06]
@@ -706,7 +938,7 @@ def sensitivity(d):
                 row.append(None)
                 continue
             p = project(d, bc["growth"] + dg, max(bc["growth_end"] + dg / 2, d["terminal_growth"]),
-                        bc["margin_end"], roiic=bc["roiic"], coe=r)
+                        bc["margin_end"], roiic=bc["roiic"], coe=r, case=bcase)
             row.append(p["value_ps"])
         t1.append((r, row))
     tg0 = d["terminal_growth"]
@@ -716,7 +948,7 @@ def sensitivity(d):
     for tg in tgs:
         row = []
         for m in ms:
-            p = project(d, bc["growth"], bc["growth_end"], m, roiic=bc["roiic"], tg=tg)
+            p = project(d, bc["growth"], bc["growth_end"], m, roiic=bc["roiic"], tg=tg, case=bcase)
             row.append(p["value_ps"])
         t2.append((tg, row))
     return {"coe_x_growth": {"rows": t1, "cols": gs}, "tg_x_margin": {"rows": t2, "cols": ms}}
@@ -736,7 +968,8 @@ def run(d):
             "fcf_yield": b["fcf"] / mcap if b.get("fcf") else None,
             "ev_sales": ev_mkt / b["revenue"]}
     bc = d["base_case"]
-    base = project(d, bc["growth"], bc["growth_end"], bc["margin_end"], roiic=bc["roiic"])
+    base = project(d, bc["growth"], bc["growth_end"], bc["margin_end"], roiic=bc["roiic"],
+                   case=bc if _has_paths(bc) else None)
     rv = reverse_dcf(d)
     out = {"input": d, "snapshot": snap, "base": base, "reverse": rv,
            "scenarios": scenario_analysis(d), "twin": twin_engine(d), "temperature": temperature(d),
@@ -744,6 +977,9 @@ def run(d):
            "generated": _dt.date.today().isoformat()}
     if d.get("incremental_roic_5y") is not None:
         out["realism"] = realism(d, rv)
+    bchk = _basis_check(d)
+    if bchk:
+        out["basis_check"] = bchk
     return out
 
 
@@ -847,6 +1083,10 @@ def render(res, heading_level=2):
     L.append("| Expected return (IRR) the price offers if the base case happens | %s (vs cost of equity %s) |"
              % (_na(rv["implied_coe_base"], (d["terminal_growth"] + 0.011, 0.40)), pct(d["coe"])))
     L.append("")
+    if _has_paths(d["base_case"]):
+        L.append("*v1.4: the margin-needed, implied-ROIIC and IRR rows use the base case's per-year inputs (eps_path / "
+                 "excess cash / capex step); the three growth rows above them do not.*")
+        L.append("")
     if rv.get("path"):
         p = rv["path"]
         L.append("Implied path (%s case). Reinvestment = growth ÷ ROIIC; P/E column = today's price ÷ that year's EPS:"
@@ -910,6 +1150,7 @@ def render(res, heading_level=2):
             L.append("| blow-up | %s | — | — | — | %s | %s | — | — | — | %s |" % (
                 pct(bl["prob"], 0), num(bl["multiple"] * price, 1), pct(bl["multiple"] - 1, 0), mult(bl["multiple"])))
         L.append("")
+        L.extend(_render_paths(d, sc["scenarios"], u))
         L.append("| Probability-weighted DCF value | vs price | Bear-case downside | P(DCF value < price) |")
         L.append("|---|---|---|---|")
         L.append("| %s | %s | %s | %s |" % (num(sc["pw_value"], 1), pct(sc["pw_vs_price"], 0),
@@ -1055,15 +1296,52 @@ def render(res, heading_level=2):
     for tg, row in t["rows"]:
         L.append("| %s | %s |" % (pct(tg), " | ".join("%s (%s)" % (num(v, 0), pct(v / price - 1, 0)) for v in row)))
     L.append("")
-    if d.get("notes"):
+    bchk = res.get("basis_check")
+    if d.get("notes") or (bchk and bchk["warnings"]):
         L.append("%s Input notes" % h)
-        for n_ in d["notes"]:
+        if bchk and bchk["warnings"]:   # v1.4 (L68)
+            for w in bchk["warnings"]:
+                L.append("- **Warning (v1.4, L68): %s.** %s" % (BASIS_WARNING, w))
+        for n_ in d.get("notes") or []:
             L.append("- %s" % n_)
         L.append("")
     if d.get("sources"):
         L.append("Sources: " + "; ".join(d["sources"]))
         L.append("")
     return "\n".join(L)
+
+
+def _render_paths(d, scen, u):
+    """v1.4: show the per-year inputs each case used, so the explicit years can be checked by hand."""
+    used = [r for r in scen if "path_rows" in r]
+    if not used:
+        return []
+    cases = {s["name"]: s for s in d["scenarios"]}
+    L = ["**Per-year inputs (v1.4, L53/L64/L68).** Years covered by `eps_path` use that EPS (NOPAT backed out with the "
+         "model's own EPS↔NOPAT ratio); afterwards the margin moves from the path's last-year margin to the case's "
+         "end margin. Excess cash and capex steps change FCF; in years 1-5 they count 1:1 per share in the 5-year "
+         "multiple (paid out or held), never at the exit P/E.", ""]
+    for r in used:
+        c = cases.get(r["name"], {})
+        last = max([len(c.get("eps_path") or []), len(c.get("excess_cash_path") or []), 5] +
+                   [st["year"] + st["years"] - 1 + (1 if "eps_uplift" in st else 0) for st in c.get("capex_step") or []])
+        last = min(last, d["years"])
+        L.append("*%s*: one-off cash in years 1-5 = %s per share%s." % (
+            r["name"], num(r["extra5_ps"], 2),
+            "".join("; capex step %s/sh in years %d-%d%s" % (
+                num(st["per_share"], 2), st["year"], st["year"] + st["years"] - 1,
+                (", EPS uplift %s from year %d" % (num(st["eps_uplift"], 2), st["uplift_from"]))
+                if "eps_uplift" in st else "") for st in c.get("capex_step") or [])))
+        L.append("")
+        L.append("| Year | EPS | NOPAT margin | NOPAT (%s) | FCF before one-offs | Excess cash | Capex step | FCF |" % u)
+        L.append("|---|---|---|---|---|---|---|---|")
+        for x in r["path_rows"][:last]:
+            L.append("| %d%s | %s | %s | %s | %s | %s | %s | %s |" % (
+                x["t"], " (path)" if x["t"] <= len(c.get("eps_path") or []) else "", num(x["eps"], 2),
+                pct(x["margin"], 2), num(x["nopat"]), num(x["fcf_normal"]), num(x["excess_cash"]),
+                num(-x["capex_step"]) if x["capex_step"] else "0", num(x["fcf"])))
+        L.append("")
+    return L
 
 
 def _jsonable(res):

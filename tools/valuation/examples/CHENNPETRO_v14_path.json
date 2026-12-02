@@ -1,0 +1,53 @@
+# ILLUSTRATIVE TEST MATERIAL for worksheet v1.4 (backlog #15). NOT a research view, no verdict (L9). Loosely shaped on the CHENNPETRO live dive
+# (L68: TTM EPS ~384 inflated by a peak GRM, inventory gains and a one-off price true-up; normalised EPS ~120), but the paths, capex split and
+# probabilities below are made up to exercise the code. The real inputs and verdict live in live/CHENNPETRO.json and the dive notes.
+# Difference from the live file: no credit for above-normal earnings is put into net_debt; the 3-year eps_path carries them instead.
+{
+ "company": "Refiner-like illustrative case (CHENNPETRO-shaped, v1.4 demo)",
+ "ticker": "CHENNPETRO-ILLUS",
+ "market": "india",
+ "practice": true,
+ "currency": "INR",
+ "units": "INR cr",
+ "as_of": "2026-12-03",
+ "price": 1270.90,
+ "shares": 14.8911,
+ "net_debt": 2221.0,
+ "non_operating_value": 700.0,
+ "nopat_margin": 0.020,
+ "nopat_margin_basis": "normalised",
+ "base": {
+  "fy": "TTM Sep-2026 (illustrative)",
+  "revenue": 91307.9, "ebitda": 8270.0, "ebit": 7646.8, "pat": 5701.8, "fcf": 2042.0,
+  "eps": 120.0, "eps_basis": "normalised", "eps_normalised": 120.0, "pe_trailing": 3.31,
+  "exceptional_items_cr": 1694.0, "other_income_cr": 86.45
+ },
+ "tax_rate": 0.25,
+ "roiic": 0.11,
+ "years": 10,
+ "coe": 0.125,
+ "terminal_growth": 0.04,
+ "payout_of_fcf": 0.30,
+ "dispersion": 0.50,
+ "capex_step": {"year": 1, "years": 3, "per_share": 50.9, "note": "illustrative JV equity calls ~Rs 2,272 cr over 3 years, no EPS uplift"},
+ "scenarios": [
+  {"name": "bear", "prob": 0.33, "growth": 0.02, "growth_end": 0.02, "margin_end": 0.010, "roiic": 0.06, "exit_pe": 7,
+   "eps_path": [170, 90, 75]},
+  {"name": "base", "prob": 0.45, "growth": 0.03, "growth_end": 0.04, "margin_end": 0.020, "roiic": 0.11, "exit_pe": 9,
+   "eps_path": [230, 150, 125], "excess_cash_path": [25.9]},
+  {"name": "bull", "prob": 0.14, "growth": 0.05, "growth_end": 0.04, "margin_end": 0.030, "roiic": 0.15, "exit_pe": 10,
+   "eps_path": [300, 230, 190],
+   "capex_step": {"year": 1, "years": 3, "per_share": 50.9, "eps_uplift": 10.0, "note": "illustrative: JV earns from year 4"}}
+ ],
+ "blowup": {"prob": 0.08, "multiple": 0.35, "note": "illustrative"},
+ "twin_engine": {"targets": [2, 3, 5], "horizon": 5},
+ "pe_history": [{"date": "FY17", "pe": 5.5}, {"date": "FY18", "pe": 5.2}, {"date": "FY21", "pe": 6.9}, {"date": "FY22", "pe": 3.1}, {"date": "FY23", "pe": 1.3}, {"date": "FY24", "pe": 5.6}, {"date": "FY25", "pe": 52.6}, {"date": "FY26", "pe": 4.7}],
+ "sector_pes": {},
+ "market_pe": {"index": "Nifty 50", "pe": 20.6, "as_of": "2026-11"},
+ "notes": [
+  "ILLUSTRATIVE (v1.4 demo). eps_path = reported EPS fading from the peak-GRM level to normalised over 3 years [EST, made up]; after year 3 the margin moves from the path's year-3 margin to margin_end.",
+  "excess_cash_path (base) 25.9/sh in year 1 = a one-off retrospective price true-up of ~Rs 385 cr received in cash: counted 1:1, not capitalised at the exit P/E.",
+  "capex_step (top level, default for every case) = ~Rs 2,272 cr of JV equity calls spread over years 1-3 (50.9/sh a year); bull overrides it with an EPS uplift of 10/sh from year 4.",
+  "Net debt 2,221 = Sep-2026 net debt 1,849 + interim dividend 372 (live/CHENNPETRO.json note), WITHOUT the Rs 1,700 cr above-normal-earnings credit the live file used, because the eps_path now carries those earnings."
+ ]
+}

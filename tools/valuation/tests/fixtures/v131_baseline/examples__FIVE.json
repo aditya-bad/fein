@@ -1,0 +1,692 @@
+{
+ "base": {
+  "cum_dist_ps_5y": 4.204171392137754,
+  "dcf_pe5": 17.651020487162913,
+  "equity": 8857.846558372563,
+  "ev": 7925.646558372562,
+  "max_reinv_rate": 0.7999999999999999,
+  "pv_fcf": 2098.843717555572,
+  "pv_oi": 0.0,
+  "pv_tv": 5826.80284081699,
+  "rows": [
+   {
+    "eps": 7.644178668687284,
+    "fcf": 80.73712984000002,
+    "g": 0.16,
+    "margin": 0.07304734787263072,
+    "nopat": 403.6856492,
+    "reinv_rate": 0.7999999999999999,
+    "revenue": 5526.356,
+    "t": 1
+   },
+   {
+    "eps": 8.933335032786587,
+    "fcf": 123.18319272821233,
+    "g": 0.14777777777777779,
+    "margin": 0.07437542033122731,
+    "nopat": 471.7654189591111,
+    "reinv_rate": 0.7388888888888889,
+    "revenue": 6343.028608888889,
+    "t": 2
+   },
+   {
+    "eps": 10.325438218685994,
+    "fcf": 175.70190180886127,
+    "g": 0.13555555555555557,
+    "margin": 0.07570349278982388,
+    "nopat": 545.2817642343971,
+    "reinv_rate": 0.6777777777777778,
+    "revenue": 7202.861375871606,
+    "t": 3
+   },
+   {
+    "eps": 11.802389523973199,
+    "fcf": 238.92357858775586,
+    "g": 0.12333333333333334,
+    "margin": 0.07703156524842047,
+    "nopat": 623.2789006637109,
+    "reinv_rate": 0.6166666666666667,
+    "revenue": 8091.21427889577,
+    "t": 4
+   },
+   {
+    "eps": 13.339855684024961,
+    "fcf": 313.09857753289674,
+    "g": 0.1111111111111111,
+    "margin": 0.07835963770701707,
+    "nopat": 704.4717994490176,
+    "reinv_rate": 0.5555555555555555,
+    "revenue": 8990.238087661966,
+    "t": 5
+   },
+   {
+    "eps": 14.907466480854003,
+    "fcf": 398.00195940101867,
+    "g": 0.09888888888888889,
+    "margin": 0.07968771016561366,
+    "nopat": 787.256622991026,
+    "reinv_rate": 0.4944444444444444,
+    "revenue": 9879.272742997427,
+    "t": 6
+   },
+   {
+    "eps": 16.469426297984835,
+    "fcf": 492.8543784692388,
+    "g": 0.08666666666666667,
+    "margin": 0.08101578262421025,
+    "nopat": 869.7430208280684,
+    "reinv_rate": 0.43333333333333335,
+    "revenue": 10735.47638072387,
+    "t": 7
+   },
+   {
+    "eps": 17.985561443457122,
+    "fcf": 596.269258484865,
+    "g": 0.07444444444444445,
+    "margin": 0.08234385508280682,
+    "nopat": 949.8094382944752,
+    "reinv_rate": 0.37222222222222223,
+    "revenue": 11534.672955733315,
+    "t": 8
+   },
+   {
+    "eps": 19.412790187501656,
+    "fcf": 706.2356267798102,
+    "g": 0.06222222222222222,
+    "margin": 0.08367192754140342,
+    "nopat": 1025.1807485513375,
+    "reinv_rate": 0.31111111111111106,
+    "revenue": 12252.38593964561,
+    "t": 9
+   },
+   {
+    "eps": 20.70696319715097,
+    "fcf": 820.1440838350281,
+    "g": 0.05,
+    "margin": 0.085,
+    "nopat": 1093.5254451133708,
+    "reinv_rate": 0.25,
+    "revenue": 12865.00523662789,
+    "t": 10
+   }
+  ],
+  "tv_share": 0.7351832809982705,
+  "value5_ps": 235.46206597452124,
+  "value_ps": 159.88892704643615
+ },
+ "input": {
+  "_eps_method": "given",
+  "_inc_roic_method": null,
+  "_nopat_margin_method": "base.ebit x (1 - tax) / revenue",
+  "_warnings": [],
+  "as_of": "2026-09-30",
+  "base": {
+   "ebit": 457.4,
+   "ebitda": null,
+   "eps": 6.47,
+   "eps_forward": 10.07,
+   "eps_normalised": null,
+   "fcf": 411.7,
+   "fy": "FY2025 (to 31-Jan-2026)",
+   "pat": 358.6,
+   "pe_trailing": null,
+   "revenue": 4764.1,
+   "sbc": 34.7
+  },
+  "base_case": {
+   "exit_pe": 20.0,
+   "growth": 0.16,
+   "growth_end": 0.05,
+   "margin_end": 0.085,
+   "name": "base",
+   "prob": 0.0,
+   "roiic": 0.2
+  },
+  "blowup": {
+   "multiple": 0.15,
+   "note": "no funded debt but $2.0B leases; blow-up needs a comp collapse plus a tariff shock with stores locked into 7-year leases",
+   "prob": 0.02
+  },
+  "cash_tax_rate": null,
+  "cash_tax_rate_end": null,
+  "coe": 0.095,
+  "company": "Five Below",
+  "currency": "USD",
+  "dispersion": 0.35,
+  "hurdle_cagr": 0.08,
+  "incremental_roic_5y": null,
+  "market": "us",
+  "net_debt": -932.2,
+  "non_operating_growth": null,
+  "non_operating_value": 0.0,
+  "nopat_margin": 0.07171927541403413,
+  "notes": [
+   "PRICE IS NOT A QUOTE: $220 = BlackRock 13F value / shares at 30-Sep-2026 [EST in practice file]. No valuation work was done in the practice run; a live card must use a dated close.",
+   "FY2025: net sales 4,764.1, operating income 457.4 (after SBC 34.7), net income 358.6, diluted EPS 6.47, diluted shares 55.4M, FCF 411.7 [10K25, XBRL].",
+   "FCF 411.7 is a cyclical high (capex halved, payables build); practice file normalises to ~250-300 - so P/FCF here flatters.",
+   "eps_forward 10.07 = midpoint of the FY2026 ADJUSTED EPS guide 9.83-10.31 [PR-Q2 FY26]; GAAP guide 12.10-12.58 carries the one-off $163.6M tariff refund and is not used.",
+   "Net cash 932.2 [10K25: cash 723.7 + ST investments 208.5]; ~1.2B at Q2 FY26 incl. the refund. Operating leases 2,032 excluded because occupancy is inside COGS (rent is in the margin).",
+   "ROIIC 20% [EST]: new-store investment ~$0.65M gross build-out + ~$0.14M DC capex per store + inventory, against ~$2M sales per new store.",
+   "No own P/E history or peer P/Es in the practice file -> temperature shows trailing vs forward only."
+  ],
+  "other_income_recurring_post_tax": 0.0,
+  "payout_of_fcf": 0.25,
+  "pe_history": [],
+  "practice": true,
+  "price": 220.0,
+  "roiic": 0.2,
+  "scenarios": [
+   {
+    "exit_pe": 14.0,
+    "growth": 0.08,
+    "growth_end": 0.04,
+    "margin_end": 0.06,
+    "name": "bear",
+    "prob": 0.3,
+    "roiic": 0.15
+   },
+   {
+    "exit_pe": 20.0,
+    "growth": 0.16,
+    "growth_end": 0.05,
+    "margin_end": 0.085,
+    "name": "base",
+    "prob": 0.47,
+    "roiic": 0.2
+   },
+   {
+    "exit_pe": 26.0,
+    "growth": 0.22,
+    "growth_end": 0.07,
+    "margin_end": 0.095,
+    "name": "bull",
+    "prob": 0.21,
+    "roiic": 0.25
+   }
+  ],
+  "sector_pes": {},
+  "shares": 55.4,
+  "sources": [
+   "research_notes/Deep dives/FIVE_practice.md"
+  ],
+  "tax_rate": 0.253,
+  "terminal_growth": 0.03,
+  "terminal_roic": 0.18,
+  "ticker": "US-FIVE",
+  "treasury_income_post_tax": 0.0,
+  "twin_engine": {
+   "hist_eps_cagr": 0.129,
+   "hist_eps_note": "diluted EPS 3.12 (FY ended Feb-2020) -> 6.47 (Jan-2026), 6 years [XBRL]",
+   "horizon": 5,
+   "targets": [
+    2,
+    3,
+    5
+   ]
+  },
+  "units": "USD M",
+  "years": 10
+ },
+ "reverse": {
+  "g_base_margin": 0.17074267196655285,
+  "g_fade_start": 0.2987866115570069,
+  "g_flat_margin": 0.1997374305725098,
+  "gordon_g_on_fcf": 0.05636177415898863,
+  "implied_coe_base": 0.07905750038146975,
+  "m_needed_base_growth": 0.1238866539001465,
+  "path": {
+   "cum_dist_ps_5y": 0.5070987908896037,
+   "dcf_pe5": 16.499856598453757,
+   "equity": 12187.999139892105,
+   "ev": 11255.799139892104,
+   "max_reinv_rate": 1.4939330577850345,
+   "pv_fcf": 1636.2272879842085,
+   "pv_oi": 0.0,
+   "pv_tv": 9619.571851907896,
+   "rows": [
+    {
+     "eps": 8.55875595796613,
+     "fcf": -223.24987174634126,
+     "g": 0.2987866115570069,
+     "margin": 0.07304734787263072,
+     "nopat": 451.98406591263677,
+     "reinv_rate": 1.4939330577850345,
+     "revenue": 6187.549296118737,
+     "t": 1
+    },
+    {
+     "eps": 11.057841396470696,
+     "fcf": -201.2366772194947,
+     "g": 0.26892143249511724,
+     "margin": 0.07437542033122731,
+     "nopat": 583.9596477735757,
+     "reinv_rate": 1.3446071624755862,
+     "revenue": 7851.513916465143,
+     "t": 2
+    },
+    {
+     "eps": 13.945942318757519,
+     "fcf": -143.8205451295039,
+     "g": 0.23905625343322762,
+     "margin": 0.07570349278982388,
+     "nopat": 736.4789629675375,
+     "reinv_rate": 1.195281267166138,
+     "revenue": 9728.467417114149,
+     "t": 3
+    },
+    {
+     "eps": 17.15914336026685,
+     "fcf": -41.643226272059536,
+     "g": 0.20919107437133794,
+     "margin": 0.07703156524842047,
+     "nopat": 906.1666697404303,
+     "reinv_rate": 1.0459553718566896,
+     "revenue": 11763.575968086812,
+     "t": 4
+    },
+    {
+     "eps": 20.58510725672223,
+     "fcf": 112.37309206113618,
+     "g": 0.1793258953094483,
+     "margin": 0.07835963770701707,
+     "nopat": 1087.0902875179115,
+     "reinv_rate": 0.8966294765472416,
+     "revenue": 13873.08976060469,
+     "t": 5
+    },
+    {
+     "eps": 24.062801906478764,
+     "fcf": 321.11290856937336,
+     "g": 0.14946071624755866,
+     "margin": 0.07968771016561366,
+     "nopat": 1270.7457831903355,
+     "reinv_rate": 0.7473035812377933,
+     "revenue": 15946.57169279134,
+     "t": 6
+    },
+    {
+     "eps": 27.38959677319504,
+     "fcf": 581.4980720353833,
+     "g": 0.11959553718566898,
+     "margin": 0.08101578262421025,
+     "nopat": 1446.4323289570912,
+     "reinv_rate": 0.5979776859283449,
+     "revenue": 17853.7105006605,
+     "t": 7
+    },
+    {
+     "eps": 30.33655438340986,
+     "fcf": 883.2928238074476,
+     "g": 0.08973035812377933,
+     "margin": 0.08234385508280682,
+     "nopat": 1602.059839459635,
+     "reinv_rate": 0.44865179061889665,
+     "revenue": 19455.73033772305,
+     "t": 8
+    },
+    {
+     "eps": 32.67122771846506,
+     "fcf": 1208.9100927586792,
+     "g": 0.05986517906188968,
+     "margin": 0.08367192754140342,
+     "nopat": 1725.3528918306279,
+     "reinv_rate": 0.29932589530944836,
+     "revenue": 20620.451118170677,
+     "t": 9
+    },
+    {
+     "eps": 34.185491727033785,
+     "fcf": 1534.5224210864662,
+     "g": 0.030000000000000027,
+     "margin": 0.085,
+     "nopat": 1805.320495395843,
+     "reinv_rate": 0.15000000000000013,
+     "revenue": 21239.0646517158,
+     "t": 10
+    }
+   ],
+   "tv_share": 0.8546325083054128,
+   "value5_ps": 339.65131779970665,
+   "value_ps": 219.99998447458674
+  },
+  "path_case": "fade"
+ },
+ "scenarios": {
+  "bear_value": 94.85009969892657,
+  "blowup": {
+   "multiple": 0.15,
+   "note": "no funded debt but $2.0B leases; blow-up needs a comp collapse plus a tariff shock with stores locked into 7-year leases",
+   "prob": 0.02
+  },
+  "downside_bear": -0.5688631831866975,
+  "ev_cagr5": 0.0356063060571723,
+  "ev_mult5": 1.19116913449017,
+  "exit_bet": {
+   "ev_dcf": 1.0379839209982276,
+   "ev_own": null,
+   "ev_stated": 1.19116913449017,
+   "hurdle": 1.4693280768000005,
+   "n_hist": 0,
+   "own_median": null,
+   "rows": [
+    {
+     "dcf_pe5": 15.67119690174712,
+     "exit_pe": 14.0,
+     "mult_dcf": 0.6185094448057847,
+     "mult_own": null,
+     "mult_stated": 0.55488442946358,
+     "name": "bear",
+     "own_median": null,
+     "prob": 0.3,
+     "stated_vs_dcf": 0.8933586941555942,
+     "stated_vs_own": null
+    },
+    {
+     "dcf_pe5": 17.651020487162913,
+     "exit_pe": 20.0,
+     "mult_dcf": 1.0893919880302683,
+     "mult_own": null,
+     "mult_stated": 1.231824023057441,
+     "name": "base",
+     "own_median": null,
+     "prob": 0.47,
+     "stated_vs_dcf": 1.1330789635956422,
+     "stated_vs_own": null
+    },
+    {
+     "dcf_pe5": 19.758131107699523,
+     "exit_pe": 26.0,
+     "mult_dcf": 1.6067469199155529,
+     "mult_own": null,
+     "mult_stated": 2.108316737209995,
+     "name": "bull",
+     "own_median": null,
+     "prob": 0.21,
+     "stated_vs_dcf": 1.3159139322578992,
+     "stated_vs_own": null
+    }
+   ]
+  },
+  "hurdle_mult5": 1.4693280768000005,
+  "median_mult5": 1.1101815239744195,
+  "p_blowup": 0.02,
+  "p_ge_2x": 0.1566571336043122,
+  "p_ge_3x": 0.03550548079730642,
+  "p_ge_5x": 0.0014442271839828645,
+  "p_le_half": 0.13725609614499465,
+  "p_value_below_price": 0.79,
+  "pw_value": 152.97228425490928,
+  "pw_vs_price": -0.30467143520495776,
+  "scenarios": [
+   {
+    "dcf_pe5": 15.67119690174712,
+    "dist_ps_5y": 4.814276159795302,
+    "eps5": 8.375735594442306,
+    "eps_cagr5": 0.05298876070744307,
+    "exit_pe": 14.0,
+    "exit_pe_is_dcf": false,
+    "growth": 0.08,
+    "growth_end": 0.04,
+    "margin_end": 0.06,
+    "mult5": 0.55488442946358,
+    "name": "bear",
+    "nonop5_ps": 0.0,
+    "prob": 0.3,
+    "roiic": 0.15,
+    "tv_share": 0.630583593037485,
+    "value_ps": 94.85009969892657,
+    "value_vs_price": -0.5688631831866975
+   },
+   {
+    "dcf_pe5": 17.651020487162913,
+    "dist_ps_5y": 4.204171392137754,
+    "eps5": 13.339855684024961,
+    "eps_cagr5": 0.15571132791045672,
+    "exit_pe": 20.0,
+    "exit_pe_is_dcf": false,
+    "growth": 0.16,
+    "growth_end": 0.05,
+    "margin_end": 0.085,
+    "mult5": 1.231824023057441,
+    "name": "base",
+    "nonop5_ps": 0.0,
+    "prob": 0.47,
+    "roiic": 0.2,
+    "tv_share": 0.7351832809982705,
+    "value_ps": 159.88892704643615,
+    "value_vs_price": -0.2732321497889266
+   },
+   {
+    "dcf_pe5": 19.758131107699523,
+    "dist_ps_5y": 4.195011156312681,
+    "eps5": 17.67825657807255,
+    "eps_cagr5": 0.22266373358243619,
+    "exit_pe": 26.0,
+    "exit_pe_is_dcf": false,
+    "growth": 0.22,
+    "growth_end": 0.07,
+    "margin_end": 0.095,
+    "mult5": 2.108316737209995,
+    "name": "bull",
+    "nonop5_ps": 0.0,
+    "prob": 0.21,
+    "roiic": 0.25,
+    "tv_share": 0.7768950455636753,
+    "value_ps": 231.94980301622067,
+    "value_vs_price": 0.05431728643736666
+   }
+  ]
+ },
+ "sensitivity": {
+  "coe_x_growth": {
+   "cols": [
+    -0.06,
+    -0.03,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "rows": [
+    [
+     0.075,
+     [
+      189.7985071406923,
+      211.2031934202285,
+      242.38405991166366,
+      278.9522439904323,
+      321.75644326529954
+     ]
+    ],
+    [
+     0.085,
+     [
+      155.11090411925494,
+      170.77586613643322,
+      193.35373012855422,
+      219.6743905528614,
+      250.31168898411113
+     ]
+    ],
+    [
+     0.095,
+     [
+      131.2622158565671,
+      143.0648096086743,
+      159.88892704643615,
+      179.37280533778306,
+      201.91142442044028
+     ]
+    ],
+    [
+     0.105,
+     [
+      113.90621915333197,
+      122.96469217622106,
+      135.72829958653605,
+      150.4005724469335,
+      167.25413044894452
+     ]
+    ],
+    [
+     0.115,
+     [
+      100.74277479558184,
+      107.77418527327586,
+      117.55999515367257,
+      128.71427172777248,
+      141.4229791283224
+     ]
+    ]
+   ]
+  },
+  "tg_x_margin": {
+   "cols": [
+    0.065,
+    0.07500000000000001,
+    0.085,
+    0.095,
+    0.10500000000000001
+   ],
+   "rows": [
+    [
+     0.019999999999999997,
+     [
+      122.17415580289584,
+      136.58619863372107,
+      150.99824146454628,
+      165.41028429537153,
+      179.82232712619674
+     ]
+    ],
+    [
+     0.03,
+     [
+      128.9729153655175,
+      144.43092120597686,
+      159.88892704643615,
+      175.3469328868955,
+      190.80493872735482
+     ]
+    ],
+    [
+     0.04,
+     [
+      138.12090522668112,
+      154.98629412270412,
+      171.85168301872707,
+      188.71707191475,
+      205.582460810773
+     ]
+    ]
+   ]
+  }
+ },
+ "snapshot": {
+  "ev": 11255.8,
+  "ev_ebitda": null,
+  "ev_sales": 2.3626288281102408,
+  "fcf_yield": 0.033779127010173944,
+  "mcap": 12188.0,
+  "p_fcf": 29.604080641243623,
+  "pe": 34.003091190108194
+ },
+ "temperature": {
+  "n_hist": 0,
+  "own_median": null,
+  "pes": {
+   "forward EPS": 21.847070506454816,
+   "trailing (price / base EPS)": 34.003091190108194
+  },
+  "rows": [
+   {
+    "basis": "trailing (price / base EPS)",
+    "own_band": "INSUFFICIENT HISTORY (n=0 < 5)",
+    "pe": 34.003091190108194,
+    "vs_own": null
+   },
+   {
+    "basis": "forward EPS",
+    "own_band": "INSUFFICIENT HISTORY (n=0 < 5)",
+    "pe": 21.847070506454816,
+    "vs_own": null
+   }
+  ],
+  "sector": {},
+  "sector_median": null
+ },
+ "twin": {
+  "eps0": 6.47,
+  "exit_pes": [
+   17.0,
+   25.5,
+   34.0
+  ],
+  "hist_eps_cagr": 0.129,
+  "hist_eps_note": "diluted EPS 3.12 (FY ended Feb-2020) -> 6.47 (Jan-2026), 6 years [XBRL]",
+  "horizon": 5.0,
+  "pe0": 34.003091190108194,
+  "table": [
+   {
+    "cells": [
+     {
+      "eps_cagr": 0.31953190313450763,
+      "exit_pe": 17.0,
+      "rerating_share": -1.0001311600565375
+     },
+     {
+      "eps_cagr": 0.21675080733287033,
+      "exit_pe": 25.5,
+      "rerating_share": -0.4151686593353814
+     },
+     {
+      "eps_cagr": 0.1487192415609524,
+      "exit_pe": 34.0,
+      "rerating_share": -0.00013116005653742875
+     }
+    ],
+    "target": 2
+   },
+   {
+    "cells": [
+     {
+      "eps_cagr": 0.43099510014414943,
+      "exit_pe": 17.0,
+      "rerating_share": -0.631012506353607
+     },
+     {
+      "eps_cagr": 0.31953190313450763,
+      "exit_pe": 25.5,
+      "rerating_share": -0.2619422599250645
+     },
+     {
+      "eps_cagr": 0.24575359050448298,
+      "exit_pe": 34.0,
+      "rerating_share": -8.275278214957834e-05
+     }
+    ],
+    "target": 3
+   },
+   {
+    "cells": [
+     {
+      "eps_cagr": 0.584922010272876,
+      "exit_pe": 17.0,
+      "rerating_share": -0.43073304563509934
+     },
+     {
+      "eps_cagr": 0.46146912475414337,
+      "exit_pe": 25.5,
+      "rerating_share": -0.17880340922250712
+     },
+     {
+      "eps_cagr": 0.3797547488234778,
+      "exit_pe": 34.0,
+      "rerating_share": -5.648756170625145e-05
+     }
+    ],
+    "target": 5
+   }
+  ]
+ },
+ "version": "<VERSION>"
+}

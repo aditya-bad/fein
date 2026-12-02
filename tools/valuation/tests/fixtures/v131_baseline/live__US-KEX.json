@@ -1,0 +1,670 @@
+{
+ "base": {
+  "cum_dist_ps_5y": 16.896722234649296,
+  "dcf_pe5": 10.767351287284221,
+  "equity": 3120.5335560960375,
+  "ev": 4154.0335560960375,
+  "max_reinv_rate": 0.5,
+  "pv_fcf": 1702.7480595809222,
+  "pv_oi": 0.0,
+  "pv_tv": 2451.285496515115,
+  "rows": [
+   {
+    "eps": 6.639112675229055,
+    "fcf": 196.24199699999997,
+    "g": 0.05,
+    "margin": 0.11111271365298296,
+    "nopat": 392.48399399999994,
+    "reinv_rate": 0.5,
+    "revenue": 3532.305,
+    "t": 1
+   },
+   {
+    "eps": 6.948574450535554,
+    "fcf": 214.51762232392585,
+    "g": 0.04777777777777778,
+    "margin": 0.11098907880265152,
+    "nopat": 410.77842572666657,
+    "reinv_rate": 0.4777777777777778,
+    "revenue": 3701.070683333333,
+    "t": 2
+   },
+   {
+    "eps": 7.257027732701039,
+    "fcf": 233.57387425613572,
+    "g": 0.04555555555555556,
+    "margin": 0.11086544395232008,
+    "nopat": 429.013238429637,
+    "reinv_rate": 0.45555555555555555,
+    "revenue": 3869.6750144629627,
+    "t": 3
+   },
+   {
+    "eps": 7.563055355422878,
+    "fcf": 253.3593036955541,
+    "g": 0.043333333333333335,
+    "margin": 0.11074180910198864,
+    "nopat": 447.1046535803896,
+    "reinv_rate": 0.43333333333333335,
+    "revenue": 4037.3609317563582,
+    "t": 4
+   },
+   {
+    "eps": 7.865190260534995,
+    "fcf": 273.81327766006876,
+    "g": 0.04111111111111111,
+    "margin": 0.11061817425165721,
+    "nopat": 464.9659431963432,
+    "reinv_rate": 0.4111111111111111,
+    "revenue": 4203.341325617453,
+    "t": 5
+   },
+   {
+    "eps": 8.161926206013813,
+    "fcf": 294.8660384177144,
+    "g": 0.03888888888888889,
+    "margin": 0.11049453940132577,
+    "nopat": 482.5080628653508,
+    "reinv_rate": 0.3888888888888889,
+    "revenue": 4366.804599391465,
+    "t": 6
+   },
+   {
+    "eps": 8.45172940821061,
+    "fcf": 316.43888199923697,
+    "g": 0.03666666666666667,
+    "margin": 0.11037090455099433,
+    "nopat": 499.64033999879524,
+    "reinv_rate": 0.36666666666666664,
+    "revenue": 4526.920768035819,
+    "t": 7
+   },
+   {
+    "eps": 8.733051006707411,
+    "fcf": 338.44446035804935,
+    "g": 0.034444444444444444,
+    "margin": 0.11024726970066288,
+    "nopat": 516.2712107156685,
+    "reinv_rate": 0.34444444444444444,
+    "revenue": 4682.848038934831,
+    "t": 8
+   },
+   {
+    "eps": 9.004340222202698,
+    "fcf": 360.7872095498148,
+    "g": 0.03222222222222222,
+    "margin": 0.11012363485033144,
+    "nopat": 532.308997696448,
+    "reinv_rate": 0.3222222222222222,
+    "revenue": 4833.739809078286,
+    "t": 9
+   },
+   {
+    "eps": 9.264058061306313,
+    "fcf": 383.3639042579989,
+    "g": 0.03,
+    "margin": 0.11,
+    "nopat": 547.6627203685699,
+    "reinv_rate": 0.3,
+    "revenue": 4978.752003350635,
+    "t": 10
+   }
+  ],
+  "tv_share": 0.5900976637316416,
+  "value5_ps": 84.68726647650679,
+  "value_ps": 60.01026069415457
+ },
+ "input": {
+  "_eps_method": "given",
+  "_inc_roic_method": null,
+  "_nopat_margin_method": "base.ebit x (1 - tax) / revenue",
+  "_warnings": [],
+  "as_of": "2026-11-20",
+  "base": {
+   "ebit": 496.3,
+   "ebitda": 781.0,
+   "eps": 6.33,
+   "eps_forward": 7.24,
+   "eps_normalised": null,
+   "fcf": 405.7,
+   "fy": "FY2025 (to 31-Dec-2025)",
+   "pat": 354.6,
+   "pe_trailing": null,
+   "revenue": 3364.1,
+   "sbc": 17.6
+  },
+  "base_case": {
+   "exit_pe": 16.0,
+   "growth": 0.05,
+   "growth_end": 0.03,
+   "margin_end": 0.11,
+   "name": "base",
+   "prob": 0.0,
+   "roiic": 0.1
+  },
+  "blowup": {
+   "multiple": 0.3,
+   "note": "permanent loss of Jones Act protection (waiver made permanent or repeal) during an inland down-cycle and a data-center capex bust; debt $1.07bn + leases $0.22bn against a fleet whose resale value falls with rates",
+   "prob": 0.02
+  },
+  "cash_tax_rate": null,
+  "cash_tax_rate_end": null,
+  "coe": 0.095,
+  "company": "Kirby Corporation",
+  "currency": "USD",
+  "dispersion": 0.3,
+  "hurdle_cagr": 0.08,
+  "incremental_roic_5y": null,
+  "market": "us",
+  "market_pe": {
+   "as_of": "not on file",
+   "index": "S&P 500",
+   "pe": null
+  },
+  "net_debt": 1033.5,
+  "non_operating_growth": null,
+  "non_operating_value": 0.0,
+  "nopat_margin": 0.1112363485033144,
+  "notes": [
+   "Price 122.89 = NYSE close 20-Nov-2026 [Yahoo v8 KEX] = Nasdaq.com historical close 20-Nov-2026 (two sources). Shares 52.0M [10-Q Q3 2026 cover, ~Oct-2026]; 0.3M more bought to 5-Nov-2026.",
+   "Net debt 1,033.5 = debt 1,071.8 - cash 38.3 at 30-Sep-2026 [PR-Q3-26]; the $115M barge/fleeting acquisition closed 4-Nov-2026 (debt-funded, not yet in this figure); operating lease liabilities 215.6 [10K25] excluded because charter/lease cost sits inside operating margin.",
+   "Base FY2025 [XBRL, PR-Q4-25]: revenue 3,364.1 (KMT 1,935.3, KDS 1,428.7), operating income 496.3, net earnings 354.6, EPS 6.33 (no one-time items in 2025; 2024 adjusted 5.46), FCF 405.7 (CFO 670.2 - capex 264.5), SBC 17.6, adjusted EBITDA 781 [DEF 14A].",
+   "eps_forward 7.24 = FY2026 guide 'EPS growth 10-15%, toward the upper end' [PR-Q3-26] applied to 6.33 -> 6.96-7.28; 7.24 = ~14.4%. 9M-2026 EPS 5.26 [10Q3-26].",
+   "ROIIC 10% [EST]: proxy 3-yr Return on Total Capital 10.4% (2023-25 performance award, DEF 14A); unit economics (deep dive section 4) say new-build barges earn ~6-8% pre-tax at current rates, acquisitions of used barges more.",
+   "payout_of_fcf 0.75: 2025 buybacks 354.2 vs FCF 405.7; no dividend. Buybacks are treated as distributions.",
+   "pe_history: FY-end close [Yahoo v8] / diluted EPS [XBRL]. 2020 and 2021 omitted (losses, impairments); 2017 includes a tax-reform gain; 2018-19 depressed EPS. Own band is noisy; median ~21.5.",
+   "Peer P/Es on FY2025 diluted EPS [XBRL] and 20-Nov-2026 closes [Yahoo]: MATX 200.05/13.81, CMI 403.61/20.50, GNRC 193.22/2.69 (depressed). No pure inland-barge peer is listed (ACBL, Canal, Ingram, Marquette are private). Single-source."
+  ],
+  "other_income_recurring_post_tax": 0.0,
+  "payout_of_fcf": 0.75,
+  "pe_history": [
+   {
+    "date": "FY2015",
+    "pe": 12.8
+   },
+   {
+    "date": "FY2016",
+    "pe": 25.4
+   },
+   {
+    "date": "FY2017",
+    "pe": 11.9
+   },
+   {
+    "date": "FY2018",
+    "pe": 51.4
+   },
+   {
+    "date": "FY2019",
+    "pe": 37.8
+   },
+   {
+    "date": "FY2022",
+    "pe": 31.7
+   },
+   {
+    "date": "FY2023",
+    "pe": 21.1
+   },
+   {
+    "date": "FY2024",
+    "pe": 21.5
+   },
+   {
+    "date": "FY2025",
+    "pe": 17.4
+   }
+  ],
+  "practice": false,
+  "price": 122.89,
+  "roiic": 0.1,
+  "scenarios": [
+   {
+    "exit_pe": 13.0,
+    "growth": 0.01,
+    "growth_end": 0.02,
+    "margin_end": 0.085,
+    "name": "bear",
+    "prob": 0.3,
+    "roiic": 0.07
+   },
+   {
+    "exit_pe": 16.0,
+    "growth": 0.05,
+    "growth_end": 0.03,
+    "margin_end": 0.11,
+    "name": "base",
+    "prob": 0.5,
+    "roiic": 0.1
+   },
+   {
+    "exit_pe": 19.0,
+    "growth": 0.08,
+    "growth_end": 0.04,
+    "margin_end": 0.13,
+    "name": "bull",
+    "prob": 0.18,
+    "roiic": 0.13
+   }
+  ],
+  "sector_pes": {
+   "Cummins (engine OEM)": 19.7,
+   "Generac (FY25 EPS depressed, not comparable)": 71.8,
+   "Matson (Jones Act liner)": 14.5
+  },
+  "shares": 52.0,
+  "sources": [
+   "research_notes/Deep dives/US-KEX_live.md",
+   "https://www.sec.gov/Archives/edgar/data/56047/000119312526054016/kex-20251231.htm",
+   "https://www.sec.gov/Archives/edgar/data/56047/000119312526436155/kex-ex99_1.htm",
+   "https://www.sec.gov/Archives/edgar/data/56047/000119312526451723/kex-20260930.htm"
+  ],
+  "tax_rate": 0.246,
+  "terminal_growth": 0.03,
+  "terminal_roic": 0.1,
+  "ticker": "US-KEX",
+  "treasury_income_post_tax": 0.0,
+  "twin_engine": {
+   "hist_eps_cagr": 0.044,
+   "hist_eps_note": "diluted EPS 4.11 (2015) -> 6.33 (2025), 10 years [XBRL]; trough-to-peak 2.37 (2019) -> 6.33 is 17.8%/yr, which is cycle, not trend",
+   "horizon": 5,
+   "targets": [
+    2,
+    3,
+    5
+   ]
+  },
+  "units": "USD M",
+  "years": 10
+ },
+ "reverse": {
+  "g_base_margin": null,
+  "g_fade_start": null,
+  "g_flat_margin": null,
+  "gordon_g_on_fcf": 0.038260408098622134,
+  "implied_coe_base": 0.06756074668884277,
+  "m_needed_base_growth": 0.21698842239379884,
+  "path": null,
+  "path_case": "flat-growth"
+ },
+ "scenarios": {
+  "bear_value": 42.688856260637664,
+  "blowup": {
+   "multiple": 0.3,
+   "note": "permanent loss of Jones Act protection (waiver made permanent or repeal) during an inland down-cycle and a data-center capex bust; debt $1.07bn + leases $0.22bn against a fleet whose resale value falls with rates",
+   "prob": 0.02
+  },
+  "downside_bear": -0.6526254678115577,
+  "ev_cagr5": 0.022994464443484075,
+  "ev_mult5": 1.1203827626267713,
+  "exit_bet": {
+   "ev_dcf": 0.8005773528041474,
+   "ev_own": 1.4549341640725113,
+   "ev_stated": 1.1203827626267713,
+   "hurdle": 1.4693280768000005,
+   "n_hist": 9,
+   "own_median": 21.5,
+   "rows": [
+    {
+     "dcf_pe5": 8.60079979366698,
+     "exit_pe": 13.0,
+     "mult_dcf": 0.5895443569405546,
+     "mult_own": 1.212316824991485,
+     "mult_stated": 0.8019374298539502,
+     "name": "bear",
+     "own_median": 21.5,
+     "prob": 0.3,
+     "stated_vs_dcf": 1.5114873397672017,
+     "stated_vs_own": 0.6046511627906976
+    },
+    {
+     "dcf_pe5": 10.767351287284221,
+     "exit_pe": 16.0,
+     "mult_dcf": 0.8266253455216541,
+     "mult_own": 1.513534973034028,
+     "mult_stated": 1.1615246676150153,
+     "name": "base",
+     "own_median": 21.5,
+     "prob": 0.5,
+     "stated_vs_dcf": 1.4859736227697253,
+     "stated_vs_own": 0.7441860465116279
+    },
+    {
+     "dcf_pe5": 12.745995800021394,
+     "exit_pe": 19.0,
+     "mult_dcf": 1.1355631831175224,
+     "mult_own": 1.8248423892113994,
+     "mult_stated": 1.6279955547948812,
+     "name": "bull",
+     "own_median": 21.5,
+     "prob": 0.18,
+     "stated_vs_dcf": 1.4906642288371152,
+     "stated_vs_own": 0.8837209302325582
+    }
+   ]
+  },
+  "hurdle_mult5": 1.4693280768000005,
+  "median_mult5": 1.0917585881298635,
+  "p_blowup": 0.02,
+  "p_ge_2x": 0.062212765231251674,
+  "p_ge_3x": 0.0041357297076653095,
+  "p_ge_5x": 1.6827740214673258e-05,
+  "p_le_half": 0.03854497102628017,
+  "p_value_below_price": 1.0,
+  "pw_value": 58.632892106045254,
+  "pw_vs_price": -0.5228831303926662,
+  "scenarios": [
+   {
+    "dcf_pe5": 8.60079979366698,
+    "dist_ps_5y": 21.419524838296482,
+    "eps5": 5.933120455111959,
+    "eps_cagr5": -0.012866498981044527,
+    "exit_pe": 13.0,
+    "exit_pe_is_dcf": false,
+    "growth": 0.01,
+    "growth_end": 0.02,
+    "margin_end": 0.085,
+    "mult5": 0.8019374298539502,
+    "name": "bear",
+    "nonop5_ps": 0.0,
+    "prob": 0.3,
+    "roiic": 0.07,
+    "tv_share": 0.45654189815448176,
+    "value_ps": 42.688856260637664,
+    "value_vs_price": -0.6526254678115577
+   },
+   {
+    "dcf_pe5": 10.767351287284221,
+    "dist_ps_5y": 16.896722234649296,
+    "eps5": 7.865190260534995,
+    "eps_cagr5": 0.044386151689075115,
+    "exit_pe": 16.0,
+    "exit_pe_is_dcf": false,
+    "growth": 0.05,
+    "growth_end": 0.03,
+    "margin_end": 0.11,
+    "mult5": 1.1615246676150153,
+    "name": "base",
+    "nonop5_ps": 0.0,
+    "prob": 0.5,
+    "roiic": 0.1,
+    "tv_share": 0.5900976637316416,
+    "value_ps": 60.01026069415457,
+    "value_vs_price": -0.5116749882483964
+   },
+   {
+    "dcf_pe5": 12.745995800021394,
+    "dist_ps_5y": 16.21651686975414,
+    "eps5": 9.676202992578359,
+    "eps_cagr5": 0.08857975228458614,
+    "exit_pe": 19.0,
+    "exit_pe_is_dcf": false,
+    "growth": 0.08,
+    "growth_end": 0.04,
+    "margin_end": 0.13,
+    "mult5": 1.6279955547948812,
+    "name": "bull",
+    "nonop5_ps": 0.0,
+    "prob": 0.18,
+    "roiic": 0.13,
+    "tv_share": 0.6497775752489866,
+    "value_ps": 83.79869378209261,
+    "value_vs_price": -0.3180999773611147
+   }
+  ]
+ },
+ "sensitivity": {
+  "coe_x_growth": {
+   "cols": [
+    -0.06,
+    -0.03,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "rows": [
+    [
+     0.075,
+     [
+      87.04438030442319,
+      92.48810641668052,
+      98.19917476104754,
+      107.12007991620506,
+      117.03922636141543
+     ]
+    ],
+    [
+     0.085,
+     [
+      69.62875033503636,
+      72.6298056007876,
+      75.59827263450009,
+      79.92291164404158,
+      84.37468922557997
+     ]
+    ],
+    [
+     0.095,
+     [
+      57.471212609609786,
+      58.85265724352666,
+      60.01026069415457,
+      61.35924346792346,
+      62.29466502483127
+     ]
+    ],
+    [
+     0.105,
+     [
+      48.474997552948814,
+      48.72609755270254,
+      48.62611300856953,
+      47.95485057781299,
+      46.52179271527807
+     ]
+    ],
+    [
+     0.115,
+     [
+      41.529556141554465,
+      40.963211132757564,
+      39.958998414788454,
+      37.872310697783185,
+      34.79560692160181
+     ]
+    ]
+   ]
+  },
+  "tg_x_margin": {
+   "cols": [
+    0.09,
+    0.1,
+    0.11,
+    0.12,
+    0.13
+   ],
+   "rows": [
+    [
+     0.019999999999999997,
+     [
+      47.51754967647821,
+      53.31277241229936,
+      59.1079951481205,
+      64.90321788394165,
+      70.69844061976279
+     ]
+    ],
+    [
+     0.03,
+     [
+      48.25576694141516,
+      54.13301381778486,
+      60.01026069415457,
+      65.88750757052426,
+      71.76475444689396
+     ]
+    ],
+    [
+     0.04,
+     [
+      49.13598647338874,
+      55.11103551997772,
+      61.08608456656671,
+      67.0611336131557,
+      73.0361826597447
+     ]
+    ]
+   ]
+  }
+ },
+ "snapshot": {
+  "ev": 7423.78,
+  "ev_ebitda": 9.505480153649167,
+  "ev_sales": 2.20676555393716,
+  "fcf_yield": 0.06348704595103814,
+  "mcap": 6390.28,
+  "p_fcf": 15.751244762139512,
+  "pe": 19.41390205371248
+ },
+ "temperature": {
+  "n_hist": 9,
+  "own_median": 21.5,
+  "pes": {
+   "forward EPS": 16.973756906077348,
+   "trailing (price / base EPS)": 19.41390205371248
+  },
+  "rows": [
+   {
+    "basis": "trailing (price / base EPS)",
+    "own_band": "NORMAL",
+    "pctile": 0.3333333333333333,
+    "pe": 19.41390205371248,
+    "sector_band": "NORMAL",
+    "vs_own": 0.9029721885447665,
+    "vs_sector": 0.9854772616097706
+   },
+   {
+    "basis": "forward EPS",
+    "own_band": "COOL",
+    "pctile": 0.2222222222222222,
+    "pe": 16.973756906077348,
+    "sector_band": "COOL",
+    "vs_own": 0.7894770653989465,
+    "vs_sector": 0.8616120256892055
+   }
+  ],
+  "sector": {
+   "Cummins (engine OEM)": 19.7,
+   "Generac (FY25 EPS depressed, not comparable)": 71.8,
+   "Matson (Jones Act liner)": 14.5
+  },
+  "sector_median": 19.7
+ },
+ "twin": {
+  "eps0": 6.33,
+  "exit_pes": [
+   9.7,
+   14.6,
+   19.4,
+   19.7,
+   21.5
+  ],
+  "hist_eps_cagr": 0.044,
+  "hist_eps_note": "diluted EPS 4.11 (2015) -> 6.33 (2025), 10 years [XBRL]; trough-to-peak 2.37 (2019) -> 6.33 is 17.8%/yr, which is cycle, not trend",
+  "horizon": 5.0,
+  "pe0": 19.41390205371248,
+  "table": [
+   {
+    "cells": [
+     {
+      "eps_cagr": 0.31969696864936026,
+      "exit_pe": 9.7,
+      "rerating_share": -1.001033466039002
+     },
+     {
+      "eps_cagr": 0.21606837620787944,
+      "exit_pe": 14.6,
+      "rerating_share": -0.4111217493461123
+     },
+     {
+      "eps_cagr": 0.1488629394378882,
+      "exit_pe": 19.4,
+      "rerating_share": -0.0010334660390018781
+     },
+     {
+      "eps_cagr": 0.1453423534843381,
+      "exit_pe": 19.7,
+      "rerating_share": 0.021105511230246798
+     },
+     {
+      "eps_cagr": 0.125488013205993,
+      "exit_pe": 21.5,
+      "rerating_share": 0.1472465413633307
+     }
+    ],
+    "target": 2
+   },
+   {
+    "cells": [
+     {
+      "eps_cagr": 0.43117410903540554,
+      "exit_pe": 9.7,
+      "rerating_share": -0.6315817980447693
+     },
+     {
+      "eps_cagr": 0.3187918258436684,
+      "exit_pe": 14.6,
+      "rerating_share": -0.2593889440028091
+     },
+     {
+      "eps_cagr": 0.2459094267956008,
+      "exit_pe": 19.4,
+      "rerating_share": -0.0006520444733119251
+     },
+     {
+      "eps_cagr": 0.24209145071090066,
+      "exit_pe": 19.7,
+      "rerating_share": 0.013316094999499237
+     },
+     {
+      "eps_cagr": 0.22055997914328218,
+      "exit_pe": 21.5,
+      "rerating_share": 0.09290222405661565
+     }
+    ],
+    "target": 3
+   },
+   {
+    "cells": [
+     {
+      "eps_cagr": 0.5851202744959736,
+      "exit_pe": 9.7,
+      "rerating_share": -0.43112164766995614
+     },
+     {
+      "eps_cagr": 0.46064944005540753,
+      "exit_pe": 14.6,
+      "rerating_share": -0.17706049995749587
+     },
+     {
+      "eps_cagr": 0.3799273478545766,
+      "exit_pe": 19.4,
+      "rerating_share": -0.00044508959656307186
+     },
+     {
+      "eps_cagr": 0.37569868604383583,
+      "exit_pe": 19.7,
+      "rerating_share": 0.009089648933022033
+     },
+     {
+      "eps_cagr": 0.35185115281493395,
+      "exit_pe": 21.5,
+      "rerating_share": 0.06341563362257077
+     }
+    ],
+    "target": 5
+   }
+  ]
+ },
+ "version": "<VERSION>"
+}

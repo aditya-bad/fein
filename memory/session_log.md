@@ -177,3 +177,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 03-Dec-2026: live dive #11 CHENNPETRO done (agy-first; size 0, EV 0.97x; 8 calls) → L68. Next: worksheet per-year path (backlog #15), lender test when data done.
 
+
+- 03-Dec-2026: worksheet v1.4 (backlog #15 done): optional eps_path / excess_cash_path / capex_step per case + basis-mismatch warning (L68); 19 old inputs regression-tested vs v1.3.1 fixtures (numbers identical; warning now shows on AUTOAXLES, HARSHA, INDIACEM, SHK); illustrative example examples/CHENNPETRO_v14_path.json.
