@@ -1,0 +1,815 @@
+[
+ {
+  "type": "analysis",
+  "id": "analysis:chennpetro-live-deepdive-2026-12",
+  "title": "Chennai Petroleum (CHENNPETRO) - LIVE deep dive #11, first refiner / Oil Gas draw, second L61-order dive: method test, no verdict; card v1.5 size 0 (11/11); 5 live calls + 3 card calls",
+  "body": "LIVE method test (L9, L21): random draw (seed 20261208) from 16 Oil, Gas & Consumable Fuels names in the Rs 1,000-20,000 cr band at the 02-Dec-2026 close; walk #3 after 2 skips. Price Rs 1,270.90 (bhavcopy + Yahoo), mcap 18,925. Peak-cycle refiner: TTM consolidated PAT 5,701.8 / EPS 384.5 (XBRL Q3 FY26-Q2 FY27) -> 3.3x; Q2 FY27 GRM $20.41 incl. $3.82 inventory gain; core EPS ~293 (ex ~Rs 1,694 cr inventory gains + Rs 385.21 cr retrospective RTP true-up) -> 4.3x; normalised EPS ~120 at a ~$7 through-cycle GRM ($1/bbl = ~Rs 760 cr PBT = ~Rs 38/sh) -> 10.6x; 10-yr avg EPS 71.9 -> 17.7x. Captive: 93.92% of revenue to IOC at RTP; IOC keeps no per-unit markup (fees 0.06% of revenue) but OMCs revised the RTP basis Mar-Apr 2026 (AR26 Note 44.7), partly reversed from 16-Mar (+385.21 cr in Q1 FY27). CBRPL 25% JV (9 MMTPA, Rs 36,354 cr): Rs 1,473 cr sunk + Rs 2,272 cr committed, auditor EoM, approval pending, reconfiguring; project ROIC 2.5-5% [EST] < CoE. Governance: 1 of 10 required IDs; fines Rs 38.46 lakh FY26; institutions voted 76-92% (net of promoter) against every government/IOC director at the 2026 AGM. Worksheet (normalised start; run 2 after an EPS-scaling input inconsistency) base IRR 10.4%, EV 0.96x; card size 0, EV 0.97x anchored vs 1.76x; P(>=3x) card 2.6%, judgement 5%, agy 7%, base 21.3%. Agy: 25/25 numbers exact, 6/6 quotes; ~9 points we would have missed (capitalised finance cost on stalled JV, MD&A CFO overstated, disposal mismatch, 'no material RPT', no hedging...); 1 disputed (RTP 'contradiction' half-resolved by a post-AR filing). Credibility 3/9 under-powered. Consensus unavailable (Yahoo 429 x2). Full write-up: research_notes/Deep dives/CHENNPETRO_live.md",
+  "tickers": [
+   "CHENNPETRO",
+   "IOC"
+  ],
+  "tags": [
+   "deep-dive",
+   "live",
+   "method-test",
+   "india",
+   "sector-refining",
+   "stage-4",
+   "stage-5",
+   "stage-6",
+   "antigravity",
+   "l61",
+   "cyclical"
+  ],
+  "date": "2026-12-03",
+  "data": {
+   "card_version": "1.5",
+   "worksheet_version": "1.3",
+   "size": 0,
+   "ev_anchored": 0.97,
+   "ev_raw": 0.96,
+   "hurdle": 1.76,
+   "base_irr": 0.104,
+   "p_ge3x_card": 0.0261,
+   "p_ge3x_judgement": 0.05,
+   "p_ge3x_agy": 0.07,
+   "p_le0p5x": 0.211,
+   "p_blowup": 0.08,
+   "price": 1270.9,
+   "price_date": "2026-12-02",
+   "mcap_cr": 18925,
+   "ttm_pat_cr": 5701.82,
+   "ttm_eps": 384.53,
+   "core_eps_est": 293,
+   "eps_normalised_est": 120,
+   "grm_fy26": 9.28,
+   "grm_q2fy27": 20.41,
+   "inventory_gain_q2fy27": 3.82,
+   "rtp_trueup_cr": 385.21,
+   "icr_fy26": 35.1,
+   "icr_ttm": 46.8,
+   "credibility": 0.33,
+   "credibility_n": 9,
+   "seed": 20261208,
+   "walk_position": 3,
+   "skips": 2,
+   "agy_numbers_checked": 25,
+   "agy_numbers_matched": 25,
+   "agy_found_we_missed": 9,
+   "agy_disputed": 1,
+   "consensus": "unavailable (Yahoo 429)"
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md",
+   "tools/valuation/live/CHENNPETRO_worksheet.md",
+   "tools/decision/live/CHENNPETRO_card.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30134_CHENNPETRO_2025_2026_A_13664814_01082026204820.pdf"
+  ],
+  "links": [
+   {
+    "to": "company:CHENNPETRO",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:forecast:ANTIGRAVITY:CHENNPETRO:p3x-5y-2026-12",
+    "rel": "compared_with"
+   },
+   {
+    "to": "analysis:indiacem-live-deepdive-2026-11",
+    "rel": "follows"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "company",
+  "id": "company:CHENNPETRO",
+  "title": "Chennai Petroleum Corporation Ltd (CHENNPETRO) - 51.89% Indian Oil subsidiary, single 10.5 MMTPA refinery at Manali, Chennai",
+  "body": "IOC 51.89%, NICO (Iran) 15.40%. Manali 10.5 MMTPA (NCI 10.8), 11.71 MMT FY26 (112%), distillate 79.1%. ~94% of revenue to IOC at RTP; crude imports canalised via IOC. GRM FY22-FY26 8.85/11.91/8.64/4.22/9.28; Q2 FY27 20.41. 25% of CBRPL (9 MMTPA Nagapattinam JV, pending approval). 50% of Indian Additives (with Chevron Oronite). Navratna 19-Jun-2026. CRISIL AAA. 1 of 10 required independent directors.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "india",
+   "sector-refining",
+   "company",
+   "subsidiary",
+   "psu",
+   "live-dive"
+  ],
+  "date": "2026-12-03",
+  "data": {
+   "bse": "500110",
+   "parent": "IOC",
+   "shares_cr": 14.8911,
+   "capacity_mmtpa": 10.5,
+   "throughput_fy26_mmt": 11.71
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "analysed_in"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:CHENNPETRO:variant-view-2026-12",
+  "title": "CHENNPETRO variant view (method test): cheap on trailing (3.3x) is cycle position; ~10.6x normalised; upside clipped by owner/state pricing; no claimable mispricing",
+  "body": "See card variant view and research_notes/Deep dives/CHENNPETRO_live.md section 10. Normalised EPS ~120 ($7 GRM); our FY27 PAT ~5,000, FY28 ~2,600 [EST]; no consensus available. Parent take = pricing override (Note 44.7), not markup.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "thesis",
+   "live",
+   "method-test",
+   "india",
+   "sector-refining"
+  ],
+  "date": "2026-12-03",
+  "status": "open",
+  "data": {
+   "normalised_eps": 120,
+   "fy27_pat_est": 5000,
+   "fy28_pat_est": 2600
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "insight",
+  "id": "insight:captive-parent-take-via-pricing-override",
+  "title": "Captive subsidiaries: the parent's take can be a pricing override (PSU refiners' RTP), not a transfer-price markup - read the pricing note and the next two results notes",
+  "body": "CHENNPETRO dd11: IOC buys ~94% at RTP, the same price its own refineries get (IOC May-2025 call p.15); explicit fees are 0.06% of revenue. But OMCs moved the RTP basis for Mar-Apr 2026 (AR26 Note 44.7: 'lower revenue realisations') and partly restored it retrospectively from 16-Mar (+Rs 385.21 cr booked in Q1 FY27). Contrast INDIACEM (UltraTech keeps Rs 200/t). Rule candidate (refines L64): classify the parent channel as markup vs override; for overrides, the cost is in the tails (upside clipped, downside kept) and in prior-period true-ups inside revenue (L44).",
+  "tags": [
+   "insight",
+   "method",
+   "captive-subsidiary",
+   "related-party",
+   "l64",
+   "sector-refining",
+   "lesson-candidate"
+  ],
+  "date": "2026-12-03",
+  "tickers": [
+   "CHENNPETRO",
+   "IOC",
+   "INDIACEM"
+  ],
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "derived_from"
+   },
+   {
+    "to": "insight:captive-subsidiary-parent-take-in-transfer-price",
+    "rel": "refines"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "insight",
+  "id": "insight:worksheet-normalised-start-needs-normalised-eps",
+  "title": "Worksheet trap: a normalised nopat_margin start leaves the EPS path scaled from TTM EPS unless base.eps is also normalised; and the 5-yr multiple ignores near-term excess cash",
+  "body": "CHENNPETRO dd11 run 1: nopat_margin 2.0% (normalised) with base.eps 384.5 (TTM) gave base 5-yr multiple 3.30x; with base.eps 120 (normalised) 1.11x. project() scales base.eps by NOPAT/NOPAT0. Also mult5 = EPS5 x exit + distributions + non-op, so a peak cyclical's windfall cash only counts via payout. Fix candidates: validation warning when nopat_margin x revenue differs from base EBIT x (1-t) by >25%; an excess_cash / eps_path input (3rd dive in a row needing a per-year path).",
+  "tags": [
+   "insight",
+   "method",
+   "worksheet",
+   "valuation",
+   "cyclical",
+   "lesson-candidate",
+   "tooling"
+  ],
+  "date": "2026-12-03",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md",
+   "tools/valuation/live/CHENNPETRO.json"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "derived_from"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "insight",
+  "id": "insight:psu-director-dissent-net-of-promoter",
+  "title": "PSU governance shows in AGM votes: institutions voted 76-92% (net of promoter) against every government/IOC director at CPCL's 2026 AGM",
+  "body": "CHENNPETRO AGM 26-Aug-2026 (scrutiniser report): non-promoter votes polled 20,938,706; against Inderjeet 91.5%, Director (Finance) Rohit Kumar Agrawala 88.2%, Director (Technical) S.G. Venkatesh 82.1%, IOC nominee V.C. Asokan 76.5%; accounts 1.0%, dividend 0.7%. Board had 1 of 10 required independent directors (LODR fines Rs 38.46 lakh FY26). Candidate detector: net-of-promoter dissent > 50% on any director resolution.",
+  "tags": [
+   "insight",
+   "governance",
+   "votes",
+   "psu",
+   "l42",
+   "lesson-candidate",
+   "detector-candidate"
+  ],
+  "date": "2026-12-03",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "sources": [
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_27082026195137_Reg_44.pdf",
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "derived_from"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:CHENNPETRO:q3fy27-net-profit-1000cr-plus",
+  "title": "Paper call: Chennai Petroleum Corp (CHENNPETRO) Q3 FY27 consolidated net profit >= Rs 1,000 cr",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #11, company drawn at random (seed 20261208) from Oil, Gas & Consumable Fuels names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.55 (naive base rate 0.83) that: Chennai Petroleum Q3 FY27 (quarter ended 31-Dec-2026) consolidated profit for the period is >= Rs 1,000 cr. Our reasoning: needs a reported GRM ~$10.6/bbl on ~2.9 MMT; diesel cracks stayed high in Oct-Nov (export levy raised twice) but crude fell (inventory loss); slightly better than a coin flip. Naive base: last 4 quarters 1,001.59 / 1,421.85 / 1,031.35 / 2,247.03 -> 4 of 4 >= 1,000 (Laplace 5/6 = 0.83). Resolution: YES if consolidated profit for the period for the quarter ended 31-Dec-2026, first reported, is >= Rs 1,000 cr. Source: NSE integrated-filing XBRL (consolidated) / screener consolidated. Resolve by 2027-03-15; score with Brier vs the base rate.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-refining",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-12-03",
+  "status": "open",
+  "data": {
+   "probability": 0.55,
+   "base_rate_probability": 0.83,
+   "method": "deep-dive protocol v1.5 (live #11, Oil Gas frame; L61 order)",
+   "made_on": "2026-12-03",
+   "resolve_by": "2027-03-15",
+   "resolution_rule": "YES if consolidated profit for the period for the quarter ended 31-Dec-2026, first reported, is >= Rs 1,000 cr.",
+   "resolution_source": "NSE integrated-filing XBRL (consolidated) / screener consolidated",
+   "base_rate_reasoning": "last 4 quarters 1,001.59 / 1,421.85 / 1,031.35 / 2,247.03 -> 4 of 4 >= 1,000 (Laplace 5/6 = 0.83).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:CHENNPETRO:fy27-net-profit-5000cr-plus",
+  "title": "Paper call: Chennai Petroleum Corp (CHENNPETRO) FY27 consolidated net profit >= Rs 5,000 cr",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #11, company drawn at random (seed 20261208) from Oil, Gas & Consumable Fuels names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.5 (naive base rate 0.5) that: Chennai Petroleum FY27 (year ended 31-Mar-2027) consolidated profit is >= Rs 5,000 cr (H1 3,278.38; needs H2 >= 1,722). Our reasoning: our bottom-up FY27 ~5,000: H2 at core GRM ~$11 less ~$1 inventory loss. Naive base: coin flip around our own estimate (no consensus available). Resolution: YES if consolidated profit for FY ended 31-Mar-2027, first reported, is >= Rs 5,000 cr. Source: NSE integrated-filing XBRL (consolidated) / screener consolidated. Resolve by 2027-06-15; score with Brier vs the base rate.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-refining",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-12-03",
+  "status": "open",
+  "data": {
+   "probability": 0.5,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #11, Oil Gas frame; L61 order)",
+   "made_on": "2026-12-03",
+   "resolve_by": "2027-06-15",
+   "resolution_rule": "YES if consolidated profit for FY ended 31-Mar-2027, first reported, is >= Rs 5,000 cr.",
+   "resolution_source": "NSE integrated-filing XBRL (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip around our own estimate (no consensus available).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:CHENNPETRO:fy28-net-profit-3000cr-plus",
+  "title": "Paper call: Chennai Petroleum Corp (CHENNPETRO) FY28 consolidated net profit >= Rs 3,000 cr",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #11, company drawn at random (seed 20261208) from Oil, Gas & Consumable Fuels names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.3 (naive base rate 0.5) that: Chennai Petroleum FY28 (year ended 31-Mar-2028) consolidated profit is >= Rs 3,000 cr. Our reasoning: mean reversion: >= 3,000 needs ~$11/bbl GRM all year without levies; our normalised PAT ~1,790 ($7) and FY28 estimate ~2,600. Naive base: coin flip (FY26 3,102.70; TTM 5,701.82). Resolution: YES if consolidated profit for FY ended 31-Mar-2028, first reported, is >= Rs 3,000 cr. VOID only if the listed entity ceases to exist before filing. Source: NSE integrated-filing XBRL (consolidated) / screener consolidated. Resolve by 2028-06-15; score with Brier vs the base rate.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-refining",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-12-03",
+  "status": "open",
+  "data": {
+   "probability": 0.3,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #11, Oil Gas frame; L61 order)",
+   "made_on": "2026-12-03",
+   "resolve_by": "2028-06-15",
+   "resolution_rule": "YES if consolidated profit for FY ended 31-Mar-2028, first reported, is >= Rs 3,000 cr. VOID only if the listed entity ceases to exist before filing.",
+   "resolution_source": "NSE integrated-filing XBRL (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip (FY26 3,102.70; TTM 5,701.82).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:CHENNPETRO:cbrpl-final-approval-by-sep27",
+  "title": "Paper call: Chennai Petroleum Corp (CHENNPETRO) Cauvery Basin (CBRPL) refinery final investment approval disclosed by 30-Sep-2027",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #11, company drawn at random (seed 20261208) from Oil, Gas & Consumable Fuels names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.2 (naive base rate 0.25) that: A final government (CCEA/Cabinet) or board investment approval of the 9 MMTPA CBRPL project is disclosed by CPCL (Reg-30) or PIB on or before 30-Sep-2027. Our reasoning: DIPAM approved the 25:75 structure 25-Sep-2024; the AR (Aug-2026) says the proposal is with MoPNG and the configuration is under review (reconfiguration for petrochemical intensity) - a new configuration needs re-costing first. Naive base: [EST] no measured base rate; ~25% per year hazard for a pending PSU refinery approval. Resolution: YES if a Reg-30 filing of CPCL or a PIB release dated on or before 30-Sep-2027 discloses final investment approval of CBRPL; press reports alone do not count. Source: NSE announcements (CHENNPETRO); PIB. Resolve by 2027-10-15; score with Brier vs the base rate.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-refining",
+   "method-test",
+   "cat-event"
+  ],
+  "date": "2026-12-03",
+  "status": "open",
+  "data": {
+   "probability": 0.2,
+   "base_rate_probability": 0.25,
+   "method": "deep-dive protocol v1.5 (live #11, Oil Gas frame; L61 order)",
+   "made_on": "2026-12-03",
+   "resolve_by": "2027-10-15",
+   "resolution_rule": "YES if a Reg-30 filing of CPCL or a PIB release dated on or before 30-Sep-2027 discloses final investment approval of CBRPL; press reports alone do not count.",
+   "resolution_source": "NSE announcements (CHENNPETRO); PIB",
+   "base_rate_reasoning": "[EST] no measured base rate; ~25% per year hazard for a pending PSU refinery approval.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:CHENNPETRO:beats-nifty500-to-sep27",
+  "title": "Paper call: Chennai Petroleum Corp (CHENNPETRO) total return beats Nifty 500 from 02-Dec-2026 to 30-Sep-2027",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #11, company drawn at random (seed 20261208) from Oil, Gas & Consumable Fuels names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.4 (naive base rate 0.5) that: Chennai Petroleum's total return from the 02-Dec-2026 close (Rs 1,270.90) to 30-Sep-2027 exceeds the Nifty 500 (^CRSLDX, 24,054.3) price return over the same dates. Our reasoning: peak-cycle earnings likely to fade through 2027; partly priced (stock -22% from Sep-2026 peak); dividends help. Naive base: coin flip. Resolution: YES if CHENNPETRO's total return (Yahoo adjusted close) from 2026-12-02 to 2027-09-30 exceeds ^CRSLDX's price return over the same dates. Source: Yahoo v8 CHENNPETRO.NS / ^CRSLDX. Resolve by 2027-10-15; score with Brier vs the base rate.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-refining",
+   "method-test",
+   "cat-price"
+  ],
+  "date": "2026-12-03",
+  "status": "open",
+  "data": {
+   "probability": 0.4,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #11, Oil Gas frame; L61 order)",
+   "made_on": "2026-12-03",
+   "resolve_by": "2027-10-15",
+   "resolution_rule": "YES if CHENNPETRO's total return (Yahoo adjusted close) from 2026-12-02 to 2027-09-30 exceeds ^CRSLDX's price return over the same dates.",
+   "resolution_source": "Yahoo v8 CHENNPETRO.NS / ^CRSLDX",
+   "base_rate_reasoning": "coin flip.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-ge3x",
+  "title": "Paper call: Chennai Petroleum Corporation Ltd (51.89% Indian Oil subsidiary; NIOC/NICO 15.40%; single 10.5 MMTPA refinery at Manali, Chennai; Navratna PSU since 19-Jun-2026) 5-year outcome ≥3.0x from 2026-12-02 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.03 (base rate 0.213, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-02 (entry INR 1,271) to the last close on or before 2031-12-02 is ≥ 3.0. Model: worksheet scenarios bear 33%→0.63x, base 45%→1.11x, bull 14%→1.62x with σ=0.50; reverse DCF base-case IRR 10.4%; card rule output: size 0: blocked by Expected value vs hurdle (EV 0.97x anchored (raw 0.96x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india",
+   "live",
+   "sector-refining"
+  ],
+  "date": "2026-12-03",
+  "status": "open",
+  "data": {
+   "probability": 0.0261,
+   "base_rate_probability": 0.2129,
+   "anchored_probability": null,
+   "anchor_weight": null,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-03",
+   "resolve_by": "2031-12-02",
+   "entry_date": "2026-12-02",
+   "entry_price": 1270.9,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-02 (entry INR 1,271) to the last close on or before 2031-12-02 is ≥ 3.0.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30134_CHENNPETRO_2025_2026_A_13664814_01082026204820.pdf",
+   "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1744025_22102026051651_WEB.xml",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_22102026133810_Q2_Results.pdf",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_22102026174355_Reg30_-_Press_Release.pdf",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_28042026221807_Reg30.pdf",
+   "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_02122026.csv"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-le0p5x",
+  "title": "Paper call: Chennai Petroleum Corporation Ltd (51.89% Indian Oil subsidiary; NIOC/NICO 15.40%; single 10.5 MMTPA refinery at Manali, Chennai; Navratna PSU since 19-Jun-2026) 5-year outcome ≤0.5x from 2026-12-02 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.21 (base rate 0.113, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple from 2026-12-02 (entry INR 1,271) to the last close on or before 2031-12-02 is ≤ 0.5, or the stock is delisted/suspended below that level. Model: worksheet scenarios bear 33%→0.63x, base 45%→1.11x, bull 14%→1.62x with σ=0.50; reverse DCF base-case IRR 10.4%; card rule output: size 0: blocked by Expected value vs hurdle (EV 0.97x anchored (raw 0.96x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india",
+   "live",
+   "sector-refining"
+  ],
+  "date": "2026-12-03",
+  "status": "open",
+  "data": {
+   "probability": 0.2111,
+   "base_rate_probability": 0.1127,
+   "anchored_probability": 0.1619,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-03",
+   "resolve_by": "2031-12-02",
+   "entry_date": "2026-12-02",
+   "entry_price": 1270.9,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple from 2026-12-02 (entry INR 1,271) to the last close on or before 2031-12-02 is ≤ 0.5, or the stock is delisted/suspended below that level.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30134_CHENNPETRO_2025_2026_A_13664814_01082026204820.pdf",
+   "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1744025_22102026051651_WEB.xml",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_22102026133810_Q2_Results.pdf",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_22102026174355_Reg30_-_Press_Release.pdf",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_28042026221807_Reg30.pdf",
+   "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_02122026.csv"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-blowup",
+  "title": "Paper call: Chennai Petroleum Corporation Ltd (51.89% Indian Oil subsidiary; NIOC/NICO 15.40%; single 10.5 MMTPA refinery at Manali, Chennai; Navratna PSU since 19-Jun-2026) 5-year outcome blow-up from 2026-12-02 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.08 (base rate 0.154, class india_nonfin_1000_20000cr_5y) that: YES if between 2026-12-02 and 2031-12-02: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples). Model: worksheet scenarios bear 33%→0.63x, base 45%→1.11x, bull 14%→1.62x with σ=0.50; reverse DCF base-case IRR 10.4%; card rule output: size 0: blocked by Expected value vs hurdle (EV 0.97x anchored (raw 0.96x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india",
+   "live",
+   "sector-refining"
+  ],
+  "date": "2026-12-03",
+  "status": "open",
+  "data": {
+   "probability": 0.08,
+   "base_rate_probability": 0.1537,
+   "anchored_probability": 0.1169,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-03",
+   "resolve_by": "2031-12-02",
+   "entry_date": "2026-12-02",
+   "entry_price": 1270.9,
+   "currency": "INR",
+   "resolution_rule": "YES if between 2026-12-02 and 2031-12-02: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples).",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30134_CHENNPETRO_2025_2026_A_13664814_01082026204820.pdf",
+   "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1744025_22102026051651_WEB.xml",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_22102026133810_Q2_Results.pdf",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_22102026174355_Reg30_-_Press_Release.pdf",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_28042026221807_Reg30.pdf",
+   "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_02122026.csv"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "decision",
+  "id": "decision:card:CHENNPETRO:2026-12-03",
+  "title": "Decision card CHENNPETRO 2026-12-03 (paper)",
+  "body": "Decision card v1 for Chennai Petroleum Corporation Ltd (51.89% Indian Oil subsidiary; NIOC/NICO 15.40%; single 10.5 MMTPA refinery at Manali, Chennai; Navratna PSU since 19-Jun-2026). Rule output: size 0: blocked by Expected value vs hurdle (EV 0.97x anchored (raw 0.96x) vs hurdle 1.76x → below hurdle → size 0). Thesis: Method-test thesis: Chennai Petroleum Corporation Ltd (CHENNPETRO) is a 51.89% Indian Oil subsidiary (NICO 15.40%) running one 10.5 MMTPA refinery at Manali, Chennai at 112% utilisation (11.71 MMT FY26, AR26 p.147). 93.92% of revenue is sold to IOC at the refinery transfer price (RTP; AR26 Note 34 p.321, BRSR p.428); all crude imports are canalised through IOC for a Rs 9.30 cr commission (p.321, Note 36). Profit is a margin cycle: GRM 8.85/11.91/8.64/4.22/9.28 $/bbl FY22-FY26 (AR26 p.198), Q2 FY27 $20.41 incl. a $3.82 inventory gain (Q2 FY27 results Note 5). TTM consolidated PAT Rs 5,702 cr / EPS 384.5 (XBRL) vs 10-yr average EPS 71.9 (AR26 p.38). Growth: LOBS Rs 1,620 cr (FY29), 300 retail outlets Rs 400 cr, and a 25% stake in the 9 MMTPA Cauvery Basin JV (Rs 36,354 cr, 2024 call p.14) that still lacks final government approval and is being reconfigured (AR26 p.171, Note 44.1 p.334). Through-cycle group ROIC ~13% ~ CoE 12.5%. Variant view: Market: at Rs 1,270.90 (mcap Rs 18,925 cr, 02-Dec-2026) the stock trades at 3.3x TTM EPS, ~4.3x core EPS (ex ~Rs 1,694 cr of inventory gains and a retrospective price true-up inside revenue), 2.4x EV/EBITDA - and at ~10.6x our normalised EPS (~120 at a ~$7/bbl through-cycle GRM) and 17.7x the 10-yr average EPS. It has already fallen 22% from the 10-Sep-2026 peak of Rs 1,626 [YH], so the market is discounting mean reversion. Our read: no claimable mispricing. (1) 'Cheap' is cycle position (L38): TTM is built on Q2 FY27's $20/bbl GRM; each $1/bbl of through-cycle GRM is ~Rs 38/share of EPS, and our normalised range ($6-8.6) gives EPS 82-180; (2) the upside of the cycle is clipped by the owner and the state, the downside is not: SAED windfall tax cost Rs 4,000+ cr gross in FY23 and ~Rs 900 cr in FY24 (calls), OMCs revised the RTP for Mar-Apr 2026 'resulting in lower revenue realisations' (AR26 Note 44.7 p.335; partly reversed: +Rs 385.21 cr booked in Q1 FY27), export duties on diesel/ATF since Mar-2026 (raised again 16-Nov-2026, news, primary not retrieved); (3) the parent's per-unit take is SMALL and explicit (RTP is the same price IOC's own refineries get - IOC May-2025 call p.15; canalising commission Rs 9.30 cr, vessel hire Rs 23.77 cr), unlike INDIACEM's Rs 200/t - the captive risk here is pricing override, not transfer-price skimming; (4) the CBRPL JV ties up Rs 1,438 cr sunk + Rs 2,272 cr committed at a project ROIC we estimate at 2.5-5% [EST], with an auditor's emphasis of matter. Evidence for the other side: Q1-quartile Solomon energy index, record 79.1% distillate yield and 7.73% fuel & loss (AR26 p.147), near-zero net debt at Mar-2026 (973.71, p.271), 30% payout, Navratna status (19-Jun-2026), and a structural global refinery-closure story that could keep GRMs above our $7 for years. Departure from the outside view: raw P(blow-up) 8% < class 15% (near net-cash, AAA parent-linked, IOC support history); raw P(<=0.5x) ~21% above the class 11% because the bear case is a cycle reversion from a peak; default w=0.5. Checked by paper calls thesis:paper-call:CHENNPETRO:*. Open soft flags: 6. P(≥3x) 3% vs base 21%; P(≤0.5x) 21% vs base 11.3%; EV 5-yr multiple 0.96x vs hurdle 1.76x. Review 2027-05-31.",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "tags": [
+   "decision-card",
+   "stage-6",
+   "india",
+   "live",
+   "sector-refining"
+  ],
+  "date": "2026-12-03",
+  "data": {
+   "gates": [
+    {
+     "gate": "Stage 2 hard filters",
+     "result": "passed (7 rules)",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 PEAD avoid flag",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 survival cap",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 4 soft flags",
+     "result": "6 open, variant view written",
+     "blocks": false
+    },
+    {
+     "gate": "Tail anchoring (v1.4 warning)",
+     "result": "anchoring lowered documented tails — check evidence note: P(≤0.5x)",
+     "blocks": false
+    },
+    {
+     "gate": "Expected value vs hurdle",
+     "result": "EV 0.97x anchored (raw 0.96x) vs hurdle 1.76x → below hurdle → size 0",
+     "blocks": true
+    }
+   ],
+   "size_after_gates": 0.0,
+   "survival_cap": {
+    "status": "clear",
+    "triggered": false,
+    "blocks": false,
+    "mode": null,
+    "cap_size": null,
+    "reasons": [],
+    "already_owned": false
+   },
+   "anchor_weight": 0.5,
+   "ev_mult5_raw": 0.9630603408721313,
+   "ev_mult5_anchored": 0.966074573502269,
+   "p_blowup_anchored": 0.11685000000000001,
+   "p_le_half_anchored": 0.16188361963753178,
+   "anchor_lowered_tails": [
+    "P(≤0.5x)"
+   ],
+   "rule_size": 0.0,
+   "kelly_f_star": 0.0,
+   "open_soft_flags": 6,
+   "review_date": "2027-05-31",
+   "kill_criteria": [
+    {
+     "if": "OMCs/government override RTP again (any Note 44.7-type disclosure) or a domestic windfall SAED is re-imposed",
+     "measure": "results notes, CBIC notifications",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "CBRPL approved with CPCL equity above Rs 3,500 cr or a CPCL rights issue",
+     "measure": "Reg-30 filings",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "Two consecutive quarters of reported GRM below $4/bbl",
+     "measure": "quarterly press releases",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "Net debt above Rs 5,000 cr at any half-year",
+     "measure": "XBRL balance sheet",
+     "by": "2028-03-31"
+    }
+   ],
+   "override_log": [
+    {
+     "date": "2026-12-03",
+     "flag": "Survival cap core-asset threat (v1.4)",
+     "decision": "not set",
+     "why": "L40 government inputs: RTP (parent/PPAC-set price), SAED/export duties, SIPCOT 0.1% soft loan (TN Industrial Policy 2014; obligation met), CBR land approvals, retail-outlet authorisation - none expired or withdrawn; the RTP override is partial and was partly reversed (+Rs 385.21 cr). Weighed in tails and soft flags."
+    },
+    {
+     "date": "2026-12-03",
+     "flag": "Both-flags balance-sheet question (L39 addendum)",
+     "decision": "not triggered",
+     "why": "Pledge 0%. ICR FY26 35.1x, TTM 46.8x - same answer on both periods (L64 period stated). Balance sheet: Sep-2026 borrowings 2,193 (current 1,856, CP-funded working capital at A1+), CRISIL AAA."
+    },
+    {
+     "date": "2026-12-03",
+     "flag": "L44 core EPS",
+     "decision": "done",
+     "why": "Inventory gains and the prior-period RTP true-up (~Rs 1,694 cr pre-tax) passed as exceptional_items_cr; core P/E 4.3x vs trailing 3.3x; normalised (cycle) P/E 10.6x is the binding read."
+    },
+    {
+     "date": "2026-12-03",
+     "flag": "Worksheet run 2",
+     "decision": "base.eps set to normalised 120",
+     "why": "Run 1 scaled the EPS path from TTM EPS 384.5 while the margin was the normalised start (input inconsistency, discovered on reading the output's EPS CAGR; documented in the worksheet run log)."
+    },
+    {
+     "date": "2026-12-03",
+     "flag": "Credibility",
+     "decision": "under-powered, recorded",
+     "why": "n=9 resolved CPCL-specific promises (< 10, L49); 4 annual calls only."
+    }
+   ],
+   "paper_calls": [
+    "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-ge3x",
+    "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-le0p5x",
+    "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-blowup"
+   ],
+   "practice": false
+  },
+  "sources": [
+   "research_notes/Deep dives/CHENNPETRO_live.md",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30134_CHENNPETRO_2025_2026_A_13664814_01082026204820.pdf",
+   "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1744025_22102026051651_WEB.xml",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_22102026133810_Q2_Results.pdf",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_22102026174355_Reg30_-_Press_Release.pdf",
+   "https://nsearchives.nseindia.in/corporate/CHENNPETRO_28042026221807_Reg30.pdf",
+   "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_02122026.csv"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-ge3x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-le0p5x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-blowup",
+    "rel": "about"
+   }
+  ]
+ },
+ {
+  "id": "thesis:forecast:ANTIGRAVITY:CHENNPETRO:p3x-5y-2026-12",
+  "type": "thesis",
+  "tickers": [
+   "CHENNPETRO"
+  ],
+  "title": "Antigravity blind second opinion: P(CHENNPETRO triples in 5 years) = 7% (our judgement 5%, card 2.6%, class base 21.3%)",
+  "tags": [
+   "antigravity",
+   "model-comparison",
+   "forecast",
+   "stage-7",
+   "l61"
+  ],
+  "body": "Parallel forecaster record (not a paper-call; scored by hand alongside the card's 5-year P(>=3x) call thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-ge3x at its resolve date 2031-12-02). Second dive where agy's forecast was made BEFORE our write-up (L61). Agy: gemini-4-neon-high, effort high; base 21% minus capacity ceiling 7, peak-cycle 5, sovereign/parent cap 4, plus balance sheet 2. Source: research_notes/Antigravity/queue/second-opinion-chennpetro-2026-12/second_opinion.md section 3; CHENNPETRO_live.md section 9.",
+  "data": {
+   "made": "2026-12-03",
+   "p_agy": 0.07,
+   "p_ours": 0.05,
+   "p_card": 0.0261,
+   "p_base": 0.213,
+   "entry_price": 1270.9,
+   "entry_date": "2026-12-02",
+   "resolution": "human, with the card's 5y call (total return >= 3.0x by 2031-12-02)"
+  },
+  "sources": [
+   "research_notes/Antigravity/queue/second-opinion-chennpetro-2026-12/second_opinion.md",
+   "research_notes/Deep dives/CHENNPETRO_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:chennpetro-live-deepdive-2026-12",
+    "rel": "compared_with"
+   },
+   {
+    "to": "thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-ge3x",
+    "rel": "parallel_to"
+   }
+  ],
+  "confidence": "unverified"
+ }
+]

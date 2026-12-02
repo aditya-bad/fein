@@ -175,3 +175,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 03-Dec-2026: promise pipeline speaker-role fix (turns.py; 20 tests); INTELLECT roster now parsed on 14/14 calls (279 turns re-labelled, CMD now management). Downstream INTELLECT/RATEGAIN/SFL extraction not re-run (stays flagged).
 
+- 03-Dec-2026: live dive #11 CHENNPETRO done (agy-first; size 0, EV 0.97x; 8 calls) → L68. Next: worksheet per-year path (backlog #15), lender test when data done.
+

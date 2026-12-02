@@ -535,3 +535,12 @@ cohort-2 credibility (SAC −0.18) is unreliable — its dated calls stand (prer
 **Rules:** fix the roster parser + never label a listed management name as analyst on a tied vote; Neon's promise prompt v2 asks
 for reaffirmed guidance and tags number_source / publicly_reported; future credibility ledgers can use Neon extraction with
 Claude spot-checks.
+
+## L68 (2026-12-03) — "Cheap" on trailing earnings, size 0 on normalised: CHENNPETRO (live dive #11)
+3.3x trailing P/E but 10.6x normalised EPS (~₹120) and 17.7x 10-yr average: the TTM rides a $20.4/bbl GRM incl. inventory gains and a
+₹385 cr retrospective price true-up (~₹1,694 cr one-offs inside operating lines). Indian Oil takes value by OVERRIDING the transfer
+price (RTP basis change, partly reversed) rather than by a markup — read pricing notes + the next two results for true-ups (refines L64).
+Stalled JV still capitalising finance cost (₹61.75 cr; auditor EoM), ROIIC 2.5–5%. Institutions voted 76–92% against every govt/IOC
+director (net of promoter votes). Antigravity: 25/25 numbers exact, ~9 points we'd have missed, missed everything filed after the AR.
+**Rules:** worksheet needs a per-year EPS/cash path (3rd dive in a row) and a warning when normalised margin ≠ base EPS basis; agy
+prompt "flag, don't judge" for contradictions; consensus tool needs a fallback to Yahoo. 11/11 live cards size 0.
