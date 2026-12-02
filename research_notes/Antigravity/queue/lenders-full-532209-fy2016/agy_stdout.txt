@@ -1,0 +1,16 @@
+Extracted the FY2016 (as at 31 March 2016, standalone) metrics from [532209_JAMMUANDKASHMIRBAN_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j1079460e0f/docs/532209_JAMMUANDKASHMIRBAN_AR_FY2016.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j1079460e0f/extract.json). None of the cited pages were tagged `[OCR]`.
+
+### Summary of Extracted Values
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | `8.32` | `%` | Page 83 | Standalone Schedule 18, Note 34 "Sector Wise Advances" (`TOTAL (A+B) 52493.74 4368.61 8.32`). Also on Page 147 (Basel III Table DF-3 item 2.7: `• Gross NPAs to gross advances 8.32`) and Page 35. |
+| `nnpa_pct` | `4.31` | `%` | Page 67 | Standalone Schedule 18, Note 12.1 "Non Performing Assets" (`(i) Net NPAs to Net Advances (%) 4.31%`). Also on Page 147 (`4.31`). |
+| `crar_pct` | `11.81` | `%` | Page 62 | Standalone Schedule 18, Note 4 "Capital" (Basel III: `iv) Total Capital ratio (CRAR) (%) 11.81`). Also on Pages 12, 145, 156. |
+| `tier1_pct` | `10.60` | `%` | Page 62 | Standalone Schedule 18, Note 4 "Capital" (Basel III: `ii) Tier I Capital Ratio % 10.60`; Common Equity Tier I / CET1 ratio is also printed as `10.60%` since AT1 is nil). Also on Pages 12, 145, 156. |
+| `alm_liab_lt1y` | `19847.66` | `INR Crore` | Page 71 | Standalone Schedule 18, Note 18(i) ALM Maturity Pattern (`Deposits` 18,382.66 + `Borrowings` 1,465.00 across the 7 buckets ≤ 1 year: `1359.56 + 1507.69 + 1398.91 + 1286.35 + 1772.83 + 3943.27 + 8579.05`). |
+| `alm_assets_lt1y` | `24488.88` | `INR Crore` | Page 71 | Standalone Schedule 18, Note 18(i) ALM Maturity Pattern (`Advances` 17,409.59 + `Investments` 7,079.29 across the 7 buckets ≤ 1 year: `3842.03 + 547.70 + 574.55 + 286.16 + 6188.06 + 5176.42 + 7873.96`). |
+| `cp_share_pct` | `"not in document"` | `%` | Page 53 | No Commercial Paper borrowing is printed in Schedule 4 – Borrowings (Total Borrowings = Rs. `22,400,001` thousand / Rs. `2,240.00` Crore on Pages 50 and 53). Note that `e) Commercial Paper 465,766` (Rs. '000) on Page 54 is an **investment asset** under Schedule 8, not a borrowing. |
+| `top20_conc_pct` | `27.61` | `%` | Page 82 | Top-20 borrowers' share of Total Advances (Note 33.2: Rs. `13,857` Crore, `27.61%`). Also printed in Note 33: Top-20 borrowers' share of Total Exposures = `20.99%` (Rs. `14,810` Crore, Note 33.3, Page 83) and Top-20 depositors' share of Total Deposits = `18.81%` (Rs. `13,052` Crore, Note 33.1, Page 82). |
+
+--stderr--
