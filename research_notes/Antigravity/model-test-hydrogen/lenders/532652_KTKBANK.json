@@ -1,0 +1,76 @@
+{
+ "lender": "532652_KTKBANK",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.44,
+   "unit": "%",
+   "page": 85,
+   "snippet": "   1   Gross NPA to Gross Advances (%)   3.44   2.95",
+   "note": "Standalone as on 31.03.2016 (Current Year column in Note 1.4.1, printed page 82). Also disclosed on page 9 (Directors' Report), page 37 (Pillar III), and page 95 (Note 3.9: Gross NPAs INR 1,180.40 crore / Gross Advances INR 34,273.28 crore = 3.44%)."
+  },
+  "nnpa_pct": {
+   "value": 2.35,
+   "unit": "%",
+   "page": 85,
+   "snippet": "   2   Net NPA to Net Advances (%)   2.35   1.98",
+   "note": "Standalone as on 31.03.2016 (Current Year column in Note 1.4.1, printed page 82; Net NPAs INR 795.47 crore / Net Advances INR 33,902.45 crore). Also disclosed on page 9 and page 37."
+  },
+  "crar_pct": {
+   "value": 12.03,
+   "unit": "%",
+   "page": 82,
+   "snippet": "  d   Total Capital ratio (CRAR) (%)   12.03   12.41",
+   "note": "Basel III Total Capital ratio (CRAR) as on 31.03.2016 (Current Year column in Note 1.1 Capital, printed page 79). Also disclosed on page 8 and page 33 (Pillar III: Eligible Capital Funds INR 4,185.24 crore / Total Risk Weighted Assets INR 34,787.34 crore = 12.03%)."
+  },
+  "tier1_pct": {
+   "value": 10.56,
+   "unit": "%",
+   "page": 82,
+   "snippet": "  a   Common Equity Tier 1 capital ratio (%)   10.56   10.52\n  b   Tier 1 capital ratio (%)   10.56   10.52",
+   "note": "Both Tier 1 capital ratio and Common Equity Tier 1 (CET1) ratio are 10.56% under Basel III as on 31.03.2016 (Current Year column in Note 1.1 Capital, printed page 79; Additional Tier 1 capital raised is Nil). Also disclosed on page 33 (Tier I Capital INR 3,675.18 crore / Total Risk Weighted Assets INR 34,787.34 crore = 10.56%)."
+  },
+  "credit_cost_pct": {
+   "value": 0.81,
+   "unit": "%",
+   "page": 93,
+   "snippet": "  2   Provisions towards NPA   267.18   223.07",
+   "note": "Computed as Provisions towards NPA for FY2015-16 (INR 267.18 crore, Note 3.1 on page 93 and Note 1.4.1 on page 85) / Average Net Advances (INR 32,791.22 crore, average of Balance Sheet Advances of INR 31,679.99 crore as on 31.03.2015 and INR 33,902.45 crore as on 31.03.2016 on page 71) = 0.81% (0.8148%). Alternative bases: on Average Gross Advances of INR 33,134.31 crore (Note 3.9, page 95: closing INR 34,273.28 crore, opening INR 31,995.33 crore) = 0.81% (0.8064%); on Closing Net Advances (INR 33,902.45 crore) = 0.79% (0.7881%); on Closing Gross Advances (INR 34,273.28 crore) = 0.78% (0.7796%). If Standard Assets provision of INR 18.55 crore (Note 3.1) is included (total INR 285.73 crore), ratio on average net advances = 0.87%."
+  },
+  "alm_liab_lt1y": {
+   "value": 15564.52,
+   "unit": "INR crore",
+   "page": 87,
+   "snippet": "Maturity Pattern of certain items of assets and liabilities:   (` in crore)\n   Foreign  Foreign\n   Particulars   Deposits Advances Investments Borrowings Currency Currency\n   Assets Liabilities\n  1 day   617.45   803.99   13.36   47.90   164.63   42.54\n  2 to 7 days   768.81   237.24   365.41   0.00   503.35   501.32\n  8 to 14 days   528.18   387.80   469.86   0.00   57.30   20.62\n  15 to 28 days   636.15   270.60   74.60   53.00   86.90   71.19\n  29 days to 3 months   3374.76 2512.19   1405.82   46.38   738.73   697.76\n  Over 3 months and up to 6 months   4222.31 2364.13   355.92   17.90   330.33   213.82\n  Over 6 months and up to 12 months   5215.87 3621.97   517.38   35.81   299.44   355.77",
+   "note": "Sum of Deposits maturing up to 12 months (INR 15,363.53 crore = 617.45 + 768.81 + 528.18 + 636.15 + 3,374.76 + 4,222.31 + 5,215.87) and Borrowings maturing up to 12 months (INR 200.99 crore = 47.90 + 0.00 + 0.00 + 53.00 + 46.38 + 17.90 + 35.81) from Note 1.6 Asset Liability Management (printed page 84). Foreign Currency Liabilities column is not added separately as total Deposits (50,488.21) and Borrowings (1,051.48) match the Balance Sheet totals."
+  },
+  "alm_liquid_lt1y": {
+   "value": 13400.27,
+   "unit": "INR crore",
+   "page": 87,
+   "snippet": "Maturity Pattern of certain items of assets and liabilities:   (` in crore)\n   Foreign  Foreign\n   Particulars   Deposits Advances Investments Borrowings Currency Currency\n   Assets Liabilities\n  1 day   617.45   803.99   13.36   47.90   164.63   42.54\n  2 to 7 days   768.81   237.24   365.41   0.00   503.35   501.32\n  8 to 14 days   528.18   387.80   469.86   0.00   57.30   20.62\n  15 to 28 days   636.15   270.60   74.60   53.00   86.90   71.19\n  29 days to 3 months   3374.76 2512.19   1405.82   46.38   738.73   697.76\n  Over 3 months and up to 6 months   4222.31 2364.13   355.92   17.90   330.33   213.82\n  Over 6 months and up to 12 months   5215.87 3621.97   517.38   35.81   299.44   355.77",
+   "note": "Used Investments + Advances maturing up to 12 months as given by the Note 1.6 ALM table (printed page 84), since the ALM table does not include Cash and no maturity split is provided for Cash/RBI balances: Investments <=1y (INR 3,202.35 crore = 13.36 + 365.41 + 469.86 + 74.60 + 1,405.82 + 355.92 + 517.38) + Advances <=1y (INR 10,197.92 crore = 803.99 + 237.24 + 387.80 + 270.60 + 2,512.19 + 2,364.13 + 3,621.97) = INR 13,400.27 crore. Note: Balance Sheet Cash and balances with RBI (INR 2,645.62 crore, Schedule 6) and Balances with Banks and Money at Call and Short Notice (INR 399.30 crore, Schedule 7) total INR 3,044.92 crore (pages 71, 73, 76); if added, total = INR 16,445.19 crore."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 75,
+   "snippet": "SCHEDULE - 4 BORROWINGS\nI. Borrowings in India\n   1. Reserve Bank of India   30,00,00   0\n   2. Other Banks   0   0\n   3. Other Institutions and Agencies   322,09,70   356,50,78\n   4. Subordinated Debts for Tier II Capital   600,00,00   600,00,00\n   Total   952,09,70   956,50,78\nII. Borrowings outside India   99,38,25   81,25,00\n   Total : (I and II)   1051,47,95   1037,75,78",
+   "note": "Commercial Paper (CP) is not mentioned or broken out anywhere in the annual report (no instrument-level breakup is provided for 'Other Institutions and Agencies' of INR 322.10 crore). Total Borrowings as on 31.03.2016 are INR 1,051.48 crore (1,051,47,95 in INR '000s, Schedule 4, printed page 72; also INR 1,051.48 crore in Note 1.6 on page 87)."
+  },
+  "top20_conc_pct": {
+   "value": 10.04,
+   "unit": "%",
+   "page": 94,
+   "snippet": "   2   Percentage of Exposures to 20 largest borrowers / customers\n   to Total Exposure of the bank on borrowers / customers   10.04   10.12",
+   "note": "Top-20 borrowers'/customers' exposure as % of total exposure of the bank on borrowers/customers as on 31.03.2016 (Note 3.8.3 Concentration of Exposures, printed page 91; top-20 exposure INR 4,744.80 crore). Note 3.8 on the same page also reports: top-20 borrowers' advances % of total advances (credit exposures incl. derivatives) = 9.40% (INR 3,950.66 crore, Note 3.8.2), and top-20 depositors' % of total deposits = 4.61% (INR 2,325.38 crore, Note 3.8.1)."
+  },
+  "restructured_pct": {
+   "value": 4.56,
+   "unit": "%",
+   "page": 86,
+   "snippet": " 7.   Restructured Accounts as\n   Amount   290.51   0   29.88   17.02   337.41   21.01   0   7.00   0   28.01 1235.17   15.29 192.00   0 1442.46 1546.69   15.29   228.88   17.02 1807.88\n   on March 31 of FY\n   outstanding\n   (Closing figure)",
+   "note": "Computed as closing Standard Restructured Accounts as on 31.03.2016 (INR 1,546.69 crore = 290.51 CDR + 21.01 SME + 1,235.17 Others in the STD Total column of Row 7, Note 1.4.2, printed page 83) / Balance Sheet Advances (INR 33,902.45 crore = 33,902,44,84 in INR '000s, page 71) = 4.56% (4.5622%). Using Gross Total Advances of INR 34,273.28 crore (Note 3.9, page 95) gives 1,546.69 / 34,273.28 = 4.51% (4.5128%). Total restructured accounts (STD + NPA) = INR 1,807.88 crore."
+  }
+ },
+ "notes": "All figures are standalone as at / for the year ended 31 March 2016; the Bank has no subsidiaries/associates and its 15% joint venture (Universal Sompo General Insurance Co. Ltd.) is not consolidated (page 32). All 'page' numbers refer to the '=== PAGE n ===' markers in KTKBANK_AnnualReport_FY2016.txt (which are offset by +3 from the printed report page numbers)."
+}

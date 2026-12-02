@@ -1,0 +1,76 @@
+{
+  "lender": "539874_UJJIVAN",
+  "fields": {
+    "gnpa_pct": {
+      "value": 0.15,
+      "unit": "%",
+      "page": 88,
+      "snippet": "ǞǞǽǝǖʢ  +!       1 Ǖǽǖǚʢ 3&0ȒæȒ3&0 1%" + "  +!201/6      ,# ǕǽǗǕʢǖ  0 ,+ ǘǖ01   / %ȉǖǛǽ",
+      "note": "Standalone. Decoded from PDF custom font encoding on p. 88 (MD&A, printed p. 85): '99.81% and GNPA at 0.15% vis-à-vis the industry GNPA of 0.20%1 as on 31st March'16'. Also reported on p. 12 (MD's letter, printed p. 9) as 'marginally to 0.15% of our portfolio'. Verified from audited Notes 25.5 (p. 175) & 25.9.5 (p. 179): Closing Gross NPA of INR 77,871,139 (Sub-standard INR 40,719,252 + Doubtful INR 37,151,887) / Closing Gross Advances of INR 50,643,879,629 = 0.1538% (rounds to 0.15%)."
+    },
+    "nnpa_pct": {
+      "value": 0.04,
+      "unit": "%",
+      "page": 179,
+      "snippet": "ț&Ȝ  \"1    0 1,  \"1  !3 + \"0 țʢȜ   ǕǽǕǙʢ   ǕǽǕǗʢ",
+      "note": "Standalone. Decoded from PDF custom font encoding on p. 179 (Note 25.9.5 Movement of NPAs, printed p. 176): '(i) Net NPAs to Net Advances (%): 0.04% (PY March 31, 2015: 0.02%)'. Verified from Note 25.5 (p. 175) & Note 25.9.5 (p. 179): Closing Net NPA of INR 20,359,626 (Gross NPA INR 77,871,139 minus NPA provisions INR 57,511,513) / Net Advances of INR 50,586,368,116 (or INR 50,068,059,162 net of all provisions INR 575,820,467) = 0.0402% / 0.0407% (rounds to 0.04%)."
+    },
+    "crar_pct": {
+      "value": 24.14,
+      "unit": "%",
+      "page": 175,
+      "snippet": "Total Capital (%)   24.14%   24.24%",
+      "note": "Standalone. Note 25.6(i) Capital to Risk asset ratio (p. 175, printed p. 172): Total Capital of INR 12,545,936,425 / Total Risk Weighted Assets of INR 51,970,023,492 = 24.1407% -> 24.14% as at March 31, 2016 (PY: 24.24%). Also stated as 24.14% in Board's Report item 5 (p. 93, printed p. 90)."
+    },
+    "tier1_pct": {
+      "value": 22.37,
+      "unit": "%",
+      "page": 175,
+      "snippet": "&\"/     -&1 )  0   -"/ \"+1 $" ,#  ,1 )  &0(  \"&$%1\"!  00\"10 țʢȜ   ǗǗǽǘǜʢ   ǗǖǽǜǕʢ",
+      "note": "Standalone Tier-1 Capital ratio (CET1 % is not disclosed as Ujjivan was an NBFC-MFI in FY2015-16). Decoded from PDF custom font encoding on p. 175 (Note 25.6(i), printed p. 172): 'Tier I Capital as a percentage of Total Risk Weighted Assets (%): 22.37% (PY: 21.70%)'. Verified from raw Note 25.6(i) numbers: Tier I Capital INR 11,627,627,471 / Total Risk Weighted Assets INR 51,970,023,492 = 22.3737% -> 22.37%."
+    },
+    "credit_cost_pct": {
+      "value": 0.61,
+      "unit": "%",
+      "page": 173,
+      "snippet": "/,3&0&,+ #,/ /\" \"&3  )\"0 2+!\"/ Ɯ+ + &+$   1&3&1&\"0      ǗǘǘǾǜǛǜǾǖǛǞ     ǗǕǙǾǚǕǙǾǚǞǜ\n   Total   252,722,624   210,476,682",
+      "note": "Computed on standalone audited figures as P&L Provision / write off for receivables under financing activity (Note 24, p. 173 & Statement of P&L, p. 146) divided by Average Gross Advances (Note 25.5, p. 175). Numerator: INR 252,722,624 (comprising INR 233,767,169 provisions made for receivables under financing activities [INR 72,156,905 NPA provision + INR 161,610,264 standard asset provision per Note 25.9.12, p. 181] plus INR 18,955,455 net bad debts written off per Note 24, p. 173; excludes INR 664,584 provision for other advances and INR 8,563,690 net advances written off in Note 22, p. 172). Denominator: Average Gross Advances = (INR 32,186,910,386 as at March 31, 2015 + INR 50,643,879,629 as at March 31, 2016) / 2 = INR 41,415,395,007.5. Ratio = 252,722,624 / 41,415,395,007.5 = 0.6102% (~0.61%). On closing gross advances (INR 50,643,879,629), ratio is 0.4990% (~0.50%); using only NPA provisions made (INR 72,156,905, Note 25.9.5, p. 179) over average gross advances gives 0.1742% (~0.17%). Note that MD&A (p. 86, printed p. 83) separately reports 'Credit Cost Ratio on Average Assets' as 0.59% (and 'Provisions' of INR 25.3 crore = 0.5% on average assets), which uses average assets rather than advances."
+    },
+    "alm_liab_lt1y": {
+      "value": 26225451040,
+      "unit": "INR",
+      "page": 176,
+      "snippet": "12/&16 - 11\"/+ ,#  \"/1 &+ &1\"*0 ,#  00\"10  +! )&  &)&1&\"0  0 ,+   / % ǘǖǾ ǗǕǖǛ\n   (Amount in `)\n   Liabilities   Assets\n   Particulars   Borrowings from Banks   Market\n   Advances   Investments\n   and others   Borrowings",
+      "note": "Standalone. Sum of borrowings maturing within 1 year in Note 25.6(iv) 'Maturity pattern of certain items of assets and liabilities as on March 31, 2016' (p. 176, printed p. 173). Decoded buckets under 'Borrowings from Banks and others': Up to 1 month INR 1,980,620,579 + Over 1m to 2m INR 1,668,844,678 + Over 2m to 3m INR 1,882,716,148 + Over 3m to 6m INR 7,879,751,912 + Over 6m to 1 year INR 12,813,517,723 = INR 26,225,451,040 (INR 2,622.55 crore). 'Market Borrowings' is Nil ('-') across all buckets, and public deposits are Nil/N/A as a non-deposit-taking NBFC (Board's Report p. 97; NBFC Schedule p. 189). Note 1 to the table states borrowings exclude interest accrued but not due."
+    },
+    "alm_liquid_lt1y": {
+      "value": 42260814142,
+      "unit": "INR",
+      "page": 176,
+      "snippet": "- 1, ,+\" *,+1%    ǖǾǞǝǕǾǛǗǕǾǚǜǞ     Ȓ     ǘǾǞǗǝǾǛǙǝǾǝǜǙ     Ȓ",
+      "note": "Standalone. Used Cash & cash equivalents + Investments maturing <=1 year + Advances maturing <=1 year. From Note 25.6(iv) ALM table (p. 176, printed p. 173, which lists only Advances and Investments on the Assets side): Advances maturing within 1 year = Up to 1m INR 3,928,648,874 + Over 1m to 2m INR 4,052,451,811 + Over 2m to 3m INR 3,912,544,355 + Over 3m to 6m INR 10,700,465,760 + Over 6m to 1y INR 15,199,325,364 = INR 37,793,436,164 (matching Note 15 current receivables under financing activity, p. 169); Investments maturing within 1 year = INR 0 (all INR 1,010,000 of unquoted equity investments are >5 years). Cash & cash equivalents as at March 31, 2016 (Note 16A, p. 169 & Cash Flow Statement, p. 148) = INR 4,467,377,978 (comprising cash in hand INR 3,275,627, bank current accounts INR 874,102,351 [includes INR 17,548,937 restricted for repayment of customer security deposits], and deposits <3m maturity INR 3,590,000,000; excludes INR 445,280,265 of earmarked deposits under lien in Note 16B). Total = 4,467,377,978 + 0 + 37,793,436,164 = INR 42,260,814,142 (INR 4,226.08 crore). Note: ALM-table-only assets <=1y (excluding cash) = INR 37,793,436,164; if total Cash and Bank balances (INR 4,912,658,243, Balance Sheet p. 145) were included, total would be INR 42,706,094,407."
+    },
+    "cp_share_pct": {
+      "value": 0,
+      "unit": "%",
+      "page": 189,
+      "snippet": "\"Ȝ  ,**\"/ & )   -\"/      &)        ",
+      "note": "Standalone. Decoded from PDF custom font encoding on p. 189 (Schedule to the Balance Sheet item (1)(e), printed p. 186): 'e) Commercial Paper | Nil'. Confirmed by Note 7 Short-term borrowings (p. 164), which consists solely of Cash credit from banks (INR 10,404,739). Total principal borrowings as at March 31, 2016 = INR 43,379,958,439 (INR 4,338.00 crore / INR 433,800 lakhs, matching MD&A p. 86 '₹ 4,338.00 crore', MGT-9 p. 110 '₹ 4,338.00 crore', and NBFC Schedule p. 189 sum 52,750 + 380,946 + 104 = 433,800 lakhs), comprising Note 5 Long-term borrowings INR 17,331,603,052 (p. 157) + Note 7 Short-term borrowings INR 10,404,739 (p. 164) + Note 9(a) Current maturities of NCDs INR 1,237,500,000 (p. 165) + Note 9(c) Current maturities of long-term debt INR 24,800,450,648 (p. 166) (excludes interest accrued but not due of INR 434,570,409; including accrued interest gives INR 43,814,528,848). CP share = 0 / 43,379,958,439 = 0%. Note: MD&A (p. 86) notes Ujjivan diversified its borrowing basket during FY2015-16 to include Commercial Paper of INR 100 crore (and Note 25.9.10 p. 180 notes a ₹ 50 cr CP rating), which had matured/been repaid by year-end leaving Nil outstanding as at 31 March 2016."
+    },
+    "top20_conc_pct": {
+      "value": 0.04,
+      "unit": "%",
+      "page": 178,
+      "snippet": "25.9.2   Concentration of Exposures\n   (Amount in `)\n   Particulars   March 31, 2016   March 31, 2015\n    ,1 )  5-,02/" + " 1, 14\"+16 ) /$" + "01  201,*\"/0    ǖǝǾǝǘǞǾǝǙǘ     ǖǖǾǕǝǘǾǝǞǝ \n    \"/ \"+1 $\" ,#  5-,02/" + "0 1, 14\"+16 ) /$" + "01  201,*\"/0 1,  ,1 )  5-,02/" ,+ \n   201,*\"/0 \n   ǕǽǕǙʢ   ǕǽǕǙʢ",
+      "note": "Standalone. Top-20 customers'/borrowers' exposure % (top-20 depositors is N/A as Ujjivan is a non-deposit-taking NBFC-MFI). Decoded from PDF custom font encoding on p. 178 (Note 25.9.2, printed p. 175): 'Total Exposure to twenty largest customers: INR 18,839,843 (PY: INR 11,083,898); Percentage of Exposures to twenty largest customers to Total Exposure on customers: 0.04% (PY: 0.04%)'. Note 25.9.1 'Concentration of Advances' directly above on the same page reports 'Total Advances to twenty largest borrowers: INR 19,074,909 (PY: INR 11,546,325)' and 'Percentage of Advances to twenty largest borrowers to Total Advances: 0.03% (PY: 0.02%)' (note: 19,074,909 / 50,643,879,629 = 0.0377%, printed verbatim as 0.03%)."
+    },
+    "restructured_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": null,
+      "note": "No disclosure of standard restructured advances (or any restructured loan portfolio) appears in UJJIVAN_AnnualReport_FY2016.txt, including Note 25.5 (Asset Classification & Provisioning, p. 175), Note 25.9 (NBFC disclosures, pp. 178-181), MD&A, Board's Report, and the NBFC Balance Sheet Schedule (pp. 189-191). The only occurrences of 'restructuring' in the document refer to human-resource/corporate restructuring in preparation for SFB transition (pp. 129-130)."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2016 (FY2015-16); Ujjivan Financial Services Limited had no subsidiaries, associates, or consolidated financial statements as at 31 March 2016 (Board's Report p. 97; MGT-9 p. 105). Page numbers correspond to '=== PAGE n ===' markers in UJJIVAN_AnnualReport_FY2016.txt (which are 3 higher than printed report page numbers in the statutory/financial sections due to front matter). Several sections of the extracted text file use a custom PDF font glyph encoding (shifted ASCII characters and Unicode Latin Extended-B digits Ǖ-Ǟ for 0-9, ǽ for '.', Ǿ for ',', ʢ for '%', Ȓ for '-', etc.); verbatim snippets preserve the exact characters from the file while notes provide the decoded text and arithmetic verifications."
+}

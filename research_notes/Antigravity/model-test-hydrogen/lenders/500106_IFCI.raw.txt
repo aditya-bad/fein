@@ -1,0 +1,76 @@
+{
+  "lender": "500106_IFCI",
+  "fields": {
+    "gnpa_pct": {
+      "value": 13.05,
+      "unit": "%",
+      "page": 106,
+      "snippet": "(xviii) Sector-wise NPAs\n% of NPAs to Total Advances\n31.03.2016   31.03.2015\n3. Corporate Borrowers   13.05%   10.28%",
+      "note": "Standalone Note 43(xviii) (printed page 103); Corporate Borrowers is the sole sector with loans/NPAs (all other 6 sectors are nil). Verified from Gross NPAs Rs. 3,544.60 crore (Note 43(xvi), page 105) / Gross Loans Rs. 27,155.19 crore (Note 13: Non-current Rs. 23,269.63 crore + Current Rs. 3,885.56 crore, page 94) = 13.053%. MD&A (page 27, printed page 24) reports Gross NPAs rounded as 13.0% on March 31, 2016 (10.3% on March 31, 2015)."
+    },
+    "nnpa_pct": {
+      "value": 9.54,
+      "unit": "%",
+      "page": 105,
+      "snippet": "(i)   Net NPAs to Net Advances (%)   9.54%   7.18%",
+      "note": "Standalone Note 43(xvii)(i) (printed page 102); 31.03.2016 is 9.54% vs 31.03.2015 7.18%. Matches Net NPA Rs. 2,466.46 crore (Note 43(xvi), page 105) / Net Advances Rs. 25,843.07 crore (Note 13, page 94 & Note 43(x), page 105) = 9.544%. Also reported as 9.54% in MD&A on page 27."
+    },
+    "crar_pct": {
+      "value": 16.91,
+      "unit": "%",
+      "page": 104,
+      "snippet": "(v)   Capital to Risk Assets Ratio (CRAR)\nParticulars   31.03.2016   31.03.2015\n(a)   Capital to Risk Assets Ratio (CRAR)   16.91%   18.75%",
+      "note": "Standalone Note 43(v)(a) (printed page 101) as at 31.03.2016 (vs 18.75% as at 31.03.2015). Rounded to 16.9% in Financial Highlights on page 6 (printed page 3)."
+    },
+    "tier1_pct": {
+      "value": 11.52,
+      "unit": "%",
+      "page": 104,
+      "snippet": "(a)   Capital to Risk Assets Ratio (CRAR)   16.91%   18.75%\n(i) Core CRAR   11.52%   12.69%\n(ii) Supplementary CRAR   5.39%   6.06%",
+      "note": "Tier-1 capital ratio disclosed as Core CRAR (11.52% as at 31.03.2016 vs 12.69% as at 31.03.2015) in Standalone Note 43(v)(a)(i) (printed page 101). CET1 is not separately disclosed for NBFCs in this report."
+    },
+    "credit_cost_pct": {
+      "value": 3.01,
+      "unit": "%",
+      "page": 101,
+      "snippet": "24.   PROVISION FOR BAD & DOUBTFUL ASSETS AND OTHERS (NET OF WRITE OFF)\n(A)   Loans & Advances\n– Provision Reversal on recovery from NPAs   (80.91)   (75.87)\n– Write-off   441.09   734.06\nLess: transfer from provision held for bad & doubtful debts   (441.09)   (734.06)\n– Provision for assets   871.68   555.49",
+      "note": "Computed ratio using standalone P&L Loans & Advances net provisions (Note 24(A), page 101 / printed page 98): Rs. 871.68 crore - Rs. 80.91 crore = Rs. 790.77 crore (write-off of Rs. 441.09 crore is fully offset by transfer from provision held; note 43(xix) on page 106 reconciles Rs. 790.77 crore as Rs. 337.55 crore net NPA provision increase + Rs. 441.09 crore write-off + Rs. 12.13 crore standard asset provision). Denominator is Average Gross Loans & Advances (Note 13, page 94 / printed page 91): opening (31.03.2015) Rs. 22,159.27 + Rs. 3,307.01 = Rs. 25,466.28 crore; closing (31.03.2016) Rs. 23,269.63 + Rs. 3,885.56 = Rs. 27,155.19 crore; average = Rs. 26,310.735 crore. Ratio = 790.77 / 26,310.735 = 3.0055% (3.01%). Alternatives: on closing gross advances (Rs. 27,155.19 crore) = 2.91%; on average net advances ((Rs. 24,491.73 + Rs. 25,843.07)/2 = Rs. 25,167.40 crore) = 3.14%; excluding Rs. 12.13 crore standard asset provision (Rs. 778.64 crore / Rs. 26,310.735 crore) = 2.96%."
+    },
+    "alm_liab_lt1y": {
+      "value": 5706.42,
+      "unit": "INR crore",
+      "page": 106,
+      "snippet": "(xxix) Maturity Pattern of Assets and Liabilities:\nParticulars   1 Day to 30 Days 1 Month to 2 Months 2 Months to 3 Months 3 Months to 6 Months   6 Months to 1 Year   1 to 3 Years   3 to 5 Years   Over 5 Years   Total\nLIABILITIES\nBorrowing from Banks   3.13   168.75   474.17   1,332.00   2,441.56   6,822.20   2,888.90   475.00   14,605.71\nMarket borrowings   174.50   334.10   154.74   565.11   58.36   864.08   2,489.78   8,567.21   13,207.88\nTOTAL   177.63   502.85   628.91   1,897.11   2,499.92   7,686.28   5,378.68   9,042.21   27,813.59",
+      "note": "Computed sum of LIABILITIES maturing up to 1 year from Note 43(xxix) (printed page 103): 177.63 + 502.85 + 628.91 + 1,897.11 + 2,499.92 = Rs. 5,706.42 crore (comprising Borrowing from Banks Rs. 4,419.61 crore + Market borrowings Rs. 1,286.81 crore). IFCI is an NBFC-ND-SI with nil public deposits (Board's Report, page 17)."
+    },
+    "alm_liquid_lt1y": {
+      "value": 6400.83,
+      "unit": "INR crore",
+      "page": 106,
+      "snippet": "Particulars   1 Day to 30 Days 1 Month to 2 Months 2 Months to 3 Months 3 Months to 6 Months   6 Months to 1 Year   1 to 3 Years   3 to 5 Years   Over 5 Years   Total\nASSETS\nAdvances   228.75   189.79   339.18   1,788.73   2,137.58   9,381.31   5,301.29   6,476.44   25,843.07\nInvestments   443.49   58.86   1,028.37   –   49.54   219.12   223.93   6,164.85   8,188.16\nTOTAL   672.24   248.65   1,367.55   1,788.73   2,187.12   9,600.43   5,525.22   12,641.29   34,031.23",
+      "note": "Sum of Note 43(xxix) ALM ASSETS maturing within 1 year (page 106 / printed page 103) plus unrestricted Cash & Cash Equivalents from Note 18(A) (page 99 / printed page 96; also Cash Flow Statement page 69): Advances <1Y (228.75 + 189.79 + 339.18 + 1,788.73 + 2,137.58 = Rs. 4,684.03 crore) + Investments <1Y (443.49 + 58.86 + 1,028.37 + 0 + 49.54 = Rs. 1,580.26 crore) = Rs. 6,264.29 crore (sum of TOTAL row <1Y: 672.24 + 248.65 + 1,367.55 + 1,788.73 + 2,187.12), plus Cash and Cash Equivalent Rs. 136.54 crore = Rs. 6,400.83 crore. Excludes Rs. 466.72 crore of restricted/earmarked Other Bank Balances in Note 18(B) (Credit Guarantee Scheme Rs. 214.06 crore, unclaimed dividend Rs. 18.96 crore, margin money Rs. 7.75 crore, court/tribunal deposits Rs. 225.95 crore). Using the ALM table alone gives Rs. 6,264.29 crore."
+    },
+    "cp_share_pct": {
+      "value": 0.89,
+      "unit": "%",
+      "page": 79,
+      "snippet": "6.   SHORT-TERM BORROWINGS   As at   As at\nMarch 31, 2016   March 31, 2015\n(D)   Commercial Paper (Net of unamortised discount of ` 3.56 crore)   246.44   –\nTOTAL   1,069.99   659.22",
+      "note": "Computed ratio: Commercial Paper Rs. 246.44 crore (net of Rs. 3.56 crore unamortised discount; face value Rs. 250.00 crore; Note 6(D), page 79 / printed page 76) / Total Borrowings Rs. 27,813.59 crore = 0.8860% (0.89%). Total Borrowings = Long-term Borrowings Rs. 22,088.56 crore (Note 3, page 75 & Balance Sheet, page 67) + Current maturities of Long-term debt Rs. 4,655.04 crore (Note 8(A), page 80) + Short-term Borrowings Rs. 1,069.99 crore (Note 6, page 79) = Rs. 27,813.59 crore (matches Total Borrowings in Note 43(xxix) ALM table, page 106). Using MD&A rounded total borrowing Rs. 27,763 crore (page 28) also gives 0.89%."
+    },
+    "top20_conc_pct": {
+      "value": 27.09,
+      "unit": "%",
+      "page": 105,
+      "snippet": "(xiv)   Concentration of Exposures\nTotal Exposure to top twenty largest borrowers/customers   9,780.65   9,085.23\nPercentage of Exposures to top twenty largest borrowers/customers to Total Exposure of the NBFC on borrowers/customers   27.09%   26.92%",
+      "note": "Top-20 borrowers' exposure % (Concentration of Exposures, Standalone Note 43(xiv), printed page 102): Rs. 9,780.65 crore representing 27.09% of Total Exposure as at 31.03.2016 (26.92% as at 31.03.2015). Separately, Note 43(xiii) Concentration of Advances to top-20 largest borrowers/customers is 33.03% (Rs. 8,969.86 crore / Gross Advances Rs. 27,155.19 crore). Top-20 depositors' % is not applicable because IFCI does not accept public deposits."
+    },
+    "restructured_pct": {
+      "value": 11.38,
+      "unit": "%",
+      "page": 107,
+      "snippet": "Restructured Accounts as on   No. of Borrowers   4   3   –   –   7   –   –   –   –   –   16   6   2   –   24   20   9   2   –   31\nMarch, 31 of the FY   Amount   638.58   241.99   –   – 880.57   –   –   –   –   –   2,450.88   1,296.35   81.20   – 3,828.43   3,089.46   1,538.34   81.20   – 4,709.00\n7.   (closing figures)*   Outstanding\nProvision thereon   104.27   69.77   –   – 174.04   –   –   –   –   –   120.46   131.82   75.75   –   328.03   224.73   201.59   75.75   –   502.07\n* Excluding the figures of Standard Restructured Advances which do not attract higher provisioning or risk weight (if applicable).",
+      "note": "Computed ratio from Standalone Note 43(xxx) (printed page 104): Total Standard Restructured Accounts (closing amount outstanding as on 31.03.2016) = Rs. 3,089.46 crore (CDR Rs. 638.58 crore + Others Rs. 2,450.88 crore; provision thereon Rs. 224.73 crore) divided by Gross Loans & Advances Rs. 27,155.19 crore (Note 13, page 94: Non-current Rs. 23,269.63 crore + Current Rs. 3,885.56 crore) = 11.377% (11.38%). Using Net Advances Rs. 25,843.07 crore gives 11.95%. Total restructured accounts (Standard Rs. 3,089.46 + Sub-Standard Rs. 1,538.34 + Doubtful Rs. 81.20) = Rs. 4,709.00 crore (17.34% of gross advances)."
+    }
+  },
+  "notes": "All figures are standalone for IFCI Limited as at / for the year ended 31 March 2016. Page numbers correspond to the PDF page markers ('=== PAGE n ==='); corresponding printed page numbers are noted inside each field's note. Note that the C&AG Addendum (pages 45-48, printed pages 42-45) highlights supplementary audit observations on provisioning/asset classification (e.g., Rs. 66.28 crore alleged short provision on two loans and Rs. 2.21 crore on one standard restructured account), which management contested in its replies (pages 49-51) without restating the audited standalone financial statements."
+}

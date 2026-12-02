@@ -1,0 +1,76 @@
+{
+ "lender": "533519_LTFH",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.05,
+   "unit": "%",
+   "page": 15,
+   "snippet": "Gross non-performing assets (GNPAs) decreased marginally from 3.08% to 3.05% (on 150 days-past-due basis).",
+   "note": "Consolidated lending business GNPA % as at 31 March 2016 (150 days-past-due basis; also shown as '3.05@' in Performance Indicators on page 17, printed page 16). Page 15 corresponds to printed page 14. Standalone LTFH is an NBFC-CIC whose only loans are unsecured inter-corporate deposits to subsidiaries (Rs. 29,402.56 lakh), with Gross Non-Performing Assets reported as '-' (Nil) in Note 24.15(6) on page 135 (no standalone % reported)."
+  },
+  "nnpa_pct": {
+   "value": 2.05,
+   "unit": "%",
+   "page": 15,
+   "snippet": "Net NPAs decreased from 2.10% to 2.05%, while provision coverage ratio also improved marginally from 33% to 34%.",
+   "note": "Consolidated lending business NNPA % as at 31 March 2016 (150 days-past-due basis; page 15 corresponds to printed page 14). Standalone LTFH is an NBFC-CIC with Net Non-Performing Assets reported as '-' (Nil) in Note 24.15(6) on page 135 (no standalone % reported)."
+  },
+  "crar_pct": {
+   "value": 86.1,
+   "unit": "%",
+   "page": 131,
+   "snippet": "1) Capital Risk Adequacy Ratio : Items 2015-16 2014-15 i) CRAR (%) 86.10% 87.97%",
+   "note": "Standalone NBFC-ND-SI CRAR as at 31 March 2016 (Note 24.14(1), printed page 130): Tier I 65.42% + Tier II 20.68% = 86.10%. Note 24.17 (page 136, printed page 135) also reports the CIC Compliance Ratio 'Capital Adequacy Ratio (%) [Adjusted Net Worth/Risk Weighted Assets]' as 65.42%. Consolidated CRAR is not in document."
+  },
+  "tier1_pct": {
+   "value": 65.42,
+   "unit": "%",
+   "page": 131,
+   "snippet": "ii) CRAR \u2013 Tier I Capital (%) 65.42% 63.49%",
+   "note": "Standalone Tier-1 Capital CRAR ('CRAR \u2013 Tier I Capital (%)') as at 31 March 2016 (Note 24.14(1), printed page 130); CET1 is not separately disclosed. Also reported as CIC Capital Adequacy Ratio [Adjusted Net Worth/Risk Weighted Assets] of 65.42% in Note 24.17 on page 136. Consolidated Tier-1 % is not in document."
+  },
+  "credit_cost_pct": {
+   "value": 1.43,
+   "unit": "%",
+   "page": 181,
+   "snippet": "28 Allowances and write offs (` in Lakhs) 2015-16 2014-15 Provision for standard assets 9,490.49 2,536.04 Provision for non-performing assets 11,614.45 8,620.42 Provision for restructured assets 326.25 3,121.15 Provision for diminution in value of investments 5,485.43 4,265.11 Provision for advances and receivables (45.93) (3,752.18) Loss on foreclosure of loans (net) 24,030.59 15,071.04 Loss on sale of investments in associate - 450.00 Bad debts write off 27,200.85 35,855.92 Total allowances and write offs 78,102.13 66,167.50",
+   "note": "Computed on Consolidated basis because standalone LTFH is an NBFC-CIC with zero NPA/loan-loss provisions (Standalone Note 23 on page 120 shows only a standard asset provision reversal of Rs. (20.32) lakh on Rs. 29,402.56 lakh closing / Rs. 43,450.79 lakh opening inter-corporate deposits to subsidiaries, or -0.06% on avg / -0.07% on closing). Consolidated loan-related allowances and write-offs (Note 28, page 181, printed page 180) = Rs. 72,616.70 lakh [9,490.49 + 11,614.45 + 326.25 - 45.93 + 24,030.59 + 27,200.85, i.e., total 78,102.13 less investment diminution 5,485.43]. Consolidated net loans & advances towards financing activities (Balance Sheet page 141 & Board's Report page 48) = Rs. 5,606,538.02 lakh as at 31 Mar 2016 (4,388,120.40 long-term + 906,949.55 current maturities + 311,468.07 short-term) and Rs. 4,576,313.36 lakh as at 31 Mar 2015 (3,457,198.70 + 847,991.90 + 271,122.76), giving average net advances = Rs. 5,091,425.69 lakh. Credit cost = 72,616.70 / 5,091,425.69 = 1.43% (1.4263%). Alternatives: using closing net advances (5,606,538.02) = 1.30%; using total Note 28 (78,102.13) / avg net advances = 1.53%; excluding standard asset provision (63,126.21) / avg net advances = 1.24%; using avg gross advances before Note 16 allowances (5,158,976.08) = 1.41%."
+  },
+  "alm_liab_lt1y": {
+   "value": 60491.59,
+   "unit": "INR lakh",
+   "page": 132,
+   "snippet": "Borrowings from banks 491.59 - - - - - - - 491.59 Market 11,500.00 30,500.00 18,000.00 - - - - - 60,000.00 Borrowings",
+   "note": "Standalone ALM maturity pattern table (Note 24.14(3), page 132, printed page 131; unit in table: '` in Lakhs'). Sum of borrowings maturing within 1 year = Borrowings from banks (491.59 in 1d-1m) + Market Borrowings (11,500.00 in 1d-1m + 30,500.00 in 1m-2m + 18,000.00 in 2m-3m = 60,000.00, corresponding to CP face value) = Rs. 60,491.59 lakh (Rs. 604.92 crore). LTFH accepts no public deposits (non-deposit taking NBFC-CIC). Consolidated ALM table is not in document."
+  },
+  "alm_liquid_lt1y": {
+   "value": 80015.28,
+   "unit": "INR lakh",
+   "page": 132,
+   "snippet": "Assets: Advances 5.00 658.80 1,058.15 2,596.00 24,764.61 320.00 - - 29,402.56 Investments 50,432.72 - - - 500.00 - - 506,168.39 557,101.11",
+   "note": "Standalone ALM maturity pattern table (Note 24.14(3), page 132, printed page 131; unit in table: '` in Lakhs'). Used sum of Assets maturing within 1 year reported in the ALM table: Advances <=1y = 5.00 + 658.80 + 1,058.15 + 2,596.00 + 24,764.61 = Rs. 29,082.56 lakh + Investments <=1y = 50,432.72 (1d-1m, open-ended mutual funds per Note 14) + 500.00 (6m-1y, quoted debentures of subsidiary L&T Vrindavan Properties Ltd per Note 11) = Rs. 50,932.72 lakh; total = Rs. 80,015.28 lakh. The ALM table does not list Cash and bank balances; if Balance Sheet Cash and bank balances of Rs. 4,027.68 lakh (Note 15, page 118: Rs. 2,527.68 lakh current accounts + Rs. 1,500.00 lakh deposits <3 months) are added, total = Rs. 84,042.96 lakh (or Rs. 83,542.96 lakh excluding the Rs. 500.00 lakh subsidiary debenture). Consolidated ALM table is not in document."
+  },
+  "cp_share_pct": {
+   "value": 99.18,
+   "unit": "%",
+   "page": 114,
+   "snippet": "7 Short term borrowings (` in Lakhs) As at March 31, 2016 As at March 31, 2015 Unsecured Commercial Papers Face Value 60,000.00 55,000.00 Less : Unexpired discount 732.42 59,267.58 538.84 54,461.16 Cash Credit 491.59 439.25 Total short term borrowings 59,759.17 54,900.41",
+   "note": "Standalone basis as at 31 March 2016 (Note 7, page 114, printed page 113; also Note 24.15(1), page 133): Commercial Papers (carrying value net of Rs. 732.42 lakh unexpired discount) = Rs. 59,267.58 lakh; Cash Credit = Rs. 491.59 lakh; Long-term borrowings = Nil; Total borrowings = Rs. 59,759.17 lakh. CP share = 59,267.58 / 59,759.17 = 99.18% (99.1774%). Using CP face value (60,000.00 / 60,491.59) = 99.19%. For reference, Consolidated CP share (Notes 5 & 8, pages 141, 155, 169) is Rs. 603,342.20 lakh / Rs. 5,161,565.80 lakh = 11.69% (long-term 3,703,112.74 + current maturities 788,900.16 + short-term 669,552.90)."
+  },
+  "top20_conc_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "not in document",
+   "note": "Neither standalone nor consolidated disclosures report top-20 borrowers' exposure % or top-20 depositors' % of deposits. Standalone LTFH is a non-deposit taking NBFC-CIC whose entire Rs. 29,402.56 lakh loan portfolio consists of inter-corporate deposits to three subsidiaries (Note 24.4c item 4, page 129; Note 24.15(4), page 135), and it has accepted no public deposits (Board's Report, page 49)."
+  },
+  "restructured_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "not in document",
+   "note": "The amount or percentage of standard restructured advances is not disclosed in either standalone or consolidated financial statements. Consolidated notes only disclose Interest capitalised on restructured assets of Rs. 17,988.06 lakh (Note 7, page 169), Provision on Restructured Assets of Rs. 12,622.10 lakh (Note 16, page 176), and P&L Provision for restructured assets of Rs. 326.25 lakh (Note 28, page 181)."
+  }
+ },
+ "notes": "L&T Finance Holdings Limited (LTFH) is a registered Non-Banking Financial Institution - Core Investment Company (NBFC-CIC) on a standalone basis (Note 24.16, page 136) and conducts its lending, investment management, and wealth management operations through subsidiaries (Board's Report, page 47). Accordingly, regulatory capital adequacy (CRAR 86.10%, Tier-1 65.42%), ALM maturity pattern, and standalone borrowings (CP share 99.18%) are reported on standalone basis, whereas operating lending business GNPA% (3.05%), NNPA% (2.05%), and NPA/loan-loss provisioning for credit cost (1.43%) are only meaningfully disclosed on consolidated basis (standalone Note 24.15(6) shows '-' Gross/Net NPAs and Note 23 shows only a Rs. (20.32) lakh standard asset provision reversal on Rs. 29,402.56 lakh of inter-company ICDs to subsidiaries, with no standalone NPA % reported). All page numbers refer to '=== PAGE n ===' markers in LTFH_AnnualReport_FY2016.txt."
+}
