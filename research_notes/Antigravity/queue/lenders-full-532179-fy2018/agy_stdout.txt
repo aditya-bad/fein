@@ -1,0 +1,16 @@
+Extracted standalone FY2018 (as at 31 March 2018) values from [532179_CORPORATIONBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jf80565f337/docs/532179_CORPORATIONBANK_AR_FY2018.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jf80565f337/extract.json). None of the financial statement or notes pages cited were `[OCR]`-tagged.
+
+### Summary of Extracted Fields
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | :--- | :--- | :--- | :--- |
+| `gnpa_pct` | **17.35** | % | 159 (printed p. 153) | Schedule 18, Note 4.2 Non-Performing Assets: `Gross NPAs to Gross Advances 17.35%` |
+| `nnpa_pct` | **11.74** | % | 159 (printed p. 153) | Schedule 18, Note 4.2 Non-Performing Assets: `Net NPAs to Net Advances 11.74%` |
+| `crar_pct` | **9.23** | % | 152 (printed p. 146) | Schedule 18, Note 1.0(c) Capital: `Total Capital ratio (CRAR) 9.23%` (Basel III) |
+| `tier1_pct` | **7.27** | % | 152 (printed p. 146) | Schedule 18, Note 1.0(c) Capital: `Tier 1 capital ratio 7.27%` (Basel III; CET1 ratio separately printed as `5.68%`) |
+| `alm_liab_lt1y` | **84,208.53** | INR crore | 165 (printed p. 159) | Schedule 18, Note 6.0 Maturity Pattern (Deposits `68,507.19` + Borrowings `15,701.34` across Day 1 through `>6M-1Y`; memo Foreign Currency Liabilities excluded to avoid double-counting) |
+| `alm_assets_lt1y` | **75,328.65** | INR crore | 165 (printed p. 159) | Schedule 18, Note 6.0 Maturity Pattern (Net Loans & Advances `32,575.69` + Investments `42,752.96` across Day 1 through `>6M-1Y`; memo Foreign Currency Assets excluded to avoid double-counting) |
+| `cp_share_pct` | **not in document** | % | — | No Commercial Paper borrowing is printed in Schedule 4 – Borrowings (p. 134; printed p. 128). Total standalone Borrowings = `₹22171,08,37` thousand (`₹22,171.08` crore) on p. 130 & p. 134. Commercial Paper of `₹1789,58,86` thousand on p. 136 (Schedule 8 – Investments) is an investment asset, not a borrowing. |
+| `top20_conc_pct` | **22.25** | % | 182 (printed p. 176) | Schedule 18, Note 8(b) Concentration of Advances: top-20 borrowers' share of total advances (`₹37,326.07` crore). Note 8(c) Concentration of Exposures (`20.18%`) and Note 8(a) Concentration of Deposits (`17.78%`) are also recorded in the field note. |
+
+--stderr--
