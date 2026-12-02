@@ -1,0 +1,63 @@
+{
+  "lender": "511676_GICHOUSINGFINANCE",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "not in document",
+      "note": "Overall Gross NPA % is not printed anywhere in the FY2018 Annual Report. Note 24(12)(XXII) (page 103) prints Closing Gross NPAs of INR 27,327 Lakhs (and Net NPAs to Net Advances of 0.21%), and Note 14 (page 86) / Note 24(12)(XVI) (page 101) print Total Gross Loans & Advances of INR 11,23,506 Lakhs (ratio 2.43% if computed, but not printed). Note 24(12)(XXI) (page 102) prints only sector-wise NPA percentages: Housing Loans - Individuals 2.24%, Non-Housing Loans - Individuals (Mortgage/Commercial) 3.40%, Non-Housing Loans - Corporates 0.21%."
+    },
+    "nnpa_pct": {
+      "value": 0.21,
+      "unit": "%",
+      "page": 103,
+      "snippet": "XXII. Movement of NPAs: Year Ended 31.03.2018 | L 1HW 13$V WR 1HW $GYDQFHV 0.21% [decoded: i) Net NPAs to Net Advances (%) 0.21%]",
+      "note": "Standalone as at 31 March 2018 (Company has no subsidiary per Note 24(12)(XV), page 100). Closing Net NPAs = INR 2,364 Lakhs (page 103). Row label in extracted text uses a -29 ASCII shifted PDF font encoding."
+    },
+    "crar_pct": {
+      "value": 16.17,
+      "unit": "%",
+      "page": 93,
+      "snippet": "I. Capital to Risk Assets Ratio (CRAR): Year Ended 31.03.2018 | L &5$5 16.17 [decoded: i) CRAR (%) 16.17]",
+      "note": "Standalone as at 31 March 2018. Also printed in plain text on page 24 (Directors' Report: 'The Capital Adequacy Ratio of the Company as at 31st March, 2018 is 16.17% as against 16.60% as at 31st March, 2017.') and in the Financial Analysis chart on page 105 (16.17%). Proposed dividend and DDT were deducted from capital funds for computing CRAR per footnote on page 93."
+    },
+    "tier1_pct": {
+      "value": 16.17,
+      "unit": "%",
+      "page": 93,
+      "snippet": "I. Capital to Risk Assets Ratio (CRAR): Year Ended 31.03.2018 | LL &5$5 7LHU , FDSLWDO 16.17 [decoded: ii) CRAR - Tier I capital (%) 16.17]",
+      "note": "Printed as 'CRAR - Tier I capital (%)' (Tier-1 capital ratio, not CET1) in Note 24(12)(I)(ii) as at 31 March 2018. CRAR - Tier II Capital (%) is nil ('-')."
+    },
+    "alm_liab_lt1y": {
+      "value": 233284,
+      "unit": "INR Lakhs",
+      "page": 95,
+      "snippet": "V. Asset Liability Management: Maturity pattern of certain items of assets and liabilities as at March 31, 2018: (` In Lakhs) | Total: Deposits -, Borrowings from banks 9,04,621, Market Borrowings 93,786, Foreign currency Liabilities - [decoded <=1y buckets: 1d-30/31d: Bank - / Market 38,786; >1m-2m: Bank - / Market 40,000; >2m-3m: Bank 4,910 / Market 15,000; >3m-6m: Bank 69,179 / Market -; >6m-1y: Bank 65,409 / Market -]",
+      "note": "Sum of the five <=1 year maturity buckets (INR Lakhs) across all liability columns (Deposits = 0, Foreign currency Liabilities = 0): (1) 1 day to 30/31 days (one month): 0 + 38,786 = 38,786; (2) Over 1 month to 2 months: 0 + 40,000 = 40,000; (3) Over 2 months to 3 months: 4,910 + 15,000 = 19,910; (4) Over 3 months to 6 months: 69,179 + 0 = 69,179; (5) Over 6 months to 1 year: 65,409 + 0 = 65,409. Total <=1y liabilities = 38,786 + 40,000 + 19,910 + 69,179 + 65,409 = 2,33,284 Lakhs (Borrowings from banks <=1y: 1,39,498 + Market Borrowings <=1y: 93,786; equivalent to INR 2,332.84 Crore). The non-bold table body uses a -29 ASCII shifted PDF font encoding (digits '0'-'9' stored as bytes 0x13-0x1c, ',' as 0x0f, '-' as 0x10); decoding all 10 buckets reconciles exactly to the unshifted bold Total row (Borrowings from banks: 4,910 + 69,179 + 65,409 + 3,29,153 + 2,62,955 + 1,15,467 + 57,548 = 9,04,621; Market Borrowings: 38,786 + 40,000 + 15,000 = 93,786)."
+    },
+    "alm_assets_lt1y": {
+      "value": 46819,
+      "unit": "INR Lakhs",
+      "page": 95,
+      "snippet": "V. Asset Liability Management: Maturity pattern of certain items of assets and liabilities as at March 31, 2018: (` In Lakhs) | Total: Advances* 10,93,468, Investments* 1,668, Foreign currency Assets - (* Net of Provisions) [decoded <=1y buckets for Advances*: 1d-30/31d: 3,831; >1m-2m: 3,848; >2m-3m: 3,866; >3m-6m: 11,721; >6m-1y: 23,553; Investments* and Foreign currency Assets are '-' in all <=1y buckets]",
+      "note": "Sum of the five <=1 year maturity buckets (INR Lakhs) across all asset columns (Investments* = 0 in <=1y buckets with 1,668 in >10y; Foreign currency Assets = 0): (1) 1 day to 30/31 days (one month): 3,831; (2) Over 1 month to 2 months: 3,848; (3) Over 2 months to 3 months: 3,866; (4) Over 3 months to 6 months: 11,721; (5) Over 6 months to 1 year: 23,553. Total <=1y assets = 3,831 + 3,848 + 3,866 + 11,721 + 23,553 = 46,819 Lakhs (INR 468.19 Crore). Advances* and Investments* are Net of Provisions. Decoding all 10 buckets reconciles exactly to the unshifted bold Total row (3,831 + 3,848 + 3,866 + 11,721 + 23,553 + 1,02,389 + 1,10,867 + 1,17,638 + 1,79,679 + 5,36,076 = 10,93,468; Investments* >10y = 1,668)."
+    },
+    "cp_share_pct": {
+      "value": 8.94,
+      "unit": "%",
+      "page": 82,
+      "snippet": "NOTE 6 SHORT-TERM BORROWINGS (` in Lakhs) As at 31.03.2018: Commercial Papers (CPs) Gross 90,000; Less: Discount not written off 714; Net CPs / TOTAL 89,286 [page 82] | Balance Sheet (` in Lakhs) As at 31.03.2018: Long Term Borrowings 7,65,122; Short Term Borrowings 89,286; Other Current Liabilities - Borrowings 1,43,999 [page 71]",
+      "note": "Printed CP carrying amount (net of INR 714 Lakhs discount not written off) = INR 89,286 Lakhs (Note 6, page 82; Gross CP face value = INR 90,000 Lakhs; Short Term Loans from Banks = Nil). Printed Total Borrowings = INR 9,98,407 Lakhs = Long Term Borrowings INR 7,65,122 Lakhs (Balance Sheet page 71 & Note 4 page 81) + Short Term Borrowings INR 89,286 Lakhs (page 71 & Note 6 page 82) + Current Maturities of Secured Long Term Borrowings INR 1,43,999 Lakhs (page 71, Note 4 page 81 & Note 8 page 83); matches ALM total borrowings INR 9,04,621 + INR 93,786 = INR 9,98,407 Lakhs (page 95) and Form MGT-9 principal indebtedness INR 99,84,06,97,209 (page 41). CP share = 89,286 / 9,98,407 = 8.9428% (8.94%). (On gross CP face value INR 90,000 Lakhs / INR 9,98,407 Lakhs, share would be 9.01%.)"
+    },
+    "top20_conc_pct": {
+      "value": 0.34,
+      "unit": "%",
+      "page": 101,
+      "snippet": "XVIII. Concentration of Loans & Advances: (` In Lakhs) Year Ended 31.03.2018 | i) Total Loans & Advances to twenty largest borrowers: 3,844 | ii) Percentage of Loans & Advances to twenty largest borrowers to Total Advances of the HFC: 0.34% [raw: 'LL 3HUFHQWDJH RI /RDQV $GYDQFHV WR WZHQW\ ODUJHVW ERUURZHUV 0.34% WR 7RWDO $GYDQFHV RI WKH +)&']",
+      "note": "Top-20 borrowers' share of total loans & advances (0.34%, INR 3,844 Lakhs, Note 24(12)(XVIII), page 101). Note 24(12)(XIX) (page 102) also prints top-20 borrowers' share of all exposure (including off-balance sheet exposure) as 0.35% (INR 4,000 Lakhs). Top-20 depositors' share is not applicable since the Company has not accepted any public deposits (Note 24(12)(XVII), page 101)."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2018 (the Company has no subsidiary; consolidated financial statements are not applicable per Note 24(12)(XV), page 100). Page numbers refer to the '=== PAGE n ===' markers in docs/511676_GICHOUSINGFINANCE_AR_FY2018.txt. Portions of the extracted PDF text (specifically non-bold body text and table entries in the Notes to Financial Statements) have a uniform -29 ASCII character shift from the PDF font's ToUnicode mapping, which shifts digits '0'-'9' into bytes 0x13-0x1c, ',' to 0x0f, and '-' to 0x10; decoded ALM bucket figures on page 95 were verified against and reconcile exactly to all unshifted bold column totals on page 95 (Borrowings from banks: 9,04,621; Market Borrowings: 93,786; Advances*: 10,93,468; Investments*: 1,668 INR Lakhs)."
+}

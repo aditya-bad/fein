@@ -1,0 +1,18 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) metrics from [511676_GICHOUSINGFINANCE_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j7200d0c867/docs/511676_GICHOUSINGFINANCE_AR_FY2018.txt) and saved the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j7200d0c867/extract.json).
+
+### Summary of Extracted Fields
+
+| Field | Value | Unit | Page | Source / Basis |
+|---|---|---|---|---|
+| `gnpa_pct` | `"not in document"` | `%` | — | Overall Gross NPA % is not printed in the report. (Note 24(12)(XXII) on page 103 prints closing Gross NPAs of ₹27,327 Lakhs and Note 14/Note 24(12)(XVI) on pages 86 & 101 print Total Gross Loans of ₹11,23,506 Lakhs; Note 24(12)(XXI) on page 102 prints only sector-wise NPA %: Housing–Individuals 2.24%, Non-Housing–Individuals 3.40%, Non-Housing–Corporates 0.21%.) |
+| `nnpa_pct` | `0.21` | `%` | 103 | Note 24(12)(XXII)(i), *Net NPAs to Net Advances (%)* = `0.21%`. |
+| `crar_pct` | `16.17` | `%` | 93 | Note 24(12)(I)(i), *CRAR (%)* = `16.17` (also on page 24 Directors' Report and page 105 chart). |
+| `tier1_pct` | `16.17` | `%` | 93 | Note 24(12)(I)(ii), *CRAR – Tier I capital (%)* = `16.17` (Tier-1, not CET1; Tier II = `-`). |
+| `alm_liab_lt1y` | `233284` | `INR Lakhs` | 95 | Note 24(12)(V), *Maturity pattern of certain items of assets and liabilities as at March 31, 2018*: sum of 5 buckets ≤1 year (`38,786 + 40,000 + 19,910 + 69,179 + 65,409 = 2,33,284` Lakhs = Borrowings from banks `1,39,498` + Market Borrowings `93,786`; Deposits and FX Liabilities are nil). |
+| `alm_assets_lt1y` | `46819` | `INR Lakhs` | 95 | Note 24(12)(V), same table: sum of 5 buckets ≤1 year (`3,831 + 3,848 + 3,866 + 11,721 + 23,553 = 46,819` Lakhs in Advances* net of provisions; Investments* and FX Assets are nil within 1 year). |
+| `cp_share_pct` | `8.94` | `%` | 82 | Note 6 (page 82): Commercial Papers net carrying value = `₹89,286 Lakhs` (Gross `₹90,000 Lakhs` less unamortized discount `₹714 Lakhs`); Total Borrowings = `₹9,98,407 Lakhs` (`7,65,122 + 89,286 + 1,43,999` per Balance Sheet page 71 & Notes 4, 6, 8 on pages 81–83; matches ALM total `9,04,621 + 93,786 = 9,98,407` on page 95 and MGT-9 principal on page 41). `89,286 / 9,98,407 = 8.94%`. |
+| `top20_conc_pct` | `0.34` | `%` | 101 | Note 24(12)(XVIII), *top-20 borrowers' share of total loans & advances* = `0.34%` (₹3,844 Lakhs). Note 24(12)(XIX) (page 102) also reports *top-20 borrowers' share of all exposure* = `0.35%` (₹4,000 Lakhs); public deposits are nil (page 101, XVII). |
+
+**Note on PDF text encoding:** Non-bold table entries in the Notes (including the page 95 ALM buckets) have a uniform `-29` ASCII font shift (digits `0`–`9` appear as bytes `0x13`–`0x1c`, `,` as `0x0f`, `-` as `0x10`). All 10 decoded ALM maturity buckets on page 95 reconcile exactly to the unshifted bold `Total` row (`9,04,621`, `93,786`, `10,93,468`, `1,668` INR Lakhs).
+
+--stderr--
