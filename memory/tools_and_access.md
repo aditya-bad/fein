@@ -94,3 +94,6 @@ crypto extension; Pi 5 has it) — unverified for Pi.
   allowance from Gemini (5-hour + weekly). Use as (a) automatic fallback when Gemini quota is out, (b) a parallel lane for
   verification jobs, (c) a light lane (GPT-OSS) for triage. Same data rule as all agy: public documents only, never our memory,
   scores or predictions (they still run through Antigravity's service).
+- 03-Dec-2026 agy capacity (Pi estimate, ±30%, gemini-4-neon-high): weekly pool binds, not the 5-h one (15-min timer caps 20 jobs/5 h).
+  Lender AR extraction ≈0.85% weekly (~115/week); promise ledger / second opinion / citation check ≈2–2.6% weekly each (~40–50/week).
+  Weekly Gemini resets Wed 18:42 IST (next 09-Dec). Per-job quota logging requested.
