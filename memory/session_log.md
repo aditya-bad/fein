@@ -161,3 +161,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 02-Dec-2026: Pi back after 29-Nov shutdown; backfilled daily checks 29-Nov..02-Dec; cloud analysis written (HAPPYFORGE promoter sale, UP SAP hike signal, stale Utkarsh headline). SEBI fetch failing again.
 
+- 02-Dec-2026: user: test Hydrogen (xhigh) vs Neon for cheaper throughput; task sent (T1 9 promise transcripts, T2 5 lender ARs) with pool % per job. Comparison kept in scratchpad until decided.
+
