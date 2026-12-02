@@ -163,3 +163,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 02-Dec-2026: user: test Hydrogen (xhigh) vs Neon for cheaper throughput; task sent (T1 9 promise transcripts, T2 5 lender ARs) with pool % per job. Comparison kept in scratchpad until decided.
 
+- 03-Dec-2026 00:55 IST: user paused the agy queue (fein-agyq) during the Hydrogen test; per-job quota logging added. Hydrogen test running (one-off runner, runs.tsv).
+
