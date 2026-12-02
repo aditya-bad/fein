@@ -1,25 +1,25 @@
-# Resolver status (2026-11-29)
+# Resolver status (2026-12-02)
 
-Counts: not_due 274, waiting_data 9
+Counts: not_due 271, waiting_data 12
 
 | Call | Type | State | Check from | Resolve by | Reason |
 |---|---|---|---|---|---|
 | `BHARTIARTL:prepaid-tariff-hike-by-jun27` | d/human | waiting_data | 2026-11-21 | 2027-06-30 | judgment call: 0 docs scanned since 2026-11-21, no match yet |
 | `NAVINFLUOR:chemours-plant-commissioned-q3fy27` | c/assisted | waiting_data | 2026-11-21 | 2027-02-28 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
-| `PERSISTENT:nagarro-deal-closes-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 2 docs scanned since 2026-11-21, no match yet |
-| `SKIPPER:450kt-commissioned-by-q4-start` | c/assisted | waiting_data | 2026-11-21 | 2027-03-15 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
-| `TATASTEEL:nl-binding-decarb-agreement-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 6 docs scanned since 2026-11-21, no match yet |
+| `PERSISTENT:nagarro-deal-closes-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 4 docs scanned since 2026-11-21, no match yet |
+| `SKIPPER:450kt-commissioned-by-q4-start` | c/assisted | waiting_data | 2026-11-21 | 2027-03-15 | assisted (human confirms): 2 docs scanned since 2026-11-21, no match yet |
+| `TATASTEEL:nl-binding-decarb-agreement-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 11 docs scanned since 2026-11-21, no match yet |
 | `US-AAPL:buyback-authorization-100bn-may27` | c/assisted | waiting_data | 2026-11-21 | 2027-05-31 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
 | `US-CAT:dividend-raise-7pct-by-jun27` | c/structured | waiting_data | 2026-11-21 | 2027-06-30 | latest dividend seen None; need >= 1.745 |
 | `US-NEE:virginia-scc-approves-dominion-merger-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
 | `US-OPTU:chapter11-filing-by-jun27` | c/structured | waiting_data | 2026-11-21 | 2027-06-30 | no 8-K Item 1.03 yet (window to 2027-06-30) |
-| `GOLD:gold-new-record-by-2028-12-31` | b/structured | not_due | 2026-11-30 | 2028-12-31 | check from 2026-11-30 (resolve by 2028-12-31) |
-| `GOLD:gold-touch-3070-or-less-by-2027-12-31` | b/structured | not_due | 2026-11-30 | 2027-12-31 | check from 2026-11-30 (resolve by 2027-12-31) |
-| `GOLD:gold-touch-3200-or-less-by-2027-06-30` | b/structured | not_due | 2026-11-30 | 2027-06-30 | check from 2026-11-30 (resolve by 2027-06-30) |
-| `GOLD:gold-touch-3200-or-less-by-2027-06-30-v2` | b/structured | not_due | 2026-11-30 | 2027-06-30 | check from 2026-11-30 (resolve by 2027-06-30) |
-| `INDIACEM:merger-scheme-by-sep27` | c/assisted | not_due | 2026-12-01 | 2027-10-15 | check from 2026-12-01 (resolve by 2027-10-15) |
-| `SUNFLAG:lmel-stake-reduced-by-sep27` | c/assisted | not_due | 2026-12-01 | 2027-09-30 | check from 2026-12-01 (resolve by 2027-09-30) |
-| `US-UNH:2027-initial-eps-guide-22-50` | c/assisted | not_due | 2026-12-01 | 2027-01-31 | check from 2026-12-01 (resolve by 2027-01-31) |
+| `GOLD:gold-new-record-by-2028-12-31` | b/structured | not_due | 2026-11-30 | 2028-12-31 | not touched yet; window ends 2028-12-31 |
+| `GOLD:gold-touch-3070-or-less-by-2027-12-31` | b/structured | not_due | 2026-11-30 | 2027-12-31 | not touched yet; window ends 2027-12-31 |
+| `GOLD:gold-touch-3200-or-less-by-2027-06-30` | b/structured | not_due | 2026-11-30 | 2027-06-30 | not touched yet; window ends 2027-06-30 |
+| `GOLD:gold-touch-3200-or-less-by-2027-06-30-v2` | b/structured | not_due | 2026-11-30 | 2027-06-30 | not touched yet; window ends 2027-06-30 |
+| `INDIACEM:merger-scheme-by-sep27` | c/assisted | waiting_data | 2026-12-01 | 2027-10-15 | assisted (human confirms): 0 docs scanned since 2026-11-29, no match yet |
+| `SUNFLAG:lmel-stake-reduced-by-sep27` | c/assisted | waiting_data | 2026-12-01 | 2027-09-30 | assisted (human confirms): 5 docs scanned since 2026-11-23, no match yet |
+| `US-UNH:2027-initial-eps-guide-22-50` | c/assisted | waiting_data | 2026-12-01 | 2027-01-31 | assisted (human confirms): 0 docs scanned since 2026-12-01, no match yet |
 | `SONACOMS:jv1-denso-closed-by-jan27-cred` | c/assisted | not_due | 2027-01-01 | 2027-02-28 | check from 2027-01-01 (resolve by 2027-02-28) |
 | `US-ISRG:fy2026-procedure-growth-14-5-plus` | a/assisted | not_due | 2027-01-08 | 2027-01-31 | check from 2027-01-08 (resolve by 2027-01-31) |
 | `AFCONS:q3fy27-revenue-yoy-nonnegative` | a/structured | not_due | 2027-01-10 | 2027-02-28 | check from 2027-01-10 (resolve by 2027-02-28) |
