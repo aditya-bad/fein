@@ -1,0 +1,165 @@
+claim,value,unit,period,page,document
+Share price at NSE close (user context),1270.90,INR/share,02-Dec-2026,User prompt,User context
+Market capitalisation at NSE close (user context),18900,INR Crore,02-Dec-2026,User prompt,User context
+5-year tripling base rate for similar Indian small/mid caps,21,%,5-year horizon,User prompt,User context
+NSE closing share price at FY26 end,967.35,INR/share,31-Mar-2026,138 (PDF 139),docs/CHENNPETRO_AR_2026-08-01.txt
+52-week high NSE share price in FY26,1103.00,INR/share,FY2025-26,138 (PDF 139),docs/CHENNPETRO_AR_2026-08-01.txt
+Market capitalisation at FY26 end,14405,INR Crore,31-Mar-2026,65 (PDF 66),docs/CHENNPETRO_AR_2026-08-01.txt
+Market capitalisation at FY21 end,1491,INR Crore,31-Mar-2021,65 (PDF 66),docs/CHENNPETRO_AR_2026-08-01.txt
+Equity shares outstanding,148911400,shares,31-Mar-2026,297 (PDF 298),docs/CHENNPETRO_AR_2026-08-01.txt
+IOCL equity shareholding in CPCL,51.89,%,31-Mar-2026,298 (PDF 299),docs/CHENNPETRO_AR_2026-08-01.txt
+Naftiran Intertrade Company Limited (NICO) equity shareholding in CPCL,15.40,%,31-Mar-2026,298 (PDF 299),docs/CHENNPETRO_AR_2026-08-01.txt
+Manali refinery installed nameplate capacity,10.5,MMTPA,FY2025-26,196 (PDF 197),docs/CHENNPETRO_AR_2026-08-01.txt
+Manali refinery Nelson Complexity Index (NCI),10.8,index,FY2025-26,9 (PDF 10),docs/CHENNPETRO_AR_2026-08-01.txt
+Crude throughput FY26,11.71,MMT,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Crude throughput FY25,10.454,MMT,FY2024-25,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Imported crude throughput FY26,10408,TMT,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Indigenous crude throughput FY26,1302,TMT,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Capacity utilization FY26,112,%,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Q4 FY26 crude throughput,2.93,MMT,Q4 FY2025-26,tr. 2 (PDF 3),docs/CHENNPETRO_TR_2026-04-28.txt
+Distillate yield FY26,79.1,%,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Distillate yield FY25,75.7,%,FY2024-25,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Fuel and Loss FY26,7.73,%,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Fuel and Loss FY25,8.51,%,FY2024-25,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Fuel and Loss FY24,8.81,%,FY2023-24,tr. 10 (PDF 11),docs/CHENNPETRO_TR_2024-05-03.txt
+Fuel and Loss FY23,9.06,%,FY2022-23,tr. 3 (PDF 4),docs/CHENNPETRO_TR_2023-05-03.txt
+Fuel and Loss FY22,9.71,%,FY2021-22,tr. 3 (PDF 4),docs/CHENNPETRO_TR_2023-05-03.txt
+Specific Energy Consumption (MBN) FY26,69.8,MBN,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Energy Intensity Index (EII) FY26,84.0,index,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Operational availability FY26,98.8,%,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Revenue from Operations FY26,78610.66,INR Crore,FY2025-26,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Revenue from Operations FY25,71049.91,INR Crore,FY2024-25,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Sales net of discounts FY26,78521.35,INR Crore,FY2025-26,306 (PDF 307),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Excise Duty FY26,14970.73,INR Crore,FY2025-26,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone EBITDA FY26,4852,INR Crore,FY2025-26,144 (PDF 145),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone EBITDA FY25,1060,INR Crore,FY2024-25,144 (PDF 145),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit Before Tax FY26,4121.62,INR Crore,FY2025-26,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit Before Tax FY25,208.10,INR Crore,FY2024-25,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY26,3061.85,INR Crore,FY2025-26,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY25,173.53,INR Crore,FY2024-25,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY24,2711,INR Crore,FY2023-24,36 (PDF 37),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY23,3534,INR Crore,FY2022-23,36 (PDF 37),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY22,1342,INR Crore,FY2021-22,36 (PDF 37),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY21,238,INR Crore,FY2020-21,36 (PDF 37),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY20,-2078,INR Crore,FY2019-20,36 (PDF 37),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY19,-213,INR Crore,FY2018-19,36 (PDF 37),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY18,913,INR Crore,FY2017-18,36 (PDF 37),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Profit After Tax FY17,1030,INR Crore,FY2016-17,36 (PDF 37),docs/CHENNPETRO_AR_2026-08-01.txt
+Consolidated Profit After Tax FY26,3102.70,INR Crore,FY2025-26,347 (PDF 348),docs/CHENNPETRO_AR_2026-08-01.txt
+Consolidated Profit After Tax FY25,214.09,INR Crore,FY2024-25,347 (PDF 348),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Basic and Diluted EPS FY26,205.62,INR/share,FY2025-26,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Consolidated Basic and Diluted EPS FY26,208.36,INR/share,FY2025-26,347 (PDF 348),docs/CHENNPETRO_AR_2026-08-01.txt
+CPCL Gross Refining Margin (GRM) FY26,9.28,USD/bbl,FY2025-26,145 (PDF 146),docs/CHENNPETRO_AR_2026-08-01.txt
+Singapore benchmark GRM FY26 (AR),5.80,USD/bbl,FY2025-26,145 (PDF 146),docs/CHENNPETRO_AR_2026-08-01.txt
+Singapore benchmark GRM FY26 (Q4 FY26 call),5.83,USD/bbl,FY2025-26,tr. 3 (PDF 4),docs/CHENNPETRO_TR_2026-04-28.txt
+CPCL GRM FY25,4.22,USD/bbl,FY2024-25,145 (PDF 146),docs/CHENNPETRO_AR_2026-08-01.txt
+CPCL GRM FY24,8.64,USD/bbl,FY2023-24,197 (PDF 198),docs/CHENNPETRO_AR_2026-08-01.txt
+CPCL GRM FY23,11.91,USD/bbl,FY2022-23,197 (PDF 198),docs/CHENNPETRO_AR_2026-08-01.txt
+Q4 FY26 reported GRM,13.75,USD/bbl,Q4 FY2025-26,tr. 3 (PDF 4),docs/CHENNPETRO_TR_2026-04-28.txt
+Q4 FY26 core GRM,10.30,USD/bbl,Q4 FY2025-26,tr. 7 (PDF 8),docs/CHENNPETRO_TR_2026-04-28.txt
+Q4 FY26 Singapore GRM benchmark,8.70,USD/bbl,Q4 FY2025-26,tr. 3 (PDF 4),docs/CHENNPETRO_TR_2026-04-28.txt
+Average HSD crack spread FY26,21.0,USD/bbl,FY2025-26,197 (PDF 198),docs/CHENNPETRO_AR_2026-08-01.txt
+Average HSD crack spread FY25,10.6,USD/bbl,FY2024-25,197 (PDF 198),docs/CHENNPETRO_AR_2026-08-01.txt
+Average MS crack spread FY26,10.4,USD/bbl,FY2025-26,197 (PDF 198),docs/CHENNPETRO_AR_2026-08-01.txt
+Average MS crack spread FY25,6.8,USD/bbl,FY2024-25,197 (PDF 198),docs/CHENNPETRO_AR_2026-08-01.txt
+Indian crude basket price in March 2026,113.49,USD/bbl,Mar-2026,194 (PDF 195),docs/CHENNPETRO_AR_2026-08-01.txt
+Average Indian crude basket price FY26,70.70,USD/bbl,FY2025-26,194 (PDF 195),docs/CHENNPETRO_AR_2026-08-01.txt
+Average Indian crude basket price FY25,78.56,USD/bbl,FY2024-25,194 (PDF 195),docs/CHENNPETRO_AR_2026-08-01.txt
+HSD share of total turnover FY26,49.17,%,FY2025-26,209 (PDF 210),docs/CHENNPETRO_AR_2026-08-01.txt
+HSD revenue FY26,41953.63,INR Crore,FY2025-26,334 (PDF 335),docs/CHENNPETRO_AR_2026-08-01.txt
+MS revenue FY26,12004.09,INR Crore,FY2025-26,334 (PDF 335),docs/CHENNPETRO_AR_2026-08-01.txt
+ATF revenue FY26,6757.07,INR Crore,FY2025-26,334 (PDF 335),docs/CHENNPETRO_AR_2026-08-01.txt
+Windfall tax gross impact FY23,4000,INR Crore,FY2022-23,tr. 4 (PDF 5),docs/CHENNPETRO_TR_2023-05-03.txt
+Windfall tax impact FY24,900,INR Crore,FY2023-24,tr. 11 (PDF 12),docs/CHENNPETRO_TR_2024-05-03.txt
+Standalone Total Equity (Net Worth) FY26,10800.02,INR Crore,31-Mar-2026,266 (PDF 267),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Total Equity (Net Worth) FY25,7938.50,INR Crore,31-Mar-2025,266 (PDF 267),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Book Value per share FY26,725.26,INR/share,31-Mar-2026,145 (PDF 146),docs/CHENNPETRO_AR_2026-08-01.txt
+Consolidated Total Equity FY26 (Balance Sheet),11109.21,INR Crore,31-Mar-2026,346 (PDF 347),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Gross Borrowings FY26,1951.18,INR Crore,31-Mar-2026,327 (PDF 328),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Gross Borrowings FY25,3100.44,INR Crore,31-Mar-2025,327 (PDF 328),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Gross Debt-Equity Ratio FY26,0.18,times,31-Mar-2026,327 (PDF 328),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Net Debt (incl. leases less cash & G-Sec) FY26,973.71,INR Crore,31-Mar-2026,270 (PDF 271),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Net Debt FY25,2933.46,INR Crore,31-Mar-2025,270 (PDF 271),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Cash and Cash Equivalents FY26,905.04,INR Crore,31-Mar-2026,266 (PDF 267),docs/CHENNPETRO_AR_2026-08-01.txt
+Current Investments in G-Secs FY26,85.41,INR Crore,31-Mar-2026,291 (PDF 292),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Inventories FY26,8148.58,INR Crore,31-Mar-2026,295 (PDF 296),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Inventories FY25,6493.10,INR Crore,31-Mar-2025,295 (PDF 296),docs/CHENNPETRO_AR_2026-08-01.txt
+Inventory write-down to NRV FY25,26.96,INR Crore,FY2024-25,295 (PDF 296),docs/CHENNPETRO_AR_2026-08-01.txt
+Total Equity Dividend declared/recommended for FY26,62.00,INR/share,FY2025-26,145 (PDF 146),docs/CHENNPETRO_AR_2026-08-01.txt
+Final Equity Dividend recommended for FY26,804.12,INR Crore,FY2025-26,145 (PDF 146),docs/CHENNPETRO_AR_2026-08-01.txt
+Interim Equity Dividend declared for FY26,119.13,INR Crore,FY2025-26,145 (PDF 146),docs/CHENNPETRO_AR_2026-08-01.txt
+Preference shares redeemed to IOCL on 23-Sep-2025,500.00,INR Crore,FY2025-26,302 (PDF 303),docs/CHENNPETRO_AR_2026-08-01.txt
+NCDs redeemed on maturity on 17-Jul-2025,810.00,INR Crore,FY2025-26,132 (PDF 133),docs/CHENNPETRO_AR_2026-08-01.txt
+SIPCOT soft loan Tranche III received Mar-2026 (0.1% interest),393.97,INR Crore,FY2025-26,301 (PDF 302),docs/CHENNPETRO_AR_2026-08-01.txt
+SIPCOT soft loan cumulative face value drawn (Tranches I-III),764.37,INR Crore,31-Mar-2026,301 (PDF 302),docs/CHENNPETRO_AR_2026-08-01.txt
+SIPCOT soft loan carrying amount in Long-Term Borrowings FY26,324.84,INR Crore,31-Mar-2026,301 (PDF 302),docs/CHENNPETRO_AR_2026-08-01.txt
+SIPCOT unamortized Government Grant balance FY26,430.45,INR Crore,31-Mar-2026,330 (PDF 331),docs/CHENNPETRO_AR_2026-08-01.txt
+Amortisation of Government Grants in Other Operating Revenues FY26,18.27,INR Crore,FY2025-26,306 (PDF 307),docs/CHENNPETRO_AR_2026-08-01.txt
+Audited Net Cash Flow from Operating Activities FY26,2944.96,INR Crore,FY2025-26,269 (PDF 270),docs/CHENNPETRO_AR_2026-08-01.txt
+Audited Cash Generated From Operations (pre-tax) FY26,3912.87,INR Crore,FY2025-26,269 (PDF 270),docs/CHENNPETRO_AR_2026-08-01.txt
+MD&A reported Cash Flow from Operating Activities FY26,3913,INR Crore,FY2025-26,196 (PDF 197),docs/CHENNPETRO_AR_2026-08-01.txt
+Cash outflow on PPE/Intangibles/CWIP/Assets held for transfer FY26,903.06,INR Crore,FY2025-26,269 (PDF 270),docs/CHENNPETRO_AR_2026-08-01.txt
+Directors' Report Capex incurred FY26,866.17,INR Crore,FY2025-26,146 (PDF 147),docs/CHENNPETRO_AR_2026-08-01.txt
+Q4 FY26 Call Capex cited FY26,856,INR Crore,FY2025-26,tr. 4 (PDF 5),docs/CHENNPETRO_TR_2026-04-28.txt
+Group-II/III LOBS Project estimated cost (256 TMTPA),1620,INR Crore,Mar-2026,152 (PDF 153),docs/CHENNPETRO_AR_2026-08-01.txt
+Retail Outlet Project estimated cost (300 ROs),400,INR Crore,FY2025-26,tr. 6 (PDF 7),docs/CHENNPETRO_TR_2026-04-28.txt
+400 KV grid upgradation estimated cost,443.10,INR Crore,FY2025-26,152 (PDF 153),docs/CHENNPETRO_AR_2026-08-01.txt
+Other Expenses FY26,2001.47,INR Crore,FY2025-26,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Other Expenses FY25,1465.22,INR Crore,FY2024-25,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Exchange Fluctuation (Net) loss inside Other Expenses FY26,340.35,INR Crore,FY2025-26,310 (PDF 311),docs/CHENNPETRO_AR_2026-08-01.txt
+Exchange Fluctuation (Net) loss inside Other Expenses FY25,63.12,INR Crore,FY2024-25,310 (PDF 311),docs/CHENNPETRO_AR_2026-08-01.txt
+Unhedged Foreign Currency Payables FY26,3580.00,INR Crore,31-Mar-2026,331 (PDF 332),docs/CHENNPETRO_AR_2026-08-01.txt
+Unhedged Foreign Currency Receivables FY26,984.90,INR Crore,31-Mar-2026,331 (PDF 332),docs/CHENNPETRO_AR_2026-08-01.txt
+Outstanding FX forward contracts FY26,0,INR Crore,31-Mar-2026,331 (PDF 332),docs/CHENNPETRO_AR_2026-08-01.txt
+Employee Benefits Expense FY26,592.42,INR Crore,FY2025-26,308 (PDF 309),docs/CHENNPETRO_AR_2026-08-01.txt
+Employee Benefits Expense FY25,464.68,INR Crore,FY2024-25,308 (PDF 309),docs/CHENNPETRO_AR_2026-08-01.txt
+Employee Liabilities for Expenses FY26,172.15,INR Crore,31-Mar-2026,303 (PDF 304),docs/CHENNPETRO_AR_2026-08-01.txt
+Employee Liabilities for Expenses FY25,57.50,INR Crore,31-Mar-2025,303 (PDF 304),docs/CHENNPETRO_AR_2026-08-01.txt
+Unclaimed/Unspent liabilities written back in Other Operating Revenues FY26,5.82,INR Crore,FY2025-26,306 (PDF 307),docs/CHENNPETRO_AR_2026-08-01.txt
+Profit on sale and disposal of Assets (Net) in Other Income FY26,20.97,INR Crore,FY2025-26,307 (PDF 308),docs/CHENNPETRO_AR_2026-08-01.txt
+Loss/(gain) on disposal of PPE added back in Cash Flow Statement FY26,15.19,INR Crore,FY2025-26,269 (PDF 270),docs/CHENNPETRO_AR_2026-08-01.txt
+Interest on Income Tax refunds in Other Income FY26,14.64,INR Crore,FY2025-26,307 (PDF 308),docs/CHENNPETRO_AR_2026-08-01.txt
+Finance costs charged to P&L FY26,120.07,INR Crore,FY2025-26,308 (PDF 309),docs/CHENNPETRO_AR_2026-08-01.txt
+Finance costs capitalized to CBRPL disposal group FY26,61.75,INR Crore,FY2025-26,285 (PDF 286),docs/CHENNPETRO_AR_2026-08-01.txt
+Finance costs capitalized to CBRPL disposal group FY25,60.49,INR Crore,FY2024-25,285 (PDF 286),docs/CHENNPETRO_AR_2026-08-01.txt
+Prior-year current tax adjustment FY26,-1.06,INR Crore,FY2025-26,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Prior-year current tax adjustment FY25,-32.57,INR Crore,FY2024-25,267 (PDF 268),docs/CHENNPETRO_AR_2026-08-01.txt
+Sale of Products/Crude and Services to IOCL FY26,73834.52,INR Crore,FY2025-26,320 (PDF 321),docs/CHENNPETRO_AR_2026-08-01.txt
+Share of RPT sales to total sales FY26 (BRSR Core),93.92,%,FY2025-26,427 (PDF 428),docs/CHENNPETRO_AR_2026-08-01.txt
+Purchase of RLNG from IOCL FY26,2590.39,INR Crore,FY2025-26,320 (PDF 321),docs/CHENNPETRO_AR_2026-08-01.txt
+Purchase of Raw Material from IOCL FY26,446.16,INR Crore,FY2025-26,320 (PDF 321),docs/CHENNPETRO_AR_2026-08-01.txt
+Canalising commission paid to IOCL FY26,9.30,INR Crore,FY2025-26,320 (PDF 321),docs/CHENNPETRO_AR_2026-08-01.txt
+Trade Receivables and Payables offset with IOCL FY26,6067.43,INR Crore,31-Mar-2026,296 (PDF 297),docs/CHENNPETRO_AR_2026-08-01.txt
+Net Trade Payables due to IOCL FY26,2462.40,INR Crore,31-Mar-2026,320 (PDF 321),docs/CHENNPETRO_AR_2026-08-01.txt
+Net Trade Receivables due from IOCL FY26,152.75,INR Crore,31-Mar-2026,320 (PDF 321),docs/CHENNPETRO_AR_2026-08-01.txt
+CBRPL Assets included in disposal group held for transfer FY26,1473.19,INR Crore,31-Mar-2026,333 (PDF 334),docs/CHENNPETRO_AR_2026-08-01.txt
+CBRPL Assets included in disposal group held for transfer FY25,1320.10,INR Crore,31-Mar-2025,333 (PDF 334),docs/CHENNPETRO_AR_2026-08-01.txt
+CBRPL Liabilities included in disposal group held for transfer FY26,35.43,INR Crore,31-Mar-2026,333 (PDF 334),docs/CHENNPETRO_AR_2026-08-01.txt
+CBRPL Share warrants allotted to CPCL (non-cash) FY26,84.75,INR Crore,31-Mar-2026,290 (PDF 291),docs/CHENNPETRO_AR_2026-08-01.txt
+CBRPL Separate Capital Commitments FY26,2272.01,INR Crore,31-Mar-2026,333 (PDF 334),docs/CHENNPETRO_AR_2026-08-01.txt
+Existing CBR land reclassified as Investment Property (carrying value),10.63,INR Crore,31-Mar-2026,286 (PDF 287),docs/CHENNPETRO_AR_2026-08-01.txt
+Existing CBR land reclassified as Investment Property (independent fair value),264,INR Crore,31-Mar-2026,286 (PDF 287),docs/CHENNPETRO_AR_2026-08-01.txt
+CBRPL revised project cost (Q4 FY24 and FY25 calls),36354,INR Crore,FY2023-24 / FY2024-25,tr. 13 (PDF 14),docs/CHENNPETRO_TR_2024-05-03.txt
+Indian Additives Limited (IAL) FY26 PAT,139.14,INR Crore,FY2025-26,393 (PDF 394),docs/CHENNPETRO_AR_2026-08-01.txt
+Dividend received from IAL FY26,29.23,INR Crore,FY2025-26,320 (PDF 321),docs/CHENNPETRO_AR_2026-08-01.txt
+AROCHEM claims recoverable (100% provided as doubtful),22.66,INR Crore,31-Mar-2026,293 (PDF 294),docs/CHENNPETRO_AR_2026-08-01.txt
+Unpaid dividend payable to NICO (trapped due to banker restrictions),173.87,INR Crore,31-Mar-2026,303 (PDF 304),docs/CHENNPETRO_AR_2026-08-01.txt
+Total KMP and Independent Director remuneration FY26 (Note 34),3.35,INR Crore,FY2025-26,322 (PDF 323),docs/CHENNPETRO_AR_2026-08-01.txt
+Total KMP and Independent Director remuneration FY25 (Note 34),4.12,INR Crore,FY2024-25,322 (PDF 323),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Contingent Liabilities FY26,735.37,INR Crore,31-Mar-2026,319 (PDF 320),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Contingent Liabilities FY25,720.28,INR Crore,31-Mar-2025,319 (PDF 320),docs/CHENNPETRO_AR_2026-08-01.txt
+Central Excise/Customs/Service Tax Contingent Liabilities FY26,616.75,INR Crore,31-Mar-2026,319 (PDF 320),docs/CHENNPETRO_AR_2026-08-01.txt
+TNPCB environmental compensation levy (Cyclone Michaung oil spill),73.68,INR Crore,31-Mar-2026,333 (PDF 334),docs/CHENNPETRO_AR_2026-08-01.txt
+Bank Guarantee furnished for NGT stay on TNPCB levy,19.12,INR Crore,31-Mar-2026,333 (PDF 334),docs/CHENNPETRO_AR_2026-08-01.txt
+TNPCB suo motu environmental compensation liability in books,6.24,INR Crore,31-Mar-2026,334 (PDF 335),docs/CHENNPETRO_AR_2026-08-01.txt
+On-balance-sheet Provisions for Probable Contingencies FY26,519.83,INR Crore,31-Mar-2026,303 (PDF 304),docs/CHENNPETRO_AR_2026-08-01.txt
+Standalone Capital Commitments (excl. CBRPL) FY26,258.65,INR Crore,31-Mar-2026,319 (PDF 320),docs/CHENNPETRO_AR_2026-08-01.txt
+EPCG Export Obligation FY26,219.05,INR Crore,31-Mar-2026,319 (PDF 320),docs/CHENNPETRO_AR_2026-08-01.txt
+Freehold/disposal/poramboke land without executed title deeds,255.74,acres,31-Mar-2026,257 (PDF 258),docs/CHENNPETRO_AR_2026-08-01.txt
+Independent Directors on Board vs. required at FY26 end,1,directors (vs 10 required),31-Mar-2026,119 (PDF 120),docs/CHENNPETRO_AR_2026-08-01.txt
+BSE and NSE governance non-compliance fines levied for FY26,38.46,INR Lakh (+GST),FY2025-26,203 (PDF 204),docs/CHENNPETRO_AR_2026-08-01.txt
+Renewable energy share of total energy consumed FY26 (BRSR Core),0.35,%,FY2025-26,427 (PDF 428),docs/CHENNPETRO_AR_2026-08-01.txt
+GHG Scope 1 and 2 emission intensity FY26 (BRSR Core verified),0.22,MT CO2e/MT crude,FY2025-26,427 (PDF 428),docs/CHENNPETRO_AR_2026-08-01.txt
+Prior-period materiality threshold for restatement,100,INR Crore,FY2025-26,281 (PDF 282),docs/CHENNPETRO_AR_2026-08-01.txt
+Probable liability for stressed assets in PF Trust,9.81,INR Crore,31-Mar-2026,312 (PDF 313),docs/CHENNPETRO_AR_2026-08-01.txt
+Estimated 5-year tripling probability for CHENNPETRO,7,%,Dec-2026 to Dec-2031,Section 3,second_opinion.md

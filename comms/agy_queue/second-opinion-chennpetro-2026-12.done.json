@@ -1,0 +1,36 @@
+{
+ "id": "second-opinion-chennpetro-2026-12",
+ "status": "done",
+ "started": "2026-12-03T02:52:21",
+ "finished": "2026-12-03T03:07:44",
+ "minutes": 11.6,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 5,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "facts.csv",
+  "second_opinion.md"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 73,
+  "Gemini Models | Five Hour": 51,
+  "Claude and GPT models | Weekly": 49,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 71,
+  "Gemini Models | Five Hour": 41,
+  "Claude and GPT models | Weekly": 49,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 2,
+  "Gemini Models | Five Hour": 10,
+  "Claude and GPT models | Weekly": 0,
+  "Claude and GPT models | Five Hour": 0
+ }
+}
