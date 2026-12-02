@@ -1,0 +1,63 @@
+{
+  "lender": "532179_CORPORATIONBANK",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 17.35,
+      "unit": "%",
+      "page": 159,
+      "snippet": "Gross NPAs to Gross Advances   17.35%   11.70%",
+      "note": "Standalone as at 31 March 2018 (FY2017: 11.70%), Schedule 18 Note 4.2 Non-Performing Assets (printed p. 153; also printed on PDF p. 8, 55, 111). Gross NPAs as on 31 March 2018 = ₹22,213.44 crore."
+    },
+    "nnpa_pct": {
+      "value": 11.74,
+      "unit": "%",
+      "page": 159,
+      "snippet": "Net NPAs to Net Advances   11.74%   8.33%",
+      "note": "Standalone as at 31 March 2018 (FY2017: 8.33%), Schedule 18 Note 4.2 Non-Performing Assets (printed p. 153; also printed on PDF p. 8, 55, 111). Net NPAs as on 31 March 2018 = ₹14,077.02 crore."
+    },
+    "crar_pct": {
+      "value": 9.23,
+      "unit": "%",
+      "page": 152,
+      "snippet": "Total Capital ratio (CRAR)   9.23%   11.32%   11.90%",
+      "note": "Standalone Basel III CRAR as at 31 March 2018 (Basel II is NA/blank for 31.03.2018; 11.32% and 11.90% are 31.03.2017 Basel III and Basel II respectively), Schedule 18 Note 1.0(c) Capital (printed p. 146; also printed on PDF p. 8, 35, 110)."
+    },
+    "tier1_pct": {
+      "value": 7.27,
+      "unit": "%",
+      "page": 152,
+      "snippet": "ii)   {Q>¶a 1 ny±Or AZwnmV Tier 1 capital ratio   7.27%   8.90%   8.46%",
+      "note": "Tier 1 capital ratio (Basel III, standalone as at 31 March 2018; 8.90% and 8.46% are 31.03.2017 Basel III and Basel II respectively), Schedule 18 Note 1.0(c) Capital (printed p. 146; also printed on PDF p. 35, 110). Common Equity Tier 1 (CET1) capital ratio is also separately printed on the same page as 5.68% (31.03.2017: 7.99%)."
+    },
+    "alm_liab_lt1y": {
+      "value": 84208.53,
+      "unit": "INR crore",
+      "page": 165,
+      "snippet": "Deposits   1,838.36   5,102.27   2,855.76 5,117.71   6,873.93   7,225.75 18,211.37 21,282.04 37,241.86   7,180.90 70,386.00 183,315.95 / Borrowings   5.32 15,226.02   -   -   14.21   -   10.53   445.26   1,546.54   1,320.80   3,602.40 22,171.08",
+      "note": "Sum of Deposits + Borrowings maturing within 1 year (first 8 buckets: Day 1 through >6M-1Y) from Schedule 18 Note 6.0 Maturity pattern of Assets and Liabilities as at March 31, 2018 (printed p. 159, unit: ₹ in crores). Bucket totals (Deposits + Borrowings): Day 1 = 1,843.68 (1,838.36 + 5.32); 2-7 Days = 20,328.29 (5,102.27 + 15,226.02); 8-14 Days = 2,855.76 (2,855.76 + 0); 15-30 Days = 5,117.71 (5,117.71 + 0); 31D-2M = 6,888.14 (6,873.93 + 14.21); >2M-3M = 7,225.75 (7,225.75 + 0); >3M-6M = 18,221.90 (18,211.37 + 10.53); >6M-1Y = 21,727.30 (21,282.04 + 445.26). Row subtotals <=1Y: Deposits = 68,507.19 crore; Borrowings = 15,701.34 crore; Combined = 84,208.53 crore. Memo row (vi) Foreign Currency Liabilities (<=1Y sum = 1,126.69 crore; total = 1,750.68 crore) is excluded to avoid double-counting because Deposits (total 183,315.95 crore) and Borrowings (total 22,171.08 crore) already equal 100% of Balance Sheet Schedules 3 and 4 (including FCNR deposits of ₹1,574.97 crore)."
+    },
+    "alm_assets_lt1y": {
+      "value": 75328.65,
+      "unit": "INR crore",
+      "page": 165,
+      "snippet": "Net Loans & Advances   3,882.69   2,438.41   2,123.69 5,122.94   5,479.65   4,216.16   3,519.25   5,792.90 54,932.73 14,769.90 17,590.52 119,868.84 / Investments   22,362.64   3,907.00   796.15 1,174.69   2,167.06   3,953.55   3,814.26   4,577.61 8,583.14 2,372.73 16,640.93 70,349.76",
+      "note": "Sum of Net Loans & Advances + Investments maturing within 1 year (first 8 buckets: Day 1 through >6M-1Y) from Schedule 18 Note 6.0 Maturity pattern of Assets and Liabilities as at March 31, 2018 (printed p. 159, unit: ₹ in crores). Bucket totals (Net Loans & Advances + Investments): Day 1 = 26,245.33 (3,882.69 + 22,362.64); 2-7 Days = 6,345.41 (2,438.41 + 3,907.00); 8-14 Days = 2,919.84 (2,123.69 + 796.15); 15-30 Days = 6,297.63 (5,122.94 + 1,174.69); 31D-2M = 7,646.71 (5,479.65 + 2,167.06); >2M-3M = 8,169.71 (4,216.16 + 3,953.55); >3M-6M = 7,333.51 (3,519.25 + 3,814.26); >6M-1Y = 10,370.51 (5,792.90 + 4,577.61). Row subtotals <=1Y: Net Loans & Advances = 32,575.69 crore; Investments = 42,752.96 crore; Combined = 75,328.65 crore. Memo row (v) Foreign Currency Assets (<=1Y sum = 2,023.75 crore; total = 2,100.79 crore) is excluded to avoid double-counting because Net Loans & Advances (total 119,868.84 crore) and Investments (total 70,349.76 crore) already equal 100% of Balance Sheet Schedules 9 and 8."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "SCHEDULE 4 – BORROWINGS ... Total (I d & II)   22171,08,37",
+      "note": "Commercial paper issued as a borrowing is not in document (Indian scheduled commercial banks do not issue commercial paper). Total standalone Borrowings as on 31.03.2018 are ₹22171,08,37 thousand (₹22,171.08 crore) per Standalone Balance Sheet (PDF p. 130; printed p. 124) and Schedule 4 – Borrowings (PDF p. 134; printed p. 128), consisting of RBI (8750,00,00), Other Banks (6479,27,78), Other Institutions and Agencies (104,30,59), and Unsecured Bonds/IPDI and Subordinated Debts (6837,50,00) in ₹'000. Commercial Paper of ₹1789,58,86 thousand (₹1,789.59 crore) printed on PDF p. 136 (Schedule 8 – Investments, printed p. 130) is an investment asset held by the Bank, not a borrowing."
+    },
+    "top20_conc_pct": {
+      "value": 22.25,
+      "unit": "%",
+      "page": 182,
+      "snippet": "Percentage of Advances of twenty largest borrowers to Total Advances*   22.25%   22.01%",
+      "note": "Top-20 borrowers' share of total advances (Schedule 18 Note 8(b) Concentration of Advances, printed p. 176): Total Advances to twenty largest Borrowers = ₹37,326.07 crore, or 22.25% of Total Advances (footnote: Gross Advances before PWO is taken as one of the component of total advances). Also printed on PDF p. 182 (printed p. 176): Note 8(c) Concentration of Exposures (top-20 borrowers/customers' share of total exposure) = 20.18% (₹38,013.00 crore), and Note 8(a) Concentration of Deposits (top-20 depositors' share of total deposits) = 17.78% (₹32,585.07 crore)."
+    }
+  },
+  "notes": "All extracted values are standalone figures as at 31 March 2018 from Corporation Bank Annual Report 2017-18 (docs/532179_CORPORATIONBANK_AR_FY2018.txt). Page numbers in the 'page' field refer to the '=== PAGE n ===' markers in the text file; printed report page numbers are noted in each field's note. None of the financial statement or notes pages used for extraction were tagged [OCR] (only pages 1 and 6 carry [OCR] tags)."
+}
