@@ -20,7 +20,12 @@ Unreliable labels (pilot lesson): pdftotext labels come as "Paramjit Soni", "Par
      + rosters.json next to this script), fuzzy-matched (difflib) on full name / surname;
   2. generic labels ("Management", "Company", "Speaker") -> management;
   3. names the moderator announces ("next question is from the line of X from Y") -> analyst;
-  4. anything else: content vote (questions vs "we/our" answers, position after a question).
+  4. anything else: content vote (questions vs "we/our" answers); a near-tie (|vote| <= 1) goes to management
+     if the speaker mostly answers questions and to analyst if they mostly ask.
+L67 (Dec-2026): rosters are also read from 'Mr Name, Title.' intro sentences and name-only intro lists
+('We have with us today Mr A, Mr B and Ms C'); a full name on the roster is never an analyst (even if a similar
+name was announced); roster names with an Investor-Relations title, the speaker who opens the call before
+management, and speakers whose turns mostly route questions are 'host' (not analyst, not a promise source).
 `role_basis` records which rule fired so a reviewer can audit it.
 Boilerplate removed: cover letter, page headers/footers (repeated lines, "Page n of m"),
 safe-harbour / forward-looking-statement disclaimers, operator housekeeping.
@@ -150,7 +155,7 @@ def parse_roster(text):
                                                  r"Broking|Financial|Investments?|Global|Equities)\b", role):
             continue
         if _ok_name(name):
-            out.append({"name": name, "role": role.title()})
+            out.append({"name": name, "role": role})
     # name-only lists: 'We have with us today Mr Arun Jain, Mr Manish Maakan, ... and Ms Vasudha Subramaniam.'
     for m in MGMT_LIST_RX.finditer(zone):
         seg = re.split(r"(?<!\bMr)(?<!\bMs)(?<!\bDr)(?<!\bMrs)\.\s", zone[m.end():m.end() + 500])[0]
@@ -327,6 +332,11 @@ OPERATOR_RX = re.compile(r"ladies and gentlemen|listen[\s-]+only|conference (cal
                          r"press(ing)? (star|\*)|touch[\s-]?tone|I am .{0,30} your (moderator|operator)", re.I)
 
 
+ROUTER_RX = re.compile(r"next question|(?:next|now),? we have|we have (?:a )?(?:follow[\s-]up|question) from|"
+                       r"please (?:unmute|go ahead|ask)|you can (?:ask|go ahead|proceed|start)|over to you|"
+                       r"raise[\s-]hand|that concludes", re.I)
+
+
 def split_turns(text, roster_names, symbol=None, roster=None):
     """roster_names: management names (str). roster: optional [{name, role}] (titles let an IR head be tagged host).
     Rules (L67): a label that matches the management roster is management even if the moderator announced a
@@ -375,10 +385,10 @@ def split_turns(text, roster_names, symbol=None, roster=None):
     # unnamed operator / call host: the first speaker of the body, before any management turn, who opens the call
     # ('Ladies and gentlemen ... listen-only mode' = moderator; 'Greetings and welcome ... we have with us' = host)
     for k, (lab, t) in enumerate(rt):
-        if role_of[lab] == "management":
+        if role_of[lab] == "management" and len(t) >= 200:   # short 'management' bits = cover-letter signature
             break
         if role_of[lab] is None and HOST_OPEN_RX.search(t[:1500]):
-            if k == 0 or (k == 1 and role_of.get(rt[0][0]) == "moderator" and len(rt[0][1]) < 60):
+            if all(len(t0) < 200 for _, t0 in rt[:k]):
                 if OPERATOR_RX.search(t[:1500]) and not re.search(r"we have with us|on behalf of", t[:1500], re.I):
                     role_of[lab], basis_of[lab] = "moderator", "opens-call(operator)"
                 else:
@@ -390,6 +400,20 @@ def split_turns(text, roster_names, symbol=None, roster=None):
                                 r"\b" + re.escape(norm_name(lab2).split()[-1]) + r"\b", t, re.I):
                             role_of[lab2], basis_of[lab2] = "host", "introduced-by-moderator"
             break
+    # question router: a speaker whose turns mostly call the next questioner ('Next, we have Mr X. Please unmute')
+    for lab in labels:
+        if role_of[lab] is None and labels[lab] >= 3:
+            ts = [t for l2, t in rt if l2 == lab]
+            if sum(bool(ROUTER_RX.search(t)) for t in ts) >= 0.5 * len(ts):
+                role_of[lab], basis_of[lab] = "host", "routes-questions"
+    # aliases: a one-word label that is the first/last name of a host/moderator label takes its role ('Praveen')
+    for lab in labels:
+        if role_of[lab] is None and len(norm_name(lab).split()) == 1:
+            tok = norm_name(lab).lower()
+            for l2 in labels:
+                if role_of[l2] in ("host", "moderator") and l2 != lab and tok in norm_name(l2).lower().split():
+                    role_of[lab], basis_of[lab], speaker_of[lab] = role_of[l2], f"alias-of({l2})", speaker_of[l2]
+                    break
     # content vote for the rest; a near-tie is decided by position (answers a question -> management)
     for lab in labels:
         if role_of[lab] is None:
