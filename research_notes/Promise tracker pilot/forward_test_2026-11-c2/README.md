@@ -80,3 +80,8 @@ Read: five of six companies deliver below their peer/pooled base rate; only SUPR
    effective sample is closer to the number of companies (6) than calls. The pooled bootstrap is by company for this reason.
 4. **SFL calls use ex-Furlenco figures** (Furlenco became a subsidiary 1-Oct-2026); if the company stops giving the split, the stated fallbacks apply.
 5. Cohort 2 alone is "insufficient" by the minimum-data rule (6 < 8 companies); the verdict is the pooled cohort 1 + 2 test after FY27 results (~Jun-2027).
+
+## Flag added 03-Dec-2026 (L67) — calls unchanged (pre-registered)
+INTELLECT's past-promise ledger was built with a speaker-role bug (CMD labelled analyst; roster not parsed on all 14 calls), so its
+SAC (−0.182) and P_cred are unreliable. RATEGAIN and SFL have noisy speaker labels. Their dated calls stand; at scoring time report
+results with and without these three companies.

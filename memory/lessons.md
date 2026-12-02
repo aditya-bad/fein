@@ -516,7 +516,7 @@ pipeline 52% (Hyd) vs 54% (Neon), precision-ish 70% vs 65%; lender printed field
 pool, cost per job about equal (Hyd 0.8% weekly per AR, 0.45% per call; Neon estimated). → Not better → Neon stays default.
 **Trust map for Neon (evidence to date):** printed numbers and quotes — high (40-value lender check 0 wrong; 45/45 numbers matched;
 606 citations: 82% exact, 17% right-fact-other-page, 0.8% wrong); spotting issues in documents — high (35 points we missed, 5 of our
-errors caught); calculated ratios — low (credit cost, liquid assets not reproducible); completeness of promise lists — unproven
+errors caught); calculated ratios — low (credit cost, liquid assets not reproducible); completeness of promise lists — ~~unproven~~ GOOD (03-Dec ground truth: recall 87%, 0 invented; L67)
 (only ~55% overlap with our reader; no ground truth yet); judgments/probabilities/framing — low (round 15%s, "management avoids").
 Rule: Neon reads and extracts; every number entering a card is page-checked by Claude; promise lists need a hand-checked sample.
 
@@ -525,3 +525,13 @@ Rule: Neon reads and extracts; every number entering a card is page-checked by C
 earns its place (nightly red-flag/news/scoreboard jobs, Indian connection, agy as reader) and froze everything else. Weekly
 check: did we (a) add scored forward calls, (b) answer a pre-registered edge question, (c) improve a stage of the 7-stage machine?
 If not, the week drifted.
+
+## L67 (2026-12-03) — Ground truth: Neon's promise lists beat our own pipeline; our pipeline had a speaker-role bug
+Hand-built truth for the 2 most-disputed calls (research_notes/Antigravity/promise_ground_truth_2026-12.md): Neon recall 87%,
+0 invented items (lenient precision 100%, strict 67% — extras are analyst-only or undisclosed numbers); Hydrogen same recall,
+slightly cleaner. Our pipeline: recall 47% — on INTELLECT the participant list ("Mr Name, Title.") was not parsed, a tied role vote
+labelled the CMD an analyst and all 27 of his turns were dropped; on GREENLAM it kept 5 vague hopes. **Consequences:** INTELLECT's
+cohort-2 credibility (SAC −0.18) is unreliable — its dated calls stand (prereg) but are flagged; RATEGAIN/SFL speaker labels noisy.
+**Rules:** fix the roster parser + never label a listed management name as analyst on a tied vote; Neon's promise prompt v2 asks
+for reaffirmed guidance and tags number_source / publicly_reported; future credibility ledgers can use Neon extraction with
+Claude spot-checks.
