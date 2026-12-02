@@ -1,0 +1,18 @@
+Extracted standalone FY2016 (as at 31 March 2016) values from [532149_BANKOFINDIA_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j01598062f7/docs/532149_BANKOFINDIA_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j01598062f7/extract.json). All page numbers refer to the `=== PAGE n ===` markers (none of the cited pages are tagged `[OCR]`).
+
+| Field | Value | Unit | Page | Source / Details |
+| :--- | :--- | :--- | :---: | :--- |
+| `gnpa_pct` | `13.07` | `%` | 9 | MD & CEO's Statement (also p. 14 Directors' Report and p. 208 Pillar 3 Table DF-3) |
+| `nnpa_pct` | `7.79` | `%` | 94 | Schedule 18 Note 5.4.1(a)(i) (also p. 14 Directors' Report and p. 208 Pillar 3 Table DF-3) |
+| `crar_pct` | `12.01` | `%` | 88 | Schedule 18 Note 5.1 Capital (Basel-III; Basel-II is `12.05%`; consolidated Basel-III is `12.37%` on p. 154) |
+| `tier1_pct` | `9.03` | `%` | 88 | Schedule 18 Note 5.1 Capital — **Tier I Capital ratio (Basel-III)** (CET1 Basel-III is `7.97%`; Basel-II Tier I is `7.57%`) |
+| `alm_liab_lt1y` | `287886.64` | `INR crore` | 99 | Schedule 18 Note 5.6 (Deposits `261,539.86` + Borrowings `26,346.78` across Day 1 to 1 year buckets; excludes overlapping memo row Foreign Currency Liabilities `180,260.75`) |
+| `alm_assets_lt1y` | `214247.29` | `INR crore` | 99 | Schedule 18 Note 5.6 (Advances `199,025.28` + Investments `15,222.01` across Day 1 to 1 year buckets; excludes overlapping memo row Foreign Currency Assets `93,881.96`) |
+| `cp_share_pct` | `not in document` | `%` | — | No Commercial Paper borrowing amount is printed; standalone Total Borrowings = ₹`510,831,442` thousand (₹`51,083.14` crore) on Balance Sheet p. 66 and Schedule 4 pp. 70–71 (only mentions of "Commercial Papers" on pp. 220–221 are under Investments on the Assets side) |
+| `top20_conc_pct` | `12.22` | `%` | 113 | Schedule 18 Note 7.8.2 — **top-20 borrowers' share of total advances** (₹54,732 crore). Also on p. 113: top-20 borrowers' share of total exposure `11.01%` (Note 7.8.3) and top-20 depositors' share of total deposits `6.19%` (Note 7.8.1) |
+
+### ALM Maturity Bucket Sums (`<= 1 year`, Page 99, INR crore)
+- **Liabilities (Deposits + Borrowings):** Day 1 `25,065.46` (`20,372.21 + 4,693.25`) + 2–7d `32,762.36` (`21,303.09 + 11,459.27`) + 8–14d `14,187.88` (`12,195.09 + 1,992.79`) + 15–28d `21,890.01` (`21,663.09 + 226.92`) + 29d–3m `77,136.85` (`72,096.16 + 5,040.69`) + 3m–6m `67,856.05` (`65,130.24 + 2,725.81`) + 6m–1y `48,988.03` (`48,779.98 + 208.05`) = **`287,886.64`**.
+- **Assets (Advances + Investments):** Day 1 `27,160.38` (`27,047.98 + 112.40`) + 2–7d `7,628.76` (`7,613.87 + 14.89`) + 8–14d `7,820.59` (`5,899.67 + 1,920.92`) + 15–28d `14,312.51` (`14,138.51 + 174.00`) + 29d–3m `71,557.67` (`66,557.08 + 5,000.59`) + 3m–6m `44,645.19` (`42,577.50 + 2,067.69`) + 6m–1y `41,122.19` (`35,190.67 + 5,931.52`) = **`214,247.29`**.
+
+--stderr--
