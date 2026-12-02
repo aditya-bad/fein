@@ -211,6 +211,15 @@ def fetch(step, docs):
             out.append("docs/" + os.path.basename(t))
     return out
 
+def qsnap():
+    """Remaining % per pool+window right now, e.g. {"Gemini Models | Five Hour": 88}; {} if agy did not answer (03-Dec, cloud)."""
+    try:
+        import quota
+        return {f"{p} | {w}": pct for (p, w), (pct, _r) in quota.usage().items()}
+    except Exception:
+        return {}
+
+
 def run_job(j, dry=False, cmd=None, lane="gemini"):
     cmd = cmd or shlex.split(AGYQ_CMD)
     wid = j["id"]; wdir = os.path.join(WORK, "q", work_name(wid)); docs = os.path.join(wdir, "docs")
@@ -233,6 +242,7 @@ def run_job(j, dry=False, cmd=None, lane="gemini"):
               "\n- ".join(fetched or ["(none fetched)"]) +
               ("\nAlso in this folder (inputs, do not overwrite): " + ", ".join(pre) if pre else ""))
     open(os.path.join(wdir, "PROMPT.md"), "w").write(prompt)
+    q_before = qsnap()
     t0 = time.time(); rc = None; err = ""
     try:
         r = subprocess.run(cmd + [prompt], cwd=wdir, capture_output=True, text=True,
@@ -242,6 +252,7 @@ def run_job(j, dry=False, cmd=None, lane="gemini"):
         rc = "timeout"
     except Exception as e:
         rc = "error"; err = str(e)
+    q_after = qsnap()
     rdir = os.path.join(RES, wid); os.makedirs(rdir, exist_ok=True)
     copied = []
     for pat in j.get("outputs", ["*.md"]) + ["PROMPT.md", "agy_stdout.txt"]:
@@ -260,7 +271,10 @@ def run_job(j, dry=False, cmd=None, lane="gemini"):
             "finished": dt.datetime.now().isoformat(timespec="seconds"), "minutes": round((time.time() - t0) / 60, 1),
             "lane": lane, "model": cmd[cmd.index("--model") + 1] if "--model" in cmd else "agy default",
             "agy_cmd": " ".join(cmd[:-1] if cmd and cmd[-1] == "-p" else cmd), "docs": len(fetched),
-            "files": sorted(set(copied)), "error": err}
+            "files": sorted(set(copied)), "error": err,
+            # pool % remaining right before/after the agy call; used = before - after (a window reset in between shows < 0)
+            "quota_before": q_before, "quota_after": q_after,
+            "quota_used_pct": {k: q_before[k] - q_after[k] for k in q_before if k in q_after}}
     json.dump(done, open(os.path.join(Q, wid + ".done.json"), "w"), indent=1)
     model = done["model"]; effort = model.rsplit("-", 1)[-1] if model.split("-")[-1] in ("low", "medium", "high", "xhigh") else "n/a"
     open(os.path.join(rdir, "MODEL.txt"), "w").write(  # 29-Nov: model + effort in every result folder (cloud review)
