@@ -1,0 +1,17 @@
+{
+ "id": "lenders-full-523756-fy2018",
+ "status": "done",
+ "started": "2026-12-02T22:01:22",
+ "finished": "2026-12-02T22:06:55",
+ "minutes": 5.6,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 1,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "extract.json"
+ ],
+ "error": ""
+}
