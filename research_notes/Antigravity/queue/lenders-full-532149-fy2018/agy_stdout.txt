@@ -1,0 +1,14 @@
+Extracted standalone FY2018 (as at 31 March 2018) values for **Bank of India (532149_BANKOFINDIA)** from [532149_BANKOFINDIA_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jed7f43ad00/docs/532149_BANKOFINDIA_AR_FY2018.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jed7f43ad00/extract.json). None of the cited pages were tagged `[OCR]`. Page numbers below refer to the `=== PAGE n ===` markers (printed report page numbers are `n − 2`).
+
+| Field | Value | Unit | Page | Section / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `16.58` | `%` | 14 | Director's Report (printed p. 12); also p. 10 (MD & CEO Statement) and p. 210 (Pillar 3 Table DF-3(g) Solo). |
+| `nnpa_pct` | `8.26` | `%` | 14 | Director's Report (printed p. 12); also pp. 10, 12, and 210 (Pillar 3 Solo). *(Note: Schedule 18 Note 5.4.2(a)(i) on p. 93 prints `8.28%`, a single-cell discrepancy vs. Net NPAs ₹28,207.27 cr / Net Advances ₹341,380.19 cr = `8.2627%`.)* |
+| `crar_pct` | `12.94` | `%` | 87 | Schedule 18 Note 5.1 Capital (Basel III); also pp. 11, 14, 15. |
+| `tier1_pct` | `9.73` | `%` | 87 | **Tier-1 Capital ratio (Basel III)**, Schedule 18 Note 5.1 (also p. 15). *(CET1 is also printed as `7.87%` and AT1 as `1.86%` on pp. 15, 87.)* |
+| `alm_liab_lt1y` | `229,865.20` | `INR crore` | 102 | Schedule 18 Note 5.6 (unit ₹ crore per p. 86). Sum of 7 buckets ≤ 1y for Deposits (`212,252.84`) + Borrowings (`17,612.36`): Day 1 `15,182.52`; 2–7d `24,489.78`; 8–14d `24,941.35`; 15–28d `22,762.16`; >28d–3m `60,456.51`; >3m–6m `46,124.35`; >6m–1y `35,908.53`. Memo Foreign Currency Liabilities (`99,195.51` ≤ 1y) excluded to avoid double-counting. |
+| `alm_assets_lt1y` | `186,636.42` | `INR crore` | 102 | Schedule 18 Note 5.6 (unit ₹ crore per p. 86). Sum of 7 buckets ≤ 1y for Advances (`172,022.23`) + Investments (`14,614.19`): Day 1 `22,070.37`; 2–7d `8,790.96`; 8–14d `7,369.39`; 15–28d `11,872.02`; >28d–3m `60,225.96`; >3m–6m `43,222.87`; >6m–1y `33,084.85`. Memo Foreign Currency Assets (`107,768.27` ≤ 1y) excluded to avoid double-counting. |
+| `cp_share_pct` | `"not in document"` | `%` | 69 | Commercial Paper borrowing amount is not printed in the document (Schedule 4 on pp. 68–69 has no CP line; "Commercial Papers" appears only on the asset side bundled under Schedule 8 Investments on p. 70). Standalone Total Borrowings is printed as `₹435,887,753` thousand (`₹43,588.78 crore`) on p. 64 (Balance Sheet) and p. 69 (Schedule 4). |
+| `top20_conc_pct` | `12.43` | `%` | 116 | **Top-20 borrowers' share of total advances** (Note 7.8.2, `₹54,226 crore`). *(Also printed: top-20 borrowers'/customers' share of total exposures = `12.32%` / `₹71,086 crore` on p. 117 Note 7.8.3; top-20 depositors' share of total deposits = `4.35%` / `₹22,668 crore` on p. 116 Note 7.8.1.)* |
+
+--stderr--
