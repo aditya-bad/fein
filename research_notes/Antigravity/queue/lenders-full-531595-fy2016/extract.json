@@ -1,0 +1,63 @@
+{
+  "lender": "531595_CAPRIGLOBALCAPITAL",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 0.88,
+      "unit": "%",
+      "page": 16,
+      "snippet": "As on March 31, 2016, our Gross NPAs were at 0.88% and Net NPAs at 0.75%. ... GROSS NPA 0.88%",
+      "note": "Printed on PDF page 16 (report page 13, Corporate Overview). Standalone Gross NPA amount is Rs. 974.35 lacs (Note 35(a)(7), page 97; Note 36(v), page 104) against gross loans and advances of Rs. 1,11,058.48 lacs (Note 35(a)(2), page 95), consistent with 0.88%."
+    },
+    "nnpa_pct": {
+      "value": 0.75,
+      "unit": "%",
+      "page": 104,
+      "snippet": "(i)   Net NPAs to Net Advances (%)   0.75%   0.88%",
+      "note": "Standalone Note 36(v) Movement of NPAs as on March 31, 2016, PDF page 104 (report page 101); 0.88% is as on March 31, 2015. Also printed on PDF page 16 (report page 13)."
+    },
+    "crar_pct": {
+      "value": 79.72,
+      "unit": "%",
+      "page": 97,
+      "snippet": "i)   CRAR (%)   79.72%   89.68%",
+      "note": "Standalone Note 35(b)(I) Disclosure for CRAR as on March 31, 2016, PDF page 97 (report page 94); 89.68% is as on March 31, 2015. Also printed on PDF pages 5, 11, 31, and 35."
+    },
+    "tier1_pct": {
+      "value": 79.32,
+      "unit": "%",
+      "page": 97,
+      "snippet": "ii)   CRAR - Tier I Capital (%)   79.32%   88.20%",
+      "note": "Tier I Capital (%) is printed (not CET1). Standalone Note 35(b)(I) Disclosure for CRAR as on March 31, 2016, PDF page 97 (report page 94); 88.20% is as on March 31, 2015. Tier II Capital (%) is 0.40%."
+    },
+    "alm_liab_lt1y": {
+      "value": 2791.67,
+      "unit": "INR lacs",
+      "page": 99,
+      "snippet": "Borrowing from Banks   -   -   416.67   416.67   1,958.33   8,223.27   1,945.06   -   12,960.00",
+      "note": "Standalone Note 35(b)(III) Maturity Pattern of Assets & Liabilities as at March 31, 2016, PDF page 99 (report page 96), in Rs. lacs. Sum of liabilities maturing within 1 year across the 5 buckets: 1 Day to 30/31 days: 0.00 + Over 1M to 2M: 0.00 + Over 2M to 3M: 416.67 + Over 3M to 6M: 416.67 + Over 6M to 1Y: 1,958.33 = 2,791.67 lacs (Borrowing from Banks only; Market Borrowings = Nil, Foreign Currency liabilities = Nil). Note: Total liabilities in this ALM table are Rs. 12,960.00 lacs (term loans only, matching Note 4 Rs. 10,168.33 lacs + Note 5 current maturities Rs. 2,791.67 lacs) and exclude the Rs. 1,156.44 lacs cash credit facility in Note 6."
+    },
+    "alm_assets_lt1y": {
+      "value": 30042.47,
+      "unit": "INR lacs",
+      "page": 99,
+      "snippet": "Advances   2,213.57   897.53   2,182.85   7,367.17   9,131.35   34,957.93   15,296.97   39,011.12   111,058.48 | Investments   5,000.00   3,250.00   -   -   -   1,522.09   -   2,505.00   12,277.09",
+      "note": "Standalone Note 35(b)(III) Maturity Pattern of Assets & Liabilities as at March 31, 2016, PDF page 99 (report page 96), in Rs. lacs. Sum of assets (Advances + Investments; Foreign Currency assets = Nil) maturing within 1 year across the 5 buckets: 1 Day to 30/31 days: 7,213.57 (2,213.57 + 5,000.00) + Over 1M to 2M: 4,147.53 (897.53 + 3,250.00) + Over 2M to 3M: 2,182.85 (2,182.85 + 0.00) + Over 3M to 6M: 7,367.17 (7,367.17 + 0.00) + Over 6M to 1Y: 9,131.35 (9,131.35 + 0.00) = 30,042.47 lacs (Advances <=1Y: 21,792.47 lacs; Investments <=1Y: 8,250.00 lacs)."
+    },
+    "cp_share_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "page": 95,
+      "snippet": "e)   Commercial Paper   -   - ... Total   14,116.44   -",
+      "note": "Printed Commercial Paper = Nil (0.00 lacs, printed as '-') on PDF page 95 (report page 92, Standalone Note 35(a)(1)(e)); printed Total Borrowings = Rs. 14,116.44 lacs on PDF page 95 (report page 92, Note 35(a)(1) Total: Term Loans Rs. 12,960.00 lacs + Cash Credit Facility Rs. 1,156.44 lacs; reconciles to Balance Sheet page 73 / Notes 4, 5, 6 page 81: Long Term Borrowings 10,168.33 + Current Maturities 2,791.67 + Short Term Borrowings 1,156.44 = 14,116.44 lacs; also printed as Rs. 14,116.44 lacs on page 35). CP share = 0 / 14,116.44 = 0.0%."
+    },
+    "top20_conc_pct": {
+      "value": 32.26,
+      "unit": "%",
+      "page": 103,
+      "snippet": "Percentage of Advances to twenty largest borrowers to Total Advances of the Company   32.26%   52.21%",
+      "note": "Top-20 borrowers' share of total advances (and identically top-20 borrowers/customers' share of total exposures: both Rs. 34,188.37 lacs / 32.26% as on March 31, 2016; 52.21% as on March 31, 2015). Standalone Note 36(v), PDF page 103 (report page 100). Company is a non-deposit taking NBFC (NBFC-ND-SI), so depositor concentration does not apply."
+    }
+  },
+  "notes": "All extracted figures are Standalone as at 31 March 2016 from Capri Global Capital Limited Annual Report 2015-16 (docs/531595_CAPRIGLOBALCAPITAL_AR_FY2016.txt). Page numbers refer to the '=== PAGE n ===' markers in the text file (printed report page numbers are 3 less on financial statement pages). None of the extracted pages were OCR-tagged."
+}

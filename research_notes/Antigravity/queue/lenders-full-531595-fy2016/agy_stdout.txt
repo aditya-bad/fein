@@ -1,0 +1,14 @@
+Extracted all FY2016 standalone figures as at 31 March 2016 from [531595_CAPRIGLOBALCAPITAL_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j1b5990ac98/docs/531595_CAPRIGLOBALCAPITAL_AR_FY2016.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j1b5990ac98/extract.json).
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+|---|---:|---|---:|---|
+| `gnpa_pct` | **0.88** | `%` | 16 | Corporate Overview (report p. 13): `"As on March 31, 2016, our Gross NPAs were at 0.88% and Net NPAs at 0.75%."` (Standalone Gross NPA ₹974.35 lacs on pages 97 & 104 / gross loans ₹1,11,058.48 lacs on page 95). |
+| `nnpa_pct` | **0.75** | `%` | 104 | Standalone Note 36(v) Movement of NPAs (report p. 101): `"(i) Net NPAs to Net Advances (%) 0.75% 0.88%"` (also p. 16). |
+| `crar_pct` | **79.72** | `%` | 97 | Standalone Note 35(b)(I) Disclosure for CRAR (report p. 94): `"i) CRAR (%) 79.72% 89.68%"`. |
+| `tier1_pct` | **79.32** | `%` | 97 | Standalone Note 35(b)(I) Disclosure for CRAR (report p. 94): `"ii) CRAR - Tier I Capital (%) 79.32% 88.20%"` (**Tier I Capital %** printed, not CET1). |
+| `alm_liab_lt1y` | **2,791.67** | `INR lacs` | 99 | Standalone Note 35(b)(III) Maturity Pattern of Assets & Liabilities (report p. 96): Borrowing from Banks buckets ≤1Y = `0 + 0 + 416.67 + 416.67 + 1,958.33 = 2,791.67` lacs (Market Borrowings = Nil, FC liabilities = Nil; table totals ₹12,960.00 lacs term loans and excludes ₹1,156.44 lacs cash credit in Note 6). |
+| `alm_assets_lt1y` | **30,042.47** | `INR lacs` | 99 | Standalone Note 35(b)(III) (report p. 96): Advances + Investments buckets ≤1Y = `7,213.57` (1d–30/31d) + `4,147.53` (1m–2m) + `2,182.85` (2m–3m) + `7,367.17` (3m–6m) + `9,131.35` (6m–1y) = `30,042.47` lacs (Advances: `21,792.47`; Investments: `8,250.00`; FC assets: Nil). |
+| `cp_share_pct` | **0.0** | `%` | 95 | Standalone Note 35(a)(1) (report p. 92): Commercial Paper = `-` (Nil) and Total Borrowings = `14,116.44` lacs (Term Loans `12,960.00` + Cash Credit `1,156.44`; matches Balance Sheet p. 73 / Notes 4–6 p. 81 and Directors' Report p. 35). |
+| `top20_conc_pct` | **32.26** | `%` | 103 | Standalone Note 36(v) Concentration of Advances / Exposures (report p. 100): **Top-20 borrowers' share of total advances** (and identically top-20 borrowers/customers' share of total exposures), both `32.26%` (₹34,188.37 lacs). Non-deposit-taking NBFC (NBFC-ND-SI). |
+
+--stderr--
