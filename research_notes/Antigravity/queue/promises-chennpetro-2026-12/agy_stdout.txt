@@ -1,0 +1,16 @@
+Extracted all **57** forward-looking, measurable management promises (including reaffirmed/referred-back guidance and comparisons against measurable bases) across all four Chennai Petroleum Corporation Limited (CPCL) earnings call transcripts, verified public reporting status against [CHENNPETRO_AR_2026-08-01.txt](file:///home/aditya/Desktop/money/agy-work/q/j2a7c50df88/docs/CHENNPETRO_AR_2026-08-01.txt), and wrote both output files in the workspace folder:
+
+- **[promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j2a7c50df88/promises.jsonl)**: 57 JSONL records with `call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source` (`management` | `analyst`), `publicly_reported` (`yes` | `no`), and `promise_type` (`direct_guidance` | `reaffirmed_guidance` | `base_comparison`).
+- **[summary.md](file:///home/aditya/Desktop/money/agy-work/q/j2a7c50df88/summary.md)**: Per-call promise counts, top 3 most important promises per call, consolidated tables of reaffirmed/referred-back guidance (15 items) and measurable-base comparisons (18 items), and cross-call execution/AR verification notes.
+
+### Summary of Counts by Call
+
+| Call Date | Source Transcript | Total | Direct Guidance | Reaffirmed / Referred-Back | Base Comparisons | `number_source` (mgmt / analyst) | `publicly_reported` (yes / no) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 2023-04-28 | [CHENNPETRO_TR_2023-05-03.txt](file:///home/aditya/Desktop/money/agy-work/q/j2a7c50df88/docs/CHENNPETRO_TR_2023-05-03.txt) | 15 | 8 | 4 | 3 | 15 / 0 | 7 / 8 |
+| 2024-04-29 | [CHENNPETRO_TR_2024-05-03.txt](file:///home/aditya/Desktop/money/agy-work/q/j2a7c50df88/docs/CHENNPETRO_TR_2024-05-03.txt) | 18 | 8 | 3 | 7 | 16 / 2 | 9 / 9 |
+| 2025-05-02 | [CHENNPETRO_TR_2025-05-07.txt](file:///home/aditya/Desktop/money/agy-work/q/j2a7c50df88/docs/CHENNPETRO_TR_2025-05-07.txt) | 12 | 2 | 6 | 4 | 12 / 0 | 6 / 6 |
+| 2026-04-24 | [CHENNPETRO_TR_2026-04-28.txt](file:///home/aditya/Desktop/money/agy-work/q/j2a7c50df88/docs/CHENNPETRO_TR_2026-04-28.txt) | 12 | 6 | 2 | 4 | 12 / 0 | 7 / 5 |
+| **Total** | **4 Transcripts** | **57** | **24** | **15** | **18** | **55 / 2** | **29 / 28** |
+
+--stderr--
