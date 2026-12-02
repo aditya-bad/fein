@@ -1,0 +1,17 @@
+Extracted standalone FY2016 (as at 31 March 2016) metrics from [531213_MANAPPURAMFINANCE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j904097a3c7/docs/531213_MANAPPURAMFINANCE_AR_FY2016.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j904097a3c7/extract.json).
+
+### Summary of Extracted Values
+All page numbers below refer to `=== PAGE n ===` markers in the text file (none of the cited pages are `[OCR]`).
+
+| Field | Value | Unit | Page | Source / Basis |
+|---|---:|---|---:|---|
+| `gnpa_pct` | `1.0` | `%` | 13 | Key Financial Indicators (`"Manappuram's Gross NPA's stood at 1.0%"`); also `1.0%` on standalone MD&A chart (PAGE 38). Note 39(v) (PAGE 170) prints Gross NPA Rs. 996.41 mn without a Gross NPA %. |
+| `nnpa_pct` | `0.77` | `%` | 170 | Standalone Note 39(v) Movement of NPAs (`Net NPAs to Net Advances (%) 0.77%`). |
+| `crar_pct` | `24.0` | `%` | 164 | Standalone Note 28(a) Capital to Risk Assets Ratio (`CRAR (%) 24.00`). |
+| `tier1_pct` | `23.48` | `%` | 164 | Standalone Note 28(a) (`CRAR - Tier I Capital (%) 23.48`; Tier-1 %, CET1 not printed). |
+| `alm_liab_lt1y` | `72,991.18` | `INR million` | 165 | Standalone Note 28(b) ALM maturity table: sum of `<=1y` buckets across Bank borrowings (`63,494.61`) + Market borrowings (`9,496.57`): `17,438.85 + 13,157.49 + 8,080.17 + 18,143.25 + 16,171.42`. |
+| `alm_assets_lt1y` | `101,035.53` | `INR million` | 165 | Standalone Note 28(b) ALM maturity table: sum of `<=1y` buckets across Advances (net) + Investments (`0` in `<=1y`): `30,093.90 + 25,431.10 + 29,994.90 + 6,847.60 + 8,668.03`. |
+| `cp_share_pct` | `10.61` | `%` | 147 | Commercial Papers (unsecured) Rs. `9,338.57` mn (Note 7, PAGE 147) / Total standalone borrowings Rs. `88,003.42` mn (printed as Rs. `88,003.4` mn in MD&A standalone Financial Review, PAGE 45; exact sum of LT borrowings `11,151.34` + ST borrowings `67,672.41` + Current maturities `9,179.67` from PAGES 129, 140, 147). |
+| `top20_conc_pct` | `0.67` | `%` | 169 | Standalone Note 39(i) Concentration of Advances: top-20 borrowers' share of total advances (`0.67%`, Rs. `2,419.41` mn). Note 39(ii) on the same page also prints top-20 borrowers/customers' share of total exposure as `0.48%` (Rs. `492.79` mn); non-deposit taking NBFC (no depositor concentration table). |
+
+--stderr--
