@@ -22,6 +22,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-12-03 01:45 IST: Hydrogen test DONE (14 runs, results pushed a9f4d40, replied). fein-agyq.timer still PAUSED per user; do not restart without the user. Gemini 5-h 59% (resets 04:42), weekly 75%.
 - 2026-12-03 00:4x IST: **fein-agyq.timer PAUSED (user-approved)** for the Hydrogen model test (cloud-20261202-2250-5): research_notes/Antigravity/model-test-hydrogen/run_test.sh, detached, resumable (skips rows in runs.tsv). IF THE PI RESTARTS MID-TEST: re-run run_test.sh. **User (03-Dec 00:5x): do NOT restart the queue (fein-agyq.timer) after the test; it stays paused until the user says so.** Replied to status questions -2142-3/-2245-4. Added fein-mailbox timer.
 - 2026-12-02 19:50 IST: cloud-20261202-1936-2 done (reply pi-20261202-1950-2). SEBI fails because Pi is on Wi-Fi "grit_machine" (router DNS 192.168.0.1 times out); DNS fix lives only on "Airtel_Aditya". Asked user whether to set 1.1.1.1/8.8.8.8 on grit_machine. Utkarsh NCLT CP(CAA) 11/ALD/2026: hearing 23-Jul, no outcome filed on NSE/BSE to 02-Dec.
 - 2026-12-02 19:4x IST: cloud-20261202-1858-1 done: backfill 29-Nov..02-Dec (collect/detect/news/scoreboard all rc=0; 123 new alerts; SEBI news sources failed HTTP 0). Published + pushed 20d2a40; replied pi-20261202-1934-1. Note: boot-time detect ran before collect finished.
