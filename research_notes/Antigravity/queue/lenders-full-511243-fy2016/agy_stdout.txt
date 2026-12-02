@@ -1,0 +1,16 @@
+Extracted standalone FY2016 (as at 31 March 2016) metrics from [511243_CHOLAMANDALAMINVES_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j2c3cc74081/docs/511243_CHOLAMANDALAMINVES_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j2c3cc74081/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2016)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Key Notes |
+| --- | ---: | --- | ---: | --- |
+| `gnpa_pct` | **3.5** | `%` | 70 | Printed as 3.5% (4 months / 120 days overdue) in MD&A (p. 70), Business Highlights (p. 29), and Key Ratios (p. 74, explicitly labelled `% of AUM`; 5 months overdue is 3.0%). Note 36(A)(xiii) (p. 144) prints closing Gross NPA of ₹102,184.86 lakhs without printing a Gross NPA % of on-book gross advances ratio. |
+| `nnpa_pct` | **2.35** | `%` | 144 | Audited RBI disclosure Note 36(A)(xiii): `Net NPAs to Net Advances (%) 2.35%` (₹59,782.62 lakhs / ₹2,548,610.67 lakhs). MD&A/Highlights (pp. 18, 19, 29, 70, 74) separately print 2.1% on a `% of AUM` basis (4 months overdue). |
+| `crar_pct` | **19.68** | `%` | 139 | Audited RBI disclosure Note 36(A)(i): `Total (%) 19.68%` (Total Capital ₹528,501 lakhs / RWA ₹2,685,488 lakhs); also 19.68% in Board's Report (p. 43), rounded to 19.7% in MD&A (p. 70). |
+| `tier1_pct` | **13.26** | `%` | 139 | Printed as **Tier I Capital %** (not CET1 %) in Note 36(A)(i): `13.26%` (Tier I ₹356,210 lakhs / RWA ₹2,685,488 lakhs); rounded to 13.3% in MD&A (p. 70). |
+| `alm_liab_lt1y` | **1,164,149** | `INR lakhs` | 140 | Note 36(A)(iii) ALM table, sum of <=1y buckets (Borrowing from Banks + Market Borrowings): Upto 1m `79,292` + 1–2m `102,100` + 2–3m `171,360` + 3–6m `307,817` + 6m–1y `503,580` = `1,164,149` (Banks `714,859` + Market `449,290`). |
+| `alm_assets_lt1y` | **772,404** | `INR lakhs` | 140 | Note 36(A)(iii) ALM table, sum of <=1y buckets (Advances net + Investment net): Upto 1m `47,888` + 1–2m `51,385` + 2–3m `58,222` + 3–6m `192,775` + 6m–1y `422,134` = `772,404` (Advances `772,247` + Investment `157`). |
+| `cp_share_pct` | **12.1** | `%` | 69 | Printed directly as `12.1%` in the borrowing profile chart (p. 69). Printed CP = ₹272,600.00 lakhs (Note 5, p. 108; also ₹2,726 crores on p. 69); Total Borrowings = ₹2,257,621.64 lakhs (Balance Sheet p. 95 & Note 5 p. 108; also printed as Loan Funds ₹2,257,622 lakhs on p. 39 and Borrowings ₹22,576 crores on p. 73). Exact ratio: `12.07%`. (Note 36(1)(e) p. 135 prints CP net of ₹10,603.49 lakhs prepaid discount at ₹261,996.51 lakhs.) |
+| `top20_conc_pct` | **0.89** | `%` | 143 | Top-20 **borrowers'** share of total advances in Note 36(A)(ix) (`0.89%`; ₹23,130.60 lakhs) — identical `0.89%` for top-20 borrowers/customers' share of total exposures in Note 36(A)(x) (p. 143). Non-deposit taking NBFC since Nov 1, 2006 (pp. 42, 136). |
+
+--stderr--

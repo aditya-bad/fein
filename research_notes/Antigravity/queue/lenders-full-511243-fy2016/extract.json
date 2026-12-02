@@ -1,0 +1,63 @@
+{
+  "lender": "511243_CHOLAMANDALAMINVES",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 3.5,
+      "unit": "%",
+      "page": 70,
+      "snippet": "early adoption resulted in a GNPA of 3.5% and NNPA of 2.1% in FY 16 as compared to a GNPA of 3.9% and NNPA of 2.7% in FY 15 at 4 months overdue basis.",
+      "note": "Standalone FY2016 GNPA % printed at 3.5% (4 months / 120 days overdue basis) in MD&A (page 70, printed p. 57), Business Highlights (page 29, printed p. 16), and Key Ratios (page 74, printed p. 61, where it is explicitly labelled '% of AUM'; 5 months overdue basis is shown as 3.0%). Note 36(A)(xiii) in the audited standalone financial statements (page 144, printed p. 131) prints closing Gross NPA of INR 102,184.86 lakhs (against on-book Receivables under financing activity of INR 2,591,012.91 lakhs in Note 12, page 119), but does not print a Gross NPA % of on-book gross advances ratio."
+    },
+    "nnpa_pct": {
+      "value": 2.35,
+      "unit": "%",
+      "page": 144,
+      "snippet": "(i) Net NPAs to Net Advances (%) 2.35% 2.39%",
+      "note": "Standalone audited RBI disclosure in Note 36(A)(xiii) 'Movement of NPAs' as at 31.03.2016 (printed p. 131), recognized at 4 months overdue (Note 2, page 104); reconciles to closing Net NPA of INR 59,782.62 lakhs (page 144) / Net Advances of INR 2,548,610.67 lakhs (Note 36(5), page 137) = 2.3457%. Separately, Highlights and MD&A (pages 18, 19, 29, 70, 74) print Net NPA as 2.1% on a '% of AUM' basis (4 months overdue; 1.7% on 5 months overdue basis on page 74)."
+    },
+    "crar_pct": {
+      "value": 19.68,
+      "unit": "%",
+      "page": 139,
+      "snippet": "Total (%) 19.68% 21.24%",
+      "note": "Standalone audited RBI disclosure in Note 36(A)(i) 'Capital Adequacy Ratio' as at 31.03.2016 (printed p. 126): Total Capital INR 528,501 lakhs (Tier I INR 356,210 lakhs + Tier II INR 172,291 lakhs) / Total Risk Weighted Assets INR 2,685,488 lakhs = 19.68%. Also printed as 19.68% in the Board's Report (page 43, printed p. 30) and rounded to 19.7% in Highlights/MD&A (pages 29, 70, 74)."
+    },
+    "tier1_pct": {
+      "value": 13.26,
+      "unit": "%",
+      "page": 139,
+      "snippet": "Tier I Capital as a Percentage of Total Risk Weighted Assets (%) 13.26% 13.02%",
+      "note": "Printed as Tier-1 Capital % (not CET1 %) in standalone audited Note 36(A)(i) as at 31.03.2016 (printed p. 126): Tier I Capital INR 356,210 lakhs / Total Risk Weighted Assets INR 2,685,488 lakhs = 13.26%. Rounded to 13.3% in MD&A (page 70, printed p. 57)."
+    },
+    "alm_liab_lt1y": {
+      "value": 1164149,
+      "unit": "INR lakhs",
+      "page": 140,
+      "snippet": "Borrowing from Banks: 77,492 | 9,000 | 47,500 | 221,667 | 359,200 (Total 1,236,492); Market Borrowings: 1,800 | 93,100 | 123,860 | 86,150 | 144,380 (Total 1,021,130)",
+      "note": "Sum of the five <=1 year maturity buckets from standalone Note 36(A)(iii) 'Asset Liability Management - Maturity pattern of certain items of assets and liabilities - As at March 31, 2016' (INR in lakhs, printed p. 127). Bucket totals added (Borrowing from Banks + Market Borrowings): Upto 1 month = 79,292 (77,492 + 1,800); Over 1 month to 2 months = 102,100 (9,000 + 93,100); Over 2 months to 3 months = 171,360 (47,500 + 123,860); Over 3 months to 6 months = 307,817 (221,667 + 86,150); Over 6 months to 1 year = 503,580 (359,200 + 144,380). Row subtotals <=1 year: Borrowing from Banks = 714,859 + Market Borrowings = 449,290 = 1,164,149 INR lakhs (INR 11,641.49 crores). Reconciles to Balance Sheet (page 95) Short-term borrowings (397,441.64) + Current maturities of long-term borrowings (766,707.00) = 1,164,148.64 INR lakhs."
+    },
+    "alm_assets_lt1y": {
+      "value": 772404,
+      "unit": "INR lakhs",
+      "page": 140,
+      "snippet": "Advances (Net of Provision for Non Performing Assets): 47,869 | 51,367 | 58,205 | 192,730 | 422,076 (Total 2,548,611); Investment (Net of Provision for Diminution in Value of Investments): 19 | 18 | 17 | 45 | 58 (Total 6,657)",
+      "note": "Sum of the five <=1 year maturity buckets from standalone Note 36(A)(iii) ALM table as at March 31, 2016 (INR in lakhs, printed p. 127). Bucket totals added (Advances + Investment): Upto 1 month = 47,888 (47,869 + 19); Over 1 month to 2 months = 51,385 (51,367 + 18); Over 2 months to 3 months = 58,222 (58,205 + 17); Over 3 months to 6 months = 192,775 (192,730 + 45); Over 6 months to 1 year = 422,134 (422,076 + 58). Row subtotals <=1 year: Advances (net) = 772,247 + Investment (net) = 157 = 772,404 INR lakhs (INR 7,724.04 crores)."
+    },
+    "cp_share_pct": {
+      "value": 12.1,
+      "unit": "%",
+      "page": 69,
+      "snippet": "The borrowing profile as on 31 March 2016, is given below: ... Commercial Papers ... 12.1%; CP outstanding as at the end of the year was ` 2,726 crores.",
+      "note": "Printed directly as 12.1% in the borrowing profile chart on page 69 (MD&A, printed p. 56). Underlying printed standalone figures: Commercial Paper - Unsecured = INR 272,600.00 lakhs (Note 5 Borrowings, page 108, printed p. 95; also printed as INR 2,726 crores on page 69); Total Borrowings = INR 2,257,621.64 lakhs from Balance Sheet (page 95, printed p. 82) and Note 5 (page 108) [Long-term borrowings INR 1,093,473.00 lakhs + Current maturities of long-term borrowings INR 766,707.00 lakhs + Short-term borrowings INR 397,441.64 lakhs], also printed as Loan Funds INR 2,257,622 lakhs (Financial Highlights, page 39, printed p. 26) and Borrowings INR 22,576 crores (MD&A Summarised Balance Sheet, page 73, printed p. 60). Exact ratio: 272,600.00 / 2,257,621.64 = 12.0747% (rounds to 12.1%). Note 36(1)(e) (page 135, printed p. 122) separately reports Commercial Paper net of prepaid discount (INR 10,603.49 lakhs in Note 14, page 121) at INR 261,996.51 lakhs."
+    },
+    "top20_conc_pct": {
+      "value": 0.89,
+      "unit": "%",
+      "page": 143,
+      "snippet": "Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC 0.89% 1.02%",
+      "note": "Top-20 borrowers' share of total advances in standalone audited Note 36(A)(ix) as at March 31, 2016 (printed p. 130; Total Advances to twenty largest borrowers = INR 23,130.60 lakhs). Note 36(A)(x) on the same page prints the identical figure for Concentration of Exposures: Total Exposure to twenty largest borrowers/customers = INR 23,130.60 lakhs, or 0.89% of Total Exposure. Top-20 depositors' share is not applicable as the company is a non-deposit taking NBFC (SI-ND-NBFC) since November 1, 2006 (pages 42 and 136)."
+    }
+  },
+  "notes": "All extracted values are standalone as at 31 March 2016 for Cholamandalam Investment and Finance Company Limited (FY2016 Annual Report). Page numbers correspond to '=== PAGE n ===' markers in docs/511243_CHOLAMANDALAMINVES_AR_FY2016.txt (no pages in the document were tagged [OCR]). Printed report page numbers are also referenced in individual field notes."
+}
