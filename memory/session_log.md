@@ -159,3 +159,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 29-Nov-2026: lender pilot check: 0/40 wrong; printed fields reliable → prereg lender AR-signals test + full blind extraction (107) sent to Pi.
 
+- 02-Dec-2026: Pi back after 29-Nov shutdown; backfilled daily checks 29-Nov..02-Dec; cloud analysis written (HAPPYFORGE promoter sale, UP SAP hike signal, stale Utkarsh headline). SEBI fetch failing again.
+
