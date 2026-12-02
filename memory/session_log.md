@@ -167,3 +167,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 03-Dec-2026: Hydrogen test → not better than Neon (L65); Neon stays. Trust map recorded.
 
+- 03-Dec-2026: user offered to remove Pi/agy (drift). Decision: keep them, freeze infra, refocus (L66, decision:keep-pi-agy-freeze-infra-2026-12-03).
+

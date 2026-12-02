@@ -519,3 +519,9 @@ pool, cost per job about equal (Hyd 0.8% weekly per AR, 0.45% per call; Neon est
 errors caught); calculated ratios — low (credit cost, liquid assets not reproducible); completeness of promise lists — unproven
 (only ~55% overlap with our reader; no ground truth yet); judgments/probabilities/framing — low (round 15%s, "management avoids").
 Rule: Neon reads and extracts; every number entering a card is page-checked by Claude; promise lists need a hand-checked sample.
+
+## L66 (2026-12-03) — Infrastructure is a means; it ate a week. Freeze it and measure progress by edge questions answered
+26-Nov→3-Dec went mostly to Pi setup, mailbox, permissions, model/quota tests; the user felt us drifting from the goal. Kept what
+earns its place (nightly red-flag/news/scoreboard jobs, Indian connection, agy as reader) and froze everything else. Weekly
+check: did we (a) add scored forward calls, (b) answer a pre-registered edge question, (c) improve a stage of the 7-stage machine?
+If not, the week drifted.

@@ -52,6 +52,15 @@ Last updated: 2026-11-24
 - ~~decision_card.py: add the survival cap~~ DONE 23-Nov (card v1.2: survival cap + tail anchoring to base rates, 20 tests).
 - ~~Pre-register: survival cap for any red-flag firm~~ DONE 24-Nov: adopted as size cap (card v1.3, L39). Follow-up: pre-register split rule (pledge stricter than interest cover).
 
+## FOCUS PLAN to the first scoring season (set 03-Dec-2026, L66) — supersedes the infra items below
+Infra FROZEN (no new lanes/models/comms features; fix only breakages). Every week until 20-Jan-2027:
+- 1 live deep dive, agy-first (agy blind second opinion → our write-up → dated calls). Stage 4→7.
+- 1 pre-registered test answering an edge question (queue: lender AR-signals test when data done; promise credibility
+  descriptive check on agy ledgers vs delivery so far; card v1.6/v1.6b readiness on historical panels).
+- agy queue (no Claude usage): promise ledgers for every company with open calls, lender AR data.
+- Scoring-season prep (runbook dry-run mid-Jan), then 20-Jan → score, post-mortems, card patches.
+User only for approvals; Claude reports progress as edge questions answered and calls added.
+
 ## Priority queue (set 25-Nov-2026 after user Q&A)
 1. ~~News layer~~ BUILT 25-Nov (tools/news/; Google News RSS per company + policy, SEBI, RBI; rating-agency sites not automatable). **Run `python3 tools/news/news.py --since 2d` at the start of each session until the Pi.** Verify flags before using (headlines only). Watch (verified 26-Nov): UTTAMSUGAR 2-Dec SC ethanol hearing, UP SAP 2026-27, 30-Nov stock-limit expiry (price calendar file); NVDA Q3 FY27 10-Q + independent committee findings; US-NEE Virginia SCC outcome.
 2. ~~Historical-panel test of card fixes~~ DONE 25-Nov (L48): fix 3 passes history, fix 4 fails. After season: apply v1.6 patch (tools/decision/patches/); write v1.6.1 fix-3 patch on a finer grid; ~~prereg blow-up under-prediction test~~ DONE 26-Nov (L54): apply v1.6 then v1.6b patches after the season.
