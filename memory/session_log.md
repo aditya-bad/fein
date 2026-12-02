@@ -165,3 +165,5 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 - 03-Dec-2026 00:55 IST: user paused the agy queue (fein-agyq) during the Hydrogen test; per-job quota logging added. Hydrogen test running (one-off runner, runs.tsv).
 
+- 03-Dec-2026: Hydrogen test → not better than Neon (L65); Neon stays. Trust map recorded.
+

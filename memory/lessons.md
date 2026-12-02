@@ -509,3 +509,13 @@ consensus) and overstated one CFO quote. INDIACEM: all sales via UltraTech with 
 on the PARENT's calls); group ROIC 1.5%; 79x trailing; card size 0 (10/10). **Rules:** for captive subsidiaries, read the parent's
 calls for the per-unit take; state the survival-flag period (FY vs TTM — here 0.97x vs 2.44x); count only promises about the listed
 company when transcripts are the parent's; add an exhaustion rule to selection preregs; the worksheet needs a capex step-change input.
+
+## L65 (2026-12-03) — Hydrogen (xhigh) ≈ Neon (High) in quality and cost → keep Neon; what Neon can be trusted for
+User rule: replace Neon only if a model is better. Test (research_notes/Antigravity/model-test-hydrogen/): promises recall vs our
+pipeline 52% (Hyd) vs 54% (Neon), precision-ish 70% vs 65%; lender printed fields 33/36 agree (3 diffs = derived fields); same Gemini
+pool, cost per job about equal (Hyd 0.8% weekly per AR, 0.45% per call; Neon estimated). → Not better → Neon stays default.
+**Trust map for Neon (evidence to date):** printed numbers and quotes — high (40-value lender check 0 wrong; 45/45 numbers matched;
+606 citations: 82% exact, 17% right-fact-other-page, 0.8% wrong); spotting issues in documents — high (35 points we missed, 5 of our
+errors caught); calculated ratios — low (credit cost, liquid assets not reproducible); completeness of promise lists — unproven
+(only ~55% overlap with our reader; no ground truth yet); judgments/probabilities/framing — low (round 15%s, "management avoids").
+Rule: Neon reads and extracts; every number entering a card is page-checked by Claude; promise lists need a hand-checked sample.
