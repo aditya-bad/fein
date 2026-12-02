@@ -1,0 +1,16 @@
+Extracted the requested FY2016 (as at 31 March 2016, standalone) metrics from [511676_GICHOUSINGFINANCE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/extract.json).
+
+### Summary of Extracted Values
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source & Details |
+| :--- | :--- | :--- | :--- | :--- |
+| `gnpa_pct` | `1.76` | `%` | 18 (printed p. 16) | Directors' Report ([L751-L752](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L751-L752)): *"Gross Non-Performing Assets on retails loans as on 31st March, 2016 is 1.76%"* (only GNPA % printed in the report). |
+| `nnpa_pct` | `0.0` | `%` | 18 (printed p. 16) | Directors' Report ([L752](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L752)): *"Net non performing loans as on 31st March, 2016 is NIL"* (100% provided per Note 25(12)-(13), pp. 80-81). |
+| `crar_pct` | `17.4` | `%` | 81 (printed p. 79) | Note 25(16)(a) ([L3823](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L3823)): `i) CRAR (%) 17.40` (also p. 19 / printed p. 17). |
+| `tier1_pct` | `17.4` | `%` | 81 (printed p. 79) | Note 25(16)(a) ([L3824](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L3824)): `ii) CRAR - Tier I capital (%) 17.40` (Tier-1, not CET1; Tier II is `-`). |
+| `alm_liab_lt1y` | `149029` | `INR Lacs` | 82 (printed p. 80) | Note 25(16)(c) ALM table ([L3875-L3879](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L3875-L3879)). Buckets <= 1 yr (Borrowings from banks + Market Borrowings): `5,100 + 35,091 + 31,685 + 23,795 + 53,358 = 1,49,029` (`₹ in Lacs`). |
+| `alm_assets_lt1y` | `34035` | `INR Lacs` | 82 (printed p. 80) | Note 25(16)(c) ALM table ([L3880-L3882](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L3880-L3882)). Buckets <= 1 yr (Advances + Investments, net of provisions): `2,809 + 2,761 + 2,776 + 8,426 + 17,263 = 34,035` (`₹ in Lacs`). |
+| `cp_share_pct` | `8.11` | `%` | 68 (CP) & 58 (Total Borrowings) | Carrying CP = `₹56,756 lacs` (`Gross ₹57,500 lacs` less discount not written off `₹744 lacs`, Note 6, p. 68, [L3187-L3189](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L3187-L3189)). Total Borrowings = `₹5,51,075 + ₹61,856 + ₹87,175 = ₹7,00,106 lacs` (Balance Sheet, p. 58, [L2643-L2652](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L2643-L2652); matches ALM total borrowings on p. 82). Ratio: `56,756 / 7,00,106 = 8.11%`. |
+| `top20_conc_pct` | `not in document` | `null` | `null` | Neither top-20 borrower concentration nor top-20 depositor concentration is disclosed; the Company also accepted no fixed/public deposits (p. 19, [L811-L813](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L811-L813); p. 55, [L2504-L2506](file:///home/aditya/Desktop/money/agy-work/q/j18f7d7fc61/docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt#L2504-L2506)). |
+
+--stderr--

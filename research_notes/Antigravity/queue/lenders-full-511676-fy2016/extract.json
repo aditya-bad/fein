@@ -1,0 +1,63 @@
+{
+  "lender": "511676_GICHOUSINGFINANCE",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 1.76,
+      "unit": "%",
+      "page": 18,
+      "snippet": "Gross Non-Performing Assets on retails loans as on 31st March, 2016 is 1.76% as against 1.73% for the previous year.",
+      "note": "PDF page 18 (printed report page 16), Directors' Report (Operations - Performance). Explicitly reported as Gross NPA on retail loans (Rs. 7,90,772 lacs out of Rs. 7,91,225 lacs total loans per Note 15 on PDF page 72 / printed page 70). No separate overall-loan GNPA % is printed; Note 25(13) on PDF pages 80-81 (printed pages 78-79) shows total Sub-standard, Doubtful, and Loss loans across Housing and Non-Housing of Rs. 14,374 lacs against total loans of Rs. 7,91,225 lacs."
+    },
+    "nnpa_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "page": 18,
+      "snippet": "Net non performing loans as on 31st March, 2016 is NIL as that of the previous year.",
+      "note": "PDF page 18 (printed report page 16), Directors' Report. Printed verbatim as 'NIL' (0%). Corroborated by Note 25(12) and Note 25(13) on PDF pages 80-81 (printed pages 78-79), where closing provisions for Non-Performing Assets (Rs. 14,374 lacs) equal 100% of total Sub-standard, Doubtful, and Loss loans (Rs. 14,374 lacs)."
+    },
+    "crar_pct": {
+      "value": 17.4,
+      "unit": "%",
+      "page": 81,
+      "snippet": "i) CRAR (%) 17.40 15.36",
+      "note": "PDF page 81 (printed report page 79), Note 25(16)(a) 'Capital to Risk Assets Ratio (CRAR)' as at 31/03/2016 (printed as 17.40%). Also printed in Directors' Report on PDF page 19 (printed page 17) as 17.40% and in Financial Analysis chart on PDF page 84 (printed page 82) as 17.40."
+    },
+    "tier1_pct": {
+      "value": 17.4,
+      "unit": "%",
+      "page": 81,
+      "snippet": "ii) CRAR - Tier I capital (%) 17.40 15.36",
+      "note": "Printed as 'CRAR - Tier I capital (%)' (Tier-1 capital ratio, not CET1) at 17.40% as at 31/03/2016; 'CRAR - Tier II Capital (%)' is printed as '-' (nil). PDF page 81 (printed report page 79), Note 25(16)(a)."
+    },
+    "alm_liab_lt1y": {
+      "value": 149029,
+      "unit": "INR Lacs",
+      "page": 82,
+      "snippet": "Borrowings from banks: 5,100 | 2,937 | 7,083 | 23,795 | 53,358 ... Total 6,38,850; Market Borrowings: - | 32,154 | 24,602 | - | - ... Total 61,256",
+      "note": "PDF page 82 (printed report page 80), Note 25(16)(c) 'Asset Liability Management: Maturity pattern of certain items of assets and liabilities' (Rs. in Lacs). Sum of the five <=1 year buckets across both Liability lines (Borrowings from banks + Market Borrowings): [1 day to 30-31 days (one month): 5,100 + 0 = 5,100] + [Over one month to 2 months: 2,937 + 32,154 = 35,091] + [Over 2 months up to 3 months: 7,083 + 24,602 = 31,685] + [Over 3 months to 6 months: 23,795 + 0 = 23,795] + [Over 6 months to 1 year: 53,358 + 0 = 53,358] = 1,49,029 Rs. Lacs (comprising Rs. 92,273 lacs Borrowings from banks and Rs. 56,756 lacs Market Borrowings)."
+    },
+    "alm_assets_lt1y": {
+      "value": 34035,
+      "unit": "INR Lacs",
+      "page": 82,
+      "snippet": "Advances: 2,809 | 2,761 | 2,776 | 8,426 | 17,263 ... Total 7,70,659; Investments: - | - | - | - | - ... Total 0.50",
+      "note": "PDF page 82 (printed report page 80), Note 25(16)(c) 'Asset Liability Management: Maturity pattern of certain items of assets and liabilities' (Rs. in Lacs). Sum of the five <=1 year buckets across both Asset lines (Advances + Investments, shown net of provisions per NHB ALM Guidelines): [1 day to 30-31 days (one month): 2,809 + 0 = 2,809] + [Over one month to 2 months: 2,761 + 0 = 2,761] + [Over 2 months up to 3 months: 2,776 + 0 = 2,776] + [Over 3 months to 6 months: 8,426 + 0 = 8,426] + [Over 6 months to 1 year: 17,263 + 0 = 17,263] = 34,035 Rs. Lacs (Advances: Rs. 34,035 lacs; Investments: Rs. 0 lacs)."
+    },
+    "cp_share_pct": {
+      "value": 8.11,
+      "unit": "%",
+      "page": 68,
+      "snippet": "Commercial Papers (CPs) Gross 57,500 ... Less : Discount not written off 744 ... 56,756 (Note 6, p. 68); Balance Sheet (p. 58): Long-Term Borrowings 5,51,075; Short-Term Borrowings 61,856; Other Current Liabilities - Borrowings 87,175",
+      "note": "CP share % is not printed directly; computed from printed carrying values. Printed Commercial Papers (net of Rs. 744 lacs discount not written off) = Rs. 56,756 lacs (Gross CP = Rs. 57,500 lacs) in Note 6, PDF page 68 (printed page 66). Printed Total Borrowings from Balance Sheet, PDF page 58 (printed page 56) = Long-Term Borrowings (Rs. 5,51,075 lacs, Note 4, PDF p. 67) + Short-Term Borrowings (Rs. 61,856 lacs, Note 6, PDF p. 68) + Current Maturities of Secured Long-Term Borrowings under Other Current Liabilities (Rs. 87,175 lacs, Note 8, PDF p. 69) = Rs. 7,00,106 lacs (matches ALM table total borrowings Rs. 6,38,850 + Rs. 61,256 = Rs. 7,00,106 lacs on PDF page 82 / printed page 80, and MGT-9 principal indebtedness Rs. 70,01,05,39,492 on PDF page 32 / printed page 30). Carrying-value ratio = 56,756 / 7,00,106 = 8.11% (8.1068%). Note: Gross CP (Rs. 57,500 lacs) over carrying total borrowings (Rs. 7,00,106 lacs) would be 8.21%, or over gross total borrowings (Rs. 7,00,850 lacs) would be 8.20%."
+    },
+    "top20_conc_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "not in document",
+      "note": "Neither top-20 borrowers' share of total advances/exposures nor top-20 depositors' share of deposits is printed in the FY2015-16 Annual Report. Regarding deposits, the Directors' Report (PDF page 19 / printed page 17) and CARO clause 3(v) (PDF page 55 / printed page 53) state that the Company has not accepted any fixed/public deposits and no principal or interest was outstanding as at 31 March 2016."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2016 (GIC Housing Finance Ltd. has no subsidiaries; see PDF page 31 / MGT-9 Section III and PDF page 46 / Corporate Governance Report). Page numbers in 'page' fields correspond to the '=== PAGE n ===' markers in docs/511676_GICHOUSINGFINANCE_AR_FY2016.txt (which are offset by +2 from printed report page numbers); both are cited in each field's note. None of the extracted pages were tagged [OCR] (only blank NOTES page 86 was OCR-tagged)."
+}
