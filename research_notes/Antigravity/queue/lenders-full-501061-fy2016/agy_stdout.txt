@@ -1,0 +1,14 @@
+Extracted standalone FY2016 (as at 31 March 2016) values for State Bank of Bikaner & Jaipur from [501061_STATEBANKOFBIKANER_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jdb989ea656/docs/501061_STATEBANKOFBIKANER_AR_FY2016.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jdb989ea656/extract.json). (Per Note 41, PDF page 241 / printed p. 239, the Bank has no subsidiaries or associates.)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | `4.82` | `%` | 85 | DF-3 (`i) Gross NPAs to gross advances (%) 4.82%`); also printed on pp. 5, 19, 201 |
+| `nnpa_pct` | `2.75` | `%` | 199 | Note 11(i) (`(i) Net NPAs to Net Advances (%) 2.75%`); also printed on pp. 5, 19, 85 |
+| `crar_pct` | `11.06` | `%` | 119 | DF-11 Basel III Total Capital Ratio incl. 0.625% CCB (also pp. 5, 19, 81; Note 7(a) p. 191 prints `CRAR + CCB 11.062%`, `CRAR` excl. CCB `10.437%`, Basel II `11.33%`) |
+| `tier1_pct` | `8.97` | `%` | 119 | DF-11 Basel III **Tier-1** ratio incl. CCB (also p. 81; Note 7(a) p. 191 prints `Tier I + CCB 8.966%`, `Tier I` excl. CCB `8.341%`, `CET I + CCB 8.806%` / `8.81%` on pp. 81 & 119, Basel II Tier I `9.14%`) |
+| `alm_liab_lt1y` | `21871.75` | `INR crore` | 211 | Note 13 ALM table: Deposits `18,421.26` + Borrowings `3,450.49` across 7 buckets ≤ 1y (`244.83 + 3,427.07 + 1,243.71 + 890.75 + 6,643.07 + 4,124.70 + 5,297.62`); FC liabilities ≤ 1y (`1,075.71`) excluded as a memo subset |
+| `alm_assets_lt1y` | `16847.05` | `INR crore` | 211 | Same Note 13 ALM table: Advances `13,133.75` + Investments `3,713.30` across 7 buckets ≤ 1y (`803.45 + 293.41 + 2,607.90 + 624.65 + 3,050.81 + 3,341.76 + 6,125.07`); FC assets ≤ 1y (`1,406.52`) excluded as a memo subset (assets-only DF-3 Table B on p. 91 shows total inflows ≤ 1y of `21,185.93` crore across all balance-sheet asset lines) |
+| `cp_share_pct` | `"not in document"` | `%` | `null` | No Commercial Paper issued under Borrowings is printed; Total Borrowings = `₹48,88,35,53` thousand (`₹4,888.36 crore`, Balance Sheet p. 152 & Schedule 4 pp. 158–159). Only CP line is on the asset side under Schedule 8 Investments (p. 161: `0` as on 31.03.2016) |
+| `top20_conc_pct` | `13.20` | `%` | 219 | Note 23(b) **top-20 borrowers' share of total advances** (`₹9,873.79 crore`). Also printed on p. 219: top-20 exposure share `12.06%` (`₹10,885.46 crore`, Note 23(c)) and top-20 depositors' share `10.35%` (`₹9,725.81 crore`, Note 23(a)) |
+
+--stderr--
