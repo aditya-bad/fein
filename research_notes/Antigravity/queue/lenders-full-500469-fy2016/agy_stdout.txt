@@ -1,0 +1,16 @@
+Extracted standalone FY2016 (as at 31 March 2016) values from [500469_FEDERALBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jb2a6269757/docs/500469_FEDERALBANK_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jb2a6269757/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2016)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source Section / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | **2.84** | `%` | 133 | Schedule 18, Note 1.8.9 (`Total (A+B): Gross Advances 58790.64, Gross NPAs 1667.77, % 2.84`); also printed on pages 17, 51, 64, and 164 (Pillar 3). |
+| `nnpa_pct` | **1.64** | `%` | 121 | Schedule 18, Note 1.6.1 (`Net non-performing assets as a percentage of net advances. 1.64`); also on pages 17, 51, 64, and 164. |
+| `crar_pct` | **13.93** | `%` | 113 | Schedule 18, Note 1.1 Basel III (`Total CRAR 13.93%`); also on pages 16, 17, 51, and 157. |
+| `tier1_pct` | **13.36** | `%` | 113 | Schedule 18, Note 1.1 Basel III — both **Tier 1 Capital** (`13.36%`) and **Common Equity Tier 1 (CET1)** (`13.36%`) are printed and equal (no Additional Tier 1 capital). |
+| `alm_liab_lt1y` | **32,157.32** | `INR Crore` | 129 | Schedule 18, Note 1.7 (ALM Maturity Pattern): Deposits (`30,245.50`) + Borrowings (`1,911.82`) across the 7 buckets ≤ 1 year (`693.67 + 1,665.07 + 747.78 + 1,608.96 + 5,537.92 + 5,865.68 + 16,038.24`). Foreign Currency Liabilities (`1,348.15` Cr ≤ 1y) excluded to avoid double-counting. |
+| `alm_assets_lt1y` | **25,758.23** | `INR Crore` | 129 | Same table (Schedule 18, Note 1.7): Advances (`19,192.33`) + Investments (`6,565.90`) across the 7 buckets ≤ 1 year (`890.51 + 3,194.23 + 1,683.01 + 844.88 + 4,488.92 + 6,343.75 + 8,312.93`). Foreign Currency Assets (`2,870.81` Cr ≤ 1y) excluded to avoid double-counting. *(Note: Pillar 3 page 164 gives a separate assets-only table including Cash/RBI/Banks/Other Assets totaling `300,127.35` INR Million = `30,012.74` INR Crore ≤ 1y.)* |
+| `cp_share_pct` | **not in document** | `%` | 99 | No commercial paper borrowing is printed in Schedule 4 – Borrowings (page 99; Total standalone borrowings = `₹ 21,765,666` Thousands / `₹ 2,176.57` Crore, also on Balance Sheet page 93 `[OCR]`). Note: `Commercial Paper 11,092,995` (₹ Thousands) on page 101 is under **Schedule 8 – Investments** (CP held as an asset), not borrowings. |
+| `top20_conc_pct` | **16.29** | `%` | 132 | Schedule 18, Note 1.8.5 — **top-20 borrowers' share of total advances** (`16.29%`, `₹ 11,514.35` Crore). Also on page 132: top-20 borrowers/customers' share of total exposure = `16.93%` (Note 1.8.6, `₹ 12,863.21` Crore) and top-20 depositors' share of total deposits = `2.93%` (Note 1.8.4, `₹ 2,318.46` Crore, excluding CD holders). |
+
+--stderr--
