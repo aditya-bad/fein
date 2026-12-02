@@ -1,0 +1,18 @@
+Extracted the requested FY2016 (as at 31 March 2016, standalone) metrics from [532210_CITYUNIONBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j2503539532/docs/532210_CITYUNIONBANK_AR_FY2016.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j2503539532/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2016, Standalone)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Notes |
+| --- | --- | --- | --- | --- |
+| `gnpa_pct` | `2.41` | `%` | 126 (also 9, 102) | Gross NPA to Gross Advances (`₹511.98 crore` / `₹21,253.10 crore`). |
+| `nnpa_pct` | `1.53` | `%` | 89 (also 9, 126) | Net NPAs to Net Advances (`₹323.15 crore`), Note 4.1. |
+| `crar_pct` | `15.58` | `%` | 85 (also 11, 122, 136) | Basel III Total Capital Ratio (CRAR), Note 1. (Basel II CRAR is also printed as `15.80%` on pages 11 & 85.) |
+| `tier1_pct` | `15.09` | `%` | 85 (also 122, 136) | Basel III Tier-1 Capital Ratio and CET1 Capital Ratio are both printed as `15.09%` (AT1 is Nil). (Basel II is `15.28%`.) |
+| `alm_liab_lt1y` | `7427.64` | `INR crore` | 91 | Note 6 ALM table (`Deposits` `7,361.33` + `Borrowings` `66.31` across the 8 buckets from `1 Day` to `Over 6 months & upto 1 year`; excludes memorandum `Foreign Currency Liabilities` of `2,978.53` crore to avoid double-counting). |
+| `alm_assets_lt1y` | `8754.74` | `INR crore` | 91 | Same Note 6 ALM table (`Advances` `4,085.66` + `Investments` `4,669.08` across the 8 buckets <= 1 year; excludes memorandum `Foreign Currency Assets` of `3,171.94` crore). *(Pillar 3 assets-only table on page 125 including Cash/RBI/Banks & Fixed/Other Assets yields `11,340.94` crore <= 1 year.)* |
+| `cp_share_pct` | `"not in document"` | `%` | `null` | No Commercial Paper borrowing amount is printed. Total Borrowings as at 31 March 2016 is printed as `₹112,54,57` thousand (`₹112.55 crore`) on Balance Sheet (page 77) and Schedule 4 Borrowings (page 80; also `₹1,125.46 million` on page 138). |
+| `top20_conc_pct` | `5.25` | `%` | 101 | Top-20 borrowers' share of total advances (Note 10.9.2: `₹1,117.85 crore`). Also printed on page 101: top-20 borrowers' share of exposures `5.92%` (`₹1,648.22 crore`, Note 10.9.3) and top-20 depositors' share of deposits `11.28%` (`₹3,062.98 crore`, Note 10.9.1). |
+
+None of the cited pages are tagged `[OCR]`.
+
+--stderr--
