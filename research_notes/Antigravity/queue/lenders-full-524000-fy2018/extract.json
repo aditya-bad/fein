@@ -1,0 +1,63 @@
+{
+  "lender": "524000_POONAWALLAFINCORP",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 7.0,
+      "unit": "%",
+      "page": 9,
+      "snippet": "The consolidated GNPA ratio on 90 dpd basis on total AUM, declined from 8.8% (restated based on new regulatory norms applicable for year ended 31 March 2018) in March 2017 to 7.0% in March 2018.",
+      "note": "Consolidated GNPA ratio on 90 dpd basis on total AUM (printed report page 6, Board's Report & MD&A - Asset Quality). Standalone GNPA % is not printed in the report; standalone Note 35(m) (page 114, printed p. 111) and Schedule annexed to the Balance Sheet (page 124, printed p. 121) print only standalone closing Gross NPAs of INR 1,01,621.07 lacs without a standalone GNPA percentage."
+    },
+    "nnpa_pct": {
+      "value": 7.3,
+      "unit": "%",
+      "page": 114,
+      "snippet": "i)   Net NPAs to Net Advances (%)   7.3%   7.6%",
+      "note": "Standalone as at 31 March 2018 (classified at 3 months overdue per Note 35(m), page 114-115; printed report page 111). Closing standalone Net NPAs are INR 74,825.35 lacs. Consolidated NNPA % on total AUM is separately printed as 5.2% on pages 5 and 9 (printed pp. 2 and 6)."
+    },
+    "crar_pct": {
+      "value": 20.7,
+      "unit": "%",
+      "page": 108,
+      "snippet": "(i) CRAR (%)   20.7   20.4",
+      "note": "Standalone as at 31 March 2018 from Note 35(a) Capital (printed report page 105). Also printed on page 6 (printed p. 3) and page 10 (printed p. 7)."
+    },
+    "tier1_pct": {
+      "value": 17.3,
+      "unit": "%",
+      "page": 108,
+      "snippet": "(ii) CRAR -Tier I Capital (%)   17.3   15.4",
+      "note": "Printed as 'CRAR -Tier I Capital (%)' (Tier-1 capital ratio; CET1 % is not printed). Standalone as at 31 March 2018 from Note 35(a) Capital (printed report page 105). Tier II Capital (%) is 3.4%."
+    },
+    "alm_liab_lt1y": {
+      "value": 322306.72,
+      "unit": "INR Lacs",
+      "page": 111,
+      "snippet": "Borrowings*   29,709.06   54,963.29 50,252.10   58,315.39   1,29,066.88 3,30,315.51 1,32,542.98 81,544.49 8,66,709.70",
+      "note": "Standalone Note 35(e) Asset Liability Management - Maturity pattern of certain items of Assets and Liabilities (printed report page 108), unit '(` in Lacs)'. Sum of <=1 year buckets for Borrowings (Foreign currency liabilities are nil across all buckets): 1 day to 30/31 days (1 month): 29,709.06 + Over 1 Month upto 2 Months: 54,963.29 + Over 2 Months upto 3 Months: 50,252.10 + Over 3 Months to 6 Months: 58,315.39 + Over 6 Months to 1 Year: 1,29,066.88 = 3,22,306.72 INR Lacs. Per footnote (*), revolving cash credit & WCDL (INR 5,18,156.85 lacs) are distributed over the maturity pattern of assets on finance, and Borrowings includes INR 82,955.62 lacs of current maturities of long-term borrowings (Note 9). Note that the table's 'Deposits placed' row is an asset (bank fixed deposits placed; Company is a non-deposit taking NBFC with nil public deposits)."
+    },
+    "alm_assets_lt1y": {
+      "value": 418290.61,
+      "unit": "INR Lacs",
+      "page": 111,
+      "snippet": "Deposits placed 3,440.57 1,325.42 728.49 9,196.22 15,169.70 ... Advances 64,754.86 29,758.81 34,462.28 87,144.97 1,65,805.23 ... Investments 568.08 567.65 591.30 1,802.52 2,974.51",
+      "note": "Standalone Note 35(e) ALM table (printed report page 108), unit '(` in Lacs)'. Sum of <=1 year buckets across all asset rows (Foreign currency assets are nil): Bucket totals (Deposits placed + Advances + Investments) — 1 day to 30/31 days: 68,763.51 (3,440.57 + 64,754.86 + 568.08) + Over 1-2 months: 31,651.88 (1,325.42 + 29,758.81 + 567.65) + Over 2-3 months: 35,782.07 (728.49 + 34,462.28 + 591.30) + Over 3-6 months: 98,143.71 (9,196.22 + 87,144.97 + 1,802.52) + Over 6m-1y: 1,83,949.44 (15,169.70 + 1,65,805.23 + 2,974.51) = 4,18,290.61 INR Lacs. By row <=1y: Deposits placed = 29,860.40 (reconciles to Note 18 current bank fixed deposits), Advances = 3,81,926.15, Investments = 6,504.06 (reconciles to Note 16 current investments). Excluding Deposits placed, Advances + Investments <=1y = 3,88,430.21 INR Lacs."
+    },
+    "cp_share_pct": {
+      "value": 6.26,
+      "unit": "%",
+      "page": 93,
+      "snippet": "Commercial papers Unsecured Face value 55,000.00 Less: Unmatured discounting charges 780.01 -> 54,219.99 (page 93); Borrowings* Total 8,66,709.70 (page 111)",
+      "note": "Computed from printed standalone carrying values as at 31 March 2018: Commercial Papers = INR 54,219.99 lacs (Note 7 Short-Term Borrowings, page 93/94, printed pp. 90-91; also Schedule annexed to Balance Sheet item 1(e), page 122, printed p. 119; face value INR 55,000.00 lacs less unmatured discounting charges INR 780.01 lacs) divided by Total Borrowings = INR 8,66,709.70 lacs (Note 35(e) ALM table Total Borrowings, page 111, printed p. 108; reconciles to Standalone Balance Sheet page 77 Long-term borrowings 2,11,377.25 + Short-term borrowings 5,72,376.84 + Note 9 page 95 Current maturities of long-term borrowings 82,955.62 = 8,66,709.71 lacs, and MGT-9 Indebtedness Principal Amount page 35 = 8,66,709.71 lacs). 54,219.99 / 8,66,709.70 = 6.2558% (6.26%). Note: CP share % is not directly printed in the report; if including interest accrued but not due (INR 4,300.52 lacs, total indebtedness INR 8,71,010.23 lacs on page 35), share is 6.22%."
+    },
+    "top20_conc_pct": {
+      "value": 2.4,
+      "unit": "%",
+      "page": 114,
+      "snippet": "Percentage of advances to twenty largest borrowers to total advances   2.4",
+      "note": "Top-20 borrowers' share of total advances (INR 25,786.56 lacs; 2.4%). Standalone Note 35(l) item 1 Concentration of Advances as at 31 March 2018 (printed report page 111). Item 2 Concentration of Exposures on the same page also prints 2.4% (INR 25,786.56 lacs) as 'Percentage of exposures to twenty largest borrowers/ customers to total exposure on borrowers/ customers'. Company is a non-deposit taking NBFC (no public deposits)."
+    }
+  },
+  "notes": "In FY2018, Poonawalla Fincorp Limited was named Magma Fincorp Limited (BSE code 524000). Page numbers in the JSON 'page' field refer to the '=== PAGE n ===' markers in docs/524000_POONAWALLAFINCORP_AR_FY2018.txt; printed report page numbers (typically n - 3) are included in each field's note. Only pages 2 and 173 (covers) were OCR'd; all financial tables are digitally extracted text. All figures are standalone as at 31 March 2018, except gnpa_pct (7.0% on total AUM) where only a consolidated GNPA % is printed in the report."
+}

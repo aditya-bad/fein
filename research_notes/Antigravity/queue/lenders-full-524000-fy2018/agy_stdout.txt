@@ -1,0 +1,16 @@
+Extracted the FY2018 (as at 31 March 2018) printed metrics for **Magma Fincorp Limited** (now Poonawalla Fincorp Limited, BSE: 524000) from [524000_POONAWALLAFINCORP_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jc5dd6e72f7/docs/524000_POONAWALLAFINCORP_AR_FY2018.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jc5dd6e72f7/extract.json).
+
+### Summary of Extracted Values (Standalone unless noted; `page` = `=== PAGE n ===`)
+
+| Field | Value | Unit | Page | Source / Details |
+|---|---:|---|---:|---|
+| `gnpa_pct` | **7.0** | `%` | 9 | **Consolidated** GNPA ratio on 90 dpd basis on total AUM (Board's Report & MD&A, printed p. 6). No standalone GNPA % is printed in the report (standalone Note 35(m), p. 114, prints only closing Gross NPAs of ₹1,01,621.07 lacs). |
+| `nnpa_pct` | **7.3** | `%` | 114 | Standalone `Net NPAs to Net Advances (%)` (Note 35(m), printed p. 111; closing Net NPAs ₹74,825.35 lacs). *(Consolidated NNPA on AUM is 5.2% on pp. 5 & 9.)* |
+| `crar_pct` | **20.7** | `%` | 108 | Standalone `CRAR (%)` (Note 35(a) Capital, printed p. 105; also pp. 6 & 10). |
+| `tier1_pct` | **17.3** | `%` | 108 | Standalone `CRAR -Tier I Capital (%)` (Tier-1 %; CET1 % is not printed; Note 35(a), printed p. 105). |
+| `alm_liab_lt1y` | **3,22,306.72** | `INR Lacs` | 111 | Standalone Note 35(e) ALM table (printed p. 108), Borrowings ≤ 1Y (`29,709.06 + 54,963.29 + 50,252.10 + 58,315.39 + 1,29,066.88`; Foreign currency liabilities nil; `Deposits placed` is an asset, not a liability). |
+| `alm_assets_lt1y` | **4,18,290.61** | `INR Lacs` | 111 | Standalone Note 35(e) ALM table (printed p. 108), all asset rows ≤ 1Y across 5 buckets (`68,763.51 + 31,651.88 + 35,782.07 + 98,143.71 + 1,83,949.44`): `Deposits placed` (₹29,860.40 lacs, matching Note 18 current bank FDs) + `Advances` (₹3,81,926.15 lacs) + `Investments` (₹6,504.06 lacs, matching Note 16). |
+| `cp_share_pct` | **6.26** | `%` | 93 / 111 | Commercial Papers carrying value **₹54,219.99 lacs** (Note 7, pp. 93–94 & Schedule annexed to BS, p. 122; face value ₹55,000.00 lacs less unmatured discount ₹780.01 lacs) ÷ Total Borrowings **₹8,66,709.70 lacs** (Note 35(e) ALM total, p. 111; reconciles to BS LT ₹2,11,377.25 + ST ₹5,72,376.84 [p. 77] + Current maturities ₹82,955.62 [Note 9, p. 95] = ₹8,66,709.71 lacs). |
+| `top20_conc_pct` | **2.4** | `%` | 114 | Standalone top-20 borrowers' share of total advances (₹25,786.56 lacs; Note 35(l)(1), printed p. 111). Top-20 borrowers/customers' share of total exposures is also **2.4%** (Note 35(l)(2), p. 114). Non-deposit taking NBFC (no public deposits). |
+
+--stderr--
