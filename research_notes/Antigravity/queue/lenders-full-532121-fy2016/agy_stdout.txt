@@ -1,0 +1,14 @@
+Extracted the standalone FY2016 (as at 31 March 2016) values from [532121_DENABANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jd7bce50558/docs/532121_DENABANK_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jd7bce50558/extract.json). No pages in the file were tagged `[OCR]`, and Consolidated Financial Statements were not prepared for FY2015-16 (Note 18.18(j)/(l), PDF p. 225 / printed p. 220).
+
+| Field | Value | Unit | PDF Page (Printed Page) | Source / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `9.98` | `%` | 228 (223) | Schedule 18, Note 18.31 (`Gross NPAs` ₹ 8,560.49 cr / `Gross Advances` ₹ 85,810.67 cr = `9.98%`); also printed identically on PDF pp. 8, 130, 137, 165 |
+| `nnpa_pct` | `6.35` | `%` | 216 (211) | Schedule 18, Note 18.8(a) (`Net NPA to Net Advances (%) 6.35%`); also PDF pp. 8, 130, 137, 165 |
+| `crar_pct` | `11.00` | `%` | 213 (208) | Schedule 18, Note 18.5(a) (Basel III CRAR `11.00%`; Basel II CRAR also printed as `11.27%`); also PDF pp. 7, 128, 163, 171 |
+| `tier1_pct` | `8.59` | `%` | 213 (208) | Schedule 18, Note 18.5(a) (**Tier-1 %** under Basel III = `8.59%`; CET1 also printed as `7.14%`, AT1 as `1.45%` on p. 163, Basel II Tier-1 as `7.56%`) |
+| `alm_liab_lt1y` | `69488.47` | `INR crore` | 219 (214) | Note 18.11 (7 buckets ≤1y): `Deposits` (`160.92 + 2550.53 + 1492.90 + 3644.69 + 18682.18 + 12292.29 + 28920.63 = 67,744.14` cr) + `Borrowings` (`0.00 + 1744.33 + 0 + 0 + 0 + 0 + 0 = 1,744.33` cr). Bucket totals: `160.92`, `4,294.86`, `1,492.90`, `3,644.69`, `18,682.18`, `12,292.29`, `28,920.63`. Excludes memo `Foreign Currency Liabilities` ≤1y (`1,504.98` cr; would total `70,993.45` cr if added) |
+| `alm_assets_lt1y` | `13351.83` | `INR crore` | 219 (214) | Note 18.11 (7 buckets ≤1y): `Advances` (`232.22 + 880.07 + 1014.74 + 291.71 + 3469.33 + 1634.46 + 4367.34 = 11,889.87` cr) + `Investments` (`10.73 + 68.05 + 24.91 + 0.00 + 168.60 + 109.63 + 1080.04 = 1,461.96` cr). Bucket totals: `242.95`, `948.12`, `1,039.65`, `291.71`, `3,637.93`, `1,744.09`, `5,447.38`. Excludes memo `Foreign Currency Assets` ≤1y (`820.42` cr; would total `14,172.25` cr if added) |
+| `cp_share_pct` | `"not in document"` | `%` | 207 (202) | Commercial Paper is not printed under Borrowings (Schedule 4, PDF p. 207 / printed p. 202); `c. COMMERCIAL PAPER 0` on PDF p. 208 (printed p. 203) is under Schedule 8 Investments (assets). Total Borrowings printed as ₹ 62,713,255 thousand (₹ 6,271.33 cr) on PDF pp. 204 & 207 (and ₹ 6,271.33 cr on PDF pp. 172–173) |
+| `top20_conc_pct` | `13.11` | `%` | 227 (222) | Note 18.28: **top-20 borrowers' share of total advances** (`13.11%`, ₹ 13,079.09 cr). Same page also prints top-20 borrowers'/customers' share of total exposures (Note 18.29: `15.21%`, ₹ 17,258.39 cr) and top-20 depositors' share of total deposits (Note 18.27: `16.38%`, ₹ 19,237.97 cr) |
+
+--stderr--
