@@ -9,7 +9,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - agy queue: `comms/agy_queue/*.json` (pending), `*.done.json` (finished: lane, model, status). Results:
   `research_notes/Antigravity/queue/<id>/`. Runner: `tools/agyq/run_queue.py` (skips jobs while Gemini is exhausted; a
   limit hit leaves the job pending). Quota: `python3 tools/agyq/quota.py`.
-- Mailbox: `tools/comms/watch.sh pi 300` under Monitor; on NEW: pull, ack, do, reply, done, sync (comms/README.md).
+- Mailbox: **fein-mailbox.timer** (every 5 min, tools/comms/check_once.sh pi -> ~/fein-data/mailbox_pending.txt; a Claude UserPromptSubmit/SessionStart hook in ~/Desktop/money/.claude/settings.local.json shows pending ids). Old way: `tools/comms/watch.sh pi 300` under Monitor; on NEW: pull, ack, do, reply, done, sync (comms/README.md).
 - After a restart: (1) `git pull`; (2) `systemctl --user list-timers 'fein-*'` (re-run `deploy/pi/install.sh --no-sudo` if
   timers are missing; that re-creates fein-agyq-fb too, so disable it again: `systemctl --user disable --now fein-agyq-fb.timer`);
   (3) `python3 tools/comms/comms.py inbox --me pi`; (4) `python3 tools/agyq/run_queue.py --list`; (5) read the Log below.
@@ -22,6 +22,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-12-03 00:4x IST: **fein-agyq.timer PAUSED (user-approved)** for the Hydrogen model test (cloud-20261202-2250-5): research_notes/Antigravity/model-test-hydrogen/run_test.sh, detached, resumable (skips rows in runs.tsv). IF THE PI RESTARTS MID-TEST: re-run run_test.sh, then `systemctl --user start fein-agyq.timer`. Replied to status questions -2142-3/-2245-4. Added fein-mailbox timer.
 - 2026-12-02 19:50 IST: cloud-20261202-1936-2 done (reply pi-20261202-1950-2). SEBI fails because Pi is on Wi-Fi "grit_machine" (router DNS 192.168.0.1 times out); DNS fix lives only on "Airtel_Aditya". Asked user whether to set 1.1.1.1/8.8.8.8 on grit_machine. Utkarsh NCLT CP(CAA) 11/ALD/2026: hearing 23-Jul, no outcome filed on NSE/BSE to 02-Dec.
 - 2026-12-02 19:4x IST: cloud-20261202-1858-1 done: backfill 29-Nov..02-Dec (collect/detect/news/scoreboard all rc=0; 123 new alerts; SEBI news sources failed HTTP 0). Published + pushed 20d2a40; replied pi-20261202-1934-1. Note: boot-time detect ran before collect finished.
 - 2026-12-02 IST: Pi Claude session back up. Inbox empty (0 for pi). Mailbox listener re-armed: `watch.sh pi 300` in a 2-hour background loop that wakes on NEW; re-armed on each expiry.
