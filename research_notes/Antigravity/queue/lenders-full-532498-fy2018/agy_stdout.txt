@@ -1,0 +1,16 @@
+Extracted the requested FY2018 (as at 31 March 2018) values from [532498_SHRIRAMCITYUNIONFI_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jf675547d1e/docs/532498_SHRIRAMCITYUNIONFI_AR_FY2018.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jf675547d1e/extract.json).
+
+### Summary of Extracted Values
+
+| Field | Value | Unit | Page | Basis & Key Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `not in document` | `%` | — | Gross NPA % is not printed anywhere in the report. Standalone Note 45 (p. 120; repeated p. 175) prints only closing Gross NPAs of Rs. 246,365.58 lacs and Net NPA %; Note 44(e) (p. 119) prints only sector-wise NPA %. |
+| `nnpa_pct` | `3.43` | `%` | 120 | Standalone Note 45 (*Movement of NPAs*, p. 120; also cleanly printed in Consolidated Note 45A for SCUF, p. 175). |
+| `crar_pct` | `21.37` | `%` | 118 | Standalone Note 35 (*Capital*, p. 118, OCR'd as `2L37Vo`; cleanly verified on p. 30, p. 8, and Consolidated Note 35A p. 172). |
+| `tier1_pct` | `20.57` | `%` | 118 | **CRAR – Tier I Capital (%)** (not CET1). Standalone Note 35 (p. 118; also cleanly printed on p. 8, p. 10, and Consolidated Note 35A p. 172). |
+| `alm_liab_lt1y` | `972,357.95` | `INR lacs` | 178 | **Consolidated** Note 49 ALM table (p. 178; Standalone Note 49 on p. 121 has no table numbers in the text). Deposits (`141,264.26`) + Borrowings (`831,093.69`) across the five `<= 1 year` buckets: `47,689.49` + `100,764.68` + `108,032.14` + `106,161.18` + `609,710.46` (Deposits 2–3m OCR `·11.ss8A3'` verified as `11,588.43` via exact row total `299,526.63`). |
+| `alm_assets_lt1y` | `1,443,916.74` | `INR lacs` | 178 | **Consolidated** Note 49 ALM table (p. 178). Advances (`1,415,256.81`) + Investments (`28,659.93`) across the five `<= 1 year` buckets: `160,515.42` + `112,184.35` + `108,226.02` + `348,179.60` + `714,811.35` (both row totals match printed totals `2,762,423.51` and `82,733.03` exactly). |
+| `cp_share_pct` | `10.33` | `%` | 124 | Standalone RBI NBFC Schedule to the Balance Sheet (p. 124, Section (1)): Commercial Paper `218,831.02` lacs (p. 124) / Total Borrowings `Total (I)` `2,119,019.45` lacs (p. 124, OCR `2,il'J,019.4')`, reconciled against Standalone BS p. 91 and Consolidated Note 5 pp. 145–147) = `10.33%`. |
+| `top20_conc_pct` | `2.64` | `%` | 119 | **Top-20 borrowers' share of total advances (and identically of total exposures)** = `2.64%` (Rs. 72,216.09 lacs), Standalone Note 44(b)–(c) (p. 119; also p. 174). Note 44(a) (p. 119) also prints top-20 depositors' share of total deposits as `2.58%` (Rs. 7,382.11 lacs). |
+
+--stderr--
