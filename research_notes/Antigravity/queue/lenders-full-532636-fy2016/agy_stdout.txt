@@ -1,0 +1,19 @@
+Extracted the requested FY2016 (as at 31 March 2016) values from [532636_IIFLFINANCE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j9224ea83d0/docs/532636_IIFLFINANCE_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j9224ea83d0/extract.json).
+
+### Summary of Extracted Values
+*(Page numbers below are `=== PAGE n ===` PDF page markers in the document; printed report page numbers are 3 lower in the main body.)*
+
+| Field | Value | Unit | Page | Source / Notes |
+| --- | --- | --- | --- | --- |
+| `gnpa_pct` | `1.44` | `%` | 74 | MD&A — Provisions and Write-offs (report p. 71; also PDF pp. 24, 73). Consolidated NBFC/financing business; Gross NPA `₹ 2,554 million`, specific provisions `₹ 1,591 million`. |
+| `nnpa_pct` | `0.54` | `%` | 74 | MD&A — Provisions and Write-offs (report p. 71; also PDF pp. 24, 73; rounded as `0.5%` on p. 18). |
+| `crar_pct` | `17.71` | `%` | 73 | MD&A — NBFC Operations (report p. 70; also PDF p. 24). Printed for NBFC subsidiary **India Infoline Finance Ltd.** (HFC subsidiary India Infoline Housing Finance Ltd. CRAR printed as `16.75%` on the same page). |
+| `tier1_pct` | `11.66` | `%` | 73 | **Tier I capital ratio** (not CET1) printed for **India Infoline Finance Ltd.** (report p. 70; also PDF p. 24). |
+| `alm_liab_lt1y` | `not in document` | — | — | No ALM / maturity-pattern table is printed (only ALCO narrative on PDF pp. 75, 77). |
+| `alm_assets_lt1y` | `not in document` | — | — | No ALM / maturity-pattern table is printed. |
+| `cp_share_pct` | `19` | `%` | 75 | Printed consolidated funding share in MD&A — Resource Mobilisation (report p. 72): *"19% of the funding was through commercial paper"*. Consolidated Note 9 (PDF p. 151) combines `"Commercial Paper & Inter Corporate Loan"` at `₹ 29,614.64 million`; total consolidated borrowings equal `₹ 159,475.95 million` from Consolidated Balance Sheet (PDF p. 131) & Notes 6, 7, 9 (PDF pp. 141, 150, 151) (`90,203.09 + 35,995.09 + 33,277.77`, matching Secured `₹ 117,430 million` + Unsecured `₹ 42,046 million` on PDF p. 75). Standalone IIFL Holdings Ltd. had `₹ 500.00 million` NCDs and nil short-term borrowings/CP (PDF pp. 105, 111). |
+| `top20_conc_pct` | `not in document` | — | — | Neither top-20 borrowers' nor top-20 depositors' concentration is printed (and the Company accepted no public deposits, PDF pp. 44–45, 101). |
+
+**Entity context:** In FY2015-16, **IIFL Holdings Limited** (BSE 532636, prior to its later restructuring/renaming to IIFL Finance Limited) was a non-NBFC holding company not registered under Section 45-IA of the RBI Act, 1934 (PDF p. 102 / report p. 99; Note 1, PDF p. 108). Lending was conducted through subsidiaries India Infoline Finance Ltd. (NBFC) and India Infoline Housing Finance Ltd. (HFC), so lending ratios appear only on a consolidated/NBFC-subsidiary basis and RBI NBFC annexures (ALM maturity table, top-20 concentration) are not in the document.
+
+--stderr--
