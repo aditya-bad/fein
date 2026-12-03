@@ -1,4 +1,4 @@
-# Paper-call calendar (generated 2026-12-02 by tools/scoreboard/calls.py)
+# Paper-call calendar (generated 2026-12-03 by tools/scoreboard/calls.py)
 
 Every open call's resolve-by date. `check from` = first day the nightly resolver looks for data (results/filings can arrive before the resolve-by date; events can happen any time in their window). Not recommendations.
 
@@ -46,6 +46,7 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-03-01 | 2027-02-15 | `thesis:paper-call:US-WMT:fy27-adj-eps-at-or-above-2-89` | a | assisted | 0.58 | 0.35 |
 | 2027-03-10 | 2027-02-15 | `thesis:paper-call:US-HIMS:q4-2026-adj-ebitda-80m-plus` | a | assisted | 0.4 | 0.5 |
 | 2027-03-10 | 2027-02-20 | `thesis:paper-call:US-NVDA:q4fy27-revenue-above-top-of-guide` | a | structured | 0.72 | 0.85 |
+| 2027-03-15 | 2027-01-25 | `thesis:paper-call:CHENNPETRO:q3fy27-net-profit-1000cr-plus` | a | structured | 0.55 | 0.83 |
 | 2027-03-15 | 2027-01-20 | `thesis:paper-call:INDIACEM:q3fy27-opm-13pct-plus` | a | structured | 0.55 | 0.5 |
 | 2027-03-15 | 2027-01-20 | `thesis:paper-call:INDIACEM:q3fy27-revenue-1200cr-plus` | a | structured | 0.5 | 0.33 |
 | 2027-03-15 | 2027-01-20 | `thesis:paper-call:JASH:q3fy27-129cr-orders-finalised-pft` | c | assisted | 0.32 | 0.36 |
@@ -155,6 +156,7 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-06-14 | 2027-04-15 | `thesis:paper-call:SHILPAMED:two-nbe-phase1-by-mar27-pft` | c | assisted | 0.22 | 0.22 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:ANUP:fy27-ebitda-114cr-plus-pft` | a | structured | 0.64 | 0.54 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:ANUP:fy27-revenue-798cr-plus-pft` | a | structured | 0.45 | 0.35 |
+| 2027-06-15 | 2027-05-01 | `thesis:paper-call:CHENNPETRO:fy27-net-profit-5000cr-plus` | a | structured | 0.5 | 0.5 |
 | 2027-06-15 | 2027-04-15 | `thesis:paper-call:DIXON:vivo-jv-production-starts-q4fy27` | c | assisted | 0.45 | 0.55 |
 | 2027-06-15 | 2027-05-01 | `thesis:paper-call:ENDURANCE:chennai-disc-brake-sop-by-mar27-cred` | c | assisted | 0.33 | 0.47 |
 | 2027-06-15 | 2027-05-01 | `thesis:paper-call:ENDURANCE:fifth-forging-press-sop-by-mar27-cred` | c | assisted | 0.33 | 0.47 |
@@ -245,6 +247,8 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-09-30 | 2026-12-01 | `thesis:paper-call:SUNFLAG:lmel-stake-reduced-by-sep27` | c | assisted | 0.08 | 0.15 |
 | 2027-09-30 | 2027-10-02 | `thesis:paper-call:US-KEX:beats-spy-to-sep27` | b | structured | 0.42 | 0.45 |
 | 2027-09-30 | 2027-10-02 | `thesis:paper-call:UTKARSHBNK:beats-nifty500-to-sep27` | b | structured | 0.4 | 0.44 |
+| 2027-10-15 | 2027-10-02 | `thesis:paper-call:CHENNPETRO:beats-nifty500-to-sep27` | b | structured | 0.4 | 0.5 |
+| 2027-10-15 | 2026-12-15 | `thesis:paper-call:CHENNPETRO:cbrpl-final-approval-by-sep27` | c | assisted | 0.2 | 0.25 |
 | 2027-10-15 | 2027-10-02 | `thesis:paper-call:INDIACEM:beats-nifty500-to-sep27` | b | structured | 0.4 | 0.5 |
 | 2027-10-15 | 2026-12-01 | `thesis:paper-call:INDIACEM:merger-scheme-by-sep27` | c | assisted | 0.1 | 0.15 |
 | 2027-10-15 | 2027-10-02 | `thesis:paper-call:UTTAMSUGAR:beats-nifty500-to-sep27` | b | structured | 0.4 | 0.5 |
@@ -255,6 +259,7 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2027-12-31 | 2027-12-31 | `thesis:paper-call:GOLD:gold-close-4500-plus-2027-12-31` | b | structured | 0.3 | - |
 | 2027-12-31 | 2027-12-31 | `thesis:paper-call:GOLD:gold-close-4500-plus-2027-12-31-v2` | b | structured | 0.12 | - |
 | 2027-12-31 | 2026-11-30 | `thesis:paper-call:GOLD:gold-touch-3070-or-less-by-2027-12-31` | b | structured | 0.25 | - |
+| 2028-06-15 | 2028-05-01 | `thesis:paper-call:CHENNPETRO:fy28-net-profit-3000cr-plus` | a | structured | 0.3 | 0.5 |
 | 2028-06-15 | 2028-05-01 | `thesis:paper-call:INDIACEM:fy28-net-profit-456cr-plus` | a | structured | 0.15 | 0.5 |
 | 2028-12-31 | 2026-11-30 | `thesis:paper-call:GOLD:gold-new-record-by-2028-12-31` | b | structured | 0.2 | - |
 | 2031-11-20 | 2031-11-21 | `thesis:paper-call:SUNFLAG:card-2026-11-23-5y-blowup` | d | human | 0.02 | - |
@@ -287,6 +292,9 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2031-11-27 | 2031-11-28 | `thesis:paper-call:INDIACEM:card-2026-11-29-5y-blowup` | d | human | 0.0612 | 0.1537 |
 | 2031-11-27 | 2031-11-28 | `thesis:paper-call:INDIACEM:card-2026-11-29-5y-ge3x` | d | human | 0.0002 | 0.2129 |
 | 2031-11-27 | 2031-11-28 | `thesis:paper-call:INDIACEM:card-2026-11-29-5y-le0p5x` | d | human | 0.5028 | 0.1127 |
+| 2031-12-02 | 2031-12-03 | `thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-blowup` | d | human | 0.08 | 0.1537 |
+| 2031-12-02 | 2031-12-03 | `thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-ge3x` | d | human | 0.0261 | 0.2129 |
+| 2031-12-02 | 2031-12-03 | `thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-le0p5x` | d | human | 0.2111 | 0.1127 |
 
 ## Due per month
 
@@ -294,16 +302,17 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 |---|---|
 | 2027-01 | 6 |
 | 2027-02 | 33 |
-| 2027-03 | 40 |
+| 2027-03 | 41 |
 | 2027-04 | 7 |
 | 2027-05 | 56 |
-| 2027-06 | 87 |
+| 2027-06 | 88 |
 | 2027-07 | 2 |
 | 2027-08 | 1 |
 | 2027-09 | 9 |
-| 2027-10 | 4 |
+| 2027-10 | 6 |
 | 2027-11 | 3 |
 | 2027-12 | 3 |
-| 2028-06 | 1 |
+| 2028-06 | 2 |
 | 2028-12 | 1 |
 | 2031-11 | 30 |
+| 2031-12 | 3 |
