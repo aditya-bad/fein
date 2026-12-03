@@ -1,0 +1,17 @@
+Extracted the standalone FY2016 (as at 31 March 2016) metrics from [532505_UCOBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/ja4bf2c3bc2/docs/532505_UCOBANK_AR_FY2016.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/ja4bf2c3bc2/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2016)
+*Page numbers below refer to `=== PAGE n ===` markers in the source file (printed report page numbers are `n - 1`). No pages were tagged `[OCR]`.*
+
+| Field | Value | Unit | Page | Source Section & Key Details |
+| :--- | :---: | :---: | :---: | :--- |
+| `gnpa_pct` | **15.43** | % | 139 | Basel-III Table DF-3(g) (`Gross NPAs to gross advances : 15.43%`); also p. 39 (Financial Highlights) & p. 24 (Directors' Report §10) |
+| `nnpa_pct` | **9.09** | % | 94 | Schedule 18, Note 4.1 (`Net NPAs to Net Advances(%) 9.09 %`); also p. 39, p. 25, & p. 139 |
+| `crar_pct` | **9.63** | % | 88 | Schedule 18, Note 1.1 (`Total capital ratio (CRAR) (%) 9.63`, Basel-III); also p. 19, p. 39, p. 130, & p. 161 |
+| `tier1_pct` | **7.63** | % | 88 | Schedule 18, Note 1.1 (**Tier 1 capital ratio**, Basel-III; CET1 is separately printed as `7.52%` on the same page) |
+| `alm_liab_lt1y` | **125,931.44** | INR Crore | 100 | Schedule 18, Note 6.0 (also Table DF-3(d), p. 139): Deposits (`113,016.96`) + Borrowings (`12,914.48`) across buckets Day 1 to >6m–1y (`521.08 + 10,714.55 + 6,254.85 + 5,561.46 + 28,077.10 + 33,921.93 + 40,880.47`). Memo Foreign Currency Liabilities (`20,504.31` ≤1y) excluded to avoid double-counting. |
+| `alm_assets_lt1y` | **50,017.86** | INR Crore | 100 | Schedule 18, Note 6.0 (also Table DF-3(d), p. 139): Advances Gross (`43,304.91`) + Investments Gross (`6,712.95`) across buckets Day 1 to >6m–1y (`2,084.85 + 1,701.39 + 3,905.00 + 3,378.56 + 14,654.66 + 12,114.88 + 12,178.52`). Memo Foreign Currency Assets (`21,711.08` ≤1y) excluded to avoid double-counting. |
+| `cp_share_pct` | **not in document** | % | 72 | No Commercial Paper borrowings are printed (CPs appear only on the asset side under Investments on pp. 82, 166, 167). Total Borrowings = **₹ 17,240.44 Crore** (`17240 43 58` in ₹ '000) on Balance Sheet (p. 65) and Schedule 4 (p. 72). |
+| `top20_conc_pct` | **8.52** | % | 115 | Schedule 18, Note 10.9(b): **top-20 borrowers' share of total advances** (`₹ 13,179.34 Cr`). Also printed in Note 10.9: top-20 borrowers' share of total exposure = `13.51%` (p. 116) and top-20 depositors' share of total deposits = `17.12%` (p. 115). |
+
+--stderr--
