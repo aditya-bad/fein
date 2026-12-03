@@ -1,0 +1,63 @@
+{
+  "lender": "532955_REC",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 7.15,
+      "unit": "%",
+      "page": 77,
+      "snippet": "As on March 31, 2018, the Gross NPAs of the Company were `17,128.42 crore, which were 7.15% of the Gross Loan Assets",
+      "note": "Standalone, as at 31 March 2018. Explicitly printed as 7.15% of Gross Loan Assets on p. 77 (printed p. 74, MD&A Section 9) and as 7.15% of Loan Assets on p. 11 (Chairman's Message) and p. 30 (Board's Report Section 4.2). Confirmed in Audited Standalone Notes to Accounts, p. 194 (printed p. 191): Note 26.2 prints Gross NPAs of Rs 17,128.42 crore out of Total Loan Assets of Rs 239,449.32 crore (17,128.42 / 239,449.32 = 7.15%), and Note 26.3 (Sector-wise NPAs) prints Power Sector (REC's sole lending sector) at 7.15%. Without the impact of RBI's Feb 12, 2018 circular (prudentially adopted by REC, classifying Rs 9,591.39 crore as NPA), Gross NPAs were Rs 7,537 crore (3.14% of Loan Assets; pp. 11, 30)."
+    },
+    "nnpa_pct": {
+      "value": 5.77,
+      "unit": "%",
+      "page": 194,
+      "snippet": "26.4 Movement of NPAs | (i) Net NPAs to Net Advances (%) | 5.77% | 1.62%",
+      "note": "Standalone, as at 31 March 2018. Audited Standalone Note 26.4 (p. 194, printed p. 191) prints 'Net NPAs to Net Advances (%)' = 5.77% (Net NPAs Rs 13,612.16 crore / Net Advances Rs 235,933.06 crore = 5.77%, where Net Advances = Gross Loan Assets Rs 239,449.32 crore less NPA provisions Rs 3,516.26 crore). Note: Narrative sections (Chairman's Message p. 11, Board's Report p. 30, and MD&A p. 77) print 5.68%, which is Net NPAs as % of Gross Loan Assets (13,612.16 / 239,449.32 = 5.68%; pp. 11 & 30 state '5.68% of Loan Assets', whereas p. 77 mislabels the denominator as 'Net Loan Assets'). Without the Feb 12, 2018 RBI circular impact, Net NPAs were Rs 4,980 crore (2.07% of Loan Assets; pp. 11, 30)."
+    },
+    "crar_pct": {
+      "value": 19.39,
+      "unit": "%",
+      "page": 203,
+      "snippet": "39. Capital to Risk-weighted Assets Ratio (CRAR) | (i) CRAR (%) | 19.39% | 21.18%",
+      "note": "Standalone, as at 31 March 2018 (vs 21.18% as at 31 March 2017). Audited Standalone Note 39 (p. 203, printed p. 200). Also printed in Chairman's Message (p. 11) and Consolidated Note 44 (p. 273). RBI minimum CRAR requirement for NBFC-IFC is 15%."
+    },
+    "tier1_pct": {
+      "value": 16.84,
+      "unit": "%",
+      "page": 203,
+      "snippet": "39. Capital to Risk-weighted Assets Ratio (CRAR) | (ii) CRAR - Tier I Capital (%) | 16.84% | 18.43%",
+      "note": "Tier-1 capital % (printed as 'CRAR - Tier I Capital (%)'), NOT CET1 % (CET1 is not printed; REC is an NBFC-IFC reporting Tier I and Tier II CRAR). Standalone, as at 31 March 2018 (vs 18.43% as at 31 March 2017; Tier II Capital is 2.55%). Audited Standalone Note 39 (p. 203, printed p. 200). RBI minimum Tier I requirement for NBFC-IFC is 10%."
+    },
+    "alm_liab_lt1y": {
+      "value": 37842,
+      "unit": "INR crore",
+      "page": 203,
+      "snippet": "40. Maturity pattern of certain items of Assets and Liabilities as per RBI Liquidity Bucketing Norms is as under: (` in Crores) As at 31.03.2018 | Domestic Borrowings / Foreign Currency Borrowings: Upto 30/31 days 312 / 976; Over 1 month upto 2 months 428 / -; Over 2 months upto 3 months 941 / 103; Over 3 month & upto 6 months 9,611 / 1,698; Over 6 months & upto 1 year 16,523 / 7,250",
+      "note": "Standalone, as at 31 March 2018, from Audited Standalone Note 40 (p. 203, printed p. 200; unit: Rs in Crores). Sum of <=1 year liability buckets (Domestic Borrowings + Foreign Currency Borrowings + Foreign Currency Liabilities Other than Borrowings, which is '-' in all buckets): Upto 30/31 days = 312 + 976 = 1,288; Over 1m upto 2m = 428 + 0 = 428; Over 2m upto 3m = 941 + 103 = 1,044; Over 3m & upto 6m = 9,611 + 1,698 = 11,309; Over 6m & upto 1y = 16,523 + 7,250 = 23,773. Column <=1y totals: Domestic Borrowings = 27,815 crore (total 168,985), Foreign Currency Borrowings = 10,027 crore (total 29,807), Other FC Liabilities = 0. Total liabilities maturing within 1 year = 1,288 + 428 + 1,044 + 11,309 + 23,773 = 37,842 crore. Reconciles with Note 3 (p. 163): Current maturities of Long-term Debt (32,315.54) + Short-term Debt (5,526.54) = 37,842.08 crore."
+    },
+    "alm_assets_lt1y": {
+      "value": 27166,
+      "unit": "INR crore",
+      "page": 203,
+      "snippet": "40. Maturity pattern of certain items of Assets and Liabilities as per RBI Liquidity Bucketing Norms is as under: (` in Crores) As at 31.03.2018 | Advances / Investments: Upto 30/31 days 1,424 / -; Over 1 month upto 2 months 1,693 / -; Over 2 months upto 3 months 3,626 / -; Over 3 month & upto 6 months 8,007 / -; Over 6 months & upto 1 year 12,296 / 120",
+      "note": "Standalone, as at 31 March 2018, from Audited Standalone Note 40 (p. 203, printed p. 200; unit: Rs in Crores). Sum of <=1 year asset buckets (Advances + Investments + Foreign Currency Assets, which is '-' in all buckets): Upto 30/31 days = 1,424 + 0 = 1,424; Over 1m upto 2m = 1,693 + 0 = 1,693; Over 2m upto 3m = 3,626 + 0 = 3,626; Over 3m & upto 6m = 8,007 + 0 = 8,007; Over 6m & upto 1y = 12,296 + 120 = 12,416. Column <=1y totals: Advances = 27,046 crore (total 235,933), Investments = 120 crore (total 2,575), Foreign Currency Assets = 0. Total assets maturing within 1 year = 1,424 + 1,693 + 3,626 + 8,007 + 12,416 = 27,166 crore."
+    },
+    "cp_share_pct": {
+      "value": 1.63,
+      "unit": "%",
+      "page": 163,
+      "snippet": "3.1 Total Long-Term Debt (A+B) 160,949.43 (Non-Current) | 32,315.54 (Current) | 193,264.97 (Total) ... 3.2 Short term Debt: (A) Commercial Paper, unsecured 3,250.00 | (B) FCNR (B) Loans, unsecured 2,276.54 | Total Short-Term Debt (A+B) 5,526.54",
+      "note": "Percentage is not directly printed; computed from printed standalone figures as at 31 March 2018: Commercial Paper = Rs 3,250.00 crore (Audited Standalone Note 3.2, p. 163 / printed p. 160; also p. 7 Performance Highlights and p. 208 RBI Annexure) / Total Borrowings = Rs 198,791.51 crore (Note 3.1 Total Long-Term Debt Rs 193,264.97 crore + Note 3.2 Total Short-Term Debt Rs 5,526.54 crore on p. 163; explicitly printed as Total Borrowings = Rs 1,98,791.51 crore on p. 7 Performance Highlights, p. 29 Board's Report Section 1.2, p. 34 Board's Report Section 5.8, and p. 143 MGT-9 Indebtedness Principal Amount). 3,250.00 / 198,791.51 * 100 = 1.6349% (1.63%). Note: Rs 4,000.00 crore of GoI Fully Serviced Bonds (Note 5.4, pp. 174-175) are shown under Other Long-term Liabilities and excluded from REC's Borrowings."
+    },
+    "top20_conc_pct": {
+      "value": 56.92,
+      "unit": "%",
+      "page": 195,
+      "snippet": "28. Concentration of Advances, Exposures and NPAs | (i) Concentration of Advances: Total Advances to twenty largest borrowers (` in Crores) 136,285.52; Percentage of Advances to twenty largest borrowers to Total Advances of the Company 56.92% | (ii) Concentration of Exposures: Total Exposure to twenty largest borrowers (` in Crores) 236,006.27; Percentage of Exposures to twenty largest borrowers to Total Exposure of the Company on borrowers 59.25%",
+      "note": "Standalone, as at 31 March 2018, from Audited Standalone Note 28 (p. 195, printed p. 192). Value is top-20 borrowers' share of Total Advances = 56.92% (Rs 136,285.52 crore). On the same page, Note 28(ii) also prints top-20 borrowers' share of Total Exposures = 59.25% (Rs 236,006.27 crore). REC is a non-deposit-taking NBFC-IFC, so top-20 depositors disclosure is not applicable / not in document."
+    }
+  },
+  "notes": "All figures extracted from Rural Electrification Corporation Limited (532955_REC) 49th Annual Report 2017-18 (docs/532955_REC_AR_FY2018.txt) on a standalone basis as at 31 March 2018. Page numbers in 'page' refer to the '=== PAGE n ===' markers in the text file (printed report page numbers are 3 lower and are noted in each field's note). None of the cited pages are tagged [OCR]. Note that in the source text, the Indian Rupee symbol is rendered as a backtick (`)."
+}
