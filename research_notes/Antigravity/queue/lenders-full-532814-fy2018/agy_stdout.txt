@@ -1,0 +1,16 @@
+Extracted the FY2018 standalone metrics as at 31 March 2018 from [532814_INDIANBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j1cf2c3e7dc/docs/532814_INDIANBANK_AR_FY2018.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j1cf2c3e7dc/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Section / Verbatim Reference |
+| :--- | :---: | :---: | :---: | :--- |
+| `gnpa_pct` | **7.37** | `%` | 230 *(printed p. 223)* | Schedule 18, Note 10.10: `Total (A+B) 162725.58 11990.13 7.37` (also `Gross NPAs to gross advances 7.37%` on p. 312, p. 22, p. 6) |
+| `nnpa_pct` | **3.81** | `%` | 190 *(printed p. 183)* | Schedule 18, Note 4.1.1: `(I) Net NPAs to Net Advances (%) 3.81 4.39` |
+| `crar_pct` | **12.55** | `%` | 180 *(printed p. 173)* | Schedule 18, Note 1: `iv) Total Capital ratio (CRAR) (%) 12.55 13.64` (Basel III) |
+| `tier1_pct` | **11.33** | `%` | 180 *(printed p. 173)* | Schedule 18, Note 1: `ii) Tier I Capital ratio (%) 11.33 12.20` (Tier-1 ratio; CET1 is printed separately as `11.00%` on the same table) |
+| `alm_liab_lt1y` | **119,482.79** | `INR crore` | 196 *(printed p. 189)* | Schedule 18, Note 6 (ALM): Deposits `<=1y` (`101,822.64`) + Borrowings `<=1y` (`17,660.15`). Bucket totals (`1d` to `>6m-1y`): `1,312.10; 13,052.85; 8,309.82; 8,103.95; 13,890.87; 12,903.28; 19,262.39; 42,647.53`. Foreign Currency Liabilities (`<=1y` memo sum: `5,909.93`) excluded to avoid double-counting global Schedules 3 & 4. |
+| `alm_assets_lt1y` | **104,984.44** | `INR crore` | 196 *(printed p. 189)* | Schedule 18, Note 6 (ALM): Advances `<=1y` (`74,711.43`) + Investments* `<=1y` (`30,273.01`; excludes 50% of listed equities of `240.01`). Bucket totals (`1d` to `>6m-1y`): `10,547.62; 3,473.10; 9,826.74; 8,033.10; 11,660.37; 10,317.25; 16,373.13; 34,753.13`. Foreign Currency Assets (`<=1y` memo sum: `9,422.87`) excluded to avoid double-counting global Advances & Investments*. |
+| `cp_share_pct` | **not in document** | `%` | — | No Commercial Paper borrowing amount is printed. Total Borrowings = `19760 17 07` (`₹ in Thousands`, i.e., `₹ 19,760.17 crore`) on Balance Sheet (p. 159 / printed p. 152) and Schedule 4 (p. 163 / printed p. 156); also `19760.17` crore on p. 196. Commercial Papers appear only on the Assets side under Investments (valuation policy p. 172; aggregated with Mutual Funds in DF-12 pp. 336 & 340). |
+| `top20_conc_pct` | **15.63** | `%` | 228 *(printed p. 221)* | Schedule 18, Note 10.9.2: **Top-20 borrowers' share of total advances** (`15.63%`, `₹ 25,428.47 crore`). Same page also prints top-20 borrowers/customers' share of total exposures (`13.52%`, Note 10.9.3) and top-20 depositors' share of total deposits, domestic only (`10.09%`, Note 10.9.1). |
+
+--stderr--
