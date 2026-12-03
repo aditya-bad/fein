@@ -1,0 +1,14 @@
+Extracted standalone FY2016 (as at 31 March 2016) values for **Bharat Financial Inclusion Limited** (formerly SKS Microfinance Limited) from [533228_BHARATFINANCIALINC_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j400b6c8748/docs/533228_BHARATFINANCIALINC_AR_FY2016.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j400b6c8748/extract.json).
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Basis / Notes |
+| --- | --- | --- | --- | --- |
+| `gnpa_pct` | `0.08` | `%` | 33 | MD&A (printed p. 27): *"gross NPA and net NPA were at 0.08% and 0.04% respectively as of March 31, 2016."* (Rounded to `0.1%` on pp. 17–18; consistent with Note 33 / Note 40(s) closing Gross NPA ₹4.14 crore on pp. 129, 136.) |
+| `nnpa_pct` | `0.04` | `%` | 136 | Note 40(s) *Movement of NPAs* (printed p. 130): `Net NPAs to Net Advances (%) 0.04%`. Also on p. 33. |
+| `crar_pct` | `23.07` | `%` | 131 | Note 40(a) *CRAR* (printed p. 125): `i) CRAR (%) 23.07%`. (Rounded to `23.1%` on pp. 19, 33, 45.) |
+| `tier1_pct` | `23.07` | `%` | 131 | Note 40(a) *CRAR* (printed p. 125): `ii) CRAR – Tier I Capital (%) 23.07%` (**Tier-1 %**, not CET1; Tier II is `0.00%`). |
+| `alm_liab_lt1y` | `2860.95` | `INR crore` | 133 | Note 40(h) *ALM* (printed p. 127): Borrowings buckets `336.07 + 120.33 + 282.99 + 809.30 + 1,312.26 = 2,860.95` INR crore (Deposits and FX liabilities are Nil). Reconciles to Total Borrowings `5,129.69` INR crore (`2,860.95 + 2,268.74`). |
+| `alm_assets_lt1y` | `4603.70` | `INR crore` | 133 | Note 40(h) *ALM* (printed p. 127): Advances (net of NPA provision) buckets `571.02 + 562.56 + 515.27 + 1,343.49 + 1,611.36 = 4,603.70` INR crore (Investments within 1 year and FX assets are Nil). Reconciles to Total Advances `5,019.37` INR crore. |
+| `cp_share_pct` | `5.65` | `%` | 113 / 133 | Computed from printed Commercial Paper `₹2,896,953,871` (`₹289.70` crore, Note 8, p. 113) ÷ printed Total Borrowings `₹5,129.69` crore (Note 40(h), p. 133; exact Rupee sum `₹51,296,837,692` from Balance Sheet p. 97 & Notes 6, 8, 9 pp. 108–109, 113) = `5.6474%` → `5.65%`. |
+| `top20_conc_pct` | `0.01` | `%` | 135 | Note 40(q) *Concentration of Advances, Exposures and NPAs* (printed p. 129): **top-20 borrowers' share of total advances** (`0.01%`, ₹0.26 crore) and identically **top-20 borrowers'/customers' share of total exposure** (`0.01%`, ₹0.27 crore). Non-deposit-accepting NBFC-MFI (no deposits). |
+
+--stderr--

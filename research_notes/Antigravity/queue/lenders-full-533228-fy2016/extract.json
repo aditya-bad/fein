@@ -1,0 +1,63 @@
+{
+  "lender": "533228_BHARATFINANCIALINC",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 0.08,
+      "unit": "%",
+      "page": 33,
+      "snippet": "Moreover, the Company's gross NPA and net NPA were at 0.08% and 0.04% respectively as of March 31, 2016.",
+      "note": "Printed in Management Discussion & Analysis (PDF page 33 / printed report page 27); rounded to 0.1% in front-matter commentary (PDF pages 17-18). Audited Note 40(s) Movement of NPAs (PDF page 136 / printed page 130) prints closing Gross NPA of Rs. 4.14 crore (consistent with Note 33 on PDF page 129: Rs. 41,404,811 / Rs. 49,765,497,849 = 0.0832%), without printing the Gross NPA % directly."
+    },
+    "nnpa_pct": {
+      "value": 0.04,
+      "unit": "%",
+      "page": 136,
+      "snippet": "(i) Net NPAs to Net Advances (%) 0.04% 0.05%",
+      "note": "Printed in Note 40(s) Movement of NPAs (PDF page 136 / printed report page 130) as at March 31, 2016 (March 31, 2015: 0.05%). Also printed as 0.04% in MD&A on PDF page 33 / printed page 27."
+    },
+    "crar_pct": {
+      "value": 23.07,
+      "unit": "%",
+      "page": 131,
+      "snippet": "i) CRAR (%) 23.07% 31.69%",
+      "note": "Printed in Note 40(a) Capital to Risk Assets Ratio ('CRAR') (PDF page 131 / printed report page 125) as at March 31, 2016 (March 31, 2015: 31.69%). Rounded to 23.1% in front matter, MD&A, and Directors' Report (PDF pages 19, 33, 45)."
+    },
+    "tier1_pct": {
+      "value": 23.07,
+      "unit": "%",
+      "page": 131,
+      "snippet": "ii) CRAR – Tier I Capital (%) 23.07% 31.69%",
+      "note": "Printed as Tier-1 Capital % ('CRAR – Tier I Capital (%)'; not CET1) in Note 40(a) (PDF page 131 / printed report page 125) as at March 31, 2016 (March 31, 2015: 31.69%; CRAR – Tier II Capital (%): 0.00%)."
+    },
+    "alm_liab_lt1y": {
+      "value": 2860.95,
+      "unit": "INR crore",
+      "page": 133,
+      "snippet": "Borrowings 336.07 120.33 282.99 809.30 1,312.26 2,268.74 - - 5,129.69",
+      "note": "From Note 40(h) Asset Liability Management - Maturity pattern of certain Assets and Liabilities as on March 31, 2016 (PDF page 133 / printed report page 127; unit: Rs. in crore). Sum of liability buckets maturing within 1 year (Deposits: Nil; Foreign currency liabilities: Nil; Borrowings across 5 buckets): Upto 30/31 days (336.07) + Over 1 month upto 2 months (120.33) + Over 2 months upto 3 months (282.99) + Over 3 months upto 6 months (809.30) + Over 6 months upto 1 year (1,312.26) = 2,860.95 INR crore. Reconciles to Total Borrowings 5,129.69 INR crore (2,860.95 + 2,268.74) and to Balance Sheet/Notes Short-term borrowings (Rs. 6,443,173,705) + Current maturities of long-term borrowings (Rs. 22,166,289,491) = Rs. 28,609,463,196 (2,860.95 INR crore)."
+    },
+    "alm_assets_lt1y": {
+      "value": 4603.7,
+      "unit": "INR crore",
+      "page": 133,
+      "snippet": "Advances * 571.02 562.56 515.27 1,343.49 1,611.36 408.86 1.91 4.90 5,019.37",
+      "note": "From Note 40(h) Asset Liability Management - Maturity pattern of certain Assets and Liabilities as on March 31, 2016 (PDF page 133 / printed report page 127; unit: Rs. in crore). Sum of asset buckets maturing within 1 year (Advances net of provision on NPA across 5 buckets; Investments within 1 year: Nil [all 0.20 crore is Over 5 years]; Foreign currency assets: Nil): Upto 30/31 days (571.02) + Over 1 month upto 2 months (562.56) + Over 2 months upto 3 months (515.27) + Over 3 months upto 6 months (1,343.49) + Over 6 months upto 1 year (1,611.36) = 4,603.70 INR crore. Reconciles to Total Advances (net of NPA provision) 5,019.37 INR crore (4,603.70 + 408.86 + 1.91 + 4.90)."
+    },
+    "cp_share_pct": {
+      "value": 5.65,
+      "unit": "%",
+      "page": 113,
+      "snippet": "Commercial paper 2,896,953,871 894,406,214 | Borrowings ... Total 5,129.69",
+      "note": "Ratio is not directly printed; computed from printed Commercial Paper outstanding as at March 31, 2016 of Rs. 2,896,953,871 (289.70 INR crore) in Note 8 Short-term borrowings (PDF page 113 / printed report page 107) divided by printed Total Borrowings of 5,129.69 INR crore in Note 40(h) ALM table (PDF page 133 / printed report page 127) [also printed as Rs. 5,129.7 crore on PDF page 34 / printed page 28; exact Rupee total from audited Balance Sheet (PDF page 97) and Notes 6, 8, 9 (PDF pages 108-109, 113) is Long-term borrowings Rs. 22,687,374,496 + Current maturities of long-term borrowings Rs. 22,166,289,491 (= Rs. 44,853,663,987 printed on PDF page 109) + Short-term borrowings Rs. 6,443,173,705 = Rs. 51,296,837,692]. Calculation: 2,896,953,871 / 51,296,837,692 = 5.6474% -> 5.65% (using ALM table total 5,129.69 crore: 289.6954 / 5,129.69 = 5.6474% -> 5.65%)."
+    },
+    "top20_conc_pct": {
+      "value": 0.01,
+      "unit": "%",
+      "page": 135,
+      "snippet": "(%) of advances to twenty largest borrowers to total advances 0.01% 0.01%",
+      "note": "Top-20 borrowers' share of total advances (and identically top-20 borrowers'/customers' share of total exposure: '(%) of exposure to twenty largest borrowers/customers to total exposure 0.01%'), printed in Note 40(q) Concentration of Advances, Exposures and NPAs (PDF page 135 / printed report page 129) as at March 31, 2016 (Total advances to twenty largest borrowers: Rs. 0.26 crore; Total exposure to twenty largest borrowers/customers: Rs. 0.27 crore). The Company is a non-deposit-accepting NBFC-MFI (Note 1, PDF page 101; Deposits: Nil in Note 40(h), PDF page 133), so there is no top-20 depositors disclosure."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2016 for Bharat Financial Inclusion Limited (formerly SKS Microfinance Limited), a non-deposit-accepting NBFC-MFI; the FY2016 Annual Report contains standalone financial statements only (no subsidiaries/consolidated statements). Page numbers in the 'page' field refer to the '=== PAGE n ===' markers in docs/533228_BHARATFINANCIALINC_AR_FY2016.txt (none of the extracted pages are tagged [OCR]); corresponding printed report page numbers are noted in each field's note."
+}
