@@ -1,0 +1,63 @@
+{
+  "lender": "539404_SATINCREDITCARENET",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No readable printed Gross NPA % exists in docs/539404_SATINCREDITCARENET_AR_FY2016.txt. The NPA disclosure tables (pages 157 and 160) and Directors' Report/MD&A have corrupted, lossy PDF text extraction (missing ToUnicode font map with digits/characters replaced by spaces), and none of the readable [OCR] pages (1, 2, 3, 5, 8, 25, 26, 27, 167, 168) or readable snippets (pages 35, 39-40) report Gross NPA %."
+    },
+    "nnpa_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No readable printed Net NPA % exists in docs/539404_SATINCREDITCARENET_AR_FY2016.txt. The Movement of NPAs table (page 157, lines 8794-8830) and NBFC Schedule NPA table (page 160, lines 8967-8975) have corrupted, lossy PDF text extraction with missing digits replaced by spaces, and no readable [OCR] page prints Net NPA %."
+    },
+    "crar_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No readable printed CRAR % exists in docs/539404_SATINCREDITCARENET_AR_FY2016.txt. The CRAR disclosure table on page 151 (lines 8462-8470) is corrupted by lossy PDF text extraction (the FY2016 CRAR row renders only '        I       1      54' with digits and decimal point dropped to spaces), and no readable [OCR] page prints CRAR %."
+    },
+    "tier1_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No readable printed Tier-1 % (or CET1 %) exists in docs/539404_SATINCREDITCARENET_AR_FY2016.txt. On page 151 (line 8467), the Tier-1 capital row in the CRAR table is corrupted by lossy PDF text extraction and the FY2016 value is rendered entirely as whitespace ('       ,     )  I            75'); no readable [OCR] page prints Tier-1 %."
+    },
+    "alm_liab_lt1y": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No readable printed ALM / maturity-pattern liabilities table exists in docs/539404_SATINCREDITCARENET_AR_FY2016.txt. The maturity-pattern table on page 154 (lines 8606-8628) is corrupted by lossy PDF text extraction with garbled bucket headers, garbled row labels, and digits dropped to spaces; no readable [OCR] page prints ALM maturity buckets."
+    },
+    "alm_assets_lt1y": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No readable printed ALM / maturity-pattern assets table exists in docs/539404_SATINCREDITCARENET_AR_FY2016.txt. The maturity-pattern table on page 154 (lines 8606-8628) is corrupted by lossy PDF text extraction with garbled bucket headers, garbled row labels, and digits dropped to spaces; no readable [OCR] page prints ALM maturity buckets."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No readable printed commercial paper amount or total borrowings exists in docs/539404_SATINCREDITCARENET_AR_FY2016.txt. The Balance Sheet (page 118), borrowings notes (pages 127-135), and credit-rating / NBFC disclosures (pages 155, 159) are corrupted by lossy PDF text extraction with digits replaced by spaces; no readable [OCR] page prints CP or total borrowings (page 26 prints only Total Revenue, PAT, and Total Assets)."
+    },
+    "top20_conc_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No readable printed top-20 borrower/depositor concentration % exists in docs/539404_SATINCREDITCARENET_AR_FY2016.txt. The Concentration of Advances, Exposures and NPAs table on page 156 (lines 8762-8773) is corrupted by lossy PDF text extraction with garbled labels and FY2016 figures dropped to spaces; no readable [OCR] page prints concentration metrics."
+    }
+  },
+  "notes": "Almost the entire text file docs/539404_SATINCREDITCARENET_AR_FY2016.txt (158 of 168 pages, including the entire Directors' Report, MD&A, Auditor's Report, Balance Sheet on p. 118, P&L on p. 119, Cash Flow Statement on pp. 120-121, Notes to Financial Statements, and RBI NBFC Disclosures on pp. 151-160) suffers from corrupted, lossy PDF font-encoding extraction (missing ToUnicode CMap causing characters and digits to map to garbled symbols or be dropped to whitespace). Only 10 pages were OCR'd ([OCR]: pp. 1, 2, 3, 5, 8, 25, 26, 27, 167, 168) plus two brief standard-font snippets (e-voting cut-off notice on p. 35 and preferential allotment shareholding table on pp. 39-40). None of those readable sections contain any of the eight requested FY2016 metrics (page 25 shows purpose-wise loan outstanding totaling 3,270.76 across 2,090,630 borrowers; page 26 shows 2016 Total Revenue Rs. 558.52 Cr, PAT Rs. 57.94 Cr, Total Assets Rs. 3,303.43 Cr; page 27 shows 431 branches, 33,631 villages, and Rs. 3,606.11 Cr disbursed). Accordingly, all eight fields are recorded as \"not in document\" without estimation."
+}

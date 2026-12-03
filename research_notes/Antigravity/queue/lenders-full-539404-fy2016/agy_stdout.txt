@@ -1,0 +1,19 @@
+Written [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/extract.json).
+
+### Summary of Findings
+
+All eight requested FY2016 metrics are recorded as `"not in document"` because [539404_SATINCREDITCARENET_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt) has **lossy, corrupted PDF text extraction** across 158 of its 168 pages (missing ToUnicode font map, causing letters and digits to turn into garbled punctuation or be dropped to whitespace):
+
+- **Readable pages/snippets only:**
+  - `[OCR]` pages: Pages 1, 2, 3, 5, 8, 25, 26, 27, 167, and 168 (cover letter, title/decorative pages, geographical reach map, Products & Services on [p. 25](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L917-L956), Financial Highlights on [p. 26](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L957-L1000) showing only Total Revenue Rs. 558.52 Cr / PAT Rs. 57.94 Cr / Total Assets Rs. 3,303.43 Cr, Operational Highlights on [p. 27](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L1001-L1047), back cover, and Statement on Impact of Audit Qualification on [p. 168](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L9313-L9353)).
+  - Two small standard-font snippets: e-voting cut-off notice on [p. 35](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L1537-L1542) and a preferential allotment table on [pp. 39–40](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L1761-L1789).
+  - None of these readable sections print any of the 8 requested fields.
+
+- **Corrupted / unreadable financial & NBFC disclosure tables (lossy, cannot be recovered without guessing):**
+  - **Balance Sheet & Borrowings Notes (`cp_share_pct`):** [p. 118](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L6418-L6486) and [pp. 127–132](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L6938-L7355), plus credit-rating/NBFC tables on [pp. 155 and 159](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L8651-L8938).
+  - **CRAR & Tier-1 (`crar_pct`, `tier1_pct`):** [p. 151](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L8462-L8470) (e.g., Tier-1 FY2016 value is completely blank spaces; CRAR FY2016 renders only a lone `1` surrounded by spaces).
+  - **ALM / Maturity Pattern (`alm_liab_lt1y`, `alm_assets_lt1y`):** [p. 154](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L8606-L8628).
+  - **Concentration of Advances / Exposures (`top20_conc_pct`):** [p. 156](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L8762-L8773).
+  - **Gross & Net NPAs (`gnpa_pct`, `nnpa_pct`):** [p. 157](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L8794-L8830) and [p. 160](file:///home/aditya/Desktop/money/agy-work/q/jf4428086c1/docs/539404_SATINCREDITCARENET_AR_FY2016.txt#L8967-L8975).
+
+--stderr--
