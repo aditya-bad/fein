@@ -1,0 +1,18 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) figures for **Bharat Financial Inclusion Limited** (`533228_BHARATFINANCIALINC`) from [533228_BHARATFINANCIALINC_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jf252ade516/docs/533228_BHARATFINANCIALINC_AR_FY2018.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jf252ade516/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018, Standalone)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Section / Source Notes |
+| --- | --- | --- | --- | --- |
+| `gnpa_pct` | `"not in document"` | `%` | — | Overall Gross NPA % is not printed. Note 44(s) (p. 179) prints Gross NPA closing balance (`₹ 211.11 crore`) and Net NPAs to Net Advances (`0.09%`); Note 44(r) (p. 179) prints only sector-wise NPA % (`2.29%` Agriculture & allied, `2.55%` Services); Note 33 (p. 168) prints gross loan portfolio amounts only. |
+| `nnpa_pct` | `0.09` | `%` | 179 | Note 44(s), *Movement of NPAs* (`(i) Net NPAs to Net Advances (%) 0.09%`). Rounded as `0.1%` in Key Highlights (p. 10). |
+| `crar_pct` | `33.17` | `%` | 173 | Note 44(a), *Capital to Risk Assets Ratio ('CRAR')* (`i) CRAR (%) 33.17%`). Rounded as `33.2%` in narrative sections. |
+| `tier1_pct` | `32.64` | `%` | 173 | Note 44(a), printed as **Tier I Capital** (`ii) CRAR – Tier I Capital (%) 32.64%`), not CET1. |
+| `alm_liab_lt1y` | `5230.83` | `INR crore` | 176 | Note 44(h), *Asset Liability Management*: Borrowings buckets ≤ 1 year = `444.90` (≤30/31d) + `496.33` (1–2m) + `567.71` (2–3m) + `1,342.47` (3–6m) + `2,379.42` (6m–1y) = `5,230.83` crore (Deposits and Foreign currency liabilities are `-`). |
+| `alm_assets_lt1y` | `7742.72` | `INR crore` | 176 | Note 44(h), *Asset Liability Management*: Advances (net of NPA provisions) buckets ≤ 1 year = `1,015.77` (≤30/31d) + `1,054.44` (1–2m) + `884.97` (2–3m) + `2,283.64` (3–6m) + `2,503.90` (6m–1y) = `7,742.72` crore (Investments and Foreign currency assets ≤ 1 year are `-`). |
+| `cp_share_pct` | `0.0` | `%` | 148 | Note 9, *Short-term borrowings* (p. 148): `Commercial paper (unsecured)` is `-` (Nil, `₹ 0`) as at 31-Mar-18 (vs. `₹ 7,073,393,328` as at 31-Mar-17). Total borrowings = `₹ 7,616.66 crore` in Note 44(h) (p. 176), reconciling to Balance Sheet/Notes 6, 7, 9 (pp. 125, 139, 147, 148): `₹ 23,858,242,748` + `₹ 46,244,801,569` + `₹ 6,063,516,169` = `₹ 76,166,560,486`. |
+| `top20_conc_pct` | `0.0` | `%` | 178 | Note 44(q), *Concentration of Advances* (p. 178): **top-20 borrowers' share of total advances** = `0.00%` (`₹ 0.57 crore`). Note 44(q) on p. 179 also prints *Concentration of Exposures* (**top-20 borrowers' share of total exposure**) = `0.01%` (`₹ 0.57 crore`). Top-20 depositors is not applicable (non-deposit-taking NBFC-MFI per Note 1, p. 129). |
+
+None of the pages used for extraction were tagged `[OCR]`.
+
+--stderr--
