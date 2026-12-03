@@ -1,0 +1,18 @@
+Extracted the standalone FY2016 (as at 31 March 2016) figures from [533344_PTCINDIAFINANCIALS_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/je61415f6b3/docs/533344_PTCINDIAFINANCIALS_AR_FY2016.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/je61415f6b3/extract.json).
+
+### Summary of Extracted Fields (Standalone, as at 31 March 2016)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | ---: | :--- | :---: | :--- |
+| `gnpa_pct` | **3.40** | `%` | 77 | Note 39, RBI Disclosures XII(d) *Sector-wise NPAs* (report p. 74): `(iii) Corporate borrowers 3.40%` — the sole active lending sector (all other sectors are `-`). Section XIII (p. 78) prints Closing Gross NPAs of ₹29,371.30 lacs without a separate overall GNPA % row; ₹29,371.30 lacs / gross loan book ₹86,340 million (pp. 12, 31) = 3.40%. |
+| `nnpa_pct` | **2.35** | `%` | 78 | Note 39, RBI Disclosures XIII *Movement of NPAs* (report p. 75): `(i) Net NPAs to Net Advances (%) 2.35%`. |
+| `crar_pct` | **21.77** | `%` | 75 | Note 39, RBI Disclosures I *Capital* (report p. 72): `(i) CRAR (%) 21.77%` (also Board's Report item 9, p. 13). |
+| `tier1_pct` | **21.04** | `%` | 75 | Note 39, RBI Disclosures I *Capital* (report p. 72): `(ii) CRAR - Tier I Capital (%) 21.04%` (Tier-1 capital ratio, not CET1; Tier II is 0.73%). |
+| `alm_liab_lt1y` | **200,185.27** | `Rs in lacs` | 76 | Note 39, RBI Disclosures VII *Asset Liability Management* (report p. 73), Liabilities `Total` row buckets ≤1y: `1,037.34 + 47,500.00 + 23,565.31 + 10,996.98 + 1,17,085.64 = 200,185.27` (reconciles to Short-term borrowings ₹140,762.23 lacs [p. 63] + Current maturities of LT borrowings ₹59,423.04 lacs [pp. 61, 63]). |
+| `alm_assets_lt1y` | **50,703.98** | `Rs in lacs` | 76 | Note 39, RBI Disclosures VII *Asset Liability Management* (report p. 73), Assets `Total` row buckets ≤1y: `5,414.08 + 64.67 + 723.09 + 18,478.86 + 26,023.28 = 50,703.98`. |
+| `cp_share_pct` | **0.73** | `%` | 63 / 76 | Printed Commercial Paper = **₹5,000.00 lacs** (Note 8, p. 63 / report p. 60; also Note 39(1)(e), p. 72) ÷ Printed Total Borrowings = **₹6,84,548.62 lacs** (ALM Liabilities Total, p. 76 / report p. 73; also MGT-9 Principal Indebtedness ₹68,454.86 million, p. 39, and sum of LT borrowings ₹484,363.35 + Current maturities ₹59,423.04 + ST borrowings ₹140,762.23 lacs on pp. 53, 61, 63) = `0.7304%`. |
+| `top20_conc_pct` | **50.65** | `%` | 77 | Note 39, RBI Disclosures XII(a) & XII(b) (report p. 74): **Top-20 borrowers' share of total advances** (and identically top-20 borrowers'/customers' share of total exposures: both ₹4,32,010.73 lacs and `50.65%`). Non-deposit taking NBFC (no public deposits). |
+
+All financial and RBI disclosure pages used above are native text (none tagged `[OCR]`).
+
+--stderr--
