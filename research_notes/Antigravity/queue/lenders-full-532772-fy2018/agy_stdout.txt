@@ -1,0 +1,16 @@
+Extracted the FY2018 standalone metrics as at 31 March 2018 from [532772_DCBBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j47904b9d8a/docs/532772_DCBBANK_AR_FY2018.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j47904b9d8a/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018, Standalone)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Section / Basis |
+| :--- | :---: | :---: | :---: | :--- |
+| `gnpa_pct` | **1.79** | `%` | 126 (also 94) | Pillar III Sec. 5(f) `i. Gross NPAs to gross advances (%) 1.79 %`; also Schedule 18 Note 5.7 (p. 94: ₹369.03 cr / ₹20,563.88 cr = 1.79%) |
+| `nnpa_pct` | **0.72** | `%` | 92 (also 126) | Schedule 18 Note 5.1 `(i) Net NPAs to Net Advances (%) 0.72%`; also Pillar III Sec. 5(f) (p. 126) |
+| `crar_pct` | **16.47** | `%` | 87 (also 19, 122, 132) | Schedule 18 Note 1.2 (Basel III) `viii. Total Capital Ratio (CRAR) (%) 16.47%` |
+| `tier1_pct` | **12.72** | `%` | 87 (also 122, 132) | Schedule 18 Note 1.2 (Basel III): both **Tier 1 Capital Ratio** and **CET1 Capital Ratio** are printed as `12.72%` (nil AT1) |
+| `alm_liab_lt1y` | **13,792.99** | `INR crore` | 104 | Schedule 18 Note 9.1 (ALM maturity pattern): Deposits ≤1y (`13,416.87` cr) + Borrowings ≤1y (`376.12` cr) across 8 buckets (`427.03 + 587.18 + 590.09 + 831.68 + 1,382.52 + 1,400.69 + 2,838.82 + 5,734.98`). Memorandum FC Liabilities ≤1y (`199.49` cr) excluded to avoid double-counting Deposits. |
+| `alm_assets_lt1y` | **5,438.02** | `INR crore` | 104 | Schedule 18 Note 9.1 (same table): Loans & Advances ≤1y (`4,001.30` cr) + Investments ≤1y (`1,436.72` cr) across 8 buckets (`216.65 + 276.41 + 241.99 + 245.18 + 697.27 + 539.44 + 1,207.42 + 2,013.66`). Memorandum FC Assets ≤1y (`184.60` cr) excluded. *(For reference, Pillar III Sec. 5(e) on p. 125 covers all balance-sheet assets with ≤1y total = ₹75,842.0 mn / ₹7,584.20 cr.)* |
+| `cp_share_pct` | **not in document** | `null` | `null` | No Commercial Paper borrowing amount is printed. Total Borrowings = ₹19,267,105 thousand (₹1,926.71 cr) on Balance Sheet (p. 73) & Schedule 4 (p. 77). CP appears only on the asset side under Schedule 8 Investments (p. 79, combined with CDs). |
+| `top20_conc_pct` | **6.56** | `%` | 105 | Schedule 18 Note 9.4 **Top-20 borrowers' share of total advances** = `6.56%` (₹1,630.66 cr). Also on p. 105: Note 9.5 top-20 exposures = `6.73%` (₹1,762.48 cr) and Note 9.3 top-20 depositors = `14.87%` (₹3,568.95 cr). |
+
+--stderr--
