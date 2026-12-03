@@ -1,0 +1,63 @@
+{
+  "lender": "532401_VIJAYABANK",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 6.64,
+      "unit": "%",
+      "page": 273,
+      "snippet": "Total (A+B)   90764.73 6027.07   6.64   87691.54 2443.21   2.79",
+      "note": "Standalone as on 31.03.2016 from Schedule 18 (Notes on Accounts), Note 10(xii) 'Sector-Wise advances (Gross)' (PDF page 273, printed page 271): Gross NPAs Rs 6,027.07 crore / Gross Advances Rs 90,764.73 crore = 6.64%. Identically printed as 'Gross NPAs to gross advances 6.64' in Basel III Pillar 3 Table DF-3 (page 298, printed p. 296), Performance Highlights (page 159), Performance at a Glance (page 161), MD & CEO's Message (page 165), and Directors' Report (page 174)."
+    },
+    "nnpa_pct": {
+      "value": 4.81,
+      "unit": "%",
+      "page": 298,
+      "snippet": "(h) NPA Ratios | •   Gross NPAs to gross advances   6.64 | •   Net NPAs to net advances   4.81",
+      "note": "Standalone as on 31.03.2016 from Basel III Pillar 3 Disclosures Table DF-3 (PDF page 298, printed p. 296), and identically printed as 4.81% in Performance Highlights (page 159), Performance at a Glance (page 161), Chairman's Message (page 162), MD & CEO's Message (page 165), and Directors' Report (page 174). Matches Net NPAs Rs 4,276.82 crore / Balance Sheet Net Advances Rs 88,986.96 crore (Schedule 9, page 240/245) = 4.8061% (4.81%). Note: Audited Schedule 18 Note 10(vi)(a) on PDF page 265 (printed p. 263) prints '(i) Net NPAs to Net Advances (%) 4.80' (1 bp difference)."
+    },
+    "crar_pct": {
+      "value": 12.58,
+      "unit": "%",
+      "page": 260,
+      "snippet": "iv)   Total Capital ratio (CRAR) (%)   12.58   11.43",
+      "note": "Standalone Basel III Total Capital Ratio (CRAR) as on 31.03.2016 (including Capital Conservation Buffer of 0.625% of total RWA) from Schedule 18 Note 10(i) 'Capital' (PDF page 260, printed p. 258; also PDF page 259 'Basel III 12.58*', Performance Highlights p. 160, Performance at a Glance p. 161, Directors' Report p. 176, and Basel III Table DF-2 p. 292). Basel II CRAR is printed as 12.90% (pages 176, 259, 292)."
+    },
+    "tier1_pct": {
+      "value": 9.45,
+      "unit": "%",
+      "page": 260,
+      "snippet": "ii)   Tier 1 capital ratio (%)   9.45   8.24",
+      "note": "Tier 1 capital ratio (%) under Basel III (including Capital Conservation Buffer of 0.625%) as on 31.03.2016 from Schedule 18 Note 10(i) (PDF page 260, printed p. 258; also PDF page 259 'CRAR – Tier I Capital (%) Basel III 9.45*', Directors' Report p. 176, and Basel III Table DF-2 p. 292). Common Equity Tier 1 (CET1) ratio under Basel III is also separately printed as 8.31% (pages 176, 260, 292). Basel II Tier I Capital ratio is printed as 9.47% (pages 259, 292)."
+    },
+    "alm_liab_lt1y": {
+      "value": 86038.61,
+      "unit": "INR crore",
+      "page": 269,
+      "snippet": "Deposits   388.10   2071.26   2010.67   2978.59 18895.58 20860.49 32352.36 ... 125440.72 | Borrowings**   0.00   5345.50   886.00   0.00   0.00   250.06   0.00 ... 10300.57",
+      "note": "Sum of Deposits and Borrowings maturing within 1 year (7 buckets: 1 day through Over 6 months to 1 year) from Schedule 18 Note 10(vii) 'Asset Liability Management : Maturity pattern of certain items of assets and liabilities' (PDF page 269, printed p. 267), unit Rs in crore. Deposits <=1y = 388.10 + 2071.26 + 2010.67 + 2978.59 + 18895.58 + 20860.49 + 32352.36 = 79,557.05 crore; Borrowings** <=1y = 0.00 + 5345.50 + 886.00 + 0.00 + 0.00 + 250.06 + 0.00 = 6,481.56 crore. Combined per-bucket totals (Deposits + Borrowings): 1 day = 388.10; 2-7 days = 7,416.76; 8-14 days = 2,896.67; 15-28 days = 2,978.59; 29 days to 3 months = 18,895.58; Over 3 months to 6 months = 21,110.55; Over 6 months to 1 year = 32,352.36; Total = 86,038.61 crore. Foreign Currency Liabilities <=1y = 488.45 crore (373.98 + 2.72 + 2.42 + 3.13 + 17.69 + 22.50 + 66.01; total row 727.10 crore) is excluded to avoid double-counting because Deposits (125,440.72 crore) and Borrowings (10,300.57 crore) already equal 100% of Balance Sheet Schedules 3 and 4 (p. 240); including Foreign Currency Liabilities would give 86,527.06 crore."
+    },
+    "alm_assets_lt1y": {
+      "value": 19397.93,
+      "unit": "INR crore",
+      "page": 269,
+      "snippet": "Advances*   700.97   154.11   245.00   660.93   5189.21   4366.80   6282.40 ... 88986.96 | Investments*   232.11   206.14   84.21   224.46   103.71   724.48   223.40 ... 41842.49",
+      "note": "Sum of Advances* and Investments* maturing within 1 year (7 buckets: 1 day through Over 6 months to 1 year) from Schedule 18 Note 10(vii) (PDF page 269, printed p. 267; identical asset buckets also printed in Basel III Table DF-3(e) on PDF page 297, printed p. 295), unit Rs in crore. Advances* <=1y = 700.97 + 154.11 + 245.00 + 660.93 + 5189.21 + 4366.80 + 6282.40 = 17,599.42 crore; Investments* <=1y = 232.11 + 206.14 + 84.21 + 224.46 + 103.71 + 724.48 + 223.40 = 1,798.51 crore. Combined per-bucket totals (Advances + Investments): 1 day = 933.08; 2-7 days = 360.25; 8-14 days = 329.21; 15-28 days = 885.39; 29 days to 3 months = 5,292.92; Over 3 months to 6 months = 5,091.28; Over 6 months to 1 year = 6,505.80; Total = 19,397.93 crore. Foreign Currency Assets <=1y = 659.03 crore (12.43 + 217.30 + 15.53 + 24.83 + 279.54 + 82.07 + 27.33; total row 727.10 crore) is excluded to avoid double-counting because Advances (88,986.96 crore) and Investments (41,842.49 crore) already equal 100% of Balance Sheet Schedules 9 and 8 (p. 240); including Foreign Currency Assets would give 20,056.96 crore."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": 244,
+      "snippet": "SCHEDULE - 4 : BORROWINGS | I. BORROWINGS IN INDIA: iii) Other Institutions & Agencies 6350 57 18; iv) Sub-ordinated Debts - Bonds ... II. BORROWINGS OUTSIDE INDIA 0 | TOTAL 10300 57 18 [` 000's omitted]",
+      "note": "No commercial paper borrowing amount is printed in the report (commercial paper is only mentioned on page 245 under Schedule 8 Investments 'vi) Others (Commercial Paper, Units of Mutual Funds, Venture Capital Funds etc.)' as an investment asset, and on page 286 in LCR HQLA definitions). Total Borrowings as on 31.03.2016 are printed as Rs 10,300,57,18 thousand (Rs 10,300.57 crore) on Balance Sheet (PDF page 240, printed p. 238) and Schedule 4 (PDF page 244, printed p. 242), and as Rs 103,005.72 million in Table DF-12 (PDF page 313, printed p. 311), comprising Borrowings from other institutions & agencies (Rs 1,488.80 million), Repo (Rs 62,016.92 million), Tier II Bonds (Rs 29,500.00 million), and Additional Tier I Bonds (Rs 10,000.00 million). Because no CP borrowing figure is printed, cp_share_pct is marked 'not in document'."
+    },
+    "top20_conc_pct": {
+      "value": 17.08,
+      "unit": "%",
+      "page": 272,
+      "snippet": "Total Advances of twenty largest borrowers   15504.66   16425.22 | Percentage of Advances to twenty largest borrowers to Total Advances of the bank   17.08%   18.73%",
+      "note": "Top-20 borrowers' share of total advances as on 31.03.2016 from Schedule 18 Note 10(xi)(b) 'Concentration of Advances' (PDF page 272, printed p. 270): Rs 15,504.66 crore (17.08% of total advances). The same page also prints: Note 10(xi)(c) 'Concentration of Exposures' — top-20 borrowers/customers' exposure Rs 15,806.74 crore, 14.97% of total exposure; and Note 10(xi)(a) 'Concentration of Deposits' — top-20 depositors' deposits Rs 21,579.98 crore, 17.20% of total deposits."
+    }
+  },
+  "notes": "All figures are standalone as on 31 March 2016; Vijaya Bank has no subsidiaries (confirmed on page 292, Table DF-2: 'Not applicable, as our Bank has no subsidiary', and page 198, Business Responsibility Report). PDF page numbers ('=== PAGE n ===') are reported in 'page' (pages 1-154 are the Hindi section and pages 155+ are the English section; printed page numbers in the English financial statements are offset by 2-3 pages from PDF page numbers and are noted in each field's 'note'). No pages in the file are tagged [OCR]. Note the minor 1 bp discrepancy in printed Net NPA %: 4.81% is printed in six places including Basel III Table DF-3 (p. 298), Performance Highlights (p. 159), Performance at a Glance (p. 161), Chairman's Message (p. 162), MD & CEO's Message (p. 165), and Directors' Report (p. 174) and matches Net NPAs / Balance Sheet Net Advances (4276.82 / 88986.96 = 4.8061%), whereas Audited Schedule 18 Note 10(vi)(a) (p. 265) prints 4.80%."
+}
