@@ -1,0 +1,14 @@
+Extracted the standalone FY2016 (as at 31 March 2016) values from [535322_REPCOHOMEFINANCE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j46693c246f/docs/535322_REPCOHOMEFINANCE_AR_FY2016.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j46693c246f/extract.json).
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Summary / Source |
+| :--- | :---: | :---: | :---: | :--- |
+| `gnpa_pct` | `1.31` | `%` | 20 | Directors' Report (report p. 18): gross NPA Rs. 100.87 crore, `1.31%` of total loans outstanding (also pp. 9, 15). |
+| `nnpa_pct` | `0.48` | `%` | 20 | Directors' Report (report p. 18): Net NPA `0.48%` (also p. 15: `0.48%`, Rs. 36.8 crore). |
+| `crar_pct` | `20.77` | `%` | 83 | Standalone Note 21(xvi)(a) (report p. 81): `CRAR (%) = 20.77` (also pp. 9, 15, 20). |
+| `tier1_pct` | `20.77` | `%` | 83 | Standalone Note 21(xvi)(a) (report p. 81): printed as **Tier I Capital (%)** `20.77` (Tier II is `--`). |
+| `alm_liab_lt1y` | `1512.74` | `Rs. crore` | 83 | Standalone Note 21(xvi)(iii) ALM table (report p. 81): Banks/NHB `589.50 + 150.56 + 81.66 + 255.93 + 435.09` + Market Borrowings `0` = `1,512.74` (matches Note 21(xix) Upto 1 Year total on p. 84). |
+| `alm_assets_lt1y` | `499.32` | `Rs. crore` | 83 | Standalone Note 21(xvi)(iii) ALM table (report p. 81): Advances (Gross) `62.54 + 38.03 + 38.38 + 117.16 + 243.21` + Investments `0` = `499.32`. |
+| `cp_share_pct` | `0` | `%` | 14 | MD&A Borrowing Profile (p. 14): `CPs: 0 (0%)` of `Total: Rs. 6,538 crore` (text: `Rs. 6,537.9 Crs`); confirmed by standalone Note 6 (p. 70), Note 6(iv) (p. 71), Directors' Report (p. 21: `NIL`), and Note 21(xix) (p. 84: CP `--`, Total borrowings `Rs. 6,537.92 crore`). |
+| `top20_conc_pct` | `not in document` | `null` | `null` | Neither top-20 borrowers' concentration nor top-20 depositors' concentration is printed (no public deposits accepted per pp. 21 & 60; NHB disclosures on p. 83 follow the 2010 circular). |
+
+--stderr--

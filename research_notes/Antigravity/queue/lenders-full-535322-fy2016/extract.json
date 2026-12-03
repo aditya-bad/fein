@@ -1,0 +1,63 @@
+{
+  "lender": "535322_REPCOHOMEFINANCE",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 1.31,
+      "unit": "%",
+      "page": 20,
+      "snippet": "As of 31 March 2016, the gross NPA of the Company was Rs.100.87crore (previous year Rs.79.12 crore) constituting 1.31% (previous year 1.32%) of the total loans outstanding.",
+      "note": "Standalone, as at 31 March 2016 (Directors' Report, file page 20 / report page 18). Also printed as 1.31% on page 9 (Chairman's Statement) and page 15 (MD&A: 'Gross NPAs stood at 1.31% (Rs 100.9 Crore) as on 31st March 2016'), and rounded to 1.3% in highlights tables on pages 4 and 16. Consistent with standalone Note 21(vi) on page 79 (Sub-standard Rs. 61.29 crore + Doubtful Rs. 39.58 crore = Rs. 100.87 crore over Total Loans Rs. 7,691.19 crore)."
+    },
+    "nnpa_pct": {
+      "value": 0.48,
+      "unit": "%",
+      "page": 20,
+      "snippet": "Net NPA of the Company as at March 31, 2016 was 0.48% as against 0.50% in the corresponding period the previous year.",
+      "note": "Standalone, as at 31 March 2016 (Directors' Report, file page 20 / report page 18). Also printed on page 15 (MD&A: 'while Net NPAs improved to 0.48% (Rs 36.8 Crore) as compared to 0.50% (Rs 29.8 Crore) in the previous year') and rounded to 0.5% in highlights tables on pages 4 and 16."
+    },
+    "crar_pct": {
+      "value": 20.77,
+      "unit": "%",
+      "page": 83,
+      "snippet": "a) Capital to Risk Assets Ratio (CRAR) (As certified by the Management) | Items | As on 31-03-2016 | As on 31-03-2015 | i) CRAR (%) | 20.77 | 20.26",
+      "note": "Standalone audited financial statements, Note 21(xvi)(a) (file page 83 / report page 81). Also printed as 20.77% on page 9 (Chairman's Statement), page 15 (MD&A), page 20 (Directors' Report), and page 109 (Consolidated Note 21(xvi)(a)), and rounded to 20.8% on pages 4 and 16."
+    },
+    "tier1_pct": {
+      "value": 20.77,
+      "unit": "%",
+      "page": 83,
+      "snippet": "ii) CRAR – Tier I Capital (%) | 20.77 | 20.26; iii) CRAR – Tier II Capital (%) | -- | --",
+      "note": "Printed specifically as Tier I Capital (%) (not CET1 %), standalone Note 21(xvi)(a) (file page 83 / report page 81). Also stated on page 15 ('20.77% consisting entirely of Tier-1 capital') and page 20 ('This consisted entirely of Tier 1 capital'). Tier II Capital is nil ('--')."
+    },
+    "alm_liab_lt1y": {
+      "value": 1512.74,
+      "unit": "Rs. crore",
+      "page": 83,
+      "snippet": "iii) Asset Liability Management: Maturity pattern of certain items of assets and liabilities (As certified by the Management) (Rs. in crore) | Liabilities | Borrowings from Banks / NHB: 589.50 (1day to 30-31 days), 150.56 (Over one month to 2 months), 81.66 (Over 2 months up to 3 months), 255.93 (Over 3 months up to 6 months), 435.09 (Over 6 months to 1 year) | Market Borrowings: –, –, –, –, –",
+      "note": "Standalone Note 21(xvi)(iii) (file page 83 / report page 81). Sum of the five <=1 year maturity buckets for all listed ALM liabilities: Borrowings from Banks / NHB (589.50 + 150.56 + 81.66 + 255.93 + 435.09 = 1,512.74 Rs. crore) + Market Borrowings (0 + 0 + 0 + 0 + 0 = 0 Rs. crore) = 1,512.74 Rs. crore. Cross-checks exactly with Note 21(xix) on page 84 ('Total | Upto 1 Year: 1,512.74' Rs. crore) and Balance Sheet Short Term Borrowings (Note 6, Rs. 497.04 crore) + Current Maturities of Long Term Borrowings (Note 7, Rs. 1,015.70 crore)."
+    },
+    "alm_assets_lt1y": {
+      "value": 499.32,
+      "unit": "Rs. crore",
+      "page": 83,
+      "snippet": "Advances (Gross): 62.54 (1day to 30-31 days), 38.03 (Over one month to 2 months), 38.38 (Over 2 months up to 3 months), 117.16 (Over 3 months up to 6 months), 243.21 (Over 6 months to 1 year) | Investments: --, --, --, --, --",
+      "note": "Standalone Note 21(xvi)(iii) (file page 83 / report page 81). Sum of the five <=1 year maturity buckets for all listed ALM assets: Advances (Gross) (62.54 + 38.03 + 38.38 + 117.16 + 243.21 = 499.32 Rs. crore) + Investments (0 + 0 + 0 + 0 + 0 = 0 Rs. crore; all Rs. 12.40 crore is in 'Over 10 years') = 499.32 Rs. crore."
+    },
+    "cp_share_pct": {
+      "value": 0,
+      "unit": "%",
+      "page": 14,
+      "snippet": "Borrowing Profile | Source (Rs. Crs) | Rs. Crs | % ... CPs | 0 | 0% | Total | 6,538 | 100%",
+      "note": "Printed directly as 0% (CPs Rs. 0 crore out of Total borrowings Rs. 6,538 crore; text on page 14 also states Rs. 6,537.9 Crs) in the MD&A Borrowing Profile table on file page 14 (report page 12). Confirmed by standalone audited notes as at 31 March 2016: Commercial Paper outstanding = Rs. Nil ('--' / '-') on page 70 (Note 6 Short Term Borrowings, vs Rs. 60,00,00,000 in FY15), page 71 (Note 6(iv) Maturity Profile of Unsecured Commercial Paper: 'Nil'), page 84 (Note 21(xix): 'Commercial Paper: --'), and page 21 (Directors' Report: 'After repayments on maturity, the net amount outstanding as at 31st March 2016, was NIL. (Previous year Rs.60.00 crore).'); Total borrowings = Rs. 6,537.92 crore on page 84 (Note 21(xix), matching Balance Sheet Long Term Borrowings Rs. 5,025.18 crore on page 64/68 + Short Term Borrowings Rs. 497.04 crore on page 64/70 + Current Maturities of Long Term Borrowings Rs. 1,015.70 crore on page 71 = Rs. 6,537.92 crore)."
+    },
+    "top20_conc_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "Neither top-20 borrowers' share of total advances/exposure nor top-20 depositors' share of deposits is printed anywhere in the FY2016 annual report. NHB disclosures in standalone Note 21(xvi) (page 83) are given under NHB Circular No. NHB/ND/DRS/Pol-No.35/2010-11 dt. October 11, 2010 (covering CRAR, Exposure to Real Estate Sector, and ALM Maturity Pattern only). Furthermore, the Company did not accept public deposits during FY2015-16 (Directors' Report page 21 / report page 19: 'The Company has not accepted deposits from the public during the financial year 2015-16.'; Auditors' Report CARO item 5, page 60 / report page 58: 'The Company has not accepted any deposits from the public.')."
+    }
+  },
+  "notes": "All extracted values are standalone figures as at 31 March 2016 from Repco Home Finance Limited Annual Report 2015-16 (docs/535322_REPCOHOMEFINANCE_AR_FY2016.txt). Page numbers in the 'page' field refer to the '=== PAGE n ===' markers in the text file; printed report page numbers (offset by 2) are noted in each field's note. No pages in the text file were tagged [OCR]."
+}
