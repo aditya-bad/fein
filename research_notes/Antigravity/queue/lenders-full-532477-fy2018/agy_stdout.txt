@@ -1,0 +1,18 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) metrics from [532477_UNIONBANKOFINDIA_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jd66bd19d58/docs/532477_UNIONBANKOFINDIA_AR_FY2018.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jd66bd19d58/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | PDF Page | Source / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | **15.73** | `%` | 62 | Directors' Report Exhibit 6 (PDF p. 62; also Hindi Directors' Report §7.1 & Chart 6 on PDF p. 57). *(Note: Schedule 18 Note 24 Sector-wise Advances on PDF pp. 215 & 172 separately prints `15.72%` on ₹3,14,108.08 crore total advances.)* |
+| `nnpa_pct` | **8.42** | `%` | 62 | Directors' Report Exhibit 7 (PDF p. 62); confirmed in audited Standalone Schedule 18 Note 4.1 (Hindi PDF p. 158; English PDF p. 201 has digits dropped by font encoding). |
+| `crar_pct` | **11.50** | `%` | 18 | Highlights for FY 2017-18 (PDF p. 18), Key Financial Indicators (PDF p. 28), Directors' Report Table 4 (PDF p. 58), and Standalone Schedule 18 Note 1.1 (PDF p. 154). |
+| `tier1_pct` | **9.07** | `%` | 28 | **Tier-1 Capital Ratio (Basel III)** in Key Financial Indicators (PDF p. 28), Directors' Report Table 4 (PDF p. 58), and Standalone Schedule 18 Note 1.1 (PDF p. 154). *(CET1 % is separately printed as **7.60%** on PDF pp. 18, 58, 154.)* |
+| `alm_liab_lt1y` | **172,376.09** | `Rs crore` | 162 | Standalone Schedule 18 Note 6 Maturity Pattern (Hindi PDF p. 162; English labels on PDF p. 205). Sum of **Deposits** (`149,465.30`) + **Borrowings** (`22,910.79`) across the 8 buckets ≤ 1 year: Next day `2,974.14`, 2–7d `11,111.28`, 8–14d `11,431.16`, 15–30d `8,152.60`, 31d–2m `15,326.50`, 2–3m `26,728.85`, 3–6m `41,903.52`, 6m–1y `54,748.04`. *(Excludes Foreign Currency Liabilities memo column of `32,455.70` ≤ 1y to avoid double-counting.)* |
+| `alm_assets_lt1y` | **108,254.59** | `Rs crore` | 162 | Same table (PDF p. 162). Sum of **Advances** (`89,284.31`) + **Investments/Securities** (`18,970.28`) across the 8 buckets ≤ 1 year: Next day `5,384.12`, 2–7d `10,090.86`, 8–14d `4,803.45`, 15–30d `15,529.76`, 31d–2m `6,156.64`, 2–3m `11,573.87`, 3–6m `15,909.69`, 6m–1y `38,806.20`. *(Excludes Foreign Currency Assets memo column of `38,150.04` ≤ 1y to avoid double-counting.)* |
+| `cp_share_pct` | **not in document** | `%` | 144 | No Commercial Paper borrowing amount is printed in Schedule 4 or elsewhere (CP appears only on the asset side under Schedule 8 Investments, Schedule 17 policies, and Note 35 LCR HQLA). Printed standalone Total Borrowings = **₹4,56,80,76,81 thousand** (₹45,680.77 crore) on Balance Sheet (PDF p. 141) and Schedule 4 (PDF p. 144). |
+| `top20_conc_pct` | **6.83** | `%` | 171 | **Top-20 borrowers' share of total advances** (₹20,243.03 crore) in Standalone Schedule 18 Note 23.2 (Hindi PDF p. 171; English labels on PDF p. 214). Same page also prints **Top-20 borrowers' share of total exposures = 12.69%** (Note 23.3, ₹61,360.94 crore / ₹4,83,483.38 crore) and **Top-20 depositors' share of total deposits = 9.46%** (Note 23.1, ₹38,499.84 crore). |
+
+> **Encoding Note:** In [532477_UNIONBANKOFINDIA_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jd66bd19d58/docs/532477_UNIONBANKOFINDIA_AR_FY2018.txt), the English Standalone Financial Statements & Schedule 18 (PDF pages 184–220) have a PDF font-encoding issue that drops digits as spaces; all corresponding audited figures are preserved intact in the parallel Hindi Standalone Financial Statements & Schedule 18 (PDF pages 141–177) and were cross-verified against the English table headers/row structures.
+
+--stderr--
