@@ -1,0 +1,63 @@
+{
+  "lender": "533295_PUNJABSINDBANK",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 11.19,
+      "unit": "%",
+      "page": 266,
+      "snippet": "Total (A+B)   69738.79   7801.64   11.19%   60263.08   6297.59   10.45%",
+      "note": "Standalone as on 31.03.2018 from Audited Schedule 18 Note 11.7 'Sector Wise NPAs' (PDF page 266 / report page 263; column 'Percentage of Gross NPAs to Total Advances in that sector', Total Gross Advances Rs. 69,738.79 crore, Gross NPAs Rs. 7,801.64 crore; Gross NPAs closing balance Rs. 7,801.65 crore in Note 5.1 p. 234 & Note 11.8 p. 266). Also printed as 'Gross NPAs to Gross advances: 11.19%' in Directors' Report (p. 24) and unaudited Pillar 3 disclosures (pp. 128, 152)."
+    },
+    "nnpa_pct": {
+      "value": 6.93,
+      "unit": "%",
+      "page": 234,
+      "snippet": "(i) EĞƚ EW Ɛ ƚŽ EĞƚ  ĚǀĂŶĐĞƐ ;йͿ   6.93   7.51 [reads: (i) Net NPAs to Net Advances (%) 6.93 7.51]",
+      "note": "Standalone as on 31.03.2018 from Audited Schedule 18 Note 5.1 'Non-Performing Assets' (PDF page 234 / report page 231; Net NPAs closing balance Rs. 4,607.87 crore). Label text uses custom PDF font encoding in text extraction while the printed number '6.93' is plain ASCII (confirmed by Hindi table on p. 233 and Highlights p. 5, Directors' Report p. 24, Pillar 3 pp. 128, 152)."
+    },
+    "crar_pct": {
+      "value": 11.25,
+      "unit": "%",
+      "page": 228,
+      "snippet": "(viii) dŽƚĂů  ĂƉŝƚĂů ƌĂƟŽ ; Z ZͿ ; ĂƐĞůͲ///Ϳ   11.25%   11.05% [reads: (viii) Total Capital ratio (CRAR) (Basel-III) 11.25% 11.05%]",
+      "note": "Standalone Basel-III Total CRAR as on 31.03.2018 from Audited Schedule 18 Note 3.2 'Capital to Risk-Weighted Asset Ratio (CRAR)' (PDF page 228 / report page 225; also printed in Highlights p. 5, Directors' Report p. 20, and Pillar 3 Table DF-11 p. 170). Basel-II Total CRAR is also printed in the same table on p. 228 as 11.27% (item (iii): 'Total CRAR (Basel-II) 11.27% 11.57%')."
+    },
+    "tier1_pct": {
+      "value": 9.85,
+      "unit": "%",
+      "page": 228,
+      "snippet": "(vi)  Z Z ʹ dŝĞƌ / ĐĂƉŝƚĂů ƌĂƟŽ ; ĂƐĞůͲ///Ϳ   9.85%   9.14% [reads: (vi) CRAR - Tier I capital ratio (Basel-III) 9.85% 9.14%]",
+      "note": "Tier-1 % (Basel-III), standalone as on 31.03.2018, from Audited Schedule 18 Note 3.2 (PDF page 228 / report page 225; also Pillar 3 Table DF-11 line 62, p. 170). Also printed in the same table on p. 228: Common Equity Tier I (CET1) capital ratio (Basel-III) = 8.37% (item iv), Additional Tier I (AT-I) capital ratio (Basel-III) = 1.48% (item v), and CRAR - Tier I capital (Basel-II) = 8.87% (item i)."
+    },
+    "alm_liab_lt1y": {
+      "value": 64895.85,
+      "unit": "Rs. crore",
+      "page": 242,
+      "snippet": "7. Asset Liability Management - Maturity Pattern of Assets and Liabilities as on 31.03.2018 (Rupees in crore): 1 day: Deposits 861.67, Borrowings Excl. Bonds 0.00; 2-7 days: 2819.51, 99.98; 8-14 days: 2227.50, 750.00; 15-30 days: 3803.22, 0.00; 31 days to 2 months: 6846.20, 0.00; Over 2m & upto 3m: 6258.80, 0.00; Over 3m & up to 6m: 11149.23, 19.00; Over 6m & up to 1y: 30060.74, 0.00",
+      "note": "Sum of Deposits + Borrowings Excl. Bonds maturing within 1 year (first 8 buckets) from Audited Schedule 18 Note 7 (PDF page 242 / report page 239; unit: Rs. crore). Bucket totals added — Deposits <=1y: 861.67 + 2819.51 + 2227.50 + 3803.22 + 6846.20 + 6258.80 + 11149.23 + 30060.74 = 64,026.87 Rs. crore; Borrowings Excl. Bonds <=1y: 0.00 + 99.98 + 750.00 + 0.00 + 0.00 + 0.00 + 19.00 + 0.00 = 868.98 Rs. crore; Combined (Deposits + Borrowings Excl. Bonds) <=1y = 64,895.85 Rs. crore (per bucket: 1d 861.67, 2-7d 2919.49, 8-14d 2977.50, 15-30d 3803.22, 31d-2m 6846.20, 2-3m 6258.80, 3-6m 11168.23, 6m-1y 30060.74). Foreign Currency Liabilities column (<=1y: 24.46 + 0.25 + 2.36 + 3.13 + 14.53 + 21.61 + 28.37 + 56.90 = 151.61 Rs. crore; total 383.69 Rs. crore) is excluded from the primary sum to avoid double-counting FC deposits already included in Schedule 3 Deposits (total 101,726.17 Rs. crore); if added, total <=1y liabilities = 65,047.46 Rs. crore. Excluded AT-1/Subordinated Bonds (Rs. 2,675 crore) have no maturities within 1 year (Table DF-13 p. 174)."
+    },
+    "alm_assets_lt1y": {
+      "value": 17328.5,
+      "unit": "Rs. crore",
+      "page": 242,
+      "snippet": "7. Asset Liability Management - Maturity Pattern of Assets and Liabilities as on 31.03.2018 (Rupees in crore): 1 day: Loans & Advances 1802.32, Investments 0.00; 2-7 days: 847.95, 268.43; 8-14 days: 329.85, 68.07; 15-30 days: 1454.82, 2.45; 31 days to 2 months: 1360.19, 344.57; Over 2m & upto 3m: 635.15, 115.98; Over 3m & up to 6m: 2965.57, 1583.00; Over 6m & up to 1y: 3008.52, 2541.63",
+      "note": "Sum of Loans & Advances + Investments maturing within 1 year (first 8 buckets) from Audited Schedule 18 Note 7 (PDF page 242 / report page 239; unit: Rs. crore). Bucket totals added — Loans & Advances <=1y: 1802.32 + 847.95 + 329.85 + 1454.82 + 1360.19 + 635.15 + 2965.57 + 3008.52 = 12,404.37 Rs. crore; Investments <=1y: 0.00 + 268.43 + 68.07 + 2.45 + 344.57 + 115.98 + 1583.00 + 2541.63 = 4,924.13 Rs. crore; Combined (Loans & Advances + Investments) <=1y = 17,328.50 Rs. crore (per bucket: 1d 1802.32, 2-7d 1116.38, 8-14d 397.92, 15-30d 1457.27, 31d-2m 1704.76, 2-3m 751.13, 3-6m 4548.57, 6m-1y 5550.15). Foreign Currency Assets column (<=1y: 192.08 + 20.43 + 17.36 + 69.98 + 69.94 + 82.14 + 74.46 + 0.00 = 526.39 Rs. crore; total 646.18 Rs. crore) is excluded from the primary sum to avoid double-counting FC advances already included in Schedule 9 Advances (total 66,569.45 Rs. crore); if added, total <=1y assets = 17,854.89 Rs. crore."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "SCHEDULE 4 - BORROWINGS (000'S OMITTED) AS ON 31.03.18: I. Borrowings in India: i) Reserve Bank of India 7500000; ii) Other Banks 0; iii) Other institutions & agencies 2579849; iv) Additional Tier - I Bonds 10000000; v) Subordinated Debt 16750000; II. Borrowings outside India 0; TOTAL [I & II] 36829849",
+      "note": "Commercial Paper borrowing amount: not in document (Punjab & Sind Bank is a scheduled commercial bank; Schedule 4 - Borrowings on PDF page 206 / report page 203 lists no Commercial Paper borrowings). Total Borrowings as on 31.03.2018: Rs. 36,829,849 thousand (Rs. 3,682.98 crore), printed on Balance Sheet (PDF page 200 / report page 197) and Schedule 4 (PDF page 206 / report page 203). Note: 'Commercial Paper/CD/Securitised Receipts' of Rs. 23,076,728 thousand on PDF page 210 (Schedule 8 - Investments) is an investment asset held by the bank, not borrowings."
+    },
+    "top20_conc_pct": {
+      "value": 26.1,
+      "unit": "%",
+      "page": 264,
+      "snippet": "11.6.2 Concentration of Advances (Rupees. In crore) 31.03.2018: Total Advances to twenty largest borrowers 18200.94; Percentage of Advances to twenty largest borrowers to Total Advances 26.10%",
+      "note": "Top-20 borrowers' share of total advances (26.10%, Rs. 18,200.94 crore) as on 31.03.2018 from Audited Schedule 18 Note 11.6.2 (PDF page 264 / report page 261; label uses custom PDF font encoding in text dump while numeric '26.10%' is plain ASCII). Also printed on the same PDF page 264: Note 11.6.3 top-20 borrowers'/customers' share of total exposure = 20.19% (Rs. 18,122.64 crore), and Note 11.6.1 top-20 depositors' share of total deposits = 26.16% (Rs. 26,608.29 crore)."
+    }
+  },
+  "notes": "All extracted figures are standalone as at 31 March 2018 from the Audited Financial Statements (Schedules 1-18) of Punjab & Sind Bank Annual Report 2017-18 (no consolidated financial statements exist; Table DF-12 on p. 170 confirms financial statement balance sheet equals regulatory balance sheet). Page numbers reported in 'page' fields are PDF page numbers marked by '=== PAGE n ===' in docs/533295_PUNJABSINDBANK_AR_FY2018.txt; printed report page numbers (offset by -3 in the financial statements section) are noted in each field's note. Some English headings/text in the PDF text dump contain custom-font character substitutions, while numeric tables in Schedule 18 are clean ASCII and cross-verified against the parallel Hindi pages and Pillar 3 disclosures."
+}

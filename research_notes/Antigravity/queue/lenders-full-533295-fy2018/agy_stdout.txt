@@ -1,0 +1,16 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) values from [533295_PUNJABSINDBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jc9c3ee98b2/docs/533295_PUNJABSINDBANK_AR_FY2018.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jc9c3ee98b2/extract.json).
+
+### Summary of Extracted Values (PDF `=== PAGE n ===` numbers)
+
+| Field | Value | Unit | Page | Source / Details |
+| :--- | :--- | :--- | :--- | :--- |
+| `gnpa_pct` | `11.19` | `%` | 266 | Schedule 18 Note 11.7 *Sector Wise NPAs* (Gross NPAs `7801.64` / Total Advances `69738.79` Rs. cr = `11.19%`; also printed as `11.19%` on pp. 24, 128, 152) |
+| `nnpa_pct` | `6.93` | `%` | 234 | Schedule 18 Note 5.1(i) *Net NPAs to Net Advances (%)* (`6.93`; also printed on pp. 5, 24, 128, 152) |
+| `crar_pct` | `11.25` | `%` | 228 | Schedule 18 Note 3.2(viii) *Total Capital ratio (CRAR) (Basel-III)* (`11.25%`; Basel-II Total CRAR is `11.27%` in item (iii) on the same page) |
+| `tier1_pct` | `9.85` | `%` | 228 | Schedule 18 Note 3.2(vi) *CRAR - Tier I capital ratio (Basel-III)* (`9.85%`; CET1 Basel-III = `8.37%`, AT-I = `1.48%`, Tier I Basel-II = `8.87%` on the same page) |
+| `alm_liab_lt1y` | `64895.85` | `Rs. crore` | 242 | Schedule 18 Note 7 *Maturity Pattern of Assets and Liabilities*: sum of `<=1y` buckets (1d to 6m–1y) for Deposits (`64,026.87`) + Borrowings Excl. Bonds (`868.98`). Excludes Foreign Currency Liabilities memo column (`151.61` Rs. cr `<=1y`; combined `65,047.46` Rs. cr if added). |
+| `alm_assets_lt1y` | `17328.5` | `Rs. crore` | 242 | Schedule 18 Note 7 *Maturity Pattern of Assets and Liabilities*: sum of `<=1y` buckets (1d to 6m–1y) for Loans & Advances (`12,404.37`) + Investments (`4,924.13`). Excludes Foreign Currency Assets memo column (`526.39` Rs. cr `<=1y`; combined `17,854.89` Rs. cr if added). |
+| `cp_share_pct` | `not in document` | `null` | `null` | No Commercial Paper borrowings printed in Schedule 4 (p. 206). Total Borrowings = Rs. `36,829,849` thousand (Rs. `3,682.98` crore) on Balance Sheet (p. 200) and Schedule 4 (p. 206). (`Commercial Paper/CD/Securitised Receipts` of Rs. `23,076,728` thousand on p. 210 is under Schedule 8 *Investments*, an asset.) |
+| `top20_conc_pct` | `26.1` | `%` | 264 | Schedule 18 Note 11.6.2 *Concentration of Advances*: top-20 borrowers' share of total advances = `26.10%` (Rs. `18,200.94` crore). Also printed on p. 264: top-20 borrowers'/customers' share of total exposure = `20.19%` (Note 11.6.3) and top-20 depositors' share of total deposits = `26.16%` (Note 11.6.1). |
+
+--stderr--
