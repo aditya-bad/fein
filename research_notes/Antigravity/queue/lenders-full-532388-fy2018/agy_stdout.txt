@@ -1,0 +1,16 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) metrics for Indian Overseas Bank from [532388_INDIANOVERSEASBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j2c09f59c06/docs/532388_INDIANOVERSEASBANK_AR_FY2018.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j2c09f59c06/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Notes |
+| --- | ---: | --- | ---: | --- |
+| `gnpa_pct` | `25.28` | `%` | 214 | Pillar III Table DF-3 (`Gross NPAs to gross advances 25.28%`); also printed on p. 8 and p. 184 (Note 18.1.5: Rs. 38,180.15 cr / Rs. 1,50,999.29 cr). |
+| `nnpa_pct` | `15.33` | `%` | 154 | Note 12.1.1 (`Net NPAs to Net Advances (%) 15.33%`); also on p. 8 and p. 214. |
+| `crar_pct` | `9.25` | `%` | 144 | Note 9 (`Total Capital Ratio (CRAR) 9.25%`); also on p. 8, p. 210, and p. 234. |
+| `tier1_pct` | `7.17` | `%` | 144 | **Tier-1 Capital Ratio (Tier I CRAR)** in Note 9 (also p. 210, p. 234). CET1 Ratio is separately printed as `6.39%` on the same pages. |
+| `alm_liab_lt1y` | `113251.27` | `Rs. in Crore` | 164 | Note 14 ALM table (sum of Deposits `108890.19` + Borrowings `4361.08` across the 8 buckets up to 1 year; excludes FC Liabilities `21737.35` to avoid double-counting global totals). |
+| `alm_assets_lt1y` | `129140.55` | `Rs. in Crore` | 164 | Same Note 14 ALM table (sum of Gross Advances `93575.27` + Gross Investments `35565.28` across the 8 buckets up to 1 year; excludes FC Assets `22534.17` to avoid double-counting). |
+| `cp_share_pct` | `"not in document"` | `%` | 125 | No commercial paper borrowing is printed. Total Borrowings is Rs. `9228 08 11` thousand (Rs. `9,228.08` crore) on p. 119 (Balance Sheet), p. 125 (Schedule 4), and p. 240 (Pillar III). CP appears only under Investments (asset side, p. 127, p. 136, p. 240). |
+| `top20_conc_pct` | `11.80` | `%` | 182 | **Top-20 borrowers' share of total advances** (Note 18.1.2, Rs. 19,991.92 crore). Same page also prints top-20 borrowers/customers' share of total exposure (`12.17%`, Note 18.1.3) and top-20 depositors' share of total deposits (`9.31%`, Note 18.1.1). |
+
+--stderr--

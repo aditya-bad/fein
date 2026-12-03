@@ -1,0 +1,63 @@
+{
+  "lender": "532388_INDIANOVERSEASBANK",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 25.28,
+      "unit": "%",
+      "page": 214,
+      "snippet": "g) NPA Ratios ... Gross NPAs to gross advances 25.28%",
+      "note": "Standalone as at 31.03.2018 (Pillar III Table DF-3, PDF page 214 / printed page 209). Also printed on PDF page 8 ('At a Glance': Gross NPA (%) 25.28) and PDF page 184 (Note 18.1.5 Sector-wise Advances / NPAs: TOTAL (A+B) Outstanding Total Advances Rs. 1,50,999.29 crore, Gross NPAs Rs. 38,180.15 crore, Percentage 25.28)."
+    },
+    "nnpa_pct": {
+      "value": 15.33,
+      "unit": "%",
+      "page": 154,
+      "snippet": "12.1.1 Non-Performing Assets (NPAs) ... i) Net NPAs to Net Advances (%) 15.33%",
+      "note": "Standalone as at 31.03.2018 (Schedule 18 Notes on Accounts, Note 12.1.1, PDF page 154 / printed page 149; Net NPAs closing balance Rs. 20,399.66 crore). Also printed on PDF page 8 ('At a Glance': Net NPA (%) 15.33) and PDF page 214 (Pillar III Table DF-3: Net NPAs to net advances 15.33%)."
+    },
+    "crar_pct": {
+      "value": 9.25,
+      "unit": "%",
+      "page": 144,
+      "snippet": "9. Capital ... (In %) iv) Total Capital Ratio (CRAR) 9.25",
+      "note": "Standalone Basel III Total Capital Ratio (CRAR) as at 31.03.2018 (Schedule 18 Notes on Accounts, Note 9, PDF page 144 / printed page 139). Also printed on PDF page 8 (9.25%), PDF page 210 (Pillar III Table DF-2: 9.25%), and PDF page 234 (Pillar III Table DF-11: Total capital Rs. 12,482.90 crore / Total RWA Rs. 1,34,908.70 crore = 9.25%)."
+    },
+    "tier1_pct": {
+      "value": 7.17,
+      "unit": "%",
+      "page": 144,
+      "snippet": "9. Capital ... (In %) ii) Tier I Capital 7.17",
+      "note": "Tier-1 Capital Ratio (Tier I CRAR) as at 31.03.2018 (Schedule 18 Notes on Accounts, Note 9, PDF page 144 / printed page 139). Also printed on PDF page 210 (Total Tier I Capital Ratio (Tier I CRAR) 7.17%) and PDF page 234 (Row 62 Tier 1 as % of RWA: 7.17%; Tier 1 capital Rs. 9,666.32 crore / RWA Rs. 1,34,908.70 crore). Common Equity Tier 1 (CET1) Capital Ratio is also separately printed as 6.39% on PDF pages 144, 210, and 234."
+    },
+    "alm_liab_lt1y": {
+      "value": 113251.27,
+      "unit": "Rs. in Crore",
+      "page": 164,
+      "snippet": "14. ASSET LIABILITY MANAGEMENT: Maturity pattern of certain items of assets and liabilities as at March 31, 2018* (Rs. in Crore) ... Day 1: Deposits 2227.87, Borrowings 3.75 ... Over 6 Months & Upto 1 year: Deposits 51397.89, Borrowings 0 ... Total: Deposits 216826.67, Borrowings 9228.08",
+      "note": "Sum of Deposits and Borrowings across the 8 buckets up to 1 year (PDF page 164 / printed page 159). Bucket totals added (Deposits + Borrowings, in Rs. Crore): Day 1: 2227.87 + 3.75 = 2231.62; 2 to 7 days: 5117.39 + 0 = 5117.39; 8 to 14 days: 6189.96 + 0 = 6189.96; 15 Days–30 Days: 4998.45 + 313.17 = 5311.62; 31 Days–2 Months: 8294.17 + 130.74 = 8424.91; 2 Months–3 Months: 8050.60 + 309.41 = 8360.01; 3 Months–6 Months: 22613.86 + 3604.01 = 26217.87; Over 6 Months & Upto 1 year: 51397.89 + 0 = 51397.89. Column subtotals <=1y: Deposits = 108890.19, Borrowings = 4361.08; Total = 113251.27 Rs. Crore. Foreign Currency Liabilities <=1y (1450.52 + 981.22 + 1146.92 + 3448.49 + 2804.05 + 2713.51 + 6072.60 + 3120.04 = 21737.35 Rs. Crore) are excluded to avoid double-counting because Deposits and Borrowings in this RBI disclosure are global totals."
+    },
+    "alm_assets_lt1y": {
+      "value": 129140.55,
+      "unit": "Rs. in Crore",
+      "page": 164,
+      "snippet": "14. ASSET LIABILITY MANAGEMENT: Maturity pattern of certain items of assets and liabilities as at March 31, 2018* (Rs. in Crore) ... Day 1: Advances (Gross) 2072.80, Investments (Gross) 9560.69 ... Over 6 Months & Upto 1 year: Advances (Gross) 32701.56, Investments (Gross) 11866.91 ... Total: Advances (Gross) 149982.71, Investments (Gross) 70263.13",
+      "note": "Sum of Advances (Gross) and Investments (Gross) across the 8 buckets up to 1 year from the same Note 14 ALM table (PDF page 164 / printed page 159). Bucket totals added (Advances + Investments, in Rs. Crore): Day 1: 2072.80 + 9560.69 = 11633.49; 2 to 7 days: 3430.45 + 2201.77 = 5632.22; 8 to 14 days: 3167.48 + 1416.91 = 4584.39; 15 Days–30 Days: 5298.72 + 961.39 = 6260.11; 31 Days–2 Months: 13181.02 + 1877.43 = 15058.45; 2 Months–3 Months: 15934.30 + 1773.32 = 17707.62; 3 Months–6 Months: 17788.94 + 5906.86 = 23695.80; Over 6 Months & Upto 1 year: 32701.56 + 11866.91 = 44568.47. Column subtotals <=1y: Advances (Gross) = 93575.27, Investments (Gross) = 35565.28; Total = 129140.55 Rs. Crore. Foreign Currency Assets <=1y (3506.88 + 1334.75 + 702.38 + 3692.44 + 4784.67 + 2167.38 + 4677.36 + 1668.31 = 22534.17 Rs. Crore) are excluded to avoid double-counting. Separately, Pillar III Table DF-3 on PDF page 214 prints 'Residual contractual Maturity break down of Assets' (all assets, without a matching liabilities table), whose <=12m sum is 124345.44 Rs. Crore."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": 125,
+      "snippet": "SCHEDULE - 4 BORROWINGS (Rs. in 000's) ... I. BORROWINGS IN INDIA ... TOTAL (I) 7939 91 87; II. BORROWINGS OUTSIDE INDIA 1288 16 24; TOTAL ( I & II) 9228 08 11",
+      "note": "Commercial paper (CP) borrowing amount: not in document (no CP borrowings are disclosed in Schedule 4 or elsewhere in the annual report). Total Borrowings as at 31.03.2018 is printed as Rs. 9228 08 11 thousand (Rs. 9,228.08 crore) on PDF page 119 (Balance Sheet), PDF page 125 (Schedule 4 Borrowings), and PDF page 240 (Pillar III Table DF-12). Schedule 4 (page 125) breaks down Borrowings into: Other Institutions & Agencies Rs. 2,117.62 crore (100% secured borrowings), IPDI Rs. 1,300.00 crore, Hybrid Debt Capital Instruments Rs. 2,132.30 crore, Subordinated Debt Rs. 2,390.00 crore, and Borrowings Outside India Rs. 1,288.16 crore. Commercial Paper is only mentioned on the asset side under Investments (Schedule 8 on page 127, Accounting Policy 4 on page 136, and Pillar III Table DF-12 on page 240)."
+    },
+    "top20_conc_pct": {
+      "value": 11.8,
+      "unit": "%",
+      "page": 182,
+      "snippet": "18.1.2 Concentration of Advances (Credit Exposure including derivatives) ... Total Advances to twenty largest borrowers 19991.92 ... Percentage of Advances to twenty largest borrowers to Total Advances of the Bank 11.80%",
+      "note": "Top-20 borrowers' share of total advances (Note 18.1.2, PDF page 182 / printed page 177; Rs. 19,991.92 crore as at 31.03.2018). The same page also prints: (a) Note 18.1.3 Concentration of Exposures (Credit and Investment exposure): top-20 borrowers/customers' share of total exposure = 12.17% (Rs. 29,225.24 crore); and (b) Note 18.1.1 Concentration of Deposits: top-20 depositors' share of total deposits = 9.31% (Rs. 20,152.15 crore)."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2018 (per Note 17.6 on PDF page 180, Indian Overseas Bank had no subsidiary and therefore did not prepare consolidated financial statements). Page numbers refer to the '=== PAGE n ===' markers in docs/532388_INDIANOVERSEASBANK_AR_FY2018.txt. None of the financial statement, notes, or Pillar III pages used here were tagged [OCR]. Note a minor print typo on the Hindi Pillar III page (PDF page 209, line 14538) showing Tier I CRAR as 7.14%, whereas English Note 9 (page 144), Hindi Note 9 (page 143), English Pillar III Table DF-2 (page 210), English Table DF-11 (page 234), and direct computation (9666.32 / 134908.70 = 7.165%) all confirm 7.17%."
+}
