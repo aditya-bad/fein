@@ -1,0 +1,16 @@
+Extracted all requested standalone FY2018 (as at 31 March 2018) values from [535322_REPCOHOMEFINANCE_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j8c031fe2bb/docs/535322_REPCOHOMEFINANCE_AR_FY2018.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j8c031fe2bb/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | **2.87** | `%` | 20 (printed p. 17) | Directors' Report (`Rs. 282.65 crore`, `2.87%` of total loans outstanding); also in MD&A pp. 15, 17 |
+| `nnpa_pct` | **1.29** | `%` | 95 (printed p. 92) | Standalone Note 25.4.27 (`Net NPAs to Net Advances (%)`); also pp. 15, 17, 20 |
+| `crar_pct` | **23.04** | `%` | 86 (printed p. 83) | Standalone Note 25.4.1 (`CRAR (%)`); also pp. 16, 17, 20 |
+| `tier1_pct` | **23.04** | `%` | 86 (printed p. 83) | Printed as `CRAR – Tier I Capital (%)` (Tier-1, not CET1); Tier II is `--` (nil) |
+| `alm_liab_lt1y` | **3,046.89** | `Rs in Crore` | 88 (printed p. 85) | Standalone Note 25.4.6 ALM table: `811.78 + 410.42 + 552.23 + 670.22 + 602.24` (Banks incl. NHB `1,736.89` + Market Borrowings `1,310.00`; Deposits & FX Liabilities nil) |
+| `alm_assets_lt1y` | **676.48** | `Rs in Crore` | 88 (printed p. 85) | Standalone Note 25.4.6 ALM table: `94.01 + 51.07 + 51.46 + 156.58 + 323.36` (Advances; Investments `15.60` are all `Over 10 years`; FX Assets nil) |
+| `cp_share_pct` | **9.83** | `%` | 16 (printed p. 13) | Printed directly in MD&A Borrowing Profile: CP `Rs. 800.00 crore` (p. 16; also Note 7 p. 74 `Rs. 80000,00,000`, Annexure-A p. 72) / Total Borrowings `Rs. 8,137.01 crore` (p. 16; reconciles to Notes 3 & 7 on pp. 71, 74 and ALM p. 88) |
+| `top20_conc_pct` | **1.13** | `%` | 95 (printed p. 92) | Top-20 borrowers' share of total advances (Note 25.4.23) and total exposure incl. off-balance sheet (Note 25.4.24), both `Rs. 111.28 crore` / `1.13%`. Top-20 depositors N/A (non-deposit-taking HFC, Note 25.4.22, p. 94) |
+
+--stderr--

@@ -1,0 +1,63 @@
+{
+  "lender": "535322_REPCOHOMEFINANCE",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 2.87,
+      "unit": "%",
+      "page": 20,
+      "snippet": "As of 31 March 2018, the gross NPA of the Company was Rs.282.65 crore (previous year Rs. 232.84 crore) constituting 2.87% (previous year 2.60%) of the total loans outstanding.",
+      "note": "Standalone as at 31 March 2018 (Directors' Report, printed p. 17). Also printed as 2.87% in MD&A on p. 15 (printed p. 12) and p. 17 (printed p. 14: '2.87% (Rs. 282.65 Crs)'), and rounded to 2.9% in the 5-year historical table on p. 17. Standalone Note 25.4.27 (p. 95) prints Gross NPA closing balance of Rs. 282.64 crore without printing the GNPA %."
+    },
+    "nnpa_pct": {
+      "value": 1.29,
+      "unit": "%",
+      "page": 95,
+      "snippet": "25.4.27 Movement of NPAs (Rs in Crores) ... (I) Net NPAs to Net Advances (%) 1.29% 1.39%",
+      "note": "Standalone audited financial statements, Note 25.4.27 (printed p. 92), column 'As at March 31, 2018'. Also printed as 1.29% on p. 15 (MD&A), p. 17 (MD&A, Rs. 125.48 Crs), and p. 20 (Directors' Report)."
+    },
+    "crar_pct": {
+      "value": 23.04,
+      "unit": "%",
+      "page": 86,
+      "snippet": "25.4.1 Capital | Items | 2017-18 | 2016-17 | i) CRAR (%) | 23.04 | 21.25",
+      "note": "Standalone audited financial statements, Note 25.4.1 (printed p. 83), column '2017-18' (as at 31 March 2018). Also printed as 23.04% on p. 16 (MD&A), p. 17 (5-year table), and p. 20 (Directors' Report)."
+    },
+    "tier1_pct": {
+      "value": 23.04,
+      "unit": "%",
+      "page": 86,
+      "snippet": "ii) CRAR – Tier I Capital (%) 23.04 21.25 | iii) CRAR – Tier II Capital (%) -- --",
+      "note": "Printed as 'CRAR – Tier I Capital (%)' (Tier-1 capital ratio, not CET1) in Standalone Note 25.4.1 (printed p. 83), column '2017-18'. Tier II Capital (%) is '--' (nil); CRAR consists entirely of Tier-1 capital (also stated on p. 16 and p. 20)."
+    },
+    "alm_liab_lt1y": {
+      "value": 3046.89,
+      "unit": "Rs in Crore",
+      "page": 88,
+      "snippet": "25.4.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities (Rs in Crore) | Liabilities: Deposits 2017-18: -- | Borrowings from Banks (including NHB) 2017-18: 811.78, 10.42, 52.23, 320.22, 542.24 | Market Borrowings 2017-18: --, 400.00, 500.00, 350.00, 60.00 | Foreign Currency Liabilities 2017-18: --",
+      "note": "Sum of 2017-18 liability buckets maturing within 1 year in Standalone Note 25.4.6 (printed p. 85). Deposits and Foreign Currency Liabilities are '--' (nil) in all buckets. Bucket totals (Rs in Crore): 1 day to 30-31 days = 811.78 (811.78 + 0); Over 1 month & upto 2 months = 410.42 (10.42 + 400.00); Over 2 months & up to 3 months = 552.23 (52.23 + 500.00); Over 3 months & up to 6 months = 670.22 (320.22 + 350.00); Over 6 months & to 1 year = 602.24 (542.24 + 60.00). Total = 811.78 + 410.42 + 552.23 + 670.22 + 602.24 = 3,046.89 Rs in Crore (Borrowings from Banks incl. NHB <=1y: 1,736.89 + Market Borrowings <=1y: 1,310.00). Reconciles with Annexure-A (pp. 71-72) and Short-term borrowings + Current maturities of long-term borrowings in Notes 7 & 8 (p. 74)."
+    },
+    "alm_assets_lt1y": {
+      "value": 676.48,
+      "unit": "Rs in Crore",
+      "page": 88,
+      "snippet": "Assets | Advances 2017-18: 94.01, 51.07, 51.46, 156.58, 323.36 | Investments 2017-18: --, --, --, --, -- (15.60 in Over 10 years) | Foreign Currency Assets 2017-18: --",
+      "note": "Sum of 2017-18 asset buckets maturing within 1 year in Standalone Note 25.4.6 (printed p. 85). Investments (Rs. 15.60 crore) fall entirely in 'Over 10 years' and Foreign Currency Assets are '--' (nil). Bucket totals (Rs in Crore): 1 day to 30-31 days = 94.01; Over 1 month & upto 2 months = 51.07; Over 2 months & up to 3 months = 51.46; Over 3 months & up to 6 months = 156.58; Over 6 months & to 1 year = 323.36. Total = 94.01 + 51.07 + 51.46 + 156.58 + 323.36 = 676.48 Rs in Crore."
+    },
+    "cp_share_pct": {
+      "value": 9.83,
+      "unit": "%",
+      "page": 16,
+      "snippet": "Commercial Papers 800.00 9.83% | Total 8,137.01 100.0% ... As of 31st March, 2018 ... 9.83% by way of CPs. ... The total outstanding borrowings stood at Rs. 8,137.01 Crs",
+      "note": "Printed directly as 9.83% on p. 16 (MD&A, printed p. 13) in both the Borrowing Profile table and narrative. Printed Commercial Papers = Rs. 800.00 crore on p. 16 (also Rs. 800.00 crore in Annexure-A on p. 72, Rs. 80000,00,000 in Standalone Note 7 on p. 74, and Rs. 800 crores in Directors' Report on p. 21). Printed Total Borrowings = Rs. 8,137.01 crore on p. 16 (reconciles to Standalone Note 3 total long-term borrowings incl. current maturities Rs. 661068,24,227 on p. 71 + Note 7 short-term borrowings Rs. 152632,97,470 on p. 74 = Rs. 813701,21,697 = Rs. 8,137.01 crore, and ALM table total borrowings 6,000.01 + 2,137.00 = 8,137.01 crore on p. 88). Check: 800.00 / 8,137.01 = 9.8316%."
+    },
+    "top20_conc_pct": {
+      "value": 1.13,
+      "unit": "%",
+      "page": 95,
+      "snippet": "25.4.23 Concentration of Loan & Advances (Rs in Crores) ... Total Loans & Advances to twenty largest borrowers: 111.28 ... Percentage of Loans & Advances to twenty largest borrowers to total advances of the HFC: 1.13 | 25.4.24 Concentration of all exposure (including off-balance sheet exposure) ... Total exposure to twenty largest borrowers/customers: 111.28 ... Percentage ... 1.13",
+      "note": "Top-20 borrowers' share of total advances (Note 25.4.23) AND top-20 borrowers/customers' share of total exposure including off-balance sheet exposure (Note 25.4.24) are both printed as 1.13% (Rs. 111.28 crore) as at March 31, 2018 in Standalone Financial Statements (p. 95, printed p. 92). Top-20 depositors' share is not applicable because Repco Home Finance does not accept public deposits (Note 25.4.22, p. 94)."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2018 from docs/535322_REPCOHOMEFINANCE_AR_FY2018.txt. Page numbers correspond to the '=== PAGE n ===' markers in the text file (printed report page numbers are 3 lower and noted in each field's note). No pages in this file were tagged [OCR]. Note that Repco Home Finance Limited has no subsidiaries (only an associate, Repco Micro Finance Limited, equity-accounted in CFS), so all NHB regulatory disclosures (Notes 25.4.x) are identical in Standalone and Consolidated statements."
+}
