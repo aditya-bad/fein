@@ -1,0 +1,16 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) figures for Vijaya Bank from [532401_VIJAYABANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j257074c3e9/docs/532401_VIJAYABANK_AR_FY2018.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j257074c3e9/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018, Standalone)
+
+| Field | Value | Unit | `=== PAGE n ===` | Source / Notes |
+| --- | --- | --- | --- | --- |
+| `gnpa_pct` | `6.34` | `%` | 357 (printed p. 351) | Basel Table DF-3(h) (`Gross NPAs to gross advances 6.34`); corroborated in Note (X) on p. 332 (Rs. 7,526.09 Cr / Rs. 118,677.40 Cr). |
+| `nnpa_pct` | `4.32` | `%` | 357 (printed p. 351) | Basel Table DF-3(h) (`Net NPAs to net advances 4.32`); corroborated in Note (III)(a)(i) on p. 320. |
+| `crar_pct` | `13.90` | `%` | 351 (printed p. 345) | Basel III CRAR (incl. 1.875% CCB), Table DF-2; also pp. 314, 315, 371. (Basel II CRAR = `13.32%`.) |
+| `tier1_pct` | `11.71` | `%` | 351 (printed p. 345) | **Tier-1 Capital Ratio** (Basel III, incl. 1.875% CCB), Table DF-2; also pp. 315, 371. (Basel III CET1 = `10.36%`; Basel II Tier-1 = `10.75%`.) |
+| `alm_liab_lt1y` | `103873.13` | `Rs. Crore` | 134 (printed p. 128) | Deposits (`99,872.31`) + Borrowings (`4,000.82`) across the first 8 buckets (`1 day` through `Over 6 months to 12 months`) from the intact Hindi ALM table (English table on p. 327 has blank numeric cells due to PDF extraction). Memo Foreign Currency Liabilities (`<=1y`) = `876.75` (`104,749.88` if included). |
+| `alm_assets_lt1y` | `22370.04` | `Rs. Crore` | 134 (printed p. 128) | Advances (`20,524.64`) + Investments (`1,845.40`) across the same 8 buckets (identical asset rows corroborated in English Table DF-3(e) on p. 356). Memo Foreign Currency Assets (`<=1y`) = `929.41` (`23,299.45` if included). |
+| `cp_share_pct` | `"not in document"` | `%` | `null` | No commercial paper borrowing is printed in Schedule 4 (p. 300) or Table DF-12 (p. 374). Printed Total Borrowings = Rs. `7,299.79 Crore` (`7299 79 41` in Rs. '000 on Balance Sheet p. 296 & Schedule 4 p. 300; `72,997.94` in Rs. million on Table DF-12 p. 374). |
+| `top20_conc_pct` | `20.71` | `%` | 331 (printed p. 325) | **Top-20 borrowers' share of total advances** (Note IX(b), Rs. 24,574.01 Cr). Also printed: top-20 borrowers'/customers' share of exposures = `20.16%` (p. 331), top-20 groups' share of exposures = `13.17%` (p. 331), top-20 depositors' share of deposits = `24.28%` (p. 330). |
+
+--stderr--
