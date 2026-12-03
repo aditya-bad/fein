@@ -11,7 +11,7 @@ distillery. Haryana and Punjab rows are **benchmarks only**: Uttam buys no cane 
 
 | # | Administered price / rule | Set by | Last value (date) | Next decision (date) | In Uttam's filings? | Source (accessed 26-Nov-2026) | Confidence |
 |---|---|---|---|---|---|---|---|
-| 1 | **UP SAP (cane price)** | UP cabinet | 2025-26: ₹400 early / ₹390 general (cabinet 28-Oct-2025) | **2026-27: not announced as of 26-Nov-2026.** Crushing has started (ahead of Diwali). No date announced. Demands: BKU ₹550, another group ₹600 | 2025-26 yes (AR26). 2026-27 n/a | tribuneindia.com/news/business/up-hikes-rs-30-per-quintal-sugarcane-prices-for-2025-26-season ; chinimandi.com (BKU ₹550; ₹600 group) | last value verified (dive); "not announced" = no source found |
+| 1 | **UP SAP (cane price)** | UP cabinet | ~~2025-26: ₹400 early / ₹390 general (cabinet 28-Oct-2025)~~ → **2026-27 (cabinet 03-Dec-2026): ₹450 early (+50) / ₹430 general (+40) / ₹380 rejected (+25)**; govt says ~₹4,500 cr extra to farmers (paid by mills, as the ₹3,000 cr figure for 2025-26 was) | ~~2026-27: not announced as of 26-Nov-2026.~~ **Done 03-Dec-2026.** Next: the formal GO (variety-wise) and whether any mill support/soft loan follows; 2027-28 before the 2027 polls | 2025-26 yes (AR26). 2026-27 n/a | tribuneindia.com/news/business/up-hikes-rs-30-per-quintal-sugarcane-prices-for-2025-26-season ; chinimandi.com (BKU ₹550; ₹600 group) | last value verified (dive); "not announced" = no source found |
 | 2 | **Uttarakhand SAP** | Uttarakhand govt | 2025-26: ₹405 early / ₹395 normal (announced late Nov-2025, after UP) | **2026-27: not found as of 26-Nov-2026.** Last year it followed UP by about 4 weeks | 2025-26 yes (AR26) | latestly.com (Dhami raises SAP 2025-26) ; goodreturns.in (+₹30 for 2025-26) | last value two outlets; 2026-27 none |
 | 3 | Haryana SAP (benchmark) | Haryana govt | **2026-27 ₹430; 2027-28 ₹450** (CM Saini, 29-Oct-2026). Prior ₹415 | Done for two seasons. Farmers demand ₹600 and threaten to halt supplies (no confirmed halt) | n/a | newsonair.gov.in (29-Oct-2026) ; tribuneindia.com (₹600 demand) | verified (public broadcaster + UNI) |
 | 4 | Punjab SAP (benchmark) | Punjab govt | **2026-27 ₹431** (CM Mann, The Tribune 25-Nov-2026). Prior ₹416 | Done | n/a | tribuneindia.com/news/punjab/punjab-hikes-sugarcane-price-to-rs-431-per-quintal-highest-in-country | **single-source** |
@@ -29,9 +29,20 @@ distillery. Haryana and Punjab rows are **benchmarks only**: Uttam buys no cane 
 - +₹10/qtl UP SAP ≈ +₹100/t cane ≈ **₹30–39 cr EBITDA (15–19% of TTM)** at 3.0–3.9 mt crush.
 - The SAP alone costs about ₹4,150 per qtl of sugar at 9.42% recovery, which is roughly the FY26 realisation (₹4,143). So the MSP and ex-mill price set the spread.
 
+## 04-Dec-2026 re-run of the sensitivity at the actual UP numbers
+Sources (accessed 04-Dec-2026): businessworld.in/article/up-raises-sugarcane-prices-by-up-to-rs-50-per-quintal-ahead-of-2027-polls-636488 ;
+eng.ruralvoice.in (Yogi government raises UP sugarcane prices by up to Rs 50) — two outlets agree on ₹450/₹430/₹380. GO itself not read → **two news outlets, not primary**.
+- The dive sensitivity (₹30–39 cr EBITDA per +₹10/qtl) is on **total** crush of 3.0–3.9 mt. UP is ~74% → **₹22–29 cr per +₹10 on UP cane**.
+- Uttam's mix of early vs general cane is not disclosed [gap]. At +₹40 (all general) to +₹50 (all early): **UP-only hit ≈ ₹89–144 cr/season**.
+- If Uttarakhand follows with a similar +₹40–50 on the other ~26%: **total ≈ ₹120–195 cr/season** vs TTM EBITDA ≈ ₹200 cr [EST, derived from 15–19%].
+- Offsets, none yet announced: sugar MSP (₹31/kg since 2019; ISMA asks ₹40–41), ex-mill price, exports (banned), ethanol (zero sugar-route allocation in the ESY 2026-27 tender).
+- **Read:** without an MSP or price offset, a full season at these SAPs wipes out most of TTM EBITDA. The cost hits Q3/Q4 FY27 (crushing Nov–Apr).
+  This is evidence **against** all three margin/profit calls (Q3 OPM ≥12% P0.45; FY27 OPM ≥10% P0.35; FY27 PAT ≥₹100 cr P0.25). Calls are frozen; this is logged, not edited.
+  Base rate check: UP SAP rose in 2025-26 (+₹30) and the market/MSP did not offset it in-year (dive §6). An MSP hike before the 2027 polls is plausible but undated.
+
 ## Next dated checks
 1. **2-Dec-2026**: SC hearing on ethanol allocation (cause list and order).
 2. **By 30-Nov-2026**: stock-limit expiry or extension; 1st-fortnight-Dec release quota.
-3. **Pending**: the UP SAP 2026-27 cabinet decision (the most important number), then Uttarakhand.
+3. ~~**Pending**: the UP SAP 2026-27 cabinet decision~~ **Done 03-Dec-2026 (+₹40–50).** Next: **Uttarakhand SAP** (~4 weeks after UP, i.e. about early Jan-2027) and any sugar MSP move (the only real offset).
 4. **31-Dec-2026**: the raw-sugar import TRQ window closes.
 5. Q3 FY27 results (about early Feb-2027): does the company disclose its ESY 2026-27 allocation and the SAP it accrued?
