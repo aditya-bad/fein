@@ -1,0 +1,63 @@
+{
+  "lender": "532900_PAISALODIGITAL",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 0.26,
+      "unit": "%",
+      "page": 28,
+      "snippet": "As on March 31st 2018 company’s Gross & Net NPA stood at 0.26% and 0.24% respectively.",
+      "note": "Standalone as at 31 March 2018. Also printed on page 7 ('Company at a Glance') as 'Gross NPA to Book Debt 0.26%'. Note 44(d) (page 105) describes the policy of writing off accounts overdue >3 months with remote recovery chances; Schedule to Balance Sheet item (8) (page 109) prints Gross Non-performing Assets of ₹351 Lakhs (identical to Net Non-Performing Assets, whereas Provision towards NPA is ₹39 Lakhs in Note 42, page 104 / ₹3,903,854 in Note 24, page 98)."
+    },
+    "nnpa_pct": {
+      "value": 0.24,
+      "unit": "%",
+      "page": 28,
+      "snippet": "As on March 31st 2018 company’s Gross & Net NPA stood at 0.26% and 0.24% respectively.",
+      "note": "Standalone as at 31 March 2018. Also printed on page 7 ('Company at a Glance') as 'Net NPA to Book Debt 0.24%'. Consistent with Net Non-Performing Assets of ₹351 Lakhs (page 109) divided by Book Debts/Inventories of ₹14,902,882,127 (Note 15, page 96)."
+    },
+    "crar_pct": {
+      "value": 31.67,
+      "unit": "%",
+      "page": 102,
+      "snippet": "34. Capital Risk Adequacy Ratio (CRAR): ... i) CRAR % 31.67% 38.08%",
+      "note": "Standalone as at 31 March 2018 (2017-18 column; 2016-17 was 38.08%). Also printed on page 7 ('Capital Adequacy Ratio 31.67%'), page 29 (MD&A), and page 34 (Board's Report)."
+    },
+    "tier1_pct": {
+      "value": 31.32,
+      "unit": "%",
+      "page": 102,
+      "snippet": "ii) CRAR – Tier I Capital % 31.32% 37.76%",
+      "note": "Printed as 'CRAR – Tier I Capital %' (Tier-1 %; CET1 % is not separately printed) for 2017-18 (standalone as at 31 March 2018; 2016-17 was 37.76%). Tier II Capital % is printed as 0.35%."
+    },
+    "alm_liab_lt1y": {
+      "value": 87656,
+      "unit": "INR Lakhs",
+      "page": 103,
+      "snippet": "38. Asset Liability Management Maturity pattern of certain items of Assets and Liabilities as on 31st March 2018: (` In Lakhs) ... Borrowings 1,027 298 352 1,910 84,069 8,151 — — 95,807",
+      "note": "Sum of <=1 year liability buckets from Note 38 (page 103, in ₹ Lakhs): Deposits = Nil (—), Foreign Currency Liabilities = Nil (—), Borrowings = 1,027 (Up to 30/31 days) + 298 (Over 1 month & upto 2 months) + 352 (Over 2 months & upto 3 months) + 1,910 (Over 3 months & upto 6 months) + 84,069 (Over 6 month & upto 1 year) = 87,656 ₹ Lakhs. Remaining Borrowings >1 year = 8,151 ₹ Lakhs (Over 1 year & Upto 3 years); Total Borrowings = 95,807 ₹ Lakhs."
+    },
+    "alm_assets_lt1y": {
+      "value": 98793,
+      "unit": "INR Lakhs",
+      "page": 103,
+      "snippet": "Advances 11,904 9,404 11,368 26,315 38,927 67,028 19,389 13 1,84,348 | Investments 875 — — — — 8 — — 863",
+      "note": "Sum of <=1 year asset buckets from Note 38 (page 103, in ₹ Lakhs): Advances <=1y = 11,904 (Up to 30/31 days) + 9,404 (Over 1 month & upto 2 months) + 11,368 (Over 2 months & upto 3 months) + 26,315 (Over 3 months & upto 6 months) + 38,927 (Over 6 month & upto 1 year) = 97,918 ₹ Lakhs; Investments <=1y = 875 (Up to 30/31 days) + 0 + 0 + 0 + 0 = 875 ₹ Lakhs; Foreign Currency Assets = Nil (—). Combined <=1y bucket totals: 12,779 + 9,404 + 11,368 + 26,315 + 38,927 = 98,793 ₹ Lakhs. (Note: Investments row prints 875 + 8 with a printed row total of 863, a typographical error for 883, which does not affect the <=1 year bucket of 875.)"
+    },
+    "cp_share_pct": {
+      "value": 0,
+      "unit": "%",
+      "page": 106,
+      "snippet": "1. Loans and advances availed by the NBFCs inclusive of interest Amount accrued thereon but not paid ... (e) Commercial Paper — —",
+      "note": "Commercial Paper amount outstanding is printed as '—' (Nil / ₹0 Lakhs) in the RBI Schedule to the Balance Sheet, Item 1(e) (page 106, ₹ in Lakhs). Total borrowings printed across the standalone financial statements: (1) Balance Sheet (page 84; Notes 3 & 7, pages 92–93): Long-Term Borrowings ₹1,230,000,000 + Short-Term Borrowings ₹7,785,074,712 = ₹9,015,074,712 (₹90,150.75 Lakhs), with no Commercial Paper listed; (2) ALM table (Note 38, page 103): Total Borrowings = ₹95,807 Lakhs; (3) RBI Schedule Item 1 (page 106): Unsecured Debentures ₹12,300 Lakhs + Inter-corporate loans and borrowing ₹1,411 Lakhs + Bank Cash Credit/OD facilities ₹77,853 Lakhs = ₹91,564 Lakhs. With Commercial Paper = Nil, CP share is 0%."
+    },
+    "top20_conc_pct": {
+      "value": 21.58,
+      "unit": "%",
+      "page": 105,
+      "snippet": "b. Concentration of Advances (` In Lakhs) Total Advances to twenty largest borrowers 32,164 | % of advances to twenty largest borrowers to total advances of the NBFC 21.58%",
+      "note": "Top-20 borrowers' share of total advances (Note 44(b), page 105: ₹32,164 Lakhs, 21.58%). Identical figure is printed for top-20 borrowers/customers' share of total exposure in Note 44(c) (page 105: ₹32,164 Lakhs, 21.58%). Top-20 depositors is not applicable since Note 44(a) (page 104) states 'The Company has not taken any deposits from public'."
+    }
+  },
+  "notes": "All extracted figures are standalone as at 31 March 2018 for Paisalo Digital Limited (formerly S. E. Investments Limited; BSE scrip 532900) from docs/532900_PAISALODIGITAL_AR_FY2018.txt. None of the cited pages were tagged [OCR]. Note 38 (page 103) Investments row prints total 863 instead of 883 (875 + 8), and Schedule item (8) (page 109) prints 351 Lakhs for both Gross and Net NPA despite ₹39 Lakhs of NPA provision in Note 24/42; neither printing anomaly affects the extracted values."
+}

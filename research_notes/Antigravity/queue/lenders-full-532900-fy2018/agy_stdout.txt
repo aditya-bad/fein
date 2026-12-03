@@ -1,0 +1,14 @@
+Extracted standalone FY2018 (as at 31 March 2018) values from [532900_PAISALODIGITAL_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jae3e81588c/docs/532900_PAISALODIGITAL_AR_FY2018.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jae3e81588c/extract.json). None of the cited pages are `[OCR]` pages.
+
+| Field | Value | Unit | Page | Source / Verification |
+| :--- | ---: | :--- | ---: | :--- |
+| `gnpa_pct` | `0.26` | `%` | 28 | MD&A p. 28 (`"As on March 31st 2018 company’s Gross & Net NPA stood at 0.26% and 0.24% respectively."`); also p. 7 (`"Gross NPA to Book Debt 0.26%"`). |
+| `nnpa_pct` | `0.24` | `%` | 28 | MD&A p. 28 (same sentence); also p. 7 (`"Net NPA to Book Debt 0.24%"`). |
+| `crar_pct` | `31.67` | `%` | 102 | Note 34 p. 102 (`"i) CRAR % 31.67%"`); also pp. 7, 29, 34. |
+| `tier1_pct` | `31.32` | `%` | 102 | Note 34 p. 102 (`"ii) CRAR – Tier I Capital % 31.32%"`; Tier-1 %, CET1 not separately printed). |
+| `alm_liab_lt1y` | `87,656` | `INR Lakhs` | 103 | Note 38 ALM table p. 103 (`Borrowings`: `1,027 + 298 + 352 + 1,910 + 84,069 = 87,656`; `Deposits` and `Foreign Currency Liabilities` are `—`). |
+| `alm_assets_lt1y` | `98,793` | `INR Lakhs` | 103 | Note 38 ALM table p. 103 (`Advances`: `11,904 + 9,404 + 11,368 + 26,315 + 38,927 = 97,918`; `Investments`: `875`; `Foreign Currency Assets`: `—`; combined buckets: `12,779 + 9,404 + 11,368 + 26,315 + 38,927 = 98,793`). |
+| `cp_share_pct` | `0` | `%` | 106 | RBI Schedule Item 1(e) p. 106 prints `Commercial Paper` as `—` (Nil). Total standalone borrowings: Balance Sheet p. 84 (Notes 3 & 7, pp. 92–93) `₹1,230,000,000` (LT) + `₹7,785,074,712` (ST) = `₹9,015,074,712` (`₹90,150.75 Lakhs`); ALM table p. 103 prints Total Borrowings `₹95,807 Lakhs`; RBI Schedule Item 1 p. 106 components sum to `₹91,564 Lakhs`. |
+| `top20_conc_pct` | `21.58` | `%` | 105 | Note 44(b) & 44(c) p. 105: top-20 borrowers' share of total advances (`₹32,164 Lakhs`, `21.58%`) and identically of total exposure (`₹32,164 Lakhs`, `21.58%`). Top-20 depositors is N/A (Note 44(a), p. 104: no public deposits). |
+
+--stderr--
