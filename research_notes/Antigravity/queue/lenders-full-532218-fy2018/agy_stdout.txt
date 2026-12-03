@@ -1,0 +1,14 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) metrics from [532218_SOUTHINDIANBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j7b4b7dd353/docs/532218_SOUTHINDIANBANK_AR_FY2018.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j7b4b7dd353/extract.json). The Bank has no subsidiaries or associates (Page 137 / printed p. 135), and no pages are tagged `[OCR]`.
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `3.59` | `%` | 11 (also 59, 118, 142) | Directors' Report p. 11 (`Gross NPA as % of Gross Advances 3.59`); audited Schedule 18 Note A.22 p. 118 (`3.59%`). |
+| `nnpa_pct` | `2.60` | `%` | 108 (also 11, 59, 117, 142) | Audited Schedule 18 Note A.9 p. 108 (`Net NPAs to Net Advances [%] 2.60`). |
+| `crar_pct` | `12.70` | `%` | 103 (also 11, 12, 59, 137) | Audited Schedule 18 Note A.1 p. 103 (`Total Capital Ratio (CRAR) (%) 12.70`, Basel III). |
+| `tier1_pct` | `10.41` | `%` | 103 (also 12, 137) | Audited Schedule 18 Note A.1 p. 103 — both **Tier I Capital Ratio** and **CET1 Capital Ratio** are printed as `10.41%` (AT1 capital is Nil). |
+| `alm_liab_lt1y` | `22,965.72` | `INR Crore` | 116 | Schedule 18 Note A.16 (`Deposits` `21,112.34` + `Borrowings` `1,853.38` across the 8 buckets up to 1 year: `215.83 + 1,675.24 + 764.19 + 2,424.74 + 4,169.18 + 5,010.58 + 3,424.69 + 5,281.27`). Memorandum `Foreign Currency-Liabilities` (`1,247.23` <= 1y) excluded to avoid double-counting. |
+| `alm_assets_lt1y` | `30,923.66` | `INR Crore` | 116 | Schedule 18 Note A.16 (`Advances` `24,421.67` + `Investments` `6,501.99` across the same 8 buckets: `2,235.15 + 2,541.01 + 804.94 + 2,139.31 + 4,403.79 + 3,721.57 + 5,787.58 + 9,290.31`). Memorandum `Foreign Currency-Assets` (`1,780.05` <= 1y) excluded to avoid double-counting. |
+| `cp_share_pct` | `"not in document"` | — | — | Commercial paper borrowing is not printed in the report. Total Borrowings = `₹40,433,800` thousand (`₹4,043.38` Crore) on Pages 86 and 92 (Schedule 4) and Page 116 (Note A.16); the only mention of "Commercial Papers" is on Page 151 under Assets/Investments (`11,165.306` ₹ Million grouped with Mutual Funds etc.). |
+| `top20_conc_pct` | `8.77` | `%` | 117 | Schedule 18 Note A.21(ii): **Top-20 borrowers' share of Total Advances** = `8.77%` (`₹5,816.42` Crore). Also on Page 117: Top-20 share of Total Exposures = `7.06%` (`₹6,012.07` Crore, Note A.21(iii)); Top-20 depositors' share of Total Deposits = `8.60%` (`₹6,194.33` Crore, Note A.21(i)). |
+
+--stderr--
