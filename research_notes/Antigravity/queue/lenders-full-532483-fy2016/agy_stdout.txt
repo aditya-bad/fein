@@ -1,0 +1,14 @@
+Extracted the standalone FY2016 (as at 31 March 2016) metrics from [532483_CANARABANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j0e4cca3735/docs/532483_CANARABANK_AR_FY2016.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j0e4cca3735/extract.json). All cited pages are non-OCR text pages (page numbers below refer to `=== PAGE n ===` markers).
+
+| Field | Value | Unit | Page | Source / Key Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `9.40` | `%` | 217 | Schedule 18, Note 6.6.5 (*Sector-wise Advances*, Gross NPA ₹31,637.83 Cr / Total Advances ₹336,547.87 Cr). Also on pages 41 and 57. |
+| `nnpa_pct` | `6.42` | `%` | 183 | Schedule 18, Note 4.4.1 (*Non-Performing Assets*, `Net NPAs to Net Advances (%)`). Also on pages 41 and 57. |
+| `crar_pct` | `11.08` | `%` | 174 | Schedule 18, Note 4.1 (*Capital*, Basel III `Total Capital Ratio (%)`). Also on pages 41, 50, and 237. |
+| `tier1_pct` | `8.80` | `%` | 174 | Schedule 18, Note 4.1 (Basel III **Tier 1 Capital Ratio**; **CET1 Capital Ratio** is also separately printed as `8.18%`). Also on pages 50 and 237. |
+| `alm_liab_lt1y` | `250420.66` | `INR Crore` | 190 | Schedule 18, Note 4.6 (*Maturity pattern*): sum of **Deposits** (`240,240.13` Cr) + **Borrowings** (`10,180.53` Cr) across the 8 buckets from `1 day` to `Over 6 months to 1 year`. Separate memo column *Foreign Currency Liabilities* (`37,087.92` Cr <= 1y) excluded to avoid double-counting. |
+| `alm_assets_lt1y` | `127232.09` | `INR Crore` | 190 | Schedule 18, Note 4.6 (*Maturity pattern*): sum of **Advances** (`119,137.61` Cr) + **Investments** (`8,094.48` Cr) across the 8 buckets from `1 day` to `Over 6 months to 1 year`. Separate memo column *Foreign Currency Assets* (`47,367.67` Cr <= 1y) excluded to avoid double-counting. |
+| `cp_share_pct` | `not in document` | `%` | 157 | Total Standalone Borrowings are `₹ 26,873,31,64` thousand (`₹ 26,873.32` Cr) on pages 153 (Balance Sheet) and 157 (Schedule 4 - Borrowings). No Commercial Paper borrowing amount is printed (CPs appear only on the Assets/Investments side on pages 287 and 349). |
+| `top20_conc_pct` | `8.89` | `%` | 215 | Schedule 18, Note 6.6.2 (**top-20 borrowers' share of total advances**, `₹ 28,865.40` Cr). Also printed: top-20 borrowers' share of total exposures = `9.20%` (Note 6.6.3, page 216) and top-20 depositors' share of total deposits = `13.66%` (Note 6.6.1, page 215). |
+
+--stderr--
