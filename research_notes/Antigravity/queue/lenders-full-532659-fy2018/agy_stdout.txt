@@ -1,0 +1,18 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) metrics for **IDFC Limited (`532659_IDFC`)** from [532659_IDFC_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jf67247690e/docs/532659_IDFC_AR_FY2018.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jf67247690e/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+*Note: Post demerger of its Financing Undertaking into IDFC Bank Limited effective 1 October 2015, standalone IDFC Limited operates as an NBFC – Investment Company with no direct lending operations (Board's Report, page 10; MD&A, page 40).*
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | :--- | :--- | :--- | :--- |
+| `gnpa_pct` | `not in document` | `%` | `null` | Standalone Note 38 (page 89) explicitly states NPA disclosures are not applicable and not disclosed. Consolidated Note 20(b)–(c) (page 116) prints rupee amounts of non-performing loans (`₹ 1,779.05 crore`) and provisions (`₹ 887.89 crore`) but prints no GNPA %. |
+| `nnpa_pct` | `not in document` | `%` | `null` | Same as above (Standalone Note 38, page 89; no NNPA % printed anywhere in the report). |
+| `crar_pct` | `86.67` | `%` | `86` | Standalone Note 35(A) (page 86 / printed p. 84): `CRAR (%) 86.67` (FY17: `67.07`). |
+| `tier1_pct` | `86.67` | `%` | `86` | Standalone Note 35(A) (page 86 / printed p. 84): `CRAR - Tier I Capital (%) 86.67` (Tier II Capital is `-` / Nil; CET1 % is not separately printed). |
+| `alm_liab_lt1y` | `0` | `INR crore` | `87` | Standalone Note 35(D) ALM table (page 87 / printed p. 85): `Deposits`, `Borrowing`, and `Foreign currency liabilities` are all `-` (0) across all five buckets ≤ 1 year (`0 + 0 + 0 + 0 + 0 = 0` INR crore). |
+| `alm_assets_lt1y` | `507.0` | `INR crore` | `87` | Standalone Note 35(D) ALM table (page 87 / printed p. 85): Upto 30/31 days `0`, Over 1–2M `0`, Over 2–3M `0`, Over 3–6M `49.50` (Investments), Over 6M–1Y `457.50` (Investments) → `507.00` INR crore (`Advances` of `18.62` and remaining `Investments` of `9,187.43` are Over 5 years). |
+| `cp_share_pct` | `0` | `%` | `74` | Standalone Commercial Papers = `0` (`-`, Note 8, page 74) and Standalone Total Borrowings = `0` (`-`, Balance Sheet page 64; Note 8, page 74; ALM Note 35(D), page 87; no long-term borrowings). Strictly `0/0` is undefined; recorded as `0%` reflecting zero CP and zero borrowings outstanding (consolidated reference figures also documented in `note`). |
+| `top20_conc_pct` | `not in document` | `%` | `null` | Standalone Note 38 (page 89) explicitly states `(vii) Concentration of Deposits, Advances, Exposures and NPAs` is not applicable and not disclosed; none is printed in consolidated statements either. |
+
+--stderr--

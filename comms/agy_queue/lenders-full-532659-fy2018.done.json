@@ -1,0 +1,35 @@
+{
+ "id": "lenders-full-532659-fy2018",
+ "status": "done",
+ "started": "2026-12-03T23:31:44",
+ "finished": "2026-12-03T23:38:32",
+ "minutes": 6.7,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 1,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "extract.json"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 40,
+  "Gemini Models | Five Hour": 52,
+  "Claude and GPT models | Weekly": 49,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 39,
+  "Gemini Models | Five Hour": 50,
+  "Claude and GPT models | Weekly": 49,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 1,
+  "Gemini Models | Five Hour": 2,
+  "Claude and GPT models | Weekly": 0,
+  "Claude and GPT models | Five Hour": 0
+ }
+}
