@@ -1,0 +1,63 @@
+{
+  "lender": "532652_KARNATAKABANK",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 4.92,
+      "unit": "%",
+      "page": 110,
+      "snippet": "1.4.1 Non-Performing Assets ... 1   Gross NPA to Gross Advances (%)   4.92   4.21",
+      "note": "Standalone as at 31 March 2018 (Schedule 18, Note 1.4.1, printed page 107 / PDF page 110; non-OCR). Gross NPAs closing balance Rs 2,376.07 crore. Also printed in Directors' Report (page 27, printed page 24: 4.92 per cent), Basel III Pillar 3 disclosures (page 53, printed page 50: 4.92), and Schedule 18 Note 3.8 (page 120, printed page 117: 4.92)."
+    },
+    "nnpa_pct": {
+      "value": 2.96,
+      "unit": "%",
+      "page": 110,
+      "snippet": "1.4.1 Non-Performing Assets ... 2   Net NPA to Net Advances (%)   2.96   2.64",
+      "note": "Standalone as at 31 March 2018 (Schedule 18, Note 1.4.1, printed page 107 / PDF page 110; non-OCR). Net NPAs closing balance Rs 1,400.51 crore. Also printed in Directors' Report (page 27, printed page 24: 2.96 per cent) and Basel III Pillar 3 disclosures (page 53, printed page 50: 2.96)."
+    },
+    "crar_pct": {
+      "value": 12.04,
+      "unit": "%",
+      "page": 107,
+      "snippet": "1.1 Capital ... Current Year 2017-18 Basel III ... d   Total Capital ratio (CRAR) (%)   12.04   13.30",
+      "note": "Standalone Basel III Total Capital Ratio (CRAR) as at 31 March 2018 (Schedule 18, Note 1.1, printed page 104 / PDF page 107; non-OCR). Also printed in Basel III Pillar 3 disclosures (page 48, printed page 45: Total CRAR (%) 12.04%) and Directors' Report (page 27, printed page 24: 12.04 per cent)."
+    },
+    "tier1_pct": {
+      "value": 11.29,
+      "unit": "%",
+      "page": 107,
+      "snippet": "a   Common Equity Tier 1 capital ratio (%)   11.29   12.21 | b   Tier 1 capital ratio (%)   11.29   12.21",
+      "note": "Tier-1 capital ratio (%) is printed as 11.29% (Basel III, standalone as at 31 March 2018, Schedule 18 Note 1.1, printed page 104 / PDF page 107; non-OCR). Common Equity Tier 1 (CET1) capital ratio is also separately printed as 11.29% (identical as Additional Tier 1 capital is Nil). Also printed in Basel III Pillar 3 disclosures (page 48, printed page 45: Common Equity Tier I ratio (CET1) (%) 11.29%, Tier I CRAR (%) 11.29%)."
+    },
+    "alm_liab_lt1y": {
+      "value": 19392.0,
+      "unit": "INR crore",
+      "page": 112,
+      "snippet": "1.6 Asset Liability Management: Maturity Pattern of certain items of assets and liabilities: (` in crore) | 1 day: Deposits 626.66, Borrowings 2.75 | 2 to 7 days: 632.79, 150.00 | 8 to 14 days: 510.05, 0.00 | 15 to 30 days: 1509.17, 0.00 | 31 days to 2 months: 1907.85, 0.00 | 2 to 3 months: 2990.65, 0.00 | Over 3 months to 6 months: 4432.53, 220.65 | Over 6 months to 12 months: 6364.84, 44.06",
+      "note": "Sum of Deposits and Borrowings across the eight <=1 year buckets in Schedule 18 Note 1.6 (printed page 109 / PDF page 112; non-OCR; unit: INR crore). Bucket totals (Deposits + Borrowings): 1 day = 629.41 (626.66 + 2.75), 2 to 7 days = 782.79 (632.79 + 150.00), 8 to 14 days = 510.05 (510.05 + 0.00), 15 to 30 days = 1509.17 (1509.17 + 0.00), 31 days to 2 months = 1907.85 (1907.85 + 0.00), 2 to 3 months = 2990.65 (2990.65 + 0.00), Over 3 months to 6 months = 4653.18 (4432.53 + 220.65), Over 6 months to 12 months = 6408.90 (6364.84 + 44.06). Column subtotals <=1y: Deposits = 18,974.54 crore (of 62,871.29 total), Borrowings = 417.46 crore (of 815.97 total); Combined = 19,392.00 crore. Foreign Currency Liabilities column (<=1y sum = 2,438.43 crore: 93.87 + 591.12 + 30.40 + 522.22 + 204.65 + 165.02 + 433.40 + 397.75; total 2,647.01 crore) is excluded from the primary figure to avoid double-counting on-balance-sheet FC deposits already in Total Deposits (which equals Balance Sheet Schedule 3 total Rs 62,871.29 crore) and off-balance-sheet forex contracts; if added, the gross sum would be 21,830.43 crore."
+    },
+    "alm_assets_lt1y": {
+      "value": 14211.74,
+      "unit": "INR crore",
+      "page": 112,
+      "snippet": "1.6 Asset Liability Management: Maturity Pattern of certain items of assets and liabilities: (` in crore) | 1 day: Advances 929.90, Investments 13.69 | 2 to 7 days: 139.70, 51.56 | 8 to 14 days: 448.59, 0.00 | 15 to 30 days: 864.20, 211.86 | 31 days to 2 months: 1162.07, 268.30 | 2 to 3 months: 3454.18, 0.00 | Over 3 months to 6 months: 2342.08, 42.10 | Over 6 months to 12 months: 3990.49, 293.02",
+      "note": "Sum of Advances and Investments across the eight <=1 year buckets in Schedule 18 Note 1.6 (printed page 109 / PDF page 112; non-OCR; unit: INR crore; identical Advances and Investments maturity buckets also printed on page 53, printed page 50). Bucket totals (Advances + Investments): 1 day = 943.59 (929.90 + 13.69), 2 to 7 days = 191.26 (139.70 + 51.56), 8 to 14 days = 448.59 (448.59 + 0.00), 15 to 30 days = 1076.06 (864.20 + 211.86), 31 days to 2 months = 1430.37 (1162.07 + 268.30), 2 to 3 months = 3454.18 (3454.18 + 0.00), Over 3 months to 6 months = 2384.18 (2342.08 + 42.10), Over 6 months to 12 months = 4283.51 (3990.49 + 293.02). Column subtotals <=1y: Advances = 13,331.21 crore (of 47,251.75 total), Investments = 880.53 crore (of 15,444.45 total); Combined = 14,211.74 crore. Foreign Currency Assets column (<=1y sum = 2,648.67 crore: 235.58 + 666.68 + 89.53 + 388.05 + 290.48 + 195.26 + 538.32 + 244.77; total 2,648.67 crore) is excluded from the primary figure to avoid double-counting on-balance-sheet FC advances already in Total Advances (which equals Balance Sheet Schedule 9 total Rs 47,251.75 crore) and off-balance-sheet forex contracts; if added, the gross sum would be 16,860.41 crore."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": 101,
+      "snippet": "SCHEDULE - 4 BORROWINGS | I. Borrowings in India: 1. Reserve Bank of India 150,00,00; 2. Other Banks 4; 3. Other Institutions and Agencies 215,97,00; 4. Subordinated Debts for Tier II Capital 450,00,00; Total 815,97,04 | II. Borrowings outside India 0 | Total : (I and II) 815,97,04 (` in '000s)",
+      "note": "Commercial Paper (CP) borrowing amount is not in document. Printed Total Borrowings as at 31 March 2018 is Rs 815,97,04 thousand (Rs 815.97 crore) on Balance Sheet (page 96, printed page 93), Schedule 4 - Borrowings (page 101, printed page 98), and Schedule 18 Note 1.6 ALM table (page 112, printed page 109: Rs 815.97 crore). Schedule 4 contains no Commercial Paper line item. The only mention of commercial papers in the report (page 124, printed page 121) refers to investments held as HQLA on the asset side ('investments under Corporate bonds & commercial papers rate AA- and above'). Separately, as a scheduled commercial bank, it issued Certificates of Deposit (CDs) with Rs 2,173 crore outstanding as at 31 March 2018 (page 29, printed page 26; classified under Deposits)."
+    },
+    "top20_conc_pct": {
+      "value": 13.85,
+      "unit": "%",
+      "page": 120,
+      "snippet": "3.7.2 Concentration of Advances: 1   Total advances of 20 largest borrowers (` in Crore)   8095.61 | 2   % age of advances of 20 largest borrowers to total advances (credit exposures including derivatives)   13.85",
+      "note": "Top-20 borrowers' share of total advances (credit exposures including derivatives) as at 31 March 2018 is 13.85% (Rs 8,095.61 crore; Schedule 18 Note 3.7.2, printed page 117 / PDF page 120; non-OCR). Also printed: Top-20 borrowers'/customers' share of total exposures = 13.72% (Rs 8,373.87 crore; Schedule 18 Note 3.7.3, printed page 117 / PDF page 120), and Top-20 depositors' share of total deposits = 5.93% (Rs 3,730.74 crore; Schedule 18 Note 3.7.1, printed page 116 / PDF page 119; also reiterated on page 124, printed page 121)."
+    }
+  },
+  "notes": "All extracted figures are standalone as at 31 March 2018 from The Karnataka Bank Ltd. 94th Annual Report 2017-18 (docs/532652_KARNATAKABANK_AR_FY2018.txt); the Bank does not publish consolidated financial statements (page 47 notes its joint venture is not consolidated). Page numbers in the 'page' field correspond to the '=== PAGE n ===' markers in the text file; printed annual report page numbers are also given in each field's note. None of the cited pages are tagged [OCR]."
+}

@@ -1,0 +1,16 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) metrics for The Karnataka Bank Ltd. from [532652_KARNATAKABANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j1343040653/docs/532652_KARNATAKABANK_AR_FY2018.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j1343040653/extract.json). None of the cited pages are tagged `[OCR]`.
+
+### Summary of Extracted Values (as at 31 March 2018, Standalone)
+
+| Field | Value | Unit | `=== PAGE n ===` (Printed p.) | Source Section / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `4.92` | `%` | Page 110 (p. 107) | Schedule 18 Note 1.4.1 (`Gross NPA to Gross Advances (%) 4.92`; also p. 27, 53, 120) |
+| `nnpa_pct` | `2.96` | `%` | Page 110 (p. 107) | Schedule 18 Note 1.4.1 (`Net NPA to Net Advances (%) 2.96`; also p. 27, 53) |
+| `crar_pct` | `12.04` | `%` | Page 107 (p. 104) | Schedule 18 Note 1.1 (`Total Capital ratio (CRAR) (%) 12.04` Basel III; also p. 27, 48) |
+| `tier1_pct` | `11.29` | `%` | Page 107 (p. 104) | Schedule 18 Note 1.1 (`Tier 1 capital ratio (%) 11.29`; `Common Equity Tier 1 capital ratio (%)` is also `11.29`, Basel III; also p. 48) |
+| `alm_liab_lt1y` | `19392.0` | `INR crore` | Page 112 (p. 109) | Schedule 18 Note 1.6 ALM table: Deposits (`18,974.54`) + Borrowings (`417.46`) across the 8 `<=1y` buckets (`629.41`, `782.79`, `510.05`, `1509.17`, `1907.85`, `2990.65`, `4653.18`, `6408.90`). Excludes overlapping Foreign Currency Liabilities column (`2,438.43` crore `<=1y`; gross sum if added = `21,830.43` crore). |
+| `alm_assets_lt1y` | `14211.74` | `INR crore` | Page 112 (p. 109) | Schedule 18 Note 1.6 ALM table (also p. 53): Advances (`13,331.21`) + Investments (`880.53`) across the 8 `<=1y` buckets (`943.59`, `191.26`, `448.59`, `1076.06`, `1430.37`, `3454.18`, `2384.18`, `4283.51`). Excludes overlapping Foreign Currency Assets column (`2,648.67` crore `<=1y`; gross sum if added = `16,860.41` crore). |
+| `cp_share_pct` | `"not in document"` | `%` | Page 101 (p. 98) | No Commercial Paper borrowing amount is printed in Schedule 4 or elsewhere. Printed Total Borrowings = `815,97,04` (` in '000s, i.e., Rs `815.97` crore) on Balance Sheet (Page 96 / p. 93), Schedule 4 (Page 101 / p. 98), and Note 1.6 (Page 112 / p. 109). (Only mention of commercial papers is asset-side HQLA investments on Page 124; separately, CDs outstanding = Rs `2,173` crore on Page 29.) |
+| `top20_conc_pct` | `13.85` | `%` | Page 120 (p. 117) | Schedule 18 Note 3.7.2: top-20 borrowers' share of total advances (`8,095.61` crore, `13.85%`). Also printed: top-20 borrowers'/customers' share of total exposures = `13.72%` (`8,373.87` crore, Page 120 Note 3.7.3) and top-20 depositors' share of total deposits = `5.93%` (`3,730.74` crore, Page 119 Note 3.7.1 & Page 124). |
+
+--stderr--
