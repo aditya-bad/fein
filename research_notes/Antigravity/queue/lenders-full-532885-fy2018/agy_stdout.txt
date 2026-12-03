@@ -1,0 +1,14 @@
+Extracted all standalone FY2018 (as at 31 March 2018) values from [532885_CENTRALBANKOFINDIA_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j5ff2b6214f/docs/532885_CENTRALBANKOFINDIA_AR_FY2018.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j5ff2b6214f/extract.json). None of the extracted pages are tagged `[OCR]`.
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Summary |
+|---|---:|---|---:|---|
+| `gnpa_pct` | `21.48` | `%` | 302 | Schedule 18, Note 8.II (`Total (A+B)` Gross NPAs `38,130.70` / Gross Advances `1,77,484.04` crore = `21.48%`); also pp. 220, 326 |
+| `nnpa_pct` | `11.10` | `%` | 296 | Schedule 18, Note 6.d.(a) (`Net NPAs to Net Advances (%) 11.10`); also pp. 220, 326 |
+| `crar_pct` | `9.04` | `%` | 292 | Schedule 18, Note 6.a.(i) Basel III `Total Capital Ratio (CRAR) (%) 9.04%` (Basel II CRAR of `9.46%` also printed on pp. 220, 222) |
+| `tier1_pct` | `7.01` | `%` | 292 | Schedule 18, Note 6.a.(i) Basel III — both `Tier 1 capital ratio (%)` (`7.01%`) and `Common Equity Tier 1 capital ratio (%)` (`7.01%`) are printed and identical |
+| `alm_liab_lt1y` | `66593.53` | `INR crore` | 299 | Schedule 18, Note 6.g (`Total Deposit` ≤1y = `66,433.81` + `Total Domestic Borrowings*` ≤1y = `159.72`; memo `Foreign Currency Liabilities` ≤1y = `1,120.93` excluded to avoid double-counting) |
+| `alm_assets_lt1y` | `36747.93` | `INR crore` | 299 | Schedule 18, Note 6.g (`Total Advances` ≤1y = `28,933.52` + `Total Investment` ≤1y = `7,814.41`; memo `Foreign Currency Assets` ≤1y = `2,283.94` excluded to avoid double-counting) |
+| `cp_share_pct` | `not in document` | `%` | — | No Commercial Paper borrowing printed (CP appears only as an investment asset on Schedule 8 p. 282 & Schedule 17 pp. 286–287). Printed Total Borrowings = `₹ 57,061,162` thousand (`₹ 5,706.12` crore) on Balance Sheet p. 278 & Schedule 4 p. 281 |
+| `top20_conc_pct` | `13.07` | `%` | 301 | Schedule 18, Note 8.2 — top-20 borrowers' share of Total Advances (`₹ 23,203.00` crore). Also printed: top-20 borrowers'/customers' share of Total Exposures = `13.54%` (Note 8.3, p. 302) and top-20 depositors' share of Total Deposits = `6.14%` (Note 8.1, p. 301) |
+
+--stderr--

@@ -1,0 +1,63 @@
+{
+  "lender": "532885_CENTRALBANKOFINDIA",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 21.48,
+      "unit": "%",
+      "page": 302,
+      "snippet": "II. Sectorwise advances: (` in Crore) ... Total (A+B) 1,77,484.04 38,130.70 21.48 1,53,008.14 27,251.33 17.81",
+      "note": "Standalone Gross NPAs to Gross Advances as at 31 March 2018 from audited Notes to Accounts (Schedule 18, Note 8.II, printed p. 299 / PDF p. 302): Gross NPAs = INR 38,130.70 crore on Gross Advances = INR 1,77,484.04 crore (21.48%). Corroborated verbatim in Directors' Report (PDF p. 220 / printed p. 217: 'Gross NPA to Gross Advances stood at 21.48% as on March 31, 2018 as against 17.81% as on March 31, 2017.') and Basel III Pillar 3 Disclosures on solo basis (Table DF-3(g), PDF p. 326 / printed p. 323: 'Gross NPAs to gross advances 21.48%')."
+    },
+    "nnpa_pct": {
+      "value": 11.10,
+      "unit": "%",
+      "page": 296,
+      "snippet": "d. Asset Quality (a) Non Performing Assets (` in crore) Items 31.03.2018 31.03.2017 i) Net NPAs to Net Advances (%) 11.10 10.20",
+      "note": "Standalone Net NPAs to Net Advances as at 31 March 2018 from audited Notes to Accounts (Schedule 18, Note 6.d.(a), printed p. 293 / PDF p. 296); closing Net NPAs = INR 17,377.87 crore. Corroborated in Directors' Report (PDF p. 220 / printed p. 217: 'Net NPA to Net Advances stood at 11.10% as on March 31, 2018') and Basel III Pillar 3 Disclosures on solo basis (Table DF-3(g), PDF p. 326 / printed p. 323: 'Net NPAs to net advances 11.10%')."
+    },
+    "crar_pct": {
+      "value": 9.04,
+      "unit": "%",
+      "page": 292,
+      "snippet": "a. (i) Capital (` in crore) Sl. No Items 31.03.2018 31.03.2017 ... 4 Total Capital Ratio (CRAR) (%) 9.04% 10.95%",
+      "note": "Standalone Basel III Total Capital Ratio (CRAR) as at 31 March 2018 from audited Notes to Accounts (Schedule 18, Note 6.a.(i), printed p. 289 / PDF p. 292). Corroborated in Directors' Report (PDF pp. 220, 222) and Basel III Pillar 3 Disclosures on solo basis (Table DF-2, PDF p. 321: 'Total Capital ratio 9.04%'). Directors' Report (PDF pp. 220, 222) also prints Basel II CRAR of 9.46% as at 31 March 2018."
+    },
+    "tier1_pct": {
+      "value": 7.01,
+      "unit": "%",
+      "page": 292,
+      "snippet": "1 Common Equity Tier 1 capital ratio (%) 7.01% 8.62% | 2 Tier 1 capital ratio (%) 7.01% 8.62%",
+      "note": "Standalone Basel III Tier 1 capital ratio as at 31 March 2018 from audited Notes to Accounts (Schedule 18, Note 6.a.(i), printed p. 289 / PDF p. 292). Both Tier 1 capital ratio (7.01%) and Common Equity Tier 1 (CET1) capital ratio (7.01%) are explicitly printed and are identical (Additional Tier 1 = 0%). Corroborated in Directors' Report (PDF pp. 220, 222: Basel III Tier I = 7.01%; Basel II Tier I = 5.50%) and Basel III Pillar 3 Table DF-2 (PDF p. 321: Common Equity Tier 1 = 7.01%, Tier 1 = 7.01%)."
+    },
+    "alm_liab_lt1y": {
+      "value": 66593.53,
+      "unit": "INR crore",
+      "page": 299,
+      "snippet": "g. Asset Liability Management Maturity pattern of Total Deposits, Borrowings, Advances & Total Investments under various maturity buckets prescribed by Reserve Bank of India as of March 31, 2018 (` in crore) ... Day 1: 1545.73 / 1.15 ... Above 6 months to 12 months: 24490.57 / 64.08 ... Total: 294838.86 / 412.01",
+      "note": "Sum of the 8 <=1 year maturity buckets (Day 1 through Above 6 months to 12 months) for Total Deposit + Total Domestic Borrowings* (excluding borrowings considered under Tier II Capital) from Schedule 18, Note 6.g (printed p. 296 / PDF p. 299), in INR crore. Total Deposit buckets <=1y: Day 1 = 1545.73, 2-7d = 2372.28, 8-14d = 2949.26, 15-30d = 4257.60, 31d-2m = 8852.12, >2m-3m = 8410.25, >3m-6m = 13556.00, >6m-12m = 24490.57 (subtotal = 66,433.81 INR crore). Total Domestic Borrowings* buckets <=1y: Day 1 = 1.15, 2-7d = 32.08, 8-14d = 0, 15-30d = 0, 31d-2m = 0, >2m-3m = 32.07, >3m-6m = 30.34, >6m-12m = 64.08 (subtotal = 159.72 INR crore). Combined bucket totals (Deposit + Borrowings*): Day 1 = 1546.88, 2-7d = 2404.36, 8-14d = 2949.26, 15-30d = 4257.60, 31d-2m = 8852.12, >2m-3m = 8442.32, >3m-6m = 13586.34, >6m-12m = 24554.65; total = 66,593.53 INR crore. Memo column 'Foreign Currency Liabilities' (overlapping with Total Deposits, which matches Schedule 3 exactly) sums to 1,120.93 INR crore for <=1y (366.27 + 14.97 + 8.18 + 8.10 + 25.82 + 22.52 + 152.93 + 522.14) and is not added to avoid double-counting. Footnote: '* Excluding those considered under Tier II Capital' (INR 5,294.10 crore of subordinated/Tier II/IPDI bonds excluded from Borrowings column)."
+    },
+    "alm_assets_lt1y": {
+      "value": 36747.93,
+      "unit": "INR crore",
+      "page": 299,
+      "snippet": "g. Asset Liability Management Maturity pattern of Total Deposits, Borrowings, Advances & Total Investments under various maturity buckets prescribed by Reserve Bank of India as of March 31, 2018 (` in crore) ... Day 1: 4165.65 / - ... Above 6 months to 12 months: 7852.12 / 1477.18 ... Total: 156542.18 / 102631.62",
+      "note": "Sum of the 8 <=1 year maturity buckets (Day 1 through Above 6 months to 12 months) for Total Advances + Total Investment from Schedule 18, Note 6.g (printed p. 296 / PDF p. 299), in INR crore. Total Advances buckets <=1y: Day 1 = 4165.65, 2-7d = 1281.85, 8-14d = 247.72, 15-30d = 6090.04, 31d-2m = 1420.61, >2m-3m = 2531.03, >3m-6m = 5344.50, >6m-12m = 7852.12 (subtotal = 28,933.52 INR crore). Total Investment buckets <=1y: Day 1 = 0, 2-7d = 2146.35, 8-14d = 249.78, 15-30d = 869.49, 31d-2m = 282.23, >2m-3m = 506.89, >3m-6m = 2282.49, >6m-12m = 1477.18 (subtotal = 7,814.41 INR crore). Combined bucket totals (Advances + Investment): Day 1 = 4165.65, 2-7d = 3428.20, 8-14d = 497.50, 15-30d = 6959.53, 31d-2m = 1702.84, >2m-3m = 3037.92, >3m-6m = 7626.99, >6m-12m = 9329.30; total = 36,747.93 INR crore (each bucket from 2-7d through >6m-12m matches Pillar 3 Table DF-3(d) on PDF pp. 325-326 exactly). Memo column 'Foreign Currency Assets' (overlapping with Total Advances/Investments) sums to 2,283.94 INR crore for <=1y (184.66 + 297.91 + 33.24 + 228.31 + 0 + 20.01 + 991.60 + 528.21) and is not added to avoid double-counting."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "SCHEDULE 4 : BORROWINGS ... TOTAL 57,061,162 92,824,453 (PDF p. 281; no Commercial Paper borrowing printed)",
+      "note": "Printed Commercial Paper (CP) borrowing amount: not in document (scheduled commercial banks do not issue CP; 'Commercial Papers' appears only on the asset side under Schedule 8 Investments on PDF p. 282 / printed p. 279 and Schedule 17 Accounting Policies on PDF pp. 286-287). Printed Total Borrowings (standalone as at 31 March 2018): INR 57,061,162 thousand (INR 5,706.12 crore) on Balance Sheet (PDF p. 278 / printed p. 275) and Schedule 4: Borrowings (PDF p. 281 / printed p. 278), comprising RBI (0), Other Banks (11,534), Other Institutions & Agencies (4,108,628), Unsecured Redeemable Subordinated Debt Bonds (7,700,000), Upper Tier II bonds (28,850,000), IPDI (1,391,000), and Unsecured Redeemable NC Basel III Tier II Bonds (15,000,000), all in INR thousand."
+    },
+    "top20_conc_pct": {
+      "value": 13.07,
+      "unit": "%",
+      "page": 301,
+      "snippet": "8.2 Concentration of Advances (` in Crore) Particulars 31.03.2018 31.03.2017 (a) Total Advances to twenty largest borrowers 23203.00 22282.75 (b) Percentage of Advances of twenty largest borrowers to Total Advances of the bank 13.07% 14.56%",
+      "note": "Top-20 borrowers' share of Total Advances (credit exposure as per RBI norms) as at 31 March 2018 (standalone, Schedule 18, Note 8.2, printed p. 298 / PDF p. 301): INR 23,203.00 crore (13.07%). The same section also prints: Top-20 borrowers'/customers' share of Total Exposures (Note 8.3, printed p. 299 / PDF p. 302) = 13.54% (INR 33,006 crore), and Top-20 depositors' share of Total Deposits (Note 8.1, printed p. 298 / PDF p. 301) = 6.14% (INR 18,098.73 crore)."
+    }
+  },
+  "notes": "All values extracted on a standalone basis as at 31 March 2018 from docs/532885_CENTRALBANKOFINDIA_AR_FY2018.txt. Page numbers ('page') refer to the '=== PAGE n ===' markers in the text file (printed report page numbers are noted in each field's 'note'; offset is PDF page = printed page + 3 in the financial statements). None of the extracted pages were tagged [OCR]. All ALM maturity-pattern bucket totals were cross-checked against printed column totals and Balance Sheet schedules."
+}
