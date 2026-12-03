@@ -1,0 +1,16 @@
+Extracted the standalone FY2018 (as at 31 March 2018) metrics from [532480_ALLAHABADBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jccddf89efd/docs/532480_ALLAHABADBANK_AR_FY2018.txt) and saved the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jccddf89efd/extract.json). None of the pages referenced below are tagged `[OCR]`.
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | `15.96` | `%` | Page 212 | Schedule 18 Note 5.9 (Gross NPAs ₹26,562.79 cr / Gross Advances ₹166,435.86 cr = `15.96%`; also printed on Page 8 & Page 63). |
+| `nnpa_pct` | `8.04` | `%` | Page 187 | Schedule 18 Note 3.4.1 (`Net NPAs to Net Advances (%) 8.04`; also printed on Page 8 & Page 63). |
+| `crar_pct` | `8.69` | `%` | Page 182 | Schedule 18 Note 3.1, Basel-III (`Total Capital ratio (CRAR) (%) 8.69`; also Page 7 & Page 57; Basel-II CRAR is `9.30%` on Page 183). |
+| `tier1_pct` | `6.69` | `%` | Page 182 | Schedule 18 Note 3.1, Basel-III **Tier-1 capital ratio** (`Tier 1 capital ratio (%) 6.69`; CET1 is also printed as `5.57%` on Page 182). |
+| `alm_liab_lt1y` | `105247.46` | `INR crore` | Page 194 | Schedule 18 Note 3.6 ALM table (Deposits `93,495.42` + Borrowings `11,752.04` across the 8 buckets from Day 1 through Over 6m–1y; overlapping memorandum Foreign Currency Liabilities `8,672.57` cr excluded to prevent double-counting). |
+| `alm_assets_lt1y` | `63013.79` | `INR crore` | Page 194 | Same Schedule 18 Note 3.6 ALM table (Advances `34,994.70` + Investments `28,019.09` across the same 8 buckets; memorandum Foreign Currency Assets `10,939.85` cr excluded; Basel-III Table DF-3 B all-assets maturity table on Page 63 shows `768,394` million = `76,839.40` cr <= 1y including Cash/RBI, Bank Balances, and Other Assets). |
+| `cp_share_pct` | `"not in document"` | `null` | Page 164 | No commercial paper borrowing is printed in Schedule 4 – Borrowings (Page 164) or elsewhere (only CP *investments* are mentioned on Pages 93 & 95). Printed standalone Total Borrowings = ₹`214,005,155` ('000) (₹`21,400.52` crore) on Balance Sheet Page 160 & Schedule 4 Page 164. |
+| `top20_conc_pct` | `15.78` | `%` | Page 211 | Schedule 18 Note 5.8.2 (**Top-20 borrowers' share of total advances**: `15.78%`, ₹31,455.05 cr). Same page also reports Top-20 borrowers' share of total exposures (`14.49%`, Note 5.8.3) and Top-20 depositors' share of total deposits (`5.22%`, Note 5.8.1). |
+
+--stderr--
