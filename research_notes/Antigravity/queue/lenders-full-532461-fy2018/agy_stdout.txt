@@ -1,0 +1,14 @@
+Extracted the standalone FY2018 (as at 31 March 2018) metrics for Punjab National Bank from [532461_PUNJABNATIONALBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jcbd96b6dfe/docs/532461_PUNJABNATIONALBANK_AR_FY2018.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jcbd96b6dfe/extract.json).
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | **18.38** | `%` | 165 | Schedule 18 (Solo) Note 30.II Sector-wise advances (printed p. 151: Gross NPAs ₹86,620.05 Cr / Gross Advances ₹471,296.60 Cr = 18.38%). Also printed on p. 24 (Directors' Report) and p. 18 (Progress at a Glance). |
+| `nnpa_pct` | **11.24** | `%` | 140 | Schedule 18 (Solo) Note 6a Non-Performing Assets (printed p. 126: `Net NPAs to Net Advances (%) 11.24 %`). Also printed on p. 24 and p. 18. |
+| `crar_pct` | **9.20** | `%` | 136 | Schedule 18 (Solo) Note 1 Capital (printed p. 122, Basel III `Total Capital ratio (CRAR) (%)`). Also printed on p. 18. |
+| `tier1_pct` | **7.12** | `%` | 136 | Schedule 18 (Solo) Note 1 Capital (printed p. 122): **Tier-1 Capital ratio (Basel III)**. CET1 Capital ratio is separately printed as **5.95%** on the same page. |
+| `alm_liab_lt1y` | **316,189.40** | `INR crore` | 146 | Schedule 18 (Solo) Note 8 Asset Liability Management (printed p. 132). Sum of 8 buckets maturing ≤ 1 year for **Deposits** (`278,667.68` Cr) + **Borrowings** (`37,521.72` Cr). Memo column `Foreign Currency Liabilities` (`68,869.50` Cr ≤ 1y) excluded to avoid double-counting. |
+| `alm_assets_lt1y` | **128,219.83** | `INR crore` | 146 | Schedule 18 (Solo) Note 8 Asset Liability Management (printed p. 132). Sum of 8 buckets maturing ≤ 1 year for **Advances** (`110,993.65` Cr) + **Investments (gross)** (`17,226.18` Cr). Memo column `Foreign Currency Assets` (`64,506.30` Cr ≤ 1y) excluded to avoid double-counting. |
+| `cp_share_pct` | **not in document** | `%` | 116 | No Commercial Paper borrowings are reported in Schedule 4 – Borrowings (p. 116, printed p. 102). Standalone Total Borrowings is **₹608,507,480 thousand** (**₹60,850.75 crore**) on p. 116 (Schedule 4) and p. 109 (Balance Sheet), and ₹60,850.75 crore on p. 146 (Note 8). CP appears only under Schedule 8 – Investments (p. 118) and accounting policies (p. 127) as an investment asset. |
+| `top20_conc_pct` | **19.73** | `%` | 164 | Schedule 18 (Solo) Note 30.I(b) (printed p. 150): **Top-20 borrowers' share of total advances** (₹93,019.87 Cr). Also printed in Note 30.I on p. 164: top-20 borrowers' share of total exposures (**17.56%**, ₹103,992.52 Cr) and top-20 depositors' share of total deposits (**4.91%**, ₹31,503.88 Cr; also 4.48% of total liabilities on p. 170). |
+
+--stderr--
