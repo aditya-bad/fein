@@ -1,0 +1,16 @@
+Extracted standalone FY2016 (as at 31 March 2016) figures for **Bank of Maharashtra (`532525_BANKOFMAHARASHTRA`)** from [532525_BANKOFMAHARASHTRA_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jec14b62ea1/docs/532525_BANKOFMAHARASHTRA_AR_FY2016.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jec14b62ea1/extract.json). None of the cited pages are `[OCR]`-tagged.
+
+### Summary of Extracted Values
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Section / Key Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `9.34` | `%` | 114 (printed p. 111) | Basel III Pillar 3 Table DF-3 Note 5(C) (also pp. 8, 11, 14, and Schedule 18 Note 7.7 p. 92: ₹10,385.85 cr / ₹111,240.28 cr). |
+| `nnpa_pct` | `6.35` | `%` | 114 (printed p. 111) | Basel III Pillar 3 Table DF-3 Note 5(C) (also pp. 8, 11, 14; matches Net NPA ₹6,832.03 cr / Net Advances ₹107,562.67 cr). *Discrepancy:* Schedule 18 Note 4.1(i) (p. 82, printed p. 79) prints `6.40` while printing Net NPA closing balance ₹6,832.03 cr in Note 4.1(iii) directly below. |
+| `crar_pct` | `11.20` | `%` | 77 (printed p. 74) | Schedule 18 Note 1 Capital (Basel III CRAR incl. CCB; also pp. 9, 11, 16, 17, 109, 126). |
+| `tier1_pct` | `9.02` | `%` | 77 (printed p. 74) | **Tier 1 Capital Ratio (%)** under Basel III, Schedule 18 Note 1(ii) (also pp. 16, 109, 126). CET1 is separately printed as `7.88%` in Note 1(i) (p. 77) and Pillar 3 (pp. 109, 126). |
+| `alm_liab_lt1y` | `80125.53` | `INR crore` | 88 (printed p. 85) | Schedule 18 Note 6 ALM table (7 buckets up to 1 year): **Deposits** `77,752.14` cr (`867.99 + 3775.22 + 2385.44 + 6272.36 + 22692.12 + 15318.71 + 26440.30`) + **Borrowings** (as labeled) `2,373.39` cr (`73.37 + 17.43 + 26.78 + 590.48 + 924.90 + 131.45 + 608.98`; printed row total `2,373.38`). *Note:* Foreign Currency Liabilities (as labeled, memo line excluded) = `1,541.11` cr (total `9,315.40` cr); the bottom 3 rows on p. 88 appear cyclically mislabeled vs. Pillar 3 Table DF-3 Note 4 (p. 113) and Schedule 4 (pp. 62–63) — documented in `extract.json`. |
+| `alm_assets_lt1y` | `45660.41` | `INR crore` | 88 (printed p. 85) | Schedule 18 Note 6 ALM table (7 buckets up to 1 year): **Investments** `4,354.66` cr (`11.00 + 754.71 + 699.24 + 357.16 + 737.04 + 465.77 + 1329.74`) + **Advances** `41,305.75` cr (`1071.15 + 1529.32 + 1867.88 + 8012.48 + 7761.46 + 11423.33 + 9640.13`). Foreign Currency Assets (memo line excluded) = `500.88` cr as labeled on p. 88 (`2,373.38` cr in Pillar 3 Table DF-3 Note 4, p. 113). |
+| `cp_share_pct` | `"not in document"` | `%` | `null` | No Commercial Paper borrowing is printed. Total Borrowings = `₹9,228.10 crore` (`9228,10,29` in ₹ thousands, Balance Sheet p. 59 & Schedule 4 pp. 62–63; also p. 14). Commercial Papers appear only under Schedule 8 Investments (`₹330.87 crore`, p. 65) and client CP issues handled as IPA (`₹54,060 crore`, p. 14). |
+| `top20_conc_pct` | `13.96` | `%` | 91 (printed p. 88) | **Top-20 borrowers' share of total advances** (Schedule 18 Note 7.2, pp. 90–91: `₹15,530.01 crore`). Also printed in Note 7: top-20 borrowers' share of total exposure = `13.40%` (`₹20,052.01 crore`, Note 7.3 p. 91) and top-20 depositors' share of total deposits = `9.85%` (`₹13,693.14 crore`, Note 7.1 p. 90). |
+
+--stderr--
