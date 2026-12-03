@@ -1,0 +1,19 @@
+Extracted the FY2016 (as at 31 March 2016) standalone figures for **IDFC Limited (`532659_IDFC`)** from [532659_IDFC_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jb864e8ee1d/docs/532659_IDFC_AR_FY2016.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jb864e8ee1d/extract.json).
+
+### Context
+Effective **October 1, 2015**, IDFC Limited demerged its entire Financing Undertaking (all loans, borrowings, deposits, and NPAs) into IDFC Bank Limited (Standalone Note 1(C), PDF p. 82 / printed p. 80). As at March 31, 2016, standalone IDFC Limited operates as an NBFC–Investment Company with Nil loans, Nil borrowings, and Nil NPAs. All page numbers below refer to `=== PAGE n ===` markers (none of the extracted financial tables are `[OCR]`-tagged).
+
+### Extracted Values (Standalone as at 31 March 2016)
+
+| Field | Value | Unit | PDF Page (Printed Page) | Source / Notes |
+| --- | --- | --- | --- | --- |
+| `gnpa_pct` | `not in document` | — | — | Not printed anywhere (standalone or consolidated). Standalone Gross NPAs and Gross Loans are both `-` (Nil) (Notes 17, 41(H), 42(d)(iii), PDF pp. 98–99, 118, 121). Consolidated Note 23(c)–(d) (PDF p. 156) prints only rupee amounts (`₹3,058.30 crore` NPAs on `₹50,869.17 crore` gross loans), no percentage. |
+| `nnpa_pct` | `0` | `%` | 121 (119) | Note 42(d)(iii): `1 Net NPAs to Net Advances (%) - 0.22%` — printed as `-` (Nil) for FY16 (both Net NPAs and Net Advances are Nil post-demerger). |
+| `crar_pct` | `92.15` | `%` | 115 (113) | Note 41(A): `CRAR (%) 92.15 24.28`. |
+| `tier1_pct` | `92.15` | `%` | 115 (113) | Note 41(A): `CRAR - Tier I Capital (%) 92.15 23.03` (printed as **Tier-1 Capital %**, not CET1; Tier II is `-`). |
+| `alm_liab_lt1y` | `0` | `INR crore` | 118 (116) | Note 41(I): Borrowing from Banks (`0+0+0+0+0`) + Market Borrowing (`0+0+0+0+0`) across the five `<1 year` buckets = `0` (`-`). |
+| `alm_assets_lt1y` | `269.38` | `INR crore` | 118 (116) | Note 41(I): Advances (net) (`0+0+0+0+0`) + Investments (`269.38` in 1 day–30/31 days; `0` in >1m–1y buckets) = `269.38` crore. |
+| `cp_share_pct` | `0` | `%` | 92 (90) | Standalone CP = `₹ Nil` (`-`, Note 10, PDF p. 92) and Standalone Total Borrowings = `₹ Nil` (`-`, Balance Sheet PDF p. 78; Notes 7, 10, 12 on PDF pp. 90, 92, 93). Consolidated CP is also `₹ Nil` (`-`, Note 15, PDF p. 152) out of Total Consolidated Borrowings of `₹56,502.69 crore` (Notes 12, 15, 17 on PDF pp. 150, 152, 153; rounded `₹56,503 crore` on PDF p. 43). |
+| `top20_conc_pct` | `0` | `%` | 121 (119) | Note 42(c)(i)–(ii): **top-20 borrowers' share of total advances** (and also **top-20 borrowers'/customers' share of total exposure**; not depositors), both printed as `-` (Nil) for FY16 (FY15: `46%`). |
+
+--stderr--
