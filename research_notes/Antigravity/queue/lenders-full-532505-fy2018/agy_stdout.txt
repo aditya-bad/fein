@@ -1,0 +1,16 @@
+Extracted the requested FY2018 (as at 31 March 2018, standalone) metrics from [532505_UCOBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j855a92b0f2/docs/532505_UCOBANK_AR_FY2018.txt) and saved the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j855a92b0f2/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018, Standalone)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | :--- | :--- | :---: | :--- |
+| `gnpa_pct` | `24.64` | `%` | 164 | Basel III Table DF-3 (also Schedule 18 Note 10.11 p. 136, Directors' Report p. 29, 7-Year Highlights p. 43) |
+| `nnpa_pct` | `13.10` | `%` | 114 | Schedule 18 Note 4.1 Non-Performing Asset (also Table DF-3 p. 164, Directors' Report p. 29, 7-Year Highlights p. 43) |
+| `crar_pct` | `10.94` | `%` | 108 | Schedule 18 Note 1.1 Capital Adequacy Ratio, Basel-III (also Table DF-2 p. 155, 7-Year Highlights p. 43) |
+| `tier1_pct` | `8.94` | `%` | 108 | **Tier 1 capital ratio** (Basel-III), Schedule 18 Note 1.1 (CET1 is separately printed as `8.23%` on p. 108 & Table DF-2 p. 155) |
+| `alm_liab_lt1y` | `96992.44` | `INR Crore` | 122 | Schedule 18 Note 6.0 ALM Maturity Pattern (also Table DF-3(d) p. 164): `Deposits` (`91,417.00`) + `Borrowings` (`5,575.44`) across the 8 buckets up to 1 year (`441.36`, `7,165.47`, `3,757.12`, `7,109.39`, `9,421.53`, `9,537.19`, `22,401.01`, `37,159.37`). `Foreign Currency Liabilities` (`15,297.73` <=1y) excluded to avoid double-counting. |
+| `alm_assets_lt1y` | `43935.47` | `INR Crore` | 122 | Schedule 18 Note 6.0 ALM Maturity Pattern (also Table DF-3(d) p. 164): `Advances Gross` (`39,598.54`) + `Investments Gross` (`4,336.93`) across the 8 buckets up to 1 year (`1,274.44`, `1,679.16`, `5,235.37`, `3,887.05`, `5,301.99`, `5,934.50`, `7,147.92`, `13,475.04`). `Foreign Currency Assets` (`22,049.57` <=1y) excluded to avoid double-counting. |
+| `cp_share_pct` | `"not in document"` | `%` | `null` | No Commercial Paper borrowing amount is printed in the report (CP is only mentioned on the investment/asset side on pp. 93, 100, 139, 189–190 and macro text p. 18). Total Borrowings is printed as `₹124,492,619 thousand` (`₹12,449.26 crore`) in Schedule 4 (p. 90) and Balance Sheet (p. 83), fully broken down across RBI, Other Banks, NABARD/NHB refinance, Subordinated/Tier-II/AT-1 bonds, and Borrowings outside India. |
+| `top20_conc_pct` | `14.89` | `%` | 135 | **Top-20 borrowers' share of total advances** (`₹18,460.61 crore`), Schedule 18 Note 10.9(b). Also printed in Note 10.9: top-20 borrowers' share of total exposure = `11.69%` (p. 136) and top-20 depositors' share of total deposits = `8.57%` (p. 135). |
+
+--stderr--
