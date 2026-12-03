@@ -1,0 +1,16 @@
+Extracted the standalone FY2018 (as at 31 March 2018) values from [532418_ANDHRABANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jd715a95c61/docs/532418_ANDHRABANK_AR_FY2018.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jd715a95c61/extract.json). None of the cited pages are tagged `[OCR]`.
+
+### Summary of Extracted Fields (`=== PAGE n ===` numbering)
+
+| Field | Value | Unit | Page | Section / Notes |
+| --- | ---: | --- | ---: | --- |
+| `gnpa_pct` | `17.09` | `%` | 108 | Pillar III Table DF-3(h), also confirmed in audited Schedule 18 Note 3.9 (p. 336: ₹28,124.36 Cr / ₹164,534.51 Cr), Directors' Report (p. 32), and Letter to Shareholders (p. 6). |
+| `nnpa_pct` | `8.48` | `%` | 300 | Audited Schedule 18 Note 1.4.1 (`Net NPA to Net Advances (%) 8.48%`); also pp. 6, 32, 50, 108, 354. |
+| `crar_pct` | `11.00` | `%` | 290 | Audited Schedule 18 Note 1.1, Basel III standalone (`11.00%`; Basel II standalone `11.42%`; Basel III consolidated `11.10%` on p. 98). |
+| `tier1_pct` | `7.44` | `%` | 290 | Audited Schedule 18 Note 1.1, **Tier-1 Capital Ratio** under Basel III standalone (`7.44%`, comprising CET1 `5.61%` + AT1 `1.83%`; Basel II Tier-1 `7.26%`; Consolidated Basel III Tier-1 `7.54%` on p. 98). |
+| `alm_liab_lt1y` | `136874.05` | `₹ in Crore` | 312 | Schedule 18 Note 1.6 Maturity Pattern: sum of **Deposits** (`126,316.43` Cr) + **Borrowings** (`10,557.62` Cr) across the 8 buckets ≤ 1 year (Day 1: `711.41`, 2–7d: `10,385.11`, 8–14d: `3,133.78`, 15–30d: `7,273.21`, 31d–2m: `8,496.74`, 2–3m: `16,129.27`, 3–6m: `35,400.55`, 6m–1y: `55,343.98`). Foreign Currency Liabilities ≤ 1y (`1,346.32` Cr) are excluded to avoid double-counting against full Balance Sheet Schedules 3 & 4 (`138,220.37` Cr if added separately). |
+| `alm_assets_lt1y` | `44559.19` | `₹ in Crore` | 312 | Schedule 18 Note 1.6 Maturity Pattern: sum of **Loans/Advances** (`38,266.40` Cr) + **Investments** (`6,292.79` Cr) across the 8 buckets ≤ 1 year (Day 1: `437.97`, 2–7d: `1,254.73`, 8–14d: `2,400.14`, 15–30d: `4,569.07`, 31d–2m: `3,332.31`, 2–3m: `9,147.41`, 3–6m: `8,319.45`, 6m–1y: `15,098.11`). Foreign Currency Assets ≤ 1y (`3,066.33` Cr) are excluded to avoid double-counting (`47,625.52` Cr if added separately). |
+| `cp_share_pct` | `not in document` | `%` | 269 | No Commercial Paper (CP) borrowing is printed anywhere in the report (CP appears only on the asset/investment side on pp. 136, 139, 280, 344). Printed standalone Total Borrowings = `₹18269,04,86` thousand (`₹18,269.05` Crore) on Balance Sheet (p. 265) and Schedule 4 (p. 269), and `₹18,269.05` Crore in Note 1.6 (p. 312). |
+| `top20_conc_pct` | `16.67` | `%` | 334 | Audited Schedule 18 Note 3.8.2: **Top-20 borrowers' share of total advances** (`₹27,485.78` Cr, `16.67%`). Also printed on p. 334: Note 3.8.3 Top-20 borrowers/customers' share of total exposures = `11.21%` (`₹28,548.25` Cr) and Note 3.8.1 Top-20 depositors' share of total deposits = `17.45%` (`₹36,301` Cr). |
+
+--stderr--
