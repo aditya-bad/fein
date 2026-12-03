@@ -1,0 +1,63 @@
+{
+  "lender": "532636_IIFLFINANCE",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 1.71,
+      "unit": "%",
+      "page": 13,
+      "snippet": "Asset quality remained sound with gross and net NPA levels at 1.71% and 0.79%",
+      "note": "Printed in Operations Review — Loans and Mortgages (IIFL Finance, consolidated NBFC business including housing finance and microfinance subsidiaries) on PDF p. 13 (printed p. 10). MD&A on PDF p. 84 (printed p. 81) also prints the rounded figure: 'Our GNPAs were at 1.7% of loans and NNPAs were at 0.8% of loans.' Standalone IIFL Holdings Limited is a non-NBFC holding company with no lending NPA disclosure."
+    },
+    "nnpa_pct": {
+      "value": 0.79,
+      "unit": "%",
+      "page": 13,
+      "snippet": "Asset quality remained sound with gross and net NPA levels at 1.71% and 0.79%",
+      "note": "Printed in Operations Review — Loans and Mortgages (IIFL Finance, consolidated NBFC business) on PDF p. 13 (printed p. 10). MD&A on PDF p. 84 (printed p. 81) also prints the rounded figure: 'Our GNPAs were at 1.7% of loans and NNPAs were at 0.8% of loans.' Standalone IIFL Holdings Limited is a non-NBFC holding company with no lending NPA disclosure."
+    },
+    "crar_pct": {
+      "value": 16.32,
+      "unit": "%",
+      "page": 84,
+      "snippet": "The NBFC consolidated net worth is ` 39,167 million. Our Tier I CAR stands at 14.84% and total CAR at 16.32%",
+      "note": "Printed as 'total CAR' for the NBFC consolidated business (India Infoline Finance Limited consolidated) in MD&A on PDF p. 84 (printed p. 81). Standalone IIFL Holdings Limited is a holding company and does not report CRAR."
+    },
+    "tier1_pct": {
+      "value": 14.84,
+      "unit": "%",
+      "page": 84,
+      "snippet": "The NBFC consolidated net worth is ` 39,167 million. Our Tier I CAR stands at 14.84% and total CAR at 16.32%",
+      "note": "Printed as 'Tier I CAR' (Tier-1 capital adequacy ratio, not CET1) for the NBFC consolidated business (India Infoline Finance Limited consolidated) in MD&A on PDF p. 84 (printed p. 81). Standalone IIFL Holdings Limited is a holding company and does not report Tier-1 capital."
+    },
+    "alm_liab_lt1y": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No maturity-pattern / ALM bucket table is printed in this annual report because IIFL Holdings Limited (FY2018 parent) was a non-NBFC holding company reporting under Indian GAAP Schedule III rather than an RBI-regulated NBFC. MD&A (PDF p. 89 / printed p. 86 and PDF p. 91 / printed p. 88) only describes ALCO governance qualitatively. Consolidated Note 7 (PDF pp. 178-180 / printed pp. 175-177) gives residual maturity buckets only for non-current (>1 year) long-term borrowings. For reference only (not an ALM table), Schedule III Current Liabilities on the Consolidated Balance Sheet (PDF p. 165 / printed p. 162) are Rs. 240,167.79 million (Standalone PDF p. 131: Rs. 150.25 million)."
+    },
+    "alm_assets_lt1y": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "No maturity-pattern / ALM bucket table is printed in this annual report. For reference only (not an ALM table), Schedule III Current Assets on the Consolidated Balance Sheet (PDF p. 165 / printed p. 162) are Rs. 215,404.59 million (Standalone PDF p. 131: Rs. 248.01 million)."
+    },
+    "cp_share_pct": {
+      "value": 42.36,
+      "unit": "%",
+      "page": 181,
+      "snippet": "Commercial Papers 140,835.94 | Less : Unexpired discount on Commercial Papers (Refer note(c)) (1,175.10) | Sub Total (B) 139,660.84",
+      "note": "Computed from audited Consolidated Financial Statements (Standalone IIFL Holdings Limited has Rs. 0 borrowings and Rs. 0 commercial paper as at March 31, 2018, PDF p. 131 / printed p. 128). Printed Consolidated CP (Note 10, PDF p. 181 / printed p. 178): gross Rs. 140,835.94 million less unexpired discount Rs. 1,175.10 million = net carrying value Rs. 139,660.84 million. Printed Consolidated Total Borrowings (Consolidated Balance Sheet PDF p. 165 / printed p. 162; Note 7 PDF p. 178; Note 8 PDF p. 180; Note 10 PDF p. 181): Long-term Borrowings Rs. 127,109.87 million + Current portion of long-term borrowing Rs. 49,178.07 million + Short-Term Borrowings Rs. 153,446.07 million = Rs. 329,734.01 million. Net CP / Total Borrowings = 139,660.84 / 329,734.01 = 42.36% (gross CP / net BS total borrowings = 140,835.94 / 329,734.01 = 42.71%). Separately, MD&A Resource Mobilisation (PDF p. 89 / printed p. 86) prints: 'Out of the total, 37% of the funding was through commercial paper, 24% through cash credit and term loan, 38% was through NCDs and 1% was through CBLO.' alongside secured loans of Rs. 214,201 million and unsecured loans of Rs. 169,798 million (sum Rs. 383,999 million, which does not reconcile to audited consolidated borrowings of Rs. 329,734.01 million; 140,835.94 / 383,999 = 36.68%)."
+    },
+    "top20_conc_pct": {
+      "value": "not in document",
+      "unit": null,
+      "page": null,
+      "snippet": "",
+      "note": "Neither top-20 borrowers' share of advances/exposure nor top-20 depositors' share of deposits is printed in this annual report (IIFL Holdings Limited is a non-NBFC holding company and does not include RBI NBFC concentration disclosures)."
+    }
+  },
+  "notes": "BSE Scrip Code 532636 in FY2017-18 was IIFL Holdings Limited (prior to the Composite Scheme of Arrangement approved by the Board on January 31, 2018 to amalgamate India Infoline Finance Limited into IIFL Holdings Limited and demerge IIFL Wealth and IIFL Securities). As at March 31, 2018, standalone IIFL Holdings Limited was a pure holding company (total assets Rs. 14,725.03 million, zero borrowings, PDF p. 131 / printed p. 128). Lending operations were conducted through NBFC subsidiary India Infoline Finance Limited (consolidated with India Infoline Housing Finance Limited and Samasta Microfinance Limited) and IIFL Wealth Finance Limited. Consequently, all extracted lending metrics come from the NBFC consolidated disclosures (gnpa_pct, nnpa_pct, crar_pct, tier1_pct) or the audited Consolidated Financial Statements (cp_share_pct), while RBI NBFC statutory tables (ALM maturity pattern and top-20 concentration) are not present in this holding-company annual report. Page numbers in 'page' refer to the '=== PAGE n ===' markers in docs/532636_IIFLFINANCE_AR_FY2018.txt; printed report page numbers are noted in each field's 'note'. No extracted values came from [OCR] pages (only pages 23, 160, and 219 were tagged [OCR])."
+}

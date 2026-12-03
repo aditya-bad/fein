@@ -1,0 +1,19 @@
+Extracted FY2018 (as at 31 March 2018) values from [532636_IIFLFINANCE_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j4771a2a5de/docs/532636_IIFLFINANCE_AR_FY2018.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j4771a2a5de/extract.json).
+
+### Context
+In FY2017–18, BSE Scrip Code `532636` was **IIFL Holdings Limited** (prior to its reorganisation amalgamating India Infoline Finance Limited into IIFL Holdings Limited). Standalone IIFL Holdings Limited was a pure holding company with zero borrowings as at 31 March 2018 (PDF p. 131 / printed p. 128). Lending disclosures in this report therefore pertain to the **NBFC consolidated business** (India Infoline Finance Limited and its subsidiaries) or the **Consolidated Financial Statements** of IIFL Holdings Limited. No extracted values come from `[OCR]` pages.
+
+### Summary of Extracted Fields (PDF `=== PAGE n ===` numbering)
+
+| Field | Value | Page (PDF / Printed) | Source / Notes |
+|---|---|---|---|
+| `gnpa_pct` | **1.71%** | 13 / 10 | Operations Review — Loans and Mortgages (IIFL Finance): *"Asset quality remained sound with gross and net NPA levels at 1.71% and 0.79%"* (MD&A p. 84 / printed p. 81 prints rounded `1.7%`). |
+| `nnpa_pct` | **0.79%** | 13 / 10 | Same verbatim snippet as above (MD&A p. 84 / printed p. 81 prints rounded `0.8%`). |
+| `crar_pct` | **16.32%** | 84 / 81 | MD&A — NBFC: *"The NBFC consolidated net worth is ` 39,167 million. Our Tier I CAR stands at 14.84% and total CAR at 16.32%"*. |
+| `tier1_pct` | **14.84%** | 84 / 81 | **Tier-1 CAR** (`Tier I CAR`, not CET1) from the same MD&A passage on p. 84 / printed p. 81. |
+| `alm_liab_lt1y` | **not in document** | — | No RBI ALM / maturity-pattern bucket table is printed in this holding-company report (MD&A p. 89 / 91 describes ALCO qualitatively; Note 7 pp. 178–180 shows only >1y residual maturities for non-current long-term borrowings). |
+| `alm_assets_lt1y` | **not in document** | — | No ALM / maturity-pattern bucket table is printed in the document. |
+| `cp_share_pct` | **42.36%** | 181 / 178 (CP); 165 / 162 (Total Borrowings) | **Audited Consolidated Balance Sheet & Notes**: Net Commercial Papers = `₹139,660.84 million` (gross `₹140,835.94 million` less unexpired discount `₹1,175.10 million`, Note 10, p. 181) ÷ Total Consolidated Borrowings = `₹329,734.01 million` (`Long-term Borrowings ₹127,109.87 million` [p. 165, 178] + `Current portion of long term borrowing ₹49,178.07 million` [p. 165, 178, 180] + `Short-Term Borrowings ₹153,446.07 million` [p. 165, 181]) = **42.36%** (gross CP basis: **42.71%**). *Note:* MD&A Resource Mobilisation (p. 89 / printed p. 86) separately prints *"37% of the funding was through commercial paper"* alongside secured loans of `₹214,201 million` and unsecured loans of `₹169,798 million` (sum `₹383,999 million`, which does not reconcile to audited consolidated borrowings of `₹329,734.01 million`). |
+| `top20_conc_pct` | **not in document** | — | Neither top-20 borrowers' nor top-20 depositors' concentration is printed in this report. |
+
+--stderr--
