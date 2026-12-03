@@ -1,0 +1,16 @@
+Extracted the FY2018 (as at 31 March 2018, standalone — the Bank has no subsidiaries per Schedule 18 Note 3.10, page 208, and Pillar-3 Table DF-1, page 221) metrics from [533171_UNITEDBANKOFINDIA_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jcc848b3da5/docs/533171_UNITEDBANKOFINDIA_AR_FY2018.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jcc848b3da5/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018)
+
+| Field | Value | Unit | Page(s) | Key Notes & Cross-Verification |
+| :--- | :---: | :---: | :---: | :--- |
+| **`gnpa_pct`** | **24.10** | `%` | 227 (also 147, 100) | Pillar-3 Table DF-3(h) (`24 10`) & Directors' Report p. 147 (`24.10%`); verified via Gross NPA Rs. 16,552.11 cr / Gross Advances Rs. 68,691.77 cr = `24.10%`. |
+| **`nnpa_pct`** | **16.49** | `%` | 227 (also 147, 100) | Pillar-3 Table DF-3(h) (`16 49`) & Directors' Report p. 147 (`16.49%`; Net NPA Rs. 10,316.30 cr). |
+| **`crar_pct`** | **12.62** | `%` | 236 (also 138, 139, 148, 222–223) | Basel-III Total Capital Ratio (Table DF-11 row 63: `12.62`). Verified: Total Capital Rs. 8,018.99 cr / RWA Rs. 63,547.57 cr = `12.62%`. |
+| **`tier1_pct`** | **9.87** | `%` | 138 (also 148, 222, 236) | **Tier-1 %** under Basel III (`9.87%`); **CET1 %** is also separately printed at `8.39%`. Verified via DF-11: Tier-1 Rs. 6,270.98 cr / RWA Rs. 63,547.57 cr = `9.87%` (OCR misreads `9.81` on p. 139 and `9.47` on p. 223 rejected). |
+| **`alm_liab_lt1y`** | **`not in document`** | — | — | Schedule 18 Note 2.6 (p. 201 English / p. 74 Hindi) is severely OCR-truncated with liability bucket cells (Deposits, Borrowings, FC Liabilities) omitted; Pillar-3 Table DF-3(e) covers assets only. |
+| **`alm_assets_lt1y`** | **26,583** | `Rs. crore` | 226 (and 100) | Pillar-3 Table DF-3(e) Advances + Investments `<= 1 year`: Day 1 (`9,272`), 2–7d (`1,358`), 8–14d (`1,311`), 15–28d (`1,503`), 29d–3m (`4,209`), 3m–6m (`3,571`, using Investments `1,994` from Hindi p. 100), 6m–1y (`5,359`) = `8,137` (Advances) + `18,446` (Investments) = `26,583` Rs. crore (both rows reconcile exactly to Totals `62,490` and `50,401`). Table DF-3(e) also lists FC Assets (Total `2,147`, `>1y = 18.71`, implying `<=1y = 2,128.29`; including FC Assets would total `28,711.29` Rs. crore, though its 29d–3m cell is omitted/garbled and FC advances overlap with total Advances). |
+| **`cp_share_pct`** | **`not in document`** | — | — | No Commercial Paper borrowing amount is printed. Total Borrowings = **Rs. 3,306.06 crore** (`3306,05,75` thousand in Schedule 4, p. 181 & p. 52; `3306.06` cr in Table DF-12, pp. 239 & 241), comprising Tier-II Subordinated Debts (Rs. 1,940.00 cr), Tier-I IPDI (Rs. 1,240.00 cr), Other Banks (Rs. 1.59 cr), and other borrowings (Rs. 124.47 cr). Mentions of CP in the report (pp. 183, 190, 195, 240, 242) are strictly under Schedule 8 Investments (assets). |
+| **`top20_conc_pct`** | **17.99** | `%` | 85 (and 211) | **Top-20 borrowers' share of total advances** (Schedule 18 Note 4.7.2: Rs. 12,359.12 cr / Rs. 68,691.77 cr = `17.99%`; printed on Hindi p. 85 while English p. 211 OCR omitted the FY2018 % cell). Also printed in Note 4.7: top-20 borrowers' share of total **exposures** = `10.09%` (pp. 85 & 211) and top-20 depositors' share of total **deposits** = `4.28%` (p. 211). |
+
+--stderr--
