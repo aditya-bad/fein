@@ -1,0 +1,63 @@
+{
+  "lender": "533295_PUNJABSINDBANK",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 6.48,
+      "unit": "%",
+      "page": 125,
+      "snippet": "NPA Ratios | 1 Gross NPAs to Gross advances 6.48%",
+      "note": "Standalone as on 31.03.2016 (printed page 123, Basel-III Pillar 3 Disclosures). Also printed on page 19 (printed p. 17, Directors' Report Highlights: 'Gross NPA 6.48%'), page 27 (printed p. 25, Assets Quality: Gross NPA Rs. 4229.05 crore, '6.48%'), page 103 (printed p. 101, Basel-II: 'Gross NPAs to Gross advances 6.48%'), and page 229 (printed p. 227, Schedule 18 Note 11.7 Sector-wise NPAs Total A+B: Gross Advances Rs. 65277.22 crore, Gross NPAs Rs. 4229.06 crore, '6.48%')."
+    },
+    "nnpa_pct": {
+      "value": 4.62,
+      "unit": "%",
+      "page": 201,
+      "snippet": "5.1. Non-Performing Assets ... (i) Net NPAs to Net Advances (%) 4.62 3.55",
+      "note": "Standalone as on 31.03.2016 (printed page 199, Schedule 18 Notes on Accounts, Note 5.1; Net NPAs closing balance Rs. 2949.47 crore). Also printed on page 4 ('Net NPA Ratio (%) 4.62 %'), page 19 ('Net NPA 4.62%'), page 27 ('Net ... 2949.47 4.62%'), page 103 (Basel-II: 'Net NPAs to Net advances 4.62%'), and page 125 (Basel-III: 'Net NPAs to Net advances 4.62%')."
+    },
+    "crar_pct": {
+      "value": 10.91,
+      "unit": "%",
+      "page": 195,
+      "snippet": "3. Capital ... (viii) Total Capital ratio (CRAR) (Basel-III) 10.91% 11.24%",
+      "note": "Standalone Basel-III Total Capital ratio (CRAR) as on 31.03.2016 (printed page 193, Schedule 18 Notes on Accounts, Note 3). Also printed on page 4, page 19, page 21 ('Capital Adequacy Ratio (Basel III) of the Bank is 10.91% as on 31.03.2016'), and page 143 (Table DF-11 row 63: 'Total capital (as a percentage of risk weighted assets) 10.91%'). Basel-II Total CRAR is also printed on page 195 as 11.75%."
+    },
+    "tier1_pct": {
+      "value": 9.29,
+      "unit": "%",
+      "page": 195,
+      "snippet": "(iv) Common Equity Tier I capital ratio (Basel-III) 9.29% 8.48% ... (vi) CRAR – Tier I capital ratio (Basel-III) 9.29% 8.48%",
+      "note": "Standalone Basel-III Tier-1 capital ratio as on 31.03.2016 (printed page 193, Schedule 18 Note 3). Both Tier-1 ratio (9.29%) and CET1 ratio (9.29%) are printed and identical because Additional Tier I capital ratio (AT-I) is 0.00%. Also printed on page 143 (Table DF-11 rows 61-62: Common Equity Tier 1 = 9.29%, Tier 1 = 9.29%). Basel-II CRAR - Tier I capital is also printed on page 195 as 8.77%."
+    },
+    "alm_liab_lt1y": {
+      "value": 60488.76,
+      "unit": "Rs. crore",
+      "page": 207,
+      "snippet": "7. Asset Liability Management / Maturity Pattern of Assets and Liabilities as on 31.03.2016: (Rupees in crore) — 1 day: Deposits 1002.90, Borrowings 0.00; 2 – 7 days: 1161.27, 795.00; 8 – 14 days: 1180.72, 0.00; 15 - 28 days: 1031.52, 0.00; 29 days to 3 months: 15756.04, 700.00; Over 3 months & up to 6 months: 9519.19, 0.00; Over 6 months & up to 1 year: 29342.12, 0.00",
+      "note": "Sum of Deposits + Borrowings maturing within 1 year (7 buckets from 1 day up to 1 year) from Schedule 18 Note 7 (printed page 205; verified identically against page 101 in Rs. crore and page 125 in Rs. lakhs). Deposits <=1y: 1002.90 + 1161.27 + 1180.72 + 1031.52 + 15756.04 + 9519.19 + 29342.12 = 58993.76 Rs. crore (column total 91249.96 matches Balance Sheet Schedule 3 Deposits). Borrowings <=1y: 0.00 + 795.00 + 0.00 + 0.00 + 700.00 + 0.00 + 0.00 = 1495.00 Rs. crore (column total 1514.00 equals Schedule 4 Borrowings 2839.01 less Subordinated Debt 1325.00, all maturing >1 year). Total = 58993.76 + 1495.00 = 60488.76 Rs. crore. Foreign Currency Liabilities memo column <=1y = 29.88 + 1.06 + 16.40 + 4.40 + 27.18 + 35.51 + 62.87 = 177.30 Rs. crore (excluded to avoid double-counting FC deposits already inside Schedule 3 Deposits; if included, sum would be 60666.06 Rs. crore)."
+    },
+    "alm_assets_lt1y": {
+      "value": 25945.8,
+      "unit": "Rs. crore",
+      "page": 207,
+      "snippet": "7. Asset Liability Management / Maturity Pattern of Assets and Liabilities as on 31.03.2016: (Rupees in crore) — 1 day: Loans & Advances 1698.78, Investments 0.00; 2 – 7 days: 1265.66, 254.80; 8 – 14 days: 1593.27, 275.03; 15 - 28 days: 914.42, -; 29 days to 3 months: 12542.08, 10; Over 3 months & up to 6 months: 2593.51, 199.03; Over 6 months & up to 1 year: 4098.27, 500.95",
+      "note": "Sum of Loans & Advances + Investments maturing within 1 year (7 buckets from 1 day up to 1 year) from Schedule 18 Note 7 (printed page 205; verified identically against page 101 in Rs. crore and page 125 in Rs. lakhs; 1-day Investments is blank on p. 207 and explicitly 0.00 on p. 101 / 000 on p. 125). Loans & Advances <=1y: 1698.78 + 1265.66 + 1593.27 + 914.42 + 12542.08 + 2593.51 + 4098.27 = 24705.99 Rs. crore (column total 63916.08 matches Balance Sheet Schedule 9 Advances). Investments <=1y: 0.00 + 254.80 + 275.03 + 0.00 + 10.00 + 199.03 + 500.95 = 1239.81 Rs. crore (column total 27645.05 matches Balance Sheet Schedule 8 Net Investments). Total = 24705.99 + 1239.81 = 25945.80 Rs. crore. Foreign Currency Assets memo column <=1y = 267.87 + 6.84 + 16.45 + 43.24 + 138.87 + 74.36 + 0.00 = 547.63 Rs. crore (excluded to avoid double-counting FC advances already inside Schedule 9; if included, sum would be 26493.43 Rs. crore)."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "SCHEDULE 4 - BORROWINGS (000'S OMITTED) ... TOTAL [I & II] 28390136 (page 175); no Commercial Paper borrowing amount printed",
+      "note": "Commercial Paper borrowing amount is not in document (scheduled commercial banks in India do not issue Commercial Paper under RBI guidelines). Printed Total Borrowings as on 31.03.2016: Rs. 28390136 thousand (Rs. 2839.01 crore) on page 169 (Balance Sheet, printed p. 167) and page 175 (Schedule 4 - Borrowings, printed p. 173), consisting of Borrowings in India from RBI Rs. 7950000 thousand, Other Banks Rs. 0, Other institutions & agencies Rs. 7190136 thousand, Subordinated Debt Rs. 13250000 thousand, and Borrowings outside India Rs. 0. Note: 'Commercial Paper/CD/Securitised Receipts' of Rs. 1476516 thousand (Rs. 147.65 crore) is printed on page 179 (printed p. 177) under Schedule 8 - Investments (an asset, not a borrowing, and bundled with CDs and Securitised Receipts)."
+    },
+    "top20_conc_pct": {
+      "value": 20.26,
+      "unit": "%",
+      "page": 227,
+      "snippet": "11.6.2 Concentration of Advances ... Total Advances to twenty largest borrowers 13228.12 ... Percentage of Advances to twenty largest borrowers to Total Advances 20.26% 26.31%",
+      "note": "Top-20 borrowers' share of Total Advances as on 31.03.2016 (printed page 225, Schedule 18 Note 11.6.2). Also printed on page 227: Note 11.6.3 Concentration of Exposures — top-20 borrowers/customers share of Total Exposure = 18.73% (Rs. 14818.01 crore; FY2015: 27.41%); and Note 11.6.1 Concentration of Deposits — top-20 depositors share of Total Deposits = 20.54% (Rs. 18740.92 crore; FY2015: 19.37%)."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2016; per Note 10.8 (page 221, printed p. 219), Punjab & Sind Bank has no subsidiaries and AS 21 Consolidated Financial Statements is not applicable. All page numbers in 'page' refer to the '=== PAGE n ===' markers in docs/533295_PUNJABSINDBANK_AR_FY2016.txt (which are offset by +2 from the printed Annual Report page numbers). None of the cited pages are tagged [OCR]."
+}
