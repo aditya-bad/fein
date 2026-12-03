@@ -1,0 +1,16 @@
+Extracted standalone FY2016 (as at 31 March 2016) values from [533398_MUTHOOTFINANCE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jb514416261/docs/533398_MUTHOOTFINANCE_AR_FY2016.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jb514416261/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2016)
+
+| Field | Value | Unit | `=== PAGE n ===` (Printed Page) | Source / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `2.88` | `%` | Page 159 (p. 148) | Note 42(l) *Sector-wise NPAs*: `Other loans: 2.88%` (all other 6 sectors are `Nil`; matches Gross NPAs `₹ 7,024,612,600.00` [p. 154, 159] / Total Advances `₹ 243,789,088,270.31` [p. 130, 156]). No separate headline Gross NPA % line is printed in Key Ratios or Note 42(m). |
+| `nnpa_pct` | `2.46` | `%` | Page 159 (p. 148) | Note 42(m)(i) *Net NPAs to Net Advances (%)*: `2.46%` (also Key ratios, Page 20 / p. 9). |
+| `crar_pct` | `24.48` | `%` | Page 155 (p. 144) | Note 42(a)(i) *CRAR (%)*: `24.48` (also Pages 20, 48, 99). |
+| `tier1_pct` | `20.92` | `%` | Page 155 (p. 144) | Note 42(a)(ii) *CRAR-Tier I capital (%)*: `20.92` — printed as **Tier I capital (%)**, not CET1 % (also Pages 48, 99). |
+| `alm_liab_lt1y` | `126,882,345,513.60` | `INR` | Page 156 (p. 145) | Note 42(c) *ALM table*, sum of 5 buckets ≤ 1 year across *Deposits* (`-`), *Borrowings from Banks/FI* (`₹ 76,873,634,513.60`), and *Market Borrowings* (`₹ 50,008,711,000.00`): `1–30/31d`: `5,823,603,987.22`; `>1–2m`: `3,849,243,373.35`; `>2–3m`: `2,797,036,809.58`; `>3–6m`: `14,625,574,984.40`; `>6m–1y`: `99,786,886,359.05`. |
+| `alm_assets_lt1y` | `224,320,655,645.11` | `INR` | Page 156 (p. 145) | Note 42(c) *ALM table*, sum of 5 buckets ≤ 1 year (*Advances* only; *Investments* and *Foreign Currency assets* are `-` ≤ 1 year): `1–30/31d`: `46,307,495,419.78`; `>1–2m`: `39,006,833,185.33`; `>2–3m`: `21,985,254,582.98`; `>3–6m`: `51,194,839,943.64`; `>6m–1y`: `65,826,232,513.38`. |
+| `cp_share_pct` | `0` | `%` | Page 152 (p. 141) | Note 40(1)(e) *Commercial Paper*: `NIL` (also confirmed by Note 5.1, pp. 118–119, and Cash Flow Statement, p. 110). Printed total borrowings: `₹ 186,409,499,998.12` principal (MGT-9 Section V, Page 63 / p. 52; Note 5.1, Page 119 / p. 108) and `₹ 207,829,808,187.74` incl. accrued/due interest (MGT-9 Section V, Page 63 / p. 52; Note 40(1), Page 152 / p. 141). |
+| `top20_conc_pct` | `0.30` | `%` | Page 158 (p. 147) | Note 42(i) **top-20 borrowers' share of total advances**: `0.30%` (`₹ 731,081,619.00`; identically `0.30%` for top-20 exposures in Note 42(j), Page 159 / p. 148). Non-deposit-taking NBFC (no public deposits, Page 48 / p. 37). |
+
+--stderr--
