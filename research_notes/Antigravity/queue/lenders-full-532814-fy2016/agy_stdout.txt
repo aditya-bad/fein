@@ -1,0 +1,16 @@
+Extracted standalone FY2016 (as at 31 March 2016) values from [532814_INDIANBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/ja6a1d1a84e/docs/532814_INDIANBANK_AR_FY2016.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/ja6a1d1a84e/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2016)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | ---: | :--- | :---: | :--- |
+| `gnpa_pct` | **6.66** | `%` | 199 | Schedule 18 Note 8.14 (printed p. 193; Gross NPAs ₹8,827.04 cr / Advances ₹132,632.14 cr); also verbatim on p. 303 (Pillar 3 Solo-Global) & p. 5. |
+| `nnpa_pct` | **4.20** | `%` | 179 | Schedule 18 Note 4.1.1 (printed p. 173): `(I) Net NPAs to Net Advances (%) 4.20`. |
+| `crar_pct` | **13.20** | `%` | 169 | Schedule 18 Note 1 (printed p. 163), Basel III CRAR (Basel II CRAR is also printed as `13.67%`). |
+| `tier1_pct` | **12.08** | `%` | 169 | Schedule 18 Note 1 (printed p. 163), **Tier-I CRAR (Basel III)** (`CET1` is also separately printed as `11.68%`; Basel II Tier-I is `12.29%`). |
+| `alm_liab_lt1y` | **62,219.00** | `INR crore` | 187 | Schedule 18 Note 6 ALM table (printed p. 181): Deposits ≤1y (`60,209.76`) + Borrowings ≤1y (`2,009.24`); excludes "of which" Foreign Currency Liabilities to avoid double-counting. |
+| `alm_assets_lt1y` | **78,987.13** | `INR crore` | 187 | Schedule 18 Note 6 ALM table (printed p. 181): Investments* ≤1y (`20,361.07`) + Advances ≤1y (`58,626.06`); excludes "of which" Foreign Currency Assets. |
+| `cp_share_pct` | **not in document** | `%` | — | No Commercial Paper borrowing amount is printed in the report (only CP holdings under Investments on pp. 161, 327, 331). Printed standalone Total Borrowings = **₹3,509.32 crore** (`3509 31 65` in ₹ thousands) on p. 148 (Balance Sheet) & p. 152 (Schedule 4). |
+| `top20_conc_pct` | **15.48** | `%` | 199 | Schedule 18 Note 8.13.2 (printed p. 193): **top-20 borrowers' share of total advances** (₹20,529.84 cr). Same note also prints top-20 exposures (`13.18%`, Note 8.13.3) and top-20 domestic depositors (`6.10%`, Note 8.13.1). |
+
+--stderr--
