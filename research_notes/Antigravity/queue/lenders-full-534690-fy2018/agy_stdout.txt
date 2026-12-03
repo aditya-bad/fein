@@ -1,0 +1,16 @@
+Extracted the printed standalone FY2018 (as at 31 March 2018) metrics from [534690_LAKSHMIVILASBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j65da8d3c76/docs/534690_LAKSHMIVILASBANK_AR_FY2018.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j65da8d3c76/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018, Standalone)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source Section / Key Details |
+| :--- | ---: | :--- | :---: | :--- |
+| `gnpa_pct` | `9.98` | `%` | 68 | Pillar 3 Asset Quality (printed p. 63): `Gross NPA to gross advances (%) 9.98%`; also Schedule 18 Note 5.9 (p. 55) & MD&A (p. 88). |
+| `nnpa_pct` | `5.66` | `%` | 40 | Schedule 18 Note 3.4.1 (printed p. 35): `(i) Net NPAs to Net Advances (%) 5.66%`; also Pillar 3 (p. 68) & MD&A (p. 88). |
+| `crar_pct` | `9.81` | `%` | 36 | Schedule 18 Note 3.1 (printed p. 31): `iv) Total Capital Ratio (CRAR) (%) 9.81` (Basel III). |
+| `tier1_pct` | `8.05` | `%` | 36 | Schedule 18 Note 3.1 (printed p. 31): Tier 1 Capital Ratio (`8.05%`); CET1 ratio is also `8.05%` (AT1 is NIL). |
+| `alm_liab_lt1y` | `18988.71` | `INR crore` | 44 | Schedule 18 Note 3.6 (printed p. 39): Deposits (`15,644.63`) + Borrowings (`3,344.08`) across buckets 1d–1y (`359.64 + 3400.94 + 1039.16 + 1043.90 + 3538.14 + 3158.11 + 6448.82`). Excludes overlapping Foreign Currency Liabilities memo line (`55.94` crore ≤ 1y; `19,044.65` crore if added). |
+| `alm_assets_lt1y` | `11334.82` | `INR crore` | 44 | Schedule 18 Note 3.6 (printed p. 39): Advances (Net) (`9,064.79`) + Investments (Net) (`2,270.03`) across buckets 1d–1y (`261.97 + 711.39 + 526.89 + 2303.97 + 1832.87 + 2695.10 + 3002.63`). Excludes overlapping Foreign Currency Assets memo line (`77.68` crore ≤ 1y; `11,412.50` crore if added). |
+| `cp_share_pct` | `not in document` | `%` | — | No Commercial Paper borrowing amount is printed. Total Borrowings = ₹4,012.78 crore (`4012,78,03` in ₹ '000s) on Balance Sheet (p. 25), Schedule 4 (p. 29), and Note 3.6 (p. 44). The only mention of "Commercial Paper" is in Schedule 8 – Investments (p. 30, asset line `VI. Others`). |
+| `top20_conc_pct` | `12.30` | `%` | 54 | Schedule 18 Note 5.8.2 (printed p. 49): Top-20 borrowers' share of total advances (`12.30%`, ₹3,609.81 crore). Same page also prints top-20 borrowers/customers' share of total exposures (`13.03%`, Note 5.8.3) and top-20 depositors' share of total deposits (`17.09%`, Note 5.8.1). |
+
+--stderr--
