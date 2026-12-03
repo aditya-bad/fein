@@ -1,0 +1,63 @@
+{
+  "lender": "532772_DCBBANK",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 1.51,
+      "unit": "%",
+      "page": 108,
+      "snippet": "i. Gross NPAs to gross advances (%)   1.51%",
+      "note": "Standalone as on March 31, 2016 (Pillar III Disclosures 5(f) Advances and Provisions, PDF page 108 / AR p. 104). Also printed as 1.51% in Schedule 18 Note 5.5 Sector-wise Advances (PDF page 78 / AR p. 74: Total Gross NPAs Rs 197.38 crore / Outstanding Total Advances Rs 13,032.97 crore = 1.51%) and Chairman's Statement (PDF page 7 / AR p. 3: '1.51 percent')."
+    },
+    "nnpa_pct": {
+      "value": 0.75,
+      "unit": "%",
+      "page": 77,
+      "snippet": "(i)   Net NPAs to Net Advances (%)   0.75%   1.01%",
+      "note": "Standalone as on March 31, 2016 (Schedule 18 Note 5.1 Non-Performing Assets, PDF page 77 / AR p. 73; FY2015: 1.01%). Also printed as 0.75% in Pillar III Disclosures 5(f) (PDF page 108 / AR p. 104) and Chairman's Statement (PDF page 7 / AR p. 3)."
+    },
+    "crar_pct": {
+      "value": 14.11,
+      "unit": "%",
+      "page": 72,
+      "snippet": "viii. Total Capital Ratio (CRAR) (%)   14.03%   15.05%   14.11%   14.95%",
+      "note": "Basel III Total Capital Ratio (CRAR) as at March 31, 2016 (Schedule 18 Note 1.1, PDF page 72 / AR p. 68; FY2015 Basel III: 14.95%). Basel II parallel-run CRAR as at March 31, 2016 is 14.03%. Basel III CRAR of 14.11% is also printed in Directors' Report (PDF page 13 / AR p. 9), Pillar III Section 3 (PDF page 104 / AR p. 100), and DF-11 row 63 (PDF page 114 / AR p. 110)."
+    },
+    "tier1_pct": {
+      "value": 12.79,
+      "unit": "%",
+      "page": 72,
+      "snippet": "vi. Tier 1 Capital Ratio (%)   12.74%   14.38%   12.79%   14.21%",
+      "note": "Tier 1 Capital Ratio under Basel III as at March 31, 2016 (Schedule 18 Note 1.1, PDF page 72 / AR p. 68). Common Equity Tier 1 (CET1) Capital Ratio under Basel III is also printed in the same table (row v) as 12.79% (Additional Tier 1 capital is zero). Basel II parallel-run Tier 1 Capital Ratio is 12.74%. Also printed as 12.79% on PDF page 104 (AR p. 100) and PDF page 114 (AR p. 110, DF-11 rows 61 and 62)."
+    },
+    "alm_liab_lt1y": {
+      "value": 8510.87,
+      "unit": "INR crore",
+      "page": 86,
+      "snippet": "9.1   Maturity pattern of certain items of assets and liabilities as of March 31, 2016 (` in crore) ... Deposits Total 14,925.99 ... Borrowings Total 1,147.90",
+      "note": "Sum of Deposits + Borrowings across the 8 buckets maturing up to 1 year (Schedule 18 Note 9.1, PDF page 86 / AR p. 82, in INR crore): Day 1 = 414.54 (414.54 + 0); 2 to 7 days = 503.90 (270.90 + 233.00); 8 to 14 days = 449.30 (374.30 + 75.00); 15 to 30 days = 505.28 (505.28 + 0); 31 days to 2 months = 819.59 (819.59 + 0); Over 2 months & upto 3 months = 583.14 (583.14 + 0); Over 3 months & upto 6 months = 1,791.66 (1,752.25 + 39.41); Over 6 months & upto 1 year = 3,443.46 (3,404.05 + 39.41). Column subtotals <=1Y: Deposits = 8,124.05 crore + Borrowings = 386.82 crore = 8,510.87 crore. Foreign Currency Liabilities <=1Y (19.65 + 0.57 + 0.54 + 0.35 + 1.79 + 1.35 + 7.30 + 39.98 = 71.53 crore; total 177.20 crore) is excluded to avoid double-counting since Deposits (14,925.99 crore) and Borrowings (1,147.90 crore) already match 100% of Balance Sheet Schedules 3 and 4."
+    },
+    "alm_assets_lt1y": {
+      "value": 4061.24,
+      "unit": "INR crore",
+      "page": 86,
+      "snippet": "9.1   Maturity pattern of certain items of assets and liabilities as of March 31, 2016 (` in crore) ... Loans and Advances Total 12,921.39 ... Investments Total 4,333.33",
+      "note": "Sum of Loans and Advances + Investments across the 8 buckets maturing up to 1 year from the same ALM table (Schedule 18 Note 9.1, PDF page 86 / AR p. 82, in INR crore): Day 1 = 760.97 (49.38 + 711.59); 2 to 7 days = 142.13 (142.13 + 0); 8 to 14 days = 134.63 (134.63 + 0); 15 to 30 days = 171.87 (162.26 + 9.61); 31 days to 2 months = 237.08 (217.20 + 19.88); Over 2 months & upto 3 months = 595.55 (438.62 + 156.93); Over 3 months & upto 6 months = 708.99 (533.18 + 175.81); Over 6 months & upto 1 year = 1,310.02 (1,210.36 + 99.66). Column subtotals <=1Y: Loans and Advances = 2,887.76 crore + Investments = 1,173.48 crore = 4,061.24 crore. Foreign Currency Assets@ <=1Y (44.58 + 80.98 + 1.73 + 6.10 + 21.65 + 8.55 + 16.70 + 1.44 = 181.73 crore; total 229.55 crore) is excluded to avoid double-counting. Separately, Pillar III Disclosure 5(e) on PDF page 107 (AR p. 103) reports residual contractual maturity of ALL balance sheet assets (incl. Cash, RBI, Bank balances, Fixed & Other Assets, with no corresponding liabilities table) <=1Y = 49,715.2 million (4,971.52 crore; buckets: 3,673.7 + 2,411.9 + 3,695.7 + 3,049.6 + 3,985.4 + 7,250.5 + 10,453.0 + 15,195.4 million)."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": 62,
+      "snippet": "SCHEDULE 4 – BORROWINGS ... I. Borrowings in India: (i) Reserve Bank of India 3,080,000 (ii) Other Banks – (iii) Other Institutions and Agencies 7,532,960 (iv) Sub-Ordinated Debts 866,000 ... II. Borrowings outside India – TOTAL (I & II) 11,478,960 (` in 000's)",
+      "note": "Commercial paper borrowing amount is not printed in the document (scheduled commercial banks in India do not issue commercial paper). Total Borrowings as on March 31, 2016 = Rs 11,478,960 thousand (Rs 1,147.90 crore) per Balance Sheet (PDF page 58 / AR p. 54) and Schedule 4 (PDF page 62 / AR p. 58); also Rs 11,478.96 million in DF-12 (PDF page 115 / AR p. 111). Commercial Paper is only referenced on the asset side under Schedule 8 – Investments (PDF page 64 / AR p. 60: '(a) Ceritificate of Deposits/Commercial Paper 1,575,422' in Rs 000's) and DF-12 Investments (PDF pages 115-116)."
+    },
+    "top20_conc_pct": {
+      "value": 8.11,
+      "unit": "%",
+      "page": 87,
+      "snippet": "Percentage of Advances to twenty largest borrowers to total advances of the bank   8.11%   9.97%",
+      "note": "Top-20 borrowers' share of total advances as on March 31, 2016 (Schedule 18 Note 9.3 Concentration of Advances, PDF page 87 / AR p. 83; total advances to 20 largest borrowers = Rs 1,376.26 crore; FY2015: 9.97%). Also printed on the same PDF page 87: Note 9.4 Concentration of Exposures — top-20 borrowers/customers share of total exposures = 8.00% (Rs 1,386.16 crore; FY2015: 9.71%); Note 9.2 Concentration of Deposits — top-20 depositors' share of total deposits (excluding CD holders) = 13.99% (Rs 2,088.16 crore; FY2015: 15.54%)."
+    }
+  },
+  "notes": "DCB Bank Limited has no subsidiaries (confirmed in Pillar III Section 1 Scope of Application, PDF page 103 / AR p. 99); all figures are standalone as at March 31, 2016. No pages in docs/532772_DCBBANK_AR_FY2016.txt were tagged [OCR]. All page numbers in the 'page' field refer to the '=== PAGE n ===' markers in the text file (corresponding printed Annual Report page numbers are noted in each field's 'note')."
+}

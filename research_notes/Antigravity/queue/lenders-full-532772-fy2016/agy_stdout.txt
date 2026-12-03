@@ -1,0 +1,14 @@
+Extracted standalone FY2016 (as at 31 March 2016) values from [532772_DCBBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j2dcca55436/docs/532772_DCBBANK_AR_FY2016.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j2dcca55436/extract.json). No pages in the report were tagged `[OCR]`, and DCB Bank Limited has no subsidiaries (Pillar III Section 1, page 103).
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | :--- | :--- | :--- | :--- |
+| `gnpa_pct` | `1.51` | `%` | 108 | Pillar III 5(f) (`i. Gross NPAs to gross advances (%) 1.51%`); also printed in Note 5.5 (page 78) and Chairman's Statement (page 7). |
+| `nnpa_pct` | `0.75` | `%` | 77 | Schedule 18 Note 5.1 (`(i) Net NPAs to Net Advances (%) 0.75%`); also printed on pages 7 and 108. |
+| `crar_pct` | `14.11` | `%` | 72 | Schedule 18 Note 1.1 (`viii. Total Capital Ratio (CRAR) (%)` under Basel III; Basel II parallel run: `14.03%`). Also printed on pages 13, 104, and 114. |
+| `tier1_pct` | `12.79` | `%` | 72 | Schedule 18 Note 1.1 (`vi. Tier 1 Capital Ratio (%)` under Basel III; CET1 under Basel III is also `12.79%`; Basel II Tier 1: `12.74%`). |
+| `alm_liab_lt1y` | `8510.87` | `INR crore` | 86 | Schedule 18 Note 9.1 (Deposits `8,124.05` + Borrowings `386.82` across the 8 buckets ≤ 1 year: `414.54 + 503.90 + 449.30 + 505.28 + 819.59 + 583.14 + 1,791.66 + 3,443.46`). Excludes memo Foreign Currency Liabilities (`71.53` crore ≤ 1Y) to avoid double-counting. |
+| `alm_assets_lt1y` | `4061.24` | `INR crore` | 86 | Schedule 18 Note 9.1 (Loans & Advances `2,887.76` + Investments `1,173.48` across the 8 buckets ≤ 1 year: `760.97 + 142.13 + 134.63 + 171.87 + 237.08 + 595.55 + 708.99 + 1,310.02`). Excludes memo Foreign Currency Assets (`181.73` crore ≤ 1Y). Note: Pillar III 5(e) (page 107, assets only) reports all-asset maturity ≤ 1Y of `49,715.2` million (`4,971.52` crore). |
+| `cp_share_pct` | `not in document` | `%` | 62 | Total Borrowings printed as `₹11,478,960` thousand (`₹1,147.90` crore) on Balance Sheet (page 58) and Schedule 4 (page 62). No Commercial Paper borrowing amount is printed (CP appears only under Schedule 8 Investments on page 64). |
+| `top20_conc_pct` | `8.11` | `%` | 87 | Top-20 borrowers' share of total advances (Schedule 18 Note 9.3: `₹1,376.26` crore). Also printed on page 87: top-20 borrowers' share of total exposures `8.00%` (Note 9.4) and top-20 depositors' share of total deposits `13.99%` (Note 9.2). |
+
+--stderr--
