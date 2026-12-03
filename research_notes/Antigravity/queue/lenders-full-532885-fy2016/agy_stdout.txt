@@ -1,0 +1,18 @@
+Extracted standalone FY2016 (as at 31 March 2016) figures from [532885_CENTRALBANKOFINDIA_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j9519e7fd1d/docs/532885_CENTRALBANKOFINDIA_AR_FY2016.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j9519e7fd1d/extract.json).
+
+### Summary of Extracted Fields (Standalone, as at 31 March 2016)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source Section / Key Notes |
+| --- | --- | --- | --- | --- |
+| `gnpa_pct` | `11.95` | `%` | 201 | Directors' Report §1 (also p. 190, p. 216, p. 307, p. 319 Table DF-3 `"Gross NPAs to gross advances 11.95%"`) |
+| `nnpa_pct` | `7.36` | `%` | 275 | Audited Schedule 18 Note 6.d(a) (`Net NPAs to Net Advances (%) 7.36`; also pp. 190, 201, 216, 307, 319) |
+| `crar_pct` | `10.41` | `%` | 270 | Audited Schedule 18 Note 6.a (Basel III Total Capital Ratio; Basel II CRAR also printed as `11.07%` on pp. 201, 203, 301) |
+| `tier1_pct` | `8.20` | `%` | 270 | Audited Schedule 18 Note 6.a (Basel III **Tier 1** capital ratio; CET1 is separately printed as `8.03%` on pp. 270 & 314; Basel II Tier 1 is `7.44%` on pp. 201, 203, 301) |
+| `alm_liab_lt1y` | `132,780.02` | `INR crore` | 278 | Audited Schedule 18 Note 6(g): Total Deposit `<=1y` (`131,085.01`) + Total Domestic Borrowings* `<=1y` (`1,695.01`, *excl. Tier II Capital). Foreign Currency Liabilities `<=1y` (`704.48`) excluded to avoid double-counting against Total Deposit (`266,184.17` = 100% of Schedule 3); including FC Liabilities gives `133,484.50` INR crore. |
+| `alm_assets_lt1y` | `37,399.00` | `INR crore` | 278 | Audited Schedule 18 Note 6(g): Total Advances `<=1y` (`34,707.89`) + Total Investment `<=1y` (`2,691.11`). Foreign Currency Assets `<=1y` (`1,929.80`) excluded to avoid double-counting against Schedules 9 & 8; including FC Assets gives `39,328.80` INR crore (matching Pillar 3 Table DF-3(d) on pp. 306 & 318–319). |
+| `cp_share_pct` | `not in document` | `%` | 259 | No commercial paper borrowing is printed (CP appears only on the investment/HQLA asset side on pp. 260, 264–265, 285). Printed Total Borrowings = `92,078,934` (`INR thousand` = `INR 9,207.89 crore`) on p. 254 (Balance Sheet) & p. 259 (Schedule 4; header misprints `(Amount in lac)`, verified as `INR thousand` via Table DF-12 p. 329 `92079` INR million and Consolidated Schedule 4 p. 345 `(000's Omitted)`). |
+| `top20_conc_pct` | `15.00` | `%` | 281 | Audited Schedule 18 Note 8.2: **top-20 borrowers' share of Total Advances** (`INR 37,488.76 crore`). Same page also prints top-20 borrowers/customers' share of Total Exposure (`11.58%`, Note 8.3) and top-20 depositors' share of Total Deposits (`9.41%`, Note 8.1). |
+
+None of the cited pages were tagged `[OCR]`.
+
+--stderr--
