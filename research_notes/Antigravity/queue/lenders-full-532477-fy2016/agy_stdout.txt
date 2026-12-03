@@ -1,0 +1,16 @@
+Extracted standalone FY2016 (as at 31 March 2016) figures from [532477_UNIONBANKOFINDIA_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j00f8fedf3e/docs/532477_UNIONBANKOFINDIA_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j00f8fedf3e/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2016)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | :--- | :--- | :--- | :--- |
+| `gnpa_pct` | `8.70` | `%` | 257 | Schedule 18, Note 11.9 Sector-wise Advances (printed p. 254): `Total (A+B) 277725 24171 8.70`; also Directors' Report 7.1 (p. 173). |
+| `nnpa_pct` | `5.25` | `%` | 243 | Schedule 18, Note 1.4.1 Non Performing Assets (printed p. 240): `i) Net NPAs to Net Advances (%) 5.25 2.71`; also Directors' Report 7.1 (p. 173). |
+| `crar_pct` | `10.56` | `%` | 239 | Schedule 18, Note 1.1 Capital (printed p. 236): Basel III CRAR `10.56%` (Basel II CRAR `11.14%` also printed); also pp. 17, 161, 173. |
+| `tier1_pct` | `8.14` | `%` | 239 | Schedule 18, Note 1.1 Capital (printed p. 236): **Tier-1 Capital ratio** under Basel III `8.14%` (CET1 under Basel III is also separately printed as `7.95%`; Basel II Tier I as `8.23%`). |
+| `alm_liab_lt1y` | `135381.01` | `INR crore` | 247 | Schedule 18, Note 1.6 Asset Liability Management (printed p. 244): Sum of 7 buckets (`Day 1` to `Over 6 months & up to 1 year`) for Deposits (`122,780.28`) + Borrowings (`12,600.73`). Foreign Currency liabilities (`28,491.29` <=1y; memo column) are excluded to avoid double-counting. |
+| `alm_assets_lt1y` | `99262.03` | `INR crore` | 247 | Schedule 18, Note 1.6 Asset Liability Management (printed p. 244): Sum of 7 buckets (`Day 1` to `Over 6 months & up to 1 year`) for Advances (`88,049.77`) + Investments (`11,212.26`). Foreign Currency assets (`37,729.23` <=1y; memo column) are excluded to avoid double-counting. |
+| `cp_share_pct` | `not in document` | `%` | 230 | Commercial paper borrowings are not printed in Schedule 4 – Borrowings (p. 230) or elsewhere. Printed standalone Total Borrowings = `₹ 3,09,57,35,18` thousand (`₹ 30,957.35 crore`) on Balance Sheet (p. 227) and Schedule 4 (p. 230). (Schedule 8 – Investments on p. 231 lists Commercial Paper of `₹ 1,43,30,28` thousand as an investment asset, not a borrowing.) |
+| `top20_conc_pct` | `7.02` | `%` | 256 | Schedule 18, Note 11.8.2 Concentration of Advances (printed p. 253): **top-20 borrowers' share of total advances** (`₹ 24,608.97 crore`, `7.02%`). On the same page: Note 11.8.3 top-20 borrowers' share of total exposures = `11.70%` (`₹ 58,509.47 crore`), and Note 11.8.1 top-20 depositors' share of total deposits = `10.14%` (`₹ 34,760.99 crore`). |
+
+--stderr--

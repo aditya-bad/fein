@@ -1,0 +1,63 @@
+{
+  "lender": "532477_UNIONBANKOFINDIA",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 8.70,
+      "unit": "%",
+      "page": 257,
+      "snippet": "Total (A+B)   277725   24171   8.70   262757   13031   4.96",
+      "note": "Standalone Gross NPAs as % of Gross Advances as at 31.03.2016 from Schedule 18 Notes on Accounts, Note 11.9 Sector-wise Advances (printed page 254; columns: Outstanding Total Advances Rs. 2,77,725 crore, Gross NPAs Rs. 24,171 crore, Percentage of Gross NPAs to Total Advances 8.70%). Also stated verbatim on page 173 (printed page 170, Directors' Report Section 7.1 Asset Quality): 'The Gross NPA consequently stood at 8.70 per cent whereas Net NPA noted at 5.25 per cent.'"
+    },
+    "nnpa_pct": {
+      "value": 5.25,
+      "unit": "%",
+      "page": 243,
+      "snippet": "i)   Net NPAs to Net Advances (%)   5.25   2.71",
+      "note": "Standalone Net NPAs to Net Advances (%) as at 31.03.2016 from Schedule 18 Notes on Accounts, Note 1.4.1 Non Performing Assets (printed page 240; previous year 31.03.2015: 2.71%). Also stated on page 173 (printed page 170, Directors' Report Section 7.1)."
+    },
+    "crar_pct": {
+      "value": 10.56,
+      "unit": "%",
+      "page": 239,
+      "snippet": "iv)   Total Capital ratio (CRAR) (%) | Basel III   10.56   10.22",
+      "note": "Standalone Total Capital ratio (CRAR) under Basel III as at 31.03.2016 from Schedule 18 Notes on Accounts, Note 1.1 Capital (printed page 236; Basel II CRAR is also printed as 11.14% on the same page). Also confirmed on page 17 (Highlights), page 161 (Key Financial Indicators), and page 173 (Directors' Report Section 9.1 / Table 5)."
+    },
+    "tier1_pct": {
+      "value": 8.14,
+      "unit": "%",
+      "page": 239,
+      "snippet": "ii)   Tier I Capital ratio (%) | Basel III   8.14   7.50",
+      "note": "Standalone Tier-1 Capital ratio (%) under Basel III as at 31.03.2016 from Schedule 18 Notes on Accounts, Note 1.1 Capital (printed page 236). Common Equity Tier 1 (CET 1) ratio under Basel III is also separately printed as 7.95% on the same page (and Basel II Tier I as 8.23%). Also confirmed on page 161 (Key Financial Indicators) and page 173 (Directors' Report Table 5)."
+    },
+    "alm_liab_lt1y": {
+      "value": 135381.01,
+      "unit": "INR crore",
+      "page": 247,
+      "snippet": "Day 1: Deposits 1220.68, Borrowings 1,227.63; 2-7 days: 7385.37, 654.71; 8-14 days: 7235.66, 325.64; 15 to 28 days: 4776.79, 303.45; 29 days to 3 months: 36350.54, 4,834.99; Over 3 months & up to 6 months: 23574.92, 1,836.94; Over 6 months & up to 1 year: 42236.32, 3,417.37",
+      "note": "Sum of Deposits + Borrowings maturing within 1 year (7 buckets from Day 1 through Over 6 months & up to 1 year) in Schedule 18 Note 1.6 Asset Liability Management (heading on page 246 / printed page 243; table on page 247 / printed page 244, unit: Rs. in crore). Deposits <=1y = 1220.68 + 7385.37 + 7235.66 + 4776.79 + 36350.54 + 23574.92 + 42236.32 = 122,780.28 crore (full table Total = 342,720.01 crore, matching Schedule 3). Borrowings <=1y = 1227.63 + 654.71 + 325.64 + 303.45 + 4834.99 + 1836.94 + 3417.37 = 12,600.73 crore (full table Total = 30,957.35 crore, matching Schedule 4). Combined bucket totals (Deposits + Borrowings, Rs. crore): Day 1 = 2,448.31; 2-7 days = 8,040.08; 8-14 days = 7,561.30; 15-28 days = 5,080.24; 29 days to 3 months = 41,185.53; Over 3m to 6m = 25,411.86; Over 6m to 1y = 45,653.69; Sum = 135,381.01 crore. Foreign Currency liabilities (<=1y = 2604.47 + 1365.55 + 816.09 + 647.63 + 8255.91 + 2747.80 + 12053.84 = 28,491.29 crore; Total = 41,862.13 crore) is a memo breakdown of foreign-currency on-balance-sheet liabilities already included in Balance Sheet Deposits and Borrowings (inclusive of overseas branches) and is therefore not added again to avoid double-counting."
+    },
+    "alm_assets_lt1y": {
+      "value": 99262.03,
+      "unit": "INR crore",
+      "page": 247,
+      "snippet": "Day 1: Advances 3978.72, Investments 6817.12; 2-7 days: 4770.81, 1153.63; 8-14 days: 6314.82, 131.66; 15 to 28 days: 6650.64, 0.00; 29 days to 3 months: 21311.22, 727.80; Over 3 months & up to 6 months: 17248.37, 277.74; Over 6 months & up to 1 year: 27775.19, 2104.31",
+      "note": "Sum of Advances + Investments maturing within 1 year (7 buckets from Day 1 through Over 6 months & up to 1 year) in Schedule 18 Note 1.6 Asset Liability Management (page 247 / printed page 244, unit: Rs. in crore). Advances <=1y = 3978.72 + 4770.81 + 6314.82 + 6650.64 + 21311.22 + 17248.37 + 27775.19 = 88,049.77 crore (full table Total = 267,354.00 crore, matching Schedule 9). Investments <=1y = 6817.12 + 1153.63 + 131.66 + 0.00 + 727.80 + 277.74 + 2104.31 = 11,212.26 crore (full table Total = 89,208.35 crore, matching Schedule 8). Combined bucket totals (Advances + Investments, Rs. crore): Day 1 = 10,795.84; 2-7 days = 5,924.44; 8-14 days = 6,446.48; 15-28 days = 6,650.64; 29 days to 3 months = 22,039.02; Over 3m to 6m = 17,526.11; Over 6m to 1y = 29,879.50; Sum = 99,262.03 crore. Foreign Currency assets (<=1y = 6825.01 + 1017.00 + 1444.37 + 1395.44 + 12472.69 + 6158.27 + 8416.45 = 37,729.23 crore; Total = 48,165.00 crore) is a memo breakdown of foreign-currency on-balance-sheet assets already included in Balance Sheet Advances, Investments, and other asset schedules and is therefore not added again to avoid double-counting."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": 230,
+      "snippet": "SCHEDULE 4 - BORROWINGS : ... TOTAL   3,09,57,35,18   3,53,59,98,16",
+      "note": "Commercial paper borrowing amount is not printed in the document (Schedule 4 - Borrowings on page 230 / printed page 227 lists only Capital Instruments, Borrowings in India from Other Banks / Other Institutions and Agencies, and Borrowings Outside India, with no Commercial Paper line item; scheduled commercial banks in India do not report CP borrowings). Total standalone Borrowings as at 31.03.2016 is printed as Rs. 3,09,57,35,18 thousand (Rs. 30,957.35 crore) on page 227 (Balance Sheet, printed page 224) and page 230 (Schedule 4 - Borrowings, printed page 227), and as Rs. 30,957.35 crore on page 247 (ALM table, printed page 244). Note: Commercial Paper of Rs. 1,43,30,28 thousand (Rs. 143.30 crore) is printed on page 231 (printed page 228) under Schedule 8 - Investments (an investment asset held by the Bank, not a borrowing)."
+    },
+    "top20_conc_pct": {
+      "value": 7.02,
+      "unit": "%",
+      "page": 256,
+      "snippet": "11.8.2 Concentration of Advances | Total Advances of twenty largest borrowers/customers 24608.97 | Percentage of Advances of twenty largest borrowers to Total Advances of the Bank. 7.02% 8.35%",
+      "note": "Top-20 borrowers' share of total advances as at 31.03.2016 (standalone) from Schedule 18 Notes on Accounts, Note 11.8.2 Concentration of Advances (page 256 / printed page 253; Total Advances of twenty largest borrowers/customers = Rs. 24,608.97 crore). Also printed on the same page 256: Note 11.8.3 Concentration of Exposures — top-20 borrowers/customers share of total exposures = 11.70% (Rs. 58,509.47 crore); and Note 11.8.1 Concentration of Deposits — top-20 depositors' share of total deposits = 10.14% (Rs. 34,760.99 crore)."
+    }
+  },
+  "notes": "All extracted figures are standalone as at 31 March 2016 from docs/532477_UNIONBANKOFINDIA_AR_FY2016.txt. Page numbers correspond to '=== PAGE n ===' markers in the text file (printed annual report page numbers are noted in each field's note; none of the extracted financial pages were tagged [OCR])."
+}
