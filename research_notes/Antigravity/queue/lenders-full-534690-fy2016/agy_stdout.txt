@@ -1,0 +1,16 @@
+Extracted the requested FY2016 (as at 31 March 2016, standalone — no subsidiaries per p. 52) figures from [534690_LAKSHMIVILASBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jf2a9c77d1e/docs/534690_LAKSHMIVILASBANK_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jf2a9c77d1e/extract.json). None of the cited pages are tagged `[OCR]`.
+
+### Summary of Extracted Values
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | `1.97` | `%` | 60 | Pillar III Asset Quality (`Gross NPA to gross advances (%) 1.97%`; also pp. 7, 47, 79) |
+| `nnpa_pct` | `1.18` | `%` | 32 | Schedule 18 Note 2.4.1 (`Net NPAs to Net Advances (%) 1.18%`; also pp. 7, 60, 79) |
+| `crar_pct` | `10.67` | `%` | 29 | Schedule 18 Note 2.1 (`Total Capital Ratio (CRAR) (%) 10.67`, Basel III; also pp. 7, 53, 68, 78, 79) |
+| `tier1_pct` | `8.69` | `%` | 29 | Schedule 18 Note 2.1 — both **Tier 1 Capital Ratio** and **CET1 Capital Ratio** (Basel III) are printed as `8.69%` (nil AT1 capital; also pp. 7, 52, 68, 78) |
+| `alm_liab_lt1y` | `11482.74` | `INR crore` | 36 | Schedule 18 Note 2.6 (`Deposits` <=1y: `11,427.93` + `Borrowings` <=1y: `54.81` = `11,482.74` crore across the 7 buckets up to 1 year: `280.17 + 549.90 + 793.08 + 579.69 + 2873.73 + 2342.24 + 4063.93`; excludes `Foreign Currency Liabilities` <=1y of `58.11` crore to avoid double-counting against Balance Sheet Schedules 3 & 4) |
+| `alm_assets_lt1y` | `8316.31` | `INR crore` | 36 | Schedule 18 Note 2.6 (`Advances (Net)` <=1y: `7,871.01` + `Investments (Net)` <=1y: `445.30` = `8,316.31` crore across the 7 buckets up to 1 year: `313.19 + 529.92 + 337.09 + 704.14 + 1979.08 + 1225.64 + 3227.25`; excludes `Foreign Currency Assets` <=1y of `157.42` crore to avoid double-counting against Balance Sheet Schedules 8 & 9) |
+| `cp_share_pct` | `"not in document"` | `%` | `null` | Commercial Paper borrowings amount is **not in document** (only mention of CP is on p. 23 under Schedule 8 Investments — an asset line). Printed Total Borrowings = **INR 723,00,78 thousand (INR 723.01 crore)** on p. 19 (Balance Sheet) and p. 22 (Schedule 4), fully accounted for by unsecured Tier II bonds of INR 498.20 crore (pp. 22, 73) and Refinances of INR 224,80,78 thousand (p. 74). |
+| `top20_conc_pct` | `11.43` | `%` | 46 | Schedule 18 Note 4.8.2 — **top-20 borrowers' share of Total Advances** (`INR 2,525.83 crore`). Also printed on p. 46: top-20 borrowers/customers' share of Total Exposures = `12.86%` (Note 4.8.3) and top-20 depositors' share of Total Deposits = `17.38%` (Note 4.8.1). |
+
+--stderr--
