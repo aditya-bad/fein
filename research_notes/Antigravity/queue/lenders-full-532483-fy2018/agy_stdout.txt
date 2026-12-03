@@ -1,0 +1,14 @@
+Extracted standalone audited values as at 31 March 2018 from [532483_CANARABANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j58c470df4d/docs/532483_CANARABANK_AR_FY2018.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j58c470df4d/extract.json). None of the source pages cited below are tagged `[OCR]`; page numbers refer to `=== PAGE n ===` markers.
+
+| Field | Value | Unit | Page & Section | Key Details |
+|---|---|---|---|---|
+| `gnpa_pct` | **11.84** | `%` | Page 209, Schedule 18 Note 6.6.5 | Gross NPA ₹47,468.47 Cr / Gross Advances ₹400,843.49 Cr (`Total (A+B)`). Also printed on Page 37 (Directors' Report) and Page 17 (Progress at a Glance). |
+| `nnpa_pct` | **7.48** | `%` | Page 170, Schedule 18 Note 4.4.1 | `Net NPAs to Net Advances (%)` (Net NPA ₹28,542.40 Cr). Also printed on Pages 17 and 37. |
+| `crar_pct` | **13.22** | `%` | Page 161, Schedule 18 Note 4.1 | `Total Capital Ratio (%)` under Basel III. Also printed on Pages 17 and 29 (Total Capital ₹46,504 Cr / RWA ₹351,698 Cr). |
+| `tier1_pct` | **10.30** | `%` | Page 161, Schedule 18 Note 4.1 | **Tier 1 Capital Ratio (%)** under Basel III (`Common Equity Tier 1 Capital Ratio (%)` is also printed on Page 161 at **9.51%**; AT1 = 0.79% on Page 28). |
+| `alm_liab_lt1y` | **283,340.05** | `INR Crore` | Page 181, Schedule 18 Note 4.6 | Sum of **Deposits** (₹262,314.52 Cr) + **Borrowings** (₹21,025.53 Cr) across the 8 buckets from `1 day` to `Over 6 months to 1 year`: `9,794.52 + 31,166.47 + 18,113.91 + 10,579.00 + 13,759.65 + 15,564.29 + 45,627.21 + 138,735.00`. Memo column Foreign Currency Liabilities (≤1y: ₹37,673.48 Cr; total: ₹41,170.69 Cr) excluded to avoid double-counting. |
+| `alm_assets_lt1y` | **181,114.26** | `INR Crore` | Page 181, Schedule 18 Note 4.6 | Sum of **Advances** (₹169,719.76 Cr) + **Investments** (₹11,394.50 Cr) across the same 8 buckets: `37,245.77 + 8,613.37 + 8,810.67 + 16,055.80 + 15,583.41 + 13,671.32 + 29,750.62 + 51,383.30`. Memo column Foreign Currency Assets (≤1y: ₹47,170.89 Cr; total: ₹54,934.62 Cr) excluded to avoid double-counting. |
+| `cp_share_pct` | **not in document** | `%` | — (Borrowings: Pages 140, 144, 181) | Commercial paper borrowing amount is not printed in the document. Standalone **Total Borrowings** = `38808 51 17` (`₹ '000`), i.e., **₹38,808.51 Cr** (Page 140 Balance Sheet, Page 144 Schedule 4, Page 181 Note 4.6). |
+| `top20_conc_pct` | **9.26** | `%` | Page 207, Schedule 18 Note 6.6.2 | **Top-20 borrowers' share of total advances** (₹35,329.89 Cr). Also printed on Page 207: top-20 borrowers' share of total exposures = **8.92%** (Note 6.6.3, ₹60,652.57 Cr) and top-20 depositors' share of total deposits = **15.52%** (Note 6.6.1, ₹81,464.73 Cr). |
+
+--stderr--

@@ -1,0 +1,63 @@
+{
+  "lender": "532483_CANARABANK",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 11.84,
+      "unit": "%",
+      "page": 209,
+      "snippet": "6.6.5 Sector-wise Advances: (` in Crore) ... Total (A+B)   400843.49   47468.47   11.84%   355305.66   34202.04   9.63%",
+      "note": "Audited standalone Schedule 18 Note 6.6.5 (page 209, printed p. 207): Gross NPA ₹47,468.47 crore / Gross Advances ₹400,843.49 crore = 11.84% as at 31.03.2018. Also printed in Directors' Report (page 37, printed p. 35: 'the Gross Non Performing Assets (GNPAs) to Gross Advances ratio increased to 11.84% as at March 2018') and Progress at a Glance (page 17, printed p. 15: 'Gross NPA Ratio 11.84')."
+    },
+    "nnpa_pct": {
+      "value": 7.48,
+      "unit": "%",
+      "page": 170,
+      "snippet": "4.4.1 Non-Performing Assets: (` in Crore) Particulars 31.03.2018 31.03.2017 (i) Net NPAs to Net Advances (%) 7.48 6.33",
+      "note": "Audited standalone Schedule 18 Note 4.4.1 (page 170, printed p. 168): Net NPA ₹28,542.40 crore; Net NPAs to Net Advances = 7.48% as at 31.03.2018. Also printed in Directors' Report (page 37, printed p. 35: 'Net NPA ratio was at 7.48%') and Progress at a Glance (page 17, printed p. 15: 'Net NPA Ratio 7.48')."
+    },
+    "crar_pct": {
+      "value": 13.22,
+      "unit": "%",
+      "page": 161,
+      "snippet": "4.1 Capital: (` in Crore) Basel III Particulars 31.03.2018 31.03.2017 ... (iv) Total Capital Ratio (%) 13.22 12.86",
+      "note": "Audited standalone Schedule 18 Note 4.1 (page 161, printed p. 159), Basel III Total Capital Ratio (CRAR) as at 31.03.2018. Also printed in Directors' Report (page 29, printed p. 27: 'CRAR (%) 13.22' and 'Capital Adequacy Ratio, under Basel III, improved to 13.22% as at March 2018', with Total Capital ₹46,504 crore / Risk Weighted Assets ₹351,698 crore on pages 28-29) and Progress at a Glance (page 17, printed p. 15: 'Capital Adequacy Ratio 13.22')."
+    },
+    "tier1_pct": {
+      "value": 10.3,
+      "unit": "%",
+      "page": 161,
+      "snippet": "4.1 Capital: (` in Crore) Basel III Particulars 31.03.2018 31.03.2017 (i) Common Equity Tier 1 Capital Ratio (%) 9.51 8.92 (ii) Tier 1 Capital Ratio (%) 10.30 9.77",
+      "note": "Tier 1 Capital Ratio (Basel III) = 10.30% as at 31.03.2018 (audited standalone Schedule 18 Note 4.1, page 161, printed p. 159). Common Equity Tier 1 (CET1) Capital Ratio is also printed on the same page at 9.51% (AT1 = 0.79% on page 28). Also printed in Directors' Report (pages 28-29: 'CRAR (%)(Tier I) 10.30', 'CET I (%) 9.51')."
+    },
+    "alm_liab_lt1y": {
+      "value": 283340.05,
+      "unit": "INR Crore",
+      "page": 181,
+      "snippet": "4.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: (` in Crore) | 1 day: Deposits 9794.52, Borrowings 0.00 | 2 to 7 days: Deposits 22533.43, Borrowings 8633.04 | 8 to 14 days: Deposits 14325.20, Borrowings 3788.71 | 15 to 30 days: Deposits 10188.87, Borrowings 390.13 | 31 days to 2 months: Deposits 12578.49, Borrowings 1181.16 | Over 2 months to 3 months: Deposits 14392.44, Borrowings 1171.85 | Over 3 months to 6 months: Deposits 44657.22, Borrowings 969.99 | Over 6 months to 1 year: Deposits 133844.35, Borrowings 4890.65",
+      "note": "Sum of Deposits + Borrowings across the 8 buckets maturing up to 1 year from audited standalone Schedule 18 Note 4.6 (page 181, printed p. 179, unit: ₹ in Crore). Bucket totals (Deposits + Borrowings = Bucket Total): 1 day: 9794.52 + 0.00 = 9794.52; 2 to 7 days: 22533.43 + 8633.04 = 31166.47; 8 to 14 days: 14325.20 + 3788.71 = 18113.91; 15 to 30 days: 10188.87 + 390.13 = 10579.00; 31 days to 2 months: 12578.49 + 1181.16 = 13759.65; Over 2 months to 3 months: 14392.44 + 1171.85 = 15564.29; Over 3 months to 6 months: 44657.22 + 969.99 = 45627.21; Over 6 months to 1 year: 133844.35 + 4890.65 = 138735.00. Column subtotals <=1y: Deposits = 262314.52 (all-bucket total = 524771.87), Borrowings = 21025.53 (all-bucket total = 38808.51); combined = 283340.05 ₹ Crore. Foreign Currency Liabilities (memo column: <=1y subtotal = 37673.48; all-bucket total = 41170.69) is excluded to avoid double-counting because Deposits and Borrowings equal full Balance Sheet totals (domestic + overseas)."
+    },
+    "alm_assets_lt1y": {
+      "value": 181114.26,
+      "unit": "INR Crore",
+      "page": 181,
+      "snippet": "4.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: (` in Crore) | 1 day: Advances 37245.77, Investments 0.00 | 2 to 7 days: Advances 7686.18, Investments 927.19 | 8 to 14 days: Advances 7780.40, Investments 1030.27 | 15 to 30 days: Advances 15826.43, Investments 229.37 | 31 days to 2 months: Advances 15230.69, Investments 352.72 | Over 2 months to 3 months: Advances 13446.98, Investments 224.34 | Over 3 months to 6 months: Advances 29166.78, Investments 583.84 | Over 6 months to 1 year: Advances 43336.53, Investments 8046.77",
+      "note": "Sum of Advances + Investments across the 8 buckets maturing up to 1 year from audited standalone Schedule 18 Note 4.6 (page 181, printed p. 179, unit: ₹ in Crore). Bucket totals (Advances + Investments = Bucket Total): 1 day: 37245.77 + 0.00 = 37245.77; 2 to 7 days: 7686.18 + 927.19 = 8613.37; 8 to 14 days: 7780.40 + 1030.27 = 8810.67; 15 to 30 days: 15826.43 + 229.37 = 16055.80; 31 days to 2 months: 15230.69 + 352.72 = 15583.41; Over 2 months to 3 months: 13446.98 + 224.34 = 13671.32; Over 3 months to 6 months: 29166.78 + 583.84 = 29750.62; Over 6 months to 1 year: 43336.53 + 8046.77 = 51383.30. Column subtotals <=1y: Advances = 169719.76 (all-bucket total = 381702.99), Investments = 11394.50 (all-bucket total = 144053.67); combined = 181114.26 ₹ Crore. Foreign Currency Assets (memo column: <=1y subtotal = 47170.89; all-bucket total = 54934.62) is excluded to avoid double-counting because Advances and Investments equal full Balance Sheet totals (in India + outside India)."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "SCHEDULE 4 - BORROWINGS ... TOTAL 38808 51 17 (` '000) [page 144]; Commercial Paper borrowing amount: not in document",
+      "note": "Commercial paper (CP) borrowing amount is not printed in the document (Indian commercial banks do not issue CP). Standalone Total Borrowings as at 31.03.2018 is printed as 38808 51 17 (` '000), i.e., ₹38,808.51 crore, on page 140 (Balance Sheet, printed p. 138), page 144 (Schedule 4 - Borrowings, printed p. 142: RBI 11873 00 00, Other Banks in India 176 46 94, Other Institutions and Agencies 277 11 25, Unsecured Redeemable Bonds IPDI and Sub-ordinated Debt 13314 60 00, Borrowings Outside India - Other Banks 13167 32 98), and page 181 (Note 4.6 ALM table: 38808.51 ₹ in Crore). The only mentions of commercial paper in the report are on page 216 (LCR qualitative description of HQLA Level 2A assets) and page 235 (Consolidated Schedule 8 Investments line 'OTHERS (MFs, VCF, CDs, CP ETC.)', which is an investment asset rather than a borrowing)."
+    },
+    "top20_conc_pct": {
+      "value": 9.26,
+      "unit": "%",
+      "page": 207,
+      "snippet": "6.6.2 Concentration of Advances: (` in Crore) Particulars 31.03.2018 31.03.2017 Total Advances to twenty largest borrowers 35329.89 26101.53 Percentage of Advances to twenty largest borrowers to Total Advances of the Bank 9.26% 7.63%",
+      "note": "Reported value is top-20 borrowers' share of total advances (9.26%, ₹35,329.89 crore; audited standalone Schedule 18 Note 6.6.2, page 207, printed p. 205). The same page 207 also prints: (1) Note 6.6.3 Concentration of Exposures — top-20 borrowers/customers' share of total exposure = 8.92% (₹60,652.57 crore); and (2) Note 6.6.1 Concentration of Deposits — top-20 depositors' share of total deposits = 15.52% (₹81,464.73 crore)."
+    }
+  },
+  "notes": "All extracted figures are standalone audited figures as at 31 March 2018 from Canara Bank's 49th Annual Report 2017-18 (docs/532483_CANARABANK_AR_FY2018.txt). Page numbers refer to the document's '=== PAGE n ===' markers (printed report page numbers are noted in each field's note; printed numbers are 2 pages lower than PDF/marker page numbers in the financial statements). None of the cited source pages are tagged [OCR], and every figure was cross-checked across English/Hindi bilingual tables and Directors' Report summaries."
+}
