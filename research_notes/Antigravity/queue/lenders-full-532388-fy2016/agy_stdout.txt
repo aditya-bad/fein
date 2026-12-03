@@ -1,0 +1,16 @@
+Extracted the FY2016 standalone financial metrics (as at 31 March 2016) from [532388_INDIANOVERSEASBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jeb2e506b63/docs/532388_INDIANOVERSEASBANK_AR_FY2016.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jeb2e506b63/extract.json). None of the extracted pages were tagged `[OCR]`.
+
+### Summary of Extracted Values (Standalone as at 31 March 2016)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | `17.40` | `%` | 193 | Basel III Pillar 3 Table DF-3 (`Gross NPAs to gross advances 17.40%`); also printed on p. 169 (Note 18.1.5) and p. 8 (Highlights). |
+| `nnpa_pct` | `11.89` | `%` | 139 | Schedule 18, Note 12.1.1 (`Net NPAs to Net Advances (%) 11.89`); also printed on p. 193 (Table DF-3) and p. 8. |
+| `crar_pct` | `9.66` | `%` | 129 | Schedule 18, Note 9 (`Total Capital Ratio (CRAR) % 9.66%`); also printed on pp. 189, 219, and 8. |
+| `tier1_pct` | `7.75` | `%` | 129 | **Tier-1 Capital Ratio** (Schedule 18, Note 9: `Tier I Capital (%) 7.75%`; CET1 is also printed on the same page as `7.10%`). |
+| `alm_liab_lt1y` | `139,852.93` | `Rs. Crore` | 149 | Schedule 18, Note 14 (Maturity Pattern): Deposits $\le$ 1y (`125,772.45`) + Borrowings $\le$ 1y (`14,080.48`). Foreign Currency Liabilities $\le$ 1y (`3,665.24`) excluded to avoid double-counting against total Balance Sheet Deposits and Borrowings (raw 3-column sum: `143,518.17`). |
+| `alm_assets_lt1y` | `119,783.46` | `Rs. Crore` | 149 | Schedule 18, Note 14 (Maturity Pattern): Advances (Gross) $\le$ 1y (`83,668.20`) + Investments (Gross) $\le$ 1y (`36,115.26`). Foreign Currency Assets $\le$ 1y (`4,834.75`) excluded to avoid double-counting (raw 3-column sum: `124,618.21`). |
+| `cp_share_pct` | `"not in document"` | `%` | `null` | Commercial Paper under borrowings is not printed in the report. Total Borrowings = Rs. 27,183.31 crore (`27183 30 77` in Rs. '000s, Balance Sheet p. 103 & Schedule 4 p. 111; also p. 149 & p. 223). Commercial Paper only appears on the asset side grouped under Investments (Schedule 8 p. 113 / Table DF-12 p. 225). |
+| `top20_conc_pct` | `14.83` | `%` | 167 | **Top-20 borrowers' share of total advances** (Note 18.1.2, Rs. 33,655.59 crore). Also printed: top-20 borrowers'/customers' share of total exposures = `15.06%` (p. 169, Note 18.1.3) and top-20 depositors' share of total deposits = `16.07%` (p. 167, Note 18.1.1). |
+
+--stderr--

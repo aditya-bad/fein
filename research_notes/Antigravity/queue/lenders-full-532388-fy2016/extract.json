@@ -1,0 +1,63 @@
+{
+  "lender": "532388_INDIANOVERSEASBANK",
+  "fy": "FY2016",
+  "fields": {
+    "gnpa_pct": {
+      "value": 17.4,
+      "unit": "%",
+      "page": 193,
+      "snippet": "g) NPA Ratios ... Gross NPAs to gross advances   17.40%",
+      "note": "Standalone as at 31 March 2016 (Basel III Pillar 3 Disclosures, Table DF-3, printed p. 191; Gross NPAs Rs. 30,048.63 crore). Also printed as 17.40% on page 169 (Schedule 18, Note 18.1.5 Sector-wise Advances / NPAs, TOTAL (A+B): Outstanding Total Advances Rs. 1,72,726.71 crore, Gross NPAs Rs. 30,048.63 crore, 17.40%) and page 8 (Highlights: 'Gross NPA ratio of 17.40%')."
+    },
+    "nnpa_pct": {
+      "value": 11.89,
+      "unit": "%",
+      "page": 139,
+      "snippet": "12.1.1 Non-Performing Assets (NPAs) (Rs. in Crore) 2015-16 ... i) Net NPAs to Net Advances (%)   11.89",
+      "note": "Standalone as at 31 March 2016 (Schedule 18 Notes on Accounts, Note 12.1.1, printed p. 137; Closing Net NPAs Rs. 19,212.57 crore). Also printed as 11.89% on page 193 (Basel III Pillar 3 Table DF-3: 'Net NPAs to net advances 11.89%') and page 8 (Highlights)."
+    },
+    "crar_pct": {
+      "value": 9.66,
+      "unit": "%",
+      "page": 129,
+      "snippet": "9. Capital ... 2015-16 ... iv) Total Capital Ratio (CRAR) %   9.66%",
+      "note": "Standalone Basel III Total Capital Ratio (CRAR) as at 31 March 2016 (Schedule 18 Notes on Accounts, Note 9, printed p. 127). Also printed as 9.66% on page 189 (Table DF-2), page 219 (Table DF-11, row 63), and page 8 (Highlights)."
+    },
+    "tier1_pct": {
+      "value": 7.75,
+      "unit": "%",
+      "page": 129,
+      "snippet": "9. Capital ... 2015-16 ... ii) Tier I Capital (%)   7.75%",
+      "note": "Tier-1 Capital Ratio (Basel III) as at 31 March 2016 (Schedule 18 Notes on Accounts, Note 9, printed p. 127). Common Equity Tier 1 (CET1) Capital Ratio is also printed on the same page as 7.10% ('i) Common Equity Tier 1 Capital Ratio (%) 7.10%'). Both Tier-1 (7.75%) and CET1 (7.10%) are also confirmed on page 189 (Table DF-2) and page 219 (Table DF-11, rows 61-62)."
+    },
+    "alm_liab_lt1y": {
+      "value": 139852.93,
+      "unit": "Rs. Crore",
+      "page": 149,
+      "snippet": "14 ASSET LIABILITY MANAGEMENT Maturity pattern of certain items of assets and liabilities as on March 31, 2016* (Rs. in Crore) ... Day 1: Deposits 5354.70, Borrowings 5.05 ... Over 6 Month & up to 1 year: Deposits 61067.02, Borrowings 8215.71",
+      "note": "Sum of Deposits + Borrowings across all 7 buckets up to 1 year in Note 14 (printed p. 147, Rs. in Crore): Deposits <= 1y = 5354.70 (Day 1) + 4709.53 (2-7d) + 5234.35 (8-14d) + 3165.22 (15-28d) + 16926.11 (29d-3m) + 29315.52 (3-6m) + 61067.02 (6m-1y) = 125772.45; Borrowings <= 1y = 5.05 (Day 1) + 339.44 (2-7d) + 316.54 (8-14d) + 266.26 (15-28d) + 1197.99 (29d-3m) + 3739.49 (3-6m) + 8215.71 (6m-1y) = 14080.48. Per-bucket totals (Deposits + Borrowings): Day 1 = 5359.75; 2-7d = 5048.97; 8-14d = 5550.89; 15-28d = 3431.48; 29d-3m = 18124.10; 3-6m = 33055.01; 6m-1y = 69282.73; sum = 139852.93 Rs. Crore. Foreign Currency Liabilities <= 1y = 3665.24 Rs. Crore (807.53 + 18.07 + 14.43 + 30.40 + 1168.48 + 1191.65 + 434.68; column total 4834.75) is excluded to avoid double-counting because Deposits (total 224514.23) and Borrowings (total 27183.31) already equal 100% of total Balance Sheet Deposits and Borrowings (domestic + overseas per Schedules 3 & 4, pp. 109 & 111); if included, the raw 3-column sum would be 143518.17 Rs. Crore."
+    },
+    "alm_assets_lt1y": {
+      "value": 119783.46,
+      "unit": "Rs. Crore",
+      "page": 149,
+      "snippet": "14 ASSET LIABILITY MANAGEMENT Maturity pattern of certain items of assets and liabilities as on March 31, 2016* (Rs. in Crore) ... Day 1: Advances (Gross) 9506.21, Investments (Gross) 1147.52 ... Over 6 Month & up to 1 year: Advances (Gross) 16777.72, Investments (Gross) 15147.71",
+      "note": "Sum of Advances (Gross) + Investments (Gross) across all 7 buckets up to 1 year in Note 14 (printed p. 147, Rs. in Crore): Advances (Gross) <= 1y = 9506.21 (Day 1) + 3438.60 (2-7d) + 4452.87 (8-14d) + 2994.91 (15-28d) + 35451.70 (29d-3m) + 11046.19 (3-6m) + 16777.72 (6m-1y) = 83668.20; Investments (Gross) <= 1y = 1147.52 (Day 1) + 4033.10 (2-7d) + 1717.35 (8-14d) + 1536.80 (15-28d) + 4896.55 (29d-3m) + 7636.23 (3-6m) + 15147.71 (6m-1y) = 36115.26. Per-bucket totals (Advances + Investments): Day 1 = 10653.73; 2-7d = 7471.70; 8-14d = 6170.22; 15-28d = 4531.71; 29d-3m = 40348.25; 3-6m = 18682.42; 6m-1y = 31925.43; sum = 119783.46 Rs. Crore. Foreign Currency Assets <= 1y = 4834.75 Rs. Crore (522.85 + 844.01 + 97.91 + 303.45 + 1382.56 + 1573.40 + 110.57; column total 4834.75) is excluded to avoid double-counting because Advances (Gross) (total 172726.72) and Investments (Gross) (total 79626.29) already equal 100% of total Gross Advances and Gross Investments (domestic + overseas per Note 18.1.5 p. 169 & Schedule 8 p. 113); if included, the raw 3-column sum would be 124618.21 Rs. Crore. Separately, Basel III Table DF-3 (page 193, printed p. 191) prints 'Residual contractual Maturity break down of Assets' (assets only, no liabilities) where buckets <= 1y sum to 115119.03 Rs. Crore."
+    },
+    "cp_share_pct": {
+      "value": "not in document",
+      "unit": "%",
+      "page": null,
+      "snippet": "SCHEDULE - 4 BORROWINGS AS AT 31.03.2016 (Rs. in 000's) ... TOTAL ( I & II)   27183 30 77",
+      "note": "Commercial Paper issued under borrowings is not printed in the document. Total Borrowings as at 31 March 2016 are printed as Rs. 27,18,33,077 thousand (Rs. 27,183.31 crore) on page 103 (Balance Sheet, printed p. 101) and page 111 (Schedule 4 Borrowings, printed p. 109: Reserve Bank of India 0, Other Banks 0, Other Institutions & Agencies 10936 68 12, IPDI 1580 00 00, Hybrid Debt Capital Instruments issued as Bonds 2632 30 00, Subordinated Debt 2340 00 00, Borrowings Outside India 9694 32 65), and as Rs. 27,183.31 crore on page 149 (Note 14) and page 223 (Table DF-12, where Borrowings 'Others (pl. Specify)' is 0). Commercial Paper is only mentioned on the asset side under Investments (Schedule 8, page 113, and Table DF-12, page 225: Other Investments in Mutual Funds, Venture Capital Funds, Certificate of Deposits and CP = Rs. 2,470.09 crore combined)."
+    },
+    "top20_conc_pct": {
+      "value": 14.83,
+      "unit": "%",
+      "page": 167,
+      "snippet": "18.1.2 Concentration of Advances (Credit Exposure including derivatives) (Rs. in Crore) ... Total Advances to twenty largest borrowers 33655.59 ... Percentage of Advances to twenty largest borrowers to Total Advances of the Bank   14.83%",
+      "note": "Top-20 borrowers' share of total advances (credit exposure including derivatives) as at 31 March 2016 (Schedule 18, Note 18.1.2, printed p. 165). Two other top-20 concentration ratios are also printed in Note 18.1: (1) Top-20 borrowers'/customers' share of total credit and investment exposures = 15.06% (Rs. 35,876.36 crore) on page 169 (Note 18.1.3, printed p. 167); and (2) Top-20 depositors' share of total deposits = 16.07% (Rs. 36,078.48 crore) on page 167 (Note 18.1.1, printed p. 165)."
+    }
+  },
+  "notes": "All figures are standalone as at 31 March 2016; Note 17.7 (page 167, printed p. 165) states 'As there is no subsidiary, no consolidated financial statement is considered necessary.' Page numbers refer to the '=== PAGE n ===' markers in docs/532388_INDIANOVERSEASBANK_AR_FY2016.txt (none of the extracted pages were tagged [OCR]). Printed report page numbers are noted in each field's note."
+}
