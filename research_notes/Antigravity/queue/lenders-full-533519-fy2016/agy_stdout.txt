@@ -1,0 +1,16 @@
+Extracted the FY2016 (as at 31 March 2016) disclosures for **L&T Finance Holdings Limited (`533519_LTFINANCE`)** from [533519_LTFINANCE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j6aa6cbc149/docs/533519_LTFINANCE_AR_FY2016.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j6aa6cbc149/extract.json).
+
+### Summary of Extracted Values
+
+| Field | Value | Unit | Basis | Page (`=== PAGE n ===`) | Notes / Components |
+|---|---|---|---|---:|---|
+| `gnpa_pct` | `3.05` | `%` | Consolidated | 15 (also 17) | 150 DPD basis (Chairman's Message, printed p. 14). Standalone NBFC-CIC has nil (`-`) Gross NPAs (Note 24.15, p. 135) and no standalone GNPA % printed. |
+| `nnpa_pct` | `2.05` | `%` | Consolidated | 15 | 150 DPD basis (Chairman's Message, printed p. 14). Standalone NBFC-CIC has nil (`-`) Net NPAs (Note 24.15, p. 135) and no standalone NNPA % printed. |
+| `crar_pct` | `86.10` | `%` | Standalone | 131 | Note 24.14(1) NBFC-ND-SI CRAR (Tier I `65.42%` + Tier II `20.68%`). Note 24.17(iii) (p. 136) also reports CIC Compliance Capital Adequacy Ratio `[Adjusted Net Worth/RWA]` of `65.42%`. |
+| `tier1_pct` | `65.42` | `%` | Standalone | 131 | Printed as `CRAR – Tier I Capital (%)` (Tier-1, not CET1) in Note 24.14(1). |
+| `alm_liab_lt1y` | `60491.59` | `INR Lakhs` | Standalone | 132 | Note 24.14(3) ALM table buckets `<=1y`: `1d–30/31d` `11,991.59` (`491.59` bank + `11,500.00` market) + `>1m–2m` `30,500.00` + `>2m–3m` `18,000.00` + `>3m–6m` `0` + `>6m–1y` `0`. |
+| `alm_assets_lt1y` | `80015.28` | `INR Lakhs` | Standalone | 132 | Note 24.14(3) ALM table buckets `<=1y`: `1d–30/31d` `50,437.72` (`5.00` advances + `50,432.72` investments) + `>1m–2m` `658.80` + `>2m–3m` `1,058.15` + `>3m–6m` `2,596.00` + `>6m–1y` `25,264.61` (`24,764.61` advances + `500.00` investments). |
+| `cp_share_pct` | `99.18` | `%` | Standalone | 114 (total also 103) | Standalone CP (net of unexpired discount) = `59,267.58` INR Lakhs (Note 7, p. 114; Note 24.15, p. 133) / Total Borrowings = `59,759.17` INR Lakhs (Balance Sheet p. 103; Note 7 p. 114; nil long-term borrowings). *(Consolidated reference: `603,342.20` [p. 169] / `5,161,565.80` [p. 141] = `11.69%`.)* |
+| `top20_conc_pct` | `"not in document"` | — | — | — | Not printed in standalone or consolidated disclosures; company is a non-deposit taking NBFC-CIC (p. 49). |
+
+--stderr--
