@@ -1,0 +1,16 @@
+Extracted standalone values as at 31 March 2016 from [532418_ANDHRABANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jc176b31c10/docs/532418_ANDHRABANK_AR_FY2016.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jc176b31c10/extract.json). No pages in the document were tagged `[OCR]`.
+
+### Summary of Extracted Fields (Standalone, as at 31 March 2016)
+
+| Field | Value | Unit | PDF Page (`=== PAGE n ===`) | Source / Notes |
+|---|---:|---|---:|---|
+| `gnpa_pct` | **8.39** | % | 78 | Basel III Pillar III Table DF-3(h) (Solo; printed p. 75); corroborated in Schedule 18 Note 3.9 (p. 268), Directors' Report (pp. 30, 52), MD's Letter (p. 6). |
+| `nnpa_pct` | **4.61** | % | 244 | Audited Schedule 18 Note 1.4.1 (printed p. 241); corroborated on pp. 6, 30, 52, 78, 282. |
+| `crar_pct` | **11.58** | % | 238 | Audited Schedule 18 Note 1.1 (Basel III, printed p. 235); also Table DF-2 Solo (p. 70). (Basel II standalone CRAR: 11.86% on p. 238.) |
+| `tier1_pct` | **8.81** | % | 70 | **Tier-1 CRAR (%)** under Basel III (Solo), Table DF-2 (printed p. 67). CET1 is also printed as **7.77%** (pp. 70, 238). Note 1.1 on p. 238 mislabels Additional Tier-1 (1.04%) as "Tier I capital ratio (%)" and omits the combined 8.81% Tier-1 row. |
+| `alm_liab_lt1y` | **119,099.44** | INR crore | 250 | Schedule 18 Note 1.6 (printed p. 247): Deposits ≤1y (**115,519.92**) + Borrowings ≤1y (**3,579.52**) across the 7 buckets up to 1 year. Memo Foreign Currency Liabilities ≤1y (**997.50**) excluded to avoid double-counting (would be 120,096.94 if added). |
+| `alm_assets_lt1y` | **46,587.13** | INR crore | 250 | Schedule 18 Note 1.6 (printed p. 247): Loans/Advances ≤1y (**39,262.77**) + Investments ≤1y (**7,324.36**) across the 7 buckets up to 1 year. Memo Foreign Currency Assets ≤1y (**2,174.17**) excluded to avoid double-counting (would be 48,761.30 if added). |
+| `cp_share_pct` | **not in document** | % | 219 | No Commercial Paper borrowing amount is printed in Schedule 4 (p. 219) or elsewhere (CPs appear only on the investment/asset side on pp. 100, 104, 230, 274). Printed standalone total borrowings: **₹9,715,59,20 thousand (₹9,715.59 crore)** on p. 215 (Balance Sheet) and p. 219 (Schedule 4). |
+| `top20_conc_pct` | **14.80** | % | 268 | **Top-20 borrowers' share of total advances** (Schedule 18 Note 3.8.2, ₹20,194 crore; printed p. 265). Same page also prints top-20 share of total exposures (**10.36%**, Note 3.8.3) and top-20 depositors' share of total deposits (**10.30%**, Note 3.8.1). |
+
+--stderr--
