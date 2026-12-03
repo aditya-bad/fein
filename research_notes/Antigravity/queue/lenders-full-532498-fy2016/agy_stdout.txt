@@ -1,0 +1,16 @@
+Extracted the FY2016 standalone figures as at 31 March 2016 for **Shriram City Union Finance Limited** (`532498_SHRIRAMCITYUNIONFI`) from [532498_SHRIRAMCITYUNIONFI_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jad2036867d/docs/532498_SHRIRAMCITYUNIONFI_AR_FY2016.txt) and saved the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jad2036867d/extract.json).
+
+### Summary of Extracted Standalone Figures (as at 31 March 2016)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Section / Basis |
+|---|---|---|---|---|
+| `gnpa_pct` | **5.15** | % | Page 12 (report p. 9) | Managing Director's message (150-day overdue cut-off; 3.6% under prior 180-day norm). Reconciles with Standalone Note 45 (p. 133) Gross NPAs ₹98,008.30 lacs / on-book loan book ₹1,902,356.72 lacs (Note 12, p. 116). |
+| `nnpa_pct` | **1.56** | % | Page 133 (report p. 130) | Standalone Note 45 (*Movement of NPAs*): `Net NPAs to Net Advances (%) 1.56%`. |
+| `crar_pct` | **26.14** | % | Page 131 (report p. 128) | Standalone Note 35 (*Capital*): `CRAR (%) 26.14%` (also pp. 5, 8, 31, 59). |
+| `tier1_pct` | **23.36** | % | Page 131 (report p. 128) | Standalone Note 35 (*Capital*): `CRAR - Tier I Capital (%) 23.36%` (Tier-1 %, not CET1). |
+| `alm_liab_lt1y` | **541,424.96** | Rs. in lacs | Page 134 (report p. 131) | Standalone Note 49 (ALM table) — Deposits + Borrowings + FC liabilities (0) across ≤1y buckets: `38,528.83` (≤30/31d) + `17,876.85` (1–2m) + `19,648.09` (2–3m) + `61,055.71` (3–6m) + `404,315.48` (6m–1y) = **541,424.96** (Deposits `84,883.93` + Borrowings `456,541.03`). |
+| `alm_assets_lt1y` | **1,185,346.59** | Rs. in lacs | Page 134 (report p. 131) | Standalone Note 49 (ALM table) — Advances + Investments + FC assets (0) across ≤1y buckets: `83,484.21` (≤30/31d) + `99,761.49` (1–2m) + `110,186.16` (2–3m) + `307,979.96` (3–6m) + `583,934.77` (6m–1y) = **1,185,346.59** (Advances `1,124,265.04` + Investments `61,081.55`). |
+| `cp_share_pct` | **0.56** | % | Pages 112 & 91 / 103 / 111 | Principal basis: Commercial papers `₹8,000.00` lacs (Note 8, p. 112) / Total Borrowings `₹1,440,838.08` lacs (`926,754.33` LT on pp. 91/103 + `414,056.17` current maturities on pp. 103/111 + `100,027.58` ST on pp. 91/112) = `0.5552%`. *(RBI Para 13 Schedule on p. 137, inclusive of accrued interest: CP `₹7,993.25` lacs / Total (1) `₹1,514,935.57` lacs = `0.53%`.)* |
+| `top20_conc_pct` | **3.88** | % | Page 132 (report p. 129) | Standalone Note 44b & 44c: Top-20 borrowers' share of Total Advances (`3.88%`) and Total Exposures (`3.88%`, `₹73,763.67` lacs). *(Note 44a on the same page prints top-20 depositors' share of Total Deposits as `1.31%`.)* |
+
+--stderr--
