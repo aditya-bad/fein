@@ -1,0 +1,14 @@
+Extracted all requested FY2018 (as at 31 March 2018, standalone) metrics from [540530_HOUSINGURBANDEVELO_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jc7961e873b/docs/540530_HOUSINGURBANDEVELO_AR_FY2018.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jc7961e873b/extract.json). None of the referenced pages were tagged `[OCR]`; page numbers below refer to `=== PAGE n ===` markers.
+
+| Field | Value | Unit | Page | Source / Details |
+|---|---:|---|---:|---|
+| `gnpa_pct` | **6.28** | `%` | 25 | Directors' Report `(iii) Non-Performing Assets` (also Page 9): Gross NPA ₹3,127.47 crore = **6.28%** of total loan portfolio. |
+| `nnpa_pct` | **1.42** | `%` | 150 | Standalone Note 26, 43(m) `Movement of NPAs`: Net NPAs to Net Advances = **1.42%** (also Pages 9, 25, 38). |
+| `crar_pct` | **52.38** | `%` | 140 | Standalone Note 26, 43(a) `CRAR`: **52.38%** (based on provisional Capital adequacy return submitted to NHB). |
+| `tier1_pct` | **51.13** | `%` | 140 | Standalone Note 26, 43(a): **CRAR - Tier I capital (%)** = **51.13%** (Tier-1 %, not CET1 %; Tier II is 1.25%). |
+| `alm_liab_lt1y` | **8,770.05** | `INR crore` | 144 | Standalone Note 26, 43(f) ALM table, sum of 5 buckets ≤1y across Deposits, Bank Borrowings, Market Borrowing & FC Liabilities: `3,240.75` (≤1m) + `2,530.41` (1–2m) + `565.93` (2–3m) + `1,290.63` (3–6m) + `1,142.33` (6m–1y) = **8,770.05**. |
+| `alm_assets_lt1y` | **4,456.31** | `INR crore` | 144 | Same ALM table, sum of 5 buckets ≤1y across Advances, Investments & FC Assets: `66.96` (≤1m) + `924.69` (1–2m) + `144.93` (2–3m) + `1,076.29` (3–6m) + `2,243.44` (6m–1y) = **4,456.31**. *(Note: printed FC Assets buckets sum to 99.84 vs printed Total 111.06; only printed bucket values are summed.)* |
+| `cp_share_pct` | **6.68** | `%` | 26 | Computed from printed CP outstanding **₹2,500.00 crore** (Page 26; Note 8 on Page 108: `800 + 1,000 + 700`) ÷ printed Total Borrowings **₹37,408.02 crore** (Page 6 Financial Highlights & Page 27; reconciles to Balance Sheet LT + ST borrowings + current maturities + bank book overdraft across Pages 95, 108–110) = **6.68%**. |
+| `top20_conc_pct` | **62.97** | `%` | 149 | Standalone Note 26, 43(l)(ii): **top-20 borrowers' share of Total Advances** = **62.97%** (₹31,187.21 crore). Also on Page 149: top-20 borrowers' share of Total Exposure (incl. off-B/S) = 58.30% (₹42,816.51 crore); top-20 depositors' share of Total Deposits = 76.16% (₹477.23 crore). |
+
+--stderr--
