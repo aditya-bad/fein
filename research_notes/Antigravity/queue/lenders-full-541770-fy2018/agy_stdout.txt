@@ -1,0 +1,16 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) metrics from [541770_CREDITACCESSGRAMEE_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jd133a75def/docs/541770_CREDITACCESSGRAMEE_AR_FY2018.txt) and saved the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jd133a75def/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018)
+
+| Field | Value | Unit | Page | Source / Verification |
+|---|---|---|---|---|
+| `gnpa_pct` | `not in document` | `%` | — | Overall Gross NPA % is not printed. Note 29 (p. 135) prints Gross NPAs of Rs 98.09 crore and Gross Portfolio Loans of Rs 4,974.66 crore; Note 35(q) (p. 144) prints sector-wise NPA % only. |
+| `nnpa_pct` | `0.0` | `%` | 144 | Note 35(r) prints `(i) Net NPAs to Net Advances (%) -` (Nil), corroborated by 100% NPA provisioning (Rs 98.09 crore on Gross NPA of Rs 98.09 crore, pp. 135, 144). |
+| `crar_pct` | `28.94` | `%` | 140 | Note 35(a) prints `CRAR (%) 28.94%` (also stated on p. 6; equals Tier I `28.07%` + Tier II `0.87%`). |
+| `tier1_pct` | `28.07` | `%` | 140 | Note 35(a) prints `CRAR-Tier I Capital (%) 28.07%` (Tier-1 capital ratio, not CET1; OCR rendered `I` as `|`). |
+| `alm_liab_lt1y` | `2122.85` | `Rs crore` | 142 | Note 35(h) Borrowings buckets ≤ 1Y: `96.32 + 138.70 + 235.98 + 542.87 + 1,108.98 = 2,122.85` (Foreign currency liabilities `-`; row total reconciles exactly to `3,602.85` crore). |
+| `alm_assets_lt1y` | `3409.69` | `Rs crore` | 142 | Note 35(h) Advances* (net of NPA provision) buckets ≤ 1Y: `327.95 + 362.59 + 319.90 + 895.42 + 1,503.83 = 3,409.69` (Investments and Foreign currency assets `-` for ≤ 1Y; row total reconciles exactly to `4,901.62` crore). |
+| `cp_share_pct` | `0.0` | `%` | 121 | Commercial paper outstanding is Rs 0 (no CP line printed; Balance Sheet p. 105 has no short-term borrowings, Cash Flow p. 107 has `-` for short-term borrowings, and Note 5 pp. 118–121 accounts for 100% of total borrowings of Rs 36,028,617,965 [Rs 3,602.85 crore on p. 142; Rs 36,028.62 million on p. 69] as NCDs and term loans). Note 35(m) (p. 143) lists Rs 200 crore for CP only as an ICRA-rated borrowing limit, not an outstanding balance. |
+| `top20_conc_pct` | `0.007` | `%` | 143 | Note 35(p) prints top-20 borrowers' share of total advances as `0.007%` (Rs 0.33 crore; top-20 share of total exposure is also `0.007%`). Non-deposit accepting NBFC-MFI (pp. 101, 109). |
+
+--stderr--
