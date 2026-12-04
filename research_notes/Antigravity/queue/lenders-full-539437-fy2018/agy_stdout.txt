@@ -1,0 +1,16 @@
+Extracted the printed standalone values as at 31 March 2018 from [539437_IDFCFIRSTBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j3cd47a0060/docs/539437_IDFCFIRSTBANK_AR_FY2018.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j3cd47a0060/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | :--- | :--- | :--- | :--- |
+| `gnpa_pct` | `3.31` | `%` | 139 | Note 18.39 Sector-wise advances (`1,779.05 / 53,752.82 = 3.31%`); also printed on page 39 (Board's Report KPIs). |
+| `nnpa_pct` | `1.69` | `%` | 122 | Note 18.12 Asset quality (`Net NPAs to net advances (%) 1.69%`); also printed on page 39. |
+| `crar_pct` | `18.00` | `%` | 115 | Note 18.2 Capital adequacy (Basel III CRAR, after proposed dividend of ₹307.78 crore); also printed on pages 39 & 41. |
+| `tier1_pct` | `17.68` | `%` | 115 | Note 18.2 Capital adequacy — both **Tier I capital ratio (%)** and **Common Equity Tier I (CET1) capital ratio (%)** are printed as `17.68%` (Tier I = CET1 = ₹14,948.76 crore). |
+| `alm_liab_lt1y` | `71060.02` | `INR crore` | 131 | Note 18.23 Maturity pattern (Deposits ₹40,971.22 cr + Borrowings ₹30,088.80 cr across 8 buckets from Day 1 through Over 6M–1Y). Excludes FCY liabilities memo line (₹2,798.32 cr ≤1Y) to avoid double-counting. |
+| `alm_assets_lt1y` | `51320.25` | `INR crore` | 131 | Note 18.23 Maturity pattern (Advances ₹14,786.03 cr + Investments ₹36,534.22 cr across 8 buckets from Day 1 through Over 6M–1Y). Excludes FCY assets memo line (₹1,976.13 cr ≤1Y) to avoid double-counting. |
+| `cp_share_pct` | `not in document` | `%` | `null` | No Commercial Paper borrowing amount is printed (CP is mentioned only on the investments/asset side on pages 104, 109, 142; Note 18.45 on page 142 states short-term funding is via CDs and term deposits). Total standalone borrowings = ₹572,870,654 thousand (₹57,287.07 crore) on page 102 (Schedule 4; also pages 98 & 131). |
+| `top20_conc_pct` | `30.61` | `%` | 138 | Note 18.36(ii): **top-20 borrowers' share of total advances** (`30.61%`, ₹25,782.34 cr). Also printed on page 138: top-20 borrowers' share of total exposures (`22.73%`, ₹32,997.18 cr) and top-20 depositors' share of total deposits (`37.16%`, ₹17,910.62 cr). |
+
+--stderr--
