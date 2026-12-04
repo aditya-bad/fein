@@ -1,0 +1,16 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) metrics from [539404_SATINCREDITCARENET_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j05630083d0/docs/539404_SATINCREDITCARENET_AR_FY2018.txt) and saved the results to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j05630083d0/extract.json).
+
+### Summary of Extracted Fields (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Notes |
+| --- | --- | --- | --- | --- |
+| `gnpa_pct` | `not in document` | `%` | — | Gross NPA % is not printed. Note 41(A)(xviii)(e) (PAGE 171 / report p. 167) and Note 41(C)(8) (PAGE 174) print only the Gross NPA amount (₹ 216.12 crore), and Note 41(A)(xviii)(d) (PAGE 170) prints only sector-wise NPA percentages. |
+| `nnpa_pct` | `2.89` | `%` | 171 | Note 41(A)(xviii)(e), report p. 167: `Net NPAs to net advance (%) 2.89` (FY2017: `0.25`). |
+| `crar_pct` | `23.65` | `%` | 163 | Note 41(A)(i), report p. 159: `CRAR (%) 23.65` (also confirmed on PAGE 57 / report p. 53). |
+| `tier1_pct` | `20.3` (`20.30`) | `%` | 163 | Printed as **Tier-1 %** (`CRAR – Tier I capital (%) 20.30`), Note 41(A)(i), report p. 159 (Tier II is `3.35%`). |
+| `alm_liab_lt1y` | `not in document` | `INR crore` | 165 | Note 41(A)(viii) ALM maturity-pattern table on PAGE 165 (report p. 161) is blank/unextracted in the text file—only the heading and a single unlabelled value `2,470.71` appear, with no bucket columns or asset/liability rows. |
+| `alm_assets_lt1y` | `not in document` | `INR crore` | 165 | Same unextracted ALM table on PAGE 165 (report p. 161). |
+| `cp_share_pct` | `2.24` | `%` | 143 (and 142, 144) | Commercial Paper (carrying value net of unamortised discount) = ₹ `987,840,857` (Note 8, PAGE 142; Note 10 summary, PAGE 143) ÷ Total Borrowings `Total (A+B)` = ₹ `44,011,081,480` (Note 10 summary, PAGE 144) = `2.2445%` (`2.24%`). Under RBI Para 18 Note 41(C)(1) (PAGE 172, inclusive of interest accrued), CP is ₹ `98.78` cr out of summed borrowings ₹ `4,441.52` cr (`2.22%`). |
+| `top20_conc_pct` | `0.52` | `%` | 170 | Top-20 borrowers' share of total advances **and** top-20 borrowers/customers' share of total exposure are both printed as `0.52%` (₹ `22.55` crore), Note 41(A)(xviii)(c), report p. 166. (Non-deposit-taking NBFC-MFI; no public deposits.) |
+
+--stderr--
