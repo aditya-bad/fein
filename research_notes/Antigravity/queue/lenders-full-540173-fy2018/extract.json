@@ -1,0 +1,63 @@
+{
+  "lender": "540173_PNBHOUSINGFINANCE",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 0.33,
+      "unit": "%",
+      "page": 73,
+      "snippet": "The gross non-performing assets were ` 186.11 crores i.e. 0.33% of the outstanding loans (last year 0.22%)",
+      "note": "Standalone Directors' Report (report p. 70, PDF p. 73). Also printed as 0.33% on PDF pp. 14, 40, and 58. Standalone Note 24.21 (PDF p. 175) reports closing Gross NPAs of Rs 186.11 crores without printing the Gross NPA %."
+    },
+    "nnpa_pct": {
+      "value": 0.25,
+      "unit": "%",
+      "page": 175,
+      "snippet": "24.21 MOVEMENT OF NPAs ... (I) Net NPAs to Net Advances (%) 0.25% 0.15%",
+      "note": "Standalone Financial Statements Note 24.21 (report p. 172, PDF p. 175); Current Year (as at 31 March 2018) is 0.25% (closing Net NPAs Rs 143.81 crores). Also printed as 0.25% in Directors' Report (PDF p. 73)."
+    },
+    "crar_pct": {
+      "value": 16.67,
+      "unit": "%",
+      "page": 164,
+      "snippet": "24.1 CAPITAL TO RISK ASSETS RATIO (CRAR) ... As at March 31st, 2018 ... i) CRAR (%) 16.67",
+      "note": "Standalone Financial Statements Note 24.1 (report p. 161, PDF p. 164). Also printed as 16.67% on PDF p. 64 (MD&A Key Ratios) and PDF p. 74 (Directors' Report)."
+    },
+    "tier1_pct": {
+      "value": 12.75,
+      "unit": "%",
+      "page": 164,
+      "snippet": "24.1 CAPITAL TO RISK ASSETS RATIO (CRAR) ... ii) CRAR - Tier I Capital (%) 12.75",
+      "note": "Tier-1 Capital % (CET1 % is not printed; NHB norms report Tier I and Tier II CRAR; Tier II Capital is 3.92%). Standalone Financial Statements Note 24.1 (report p. 161, PDF p. 164); also printed on PDF pp. 64 and 74."
+    },
+    "alm_liab_lt1y": {
+      "value": 17646.27,
+      "unit": "Rs crore",
+      "page": 168,
+      "snippet": "24.6 ASSET LIABILITY MANAGEMENT ... As on March 31st, 2018 (` in crores) ... Upto 30/31 days: 435.59 | 1,720.44 | 2,175.00 | - ; Over 1m-2m: 240.46 | 112.73 | 1,700.00 | - ; Over 2m-3m: 185.90 | 675.00 | 3,700.00 | 12.52 ; Over 3m-6m: 597.94 | 335.70 | 1,375.00 | 12.52 ; Over 6m-1y: 1,941.05 | 421.37 | 1,980.00 | 25.05",
+      "note": "Sum of all four Liabilities columns (Deposits + Bank Borrowings + Market Borrowings + Foreign Currency) across the five <=1 year maturity buckets in Standalone Note 24.6 (report p. 165, PDF p. 168), in Rs crore: Upto 30/31 days = 4,331.03 (435.59 + 1,720.44 + 2,175.00 + 0); Over 1-2 months = 2,053.19 (240.46 + 112.73 + 1,700.00 + 0); Over 2-3 months = 4,573.42 (185.90 + 675.00 + 3,700.00 + 12.52); Over 3-6 months = 2,321.16 (597.94 + 335.70 + 1,375.00 + 12.52); Over 6 months-1 year = 4,367.47 (1,941.05 + 421.37 + 1,980.00 + 25.05). Total = 17,646.27 Rs crore (column subtotals <=1y: Deposits 3,400.94 + Bank Borrowings 3,265.24 + Market Borrowings 10,930.00 + Foreign Currency 50.09 = 17,646.27)."
+    },
+    "alm_assets_lt1y": {
+      "value": 14068.73,
+      "unit": "Rs crore",
+      "page": 168,
+      "snippet": "24.6 ASSET LIABILITY MANAGEMENT ... As on March 31st, 2018 (` in crores) ... Net Advances* | Investments | Foreign Currency: Upto 30/31 days: 1,309.58 | 1,027.10 | - ; Over 1m-2m: 1,175.44 | 191.17 | - ; Over 2m-3m: 1,148.21 | - | - ; Over 3m-6m: 3,288.09 | 0.09 | - ; Over 6m-1y: 5,928.95 | 0.10 | -",
+      "note": "Sum of all three Assets columns (Net Advances* + Investments + Foreign Currency) across the five <=1 year maturity buckets in Standalone Note 24.6 (report p. 165, PDF p. 168), in Rs crore: Upto 30/31 days = 2,336.68 (1,309.58 + 1,027.10 + 0); Over 1-2 months = 1,366.61 (1,175.44 + 191.17 + 0); Over 2-3 months = 1,148.21 (1,148.21 + 0 + 0); Over 3-6 months = 3,288.18 (3,288.09 + 0.09 + 0); Over 6 months-1 year = 5,929.05 (5,928.95 + 0.10 + 0). Total = 14,068.73 Rs crore (column subtotals <=1y: Net Advances 12,850.27 + Investments 1,218.46 + Foreign Currency 0 = 14,068.73). *Net Advances exclude Loan against deposit and Interest accrued but not due on loans."
+    },
+    "cp_share_pct": {
+      "value": 19.16,
+      "unit": "%",
+      "page": 153,
+      "snippet": "8. SHORT-TERM BORROWINGS ... Unsecured Borrowings ... Commercial Paper 10,400.00 (PDF p. 153); Borrowings as on March 31, 2018 registered an increase of 52% to ` 54,266.88 crores (PDF p. 64); The total outstanding borrowings as on March 31, 2018 were ` 54,268 crores (PDF p. 74)",
+      "note": "Computed from printed Commercial Paper of Rs 10,400.00 crores (Standalone Note 8, PDF p. 153 / report p. 150; also Rs 10,400 crores on PDF pp. 65 and 74) divided by printed Total Borrowings of Rs 54,266.88 crores (MD&A, PDF p. 64 / report p. 61; 10,400.00 / 54,266.88 = 19.1645%) or Rs 54,268 crores (Directors' Report, PDF p. 74 / report p. 71; 10,400.00 / 54,268 = 19.1641%; matches ALM total liabilities of Rs 54,268.34 crores on PDF p. 168). The Borrowing Mix pie charts on PDF pp. 64 and 74 also print 19% for Commercial Paper. Note: On a principal-only Standalone Balance Sheet basis (Long-Term Borrowings Rs 36,388.70 crores on PDF p. 136 + Short-Term Borrowings Rs 14,241.96 crores on PDF p. 136 + Current Maturity of Long-Term Borrowings Rs 3,441.51 crores in Note 10, PDF p. 154 = Rs 54,072.17 crores, which excludes Rs 196.17 crores of Interest Accrued but not Due on Deposits in Note 6, PDF p. 153), CP share is 10,400.00 / 54,072.17 = 19.23%."
+    },
+    "top20_conc_pct": {
+      "value": 13.42,
+      "unit": "%",
+      "page": 173,
+      "snippet": "24.17 CONCENTRATION OF LOANS & ADVANCES ... Total Loans & Advances to twenty largest borrowers 7,703.88 ... Percentage of Loans & Advances to twenty largest borrowers to Total Advances 13.42%",
+      "note": "Top-20 borrowers' share of Total Advances (Standalone Note 24.17, report p. 170, PDF p. 173; Rs 7,703.88 crores). Two other top-20 concentration ratios are also printed in Standalone Note 24 as at 31 March 2018: (1) Top-20 borrowers/customers share of Total Exposure including off-balance sheet exposure = 14.91% (Rs 9,774.53 crores, Note 24.18, PDF p. 174 / report p. 171); (2) Top-20 depositors' share of Total Public Deposits = 34.59% (Rs 3,239.19 crores, Note 24.16, PDF p. 173 / report p. 170)."
+    }
+  },
+  "notes": "All figures are Standalone as at 31 March 2018 extracted from docs/540173_PNBHOUSINGFINANCE_AR_FY2018.txt. Page numbers in 'page' refer to the '=== PAGE n ===' PDF page markers (which are 3 higher than printed report page numbers in the financial statements; none of the cited pages are tagged [OCR]). The source text file contains two full copies of the 233-page annual report back-to-back (pages 1-233 and 234-466); all citations reference the first occurrence."
+}

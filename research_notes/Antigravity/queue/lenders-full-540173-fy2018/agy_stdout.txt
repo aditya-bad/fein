@@ -1,0 +1,18 @@
+Extracted the requested standalone FY2018 (as at 31 March 2018) metrics from [540173_PNBHOUSINGFINANCE_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/je1b58ef0e7/docs/540173_PNBHOUSINGFINANCE_AR_FY2018.txt) and saved the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/je1b58ef0e7/extract.json).
+
+### Summary of Extracted Values (Standalone, as at 31 March 2018)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+| :--- | ---: | :--- | :---: | :--- |
+| `gnpa_pct` | **0.33** | % | 73 | Directors' Report (`₹ 186.11 crores i.e. 0.33% of the outstanding loans`; also printed on pp. 14, 40, 58) |
+| `nnpa_pct` | **0.25** | % | 175 | Standalone Note 24.21 (*Movement of NPAs*: `Net NPAs to Net Advances (%) 0.25%`; also p. 73) |
+| `crar_pct` | **16.67** | % | 164 | Standalone Note 24.1 (*CRAR*: `i) CRAR (%) 16.67`; also pp. 64, 74) |
+| `tier1_pct` | **12.75** | % | 164 | Standalone Note 24.1 (*CRAR*: `ii) CRAR - Tier I Capital (%) 12.75`; Tier-1 Capital %, CET1 not printed) |
+| `alm_liab_lt1y` | **17,646.27** | Rs crore | 168 | Standalone Note 24.6 (*ALM*): sum of `<= 1 year` buckets across Deposits, Bank Borrowings, Market Borrowings, and Foreign Currency (`4,331.03 + 2,053.19 + 4,573.42 + 2,321.16 + 4,367.47`) |
+| `alm_assets_lt1y` | **14,068.73** | Rs crore | 168 | Standalone Note 24.6 (*ALM*): sum of `<= 1 year` buckets across Net Advances*, Investments, and Foreign Currency (`2,336.68 + 1,366.61 + 1,148.21 + 3,288.18 + 5,929.05`) |
+| `cp_share_pct` | **19.16** | % | 153 | Commercial Paper `₹ 10,400.00 crore` (Note 8, p. 153; also pp. 65, 74) / printed Total Borrowings `₹ 54,266.88 crore` (MD&A, p. 64) or `₹ 54,268 crore` (Directors' Report, p. 74; ALM total `₹ 54,268.34 crore`, p. 168). Charts on pp. 64 & 74 print `19%`. (Principal-only BS borrowings `₹ 54,072.17 crore` from pp. 136 & 154 yields `19.23%`.) |
+| `top20_conc_pct` | **13.42** | % | 173 | Top-20 borrowers' share of Total Advances (Note 24.17, p. 173; `₹ 7,703.88 crore`). Also printed: top-20 borrowers' share of Total Exposure `14.91%` (Note 24.18, p. 174) and top-20 depositors' share of Public Deposits `34.59%` (Note 24.16, p. 173). |
+
+*Note:* None of the cited pages are tagged `[OCR]`. The source text contains the 233-page annual report duplicated back-to-back (pages 1–233 and 234–466); all page numbers reference the first occurrence.
+
+--stderr--
