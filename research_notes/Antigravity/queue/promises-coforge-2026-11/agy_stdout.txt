@@ -1,0 +1,20 @@
+I inspected all eight files in `./docs` from start to finish and wrote [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/promises.jsonl) and [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/summary.md).
+
+### Key Finding
+**0 forward-looking measurable management promises were found across all 8 files.**
+
+Every provided file is only a **1-page SEBI Regulation 30 stock exchange cover letter** (40–44 lines, `=== PAGE 1 ===` only, signed by Company Secretary Barkha Sharma) informing BSE and NSE that the audio or written transcript is available via an external link/filename on Coforge's website:
+- [COFORGE_TR_2025-12-29.txt](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/docs/COFORGE_TR_2025-12-29.txt#L1-L40) — cover letter for the Dec 26, 2025 Investor Conference Call (`PAGE 1`, lines 17–21)
+- [COFORGE_TR_2026-01-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/docs/COFORGE_TR_2026-01-23.txt#L1-L43) — audio link cover letter for the Jan 23, 2026 Q3 FY26 Earnings Call (`PAGE 1`, lines 17–22)
+- [COFORGE_TR_2026-01-25.txt](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/docs/COFORGE_TR_2026-01-25.txt#L1-L42) — transcript link cover letter for the Jan 23, 2026 Q3 FY26 Earnings Call (`PAGE 1`, lines 17–21)
+- [COFORGE_TR_2026-05-05.txt](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/docs/COFORGE_TR_2026-05-05.txt#L1-L42) — audio link cover letter for the May 05, 2026 Q4 FY26 Earnings Call (`PAGE 1`, lines 17–21)
+- [COFORGE_TR_2026-05-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/docs/COFORGE_TR_2026-05-12.txt#L1-L42) — transcript link cover letter for the May 05, 2026 Q4 FY26 Earnings Call (`PAGE 1`, lines 17–21)
+- [COFORGE_TR_2026-07-29.txt](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/docs/COFORGE_TR_2026-07-29.txt#L1-L44) — transcript link cover letter for the Jul 28, 2026 Q1 FY27 Earnings Call (`PAGE 1`, lines 17–22)
+- [COFORGE_TR_2026-09-15.txt](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/docs/COFORGE_TR_2026-09-15.txt#L1-L41) — transcript link cover letter for the Sep 14, 2026 Analyst/Investor Call (`PAGE 1`, lines 17–21)
+- [COFORGE_TR_2026-10-24.txt](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/docs/COFORGE_TR_2026-10-24.txt#L1-L43) — transcript link cover letter for the Oct 23, 2026 Q2 FY27 Earnings Call (`PAGE 1`, lines 17–21)
+
+Because the actual call transcripts, management commentary, Q&A, guidance reaffirmations, and measurable-base comparisons are **not in the documents** (and external links were not accessed):
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/promises.jsonl) is intentionally empty (0 JSON promise records).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j71befca042/summary.md) documents the per-call breakdown (0 promises per call, citing exact pages/lines and marking missing transcript content as `not in the documents`).
+
+--stderr--
