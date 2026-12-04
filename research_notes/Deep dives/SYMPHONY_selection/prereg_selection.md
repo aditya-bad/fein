@@ -87,7 +87,7 @@ Prereg text above, up to and including the "## Frame and walk log" heading: sha2
 56 eligible (>= 5, no second sector).
 **Bhavcopy (rule 2):** `sec_bhavdata_full_04122026.csv` fetched from the cloud with fein_common.http_get (3,563 rows); every row DATE1 = 04-Dec-2026 ->
 **frame close = 04-Dec-2026**. Frame: 1,547 universe symbols, 1 unpriced; **811** in Rs 1,000-20,000 cr; 0 in-band names missing from the map; 34 excluded names
-present in the band (none in Consumer Durables except GREENLAM, LANDMARK... see selection_order.json `excluded_present`; all dropped by rule 4).
+present in the band, of which 2 are Consumer Durables (GREENLAM, SFL - promise cohort 2; dropped by rule 4; list in selection_order.json `excluded_present`).
 Fresh random.Random(20261216).shuffle -> order starts: WEL, SYMPHONY, TTKPRESTIG, CROMPTON, STOVEKRAFT, LAOPALA, ... (56 names).
 **NSE access:** tools/nse_fetch.py (plain "Mozilla/5.0", unchanged) answered 200 from the cloud on 04-Dec-2026 ~19:40 UTC for transcripts, annual_reports,
 announcements and pledge; the rule-6a NSE-unreachable fallback was therefore NOT needed. No workaround of any kind was used. Raw output in nse_checks/.
