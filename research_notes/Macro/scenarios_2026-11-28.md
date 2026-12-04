@@ -26,3 +26,15 @@ Probabilities below are JUDGMENT (no tested model for macro regimes, L51) — re
 - Scenario 2 is where our **avoid rules** earn their keep: pledge >25%, interest cover <1.5x, both flags (L39), post-earnings-miss
   avoid window (PEAD), survival cap and blow-up floor on the card (L54). Rate-sensitive, indebted small caps are most exposed.
 - Scenario 3 is where cash/gold in the allocation buys cheap equity at the January rebalance.
+
+## Signpost update — 04-Dec-2026 (RBI MPC; judgment, appended, nothing above edited)
+**What happened (primary, RBI press release 2026-2027/1638, prid=64116):** repo **5.50% → 6.00% (+50 bp)**, SDF 5.75%, MSF 6.25%,
+stance "calibrated tightening" retained, vote 5–1 (one member wanted +25 bp). CPI Oct 6.1%; RBI projects Q3 FY27 6.3%, Q4 6.1%, Q1 FY28 5.8%;
+FY27 GDP 7.5% (Q2 actual 7.9%). Next MPC 3–5 Feb-2027.
+**Read against the scenarios:** scenario 1 said "RBI hikes once more then holds". The hike came, but at double size and with a tightening stance
+kept, and RBI's own CPI path stays above 5.8% to mid-2027 → more room for another hike in Feb. That tilts toward scenario 2 for India rates,
+while growth (7.5–7.9%) argues against scenario 3 for India.
+**Revised judgment (to be scored the same way):** 1 Peak and plateau **40%** (was 45), 2 Inflation sticks **30%** (was 25), 3 Growth break **20%**
+(unchanged), 4 Soft landing **10%** (unchanged). One signpost only; the 8–9 Dec FOMC is the next and bigger one.
+**What changes for us:** nothing in the allocation rule (L52, no timing). For stock work: indebted small caps with interest cover <2x deserve
+the S-flags more weight in the next dives (JKPAPER ICR 2.62x, S3 fired); banks with repricing lags (ICICIBANK NIM call) benefit near-term.
