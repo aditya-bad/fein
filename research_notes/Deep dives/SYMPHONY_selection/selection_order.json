@@ -1,0 +1,833 @@
+{
+ "seed": 20261216,
+ "sorted_sectors": [
+  "Construction",
+  "Consumer Durables",
+  "Consumer Services",
+  "Diversified",
+  "Information Technology",
+  "Media, Entertainment & Publication",
+  "Metals & Mining",
+  "Power",
+  "Realty",
+  "Services",
+  "Telecommunication",
+  "Textiles",
+  "Utilities"
+ ],
+ "sector_pick": "Consumer Durables",
+ "sectors_used": [
+  "Consumer Durables"
+ ],
+ "bhav_file": "sec_bhavdata_full_04122026.csv",
+ "DATE1": [
+  "04-Dec-2026"
+ ],
+ "n_universe": 1547,
+ "n_unpriced": 1,
+ "n_band": 811,
+ "inband_unmapped": [],
+ "excluded_present": [
+  "ANUP",
+  "AUTOAXLES",
+  "CHENNPETRO",
+  "GALAXYSURF",
+  "GREENLAM",
+  "HAPPYFORGE",
+  "HARSHA",
+  "INDIACEM",
+  "INDRAMEDCO",
+  "INTELLECT",
+  "JASH",
+  "JKPAPER",
+  "KEC",
+  "KIRLOSBROS",
+  "KPITTECH",
+  "KRSNAA",
+  "LANDMARK",
+  "NEOGEN",
+  "ORCHPHARMA",
+  "RATEGAIN",
+  "RISHABH",
+  "SFL",
+  "SHILPAMED",
+  "SHK",
+  "SKIPPER",
+  "SUNFLAG",
+  "SUPRAJIT",
+  "SYNGENE",
+  "TATVA",
+  "UNIPARTS",
+  "UTKARSHBNK",
+  "UTTAMSUGAR",
+  "VIYASH",
+  "YASHO"
+ ],
+ "n_eligible": 56,
+ "eligible": [
+  "ASIANTILES",
+  "BAJAJELEC",
+  "BATAINDIA",
+  "BIL",
+  "BOROLTD",
+  "BOSCH-HCIL",
+  "BUTTERFLY",
+  "CAMPUS",
+  "CARYSIL",
+  "CELLO",
+  "CENTURYPLY",
+  "CERA",
+  "CROMPTON",
+  "DPABHUSHAN",
+  "ETHOSLTD",
+  "GOLDIAM",
+  "GREENPANEL",
+  "HINDWAREAP",
+  "IFBIND",
+  "IKIO",
+  "INDIGOPNTS",
+  "JSWDULUX",
+  "KAJARIACER",
+  "KANSAINER",
+  "KDDL",
+  "LAOPALA",
+  "LGHL",
+  "MAYURUNIQ",
+  "MOTISONS",
+  "NILKAMAL",
+  "NITCO",
+  "ORIENTELEC",
+  "PCJEWELLER",
+  "PGEL",
+  "POKARNA",
+  "REDTAPE",
+  "RELAXO",
+  "RESPONIND",
+  "RGL",
+  "SAFARI",
+  "SENCO",
+  "SHAILY",
+  "SIRCA",
+  "SKYGOLD",
+  "SOMANYCERA",
+  "STOVEKRAFT",
+  "STYLAMIND",
+  "SYMPHONY",
+  "TBZ",
+  "THANGAMAYL",
+  "TTKPRESTIG",
+  "VAIBHAVGBL",
+  "VGUARD",
+  "VIPIND",
+  "WEL",
+  "WHIRLPOOL"
+ ],
+ "order": [
+  [
+   "WEL",
+   1179.1,
+   "Consumer Durables",
+   "Household Appliances",
+   87.99
+  ],
+  [
+   "SYMPHONY",
+   3596.9,
+   "Consumer Durables",
+   "Household Appliances",
+   523.95
+  ],
+  [
+   "TTKPRESTIG",
+   6861.6,
+   "Consumer Durables",
+   "Household Appliances",
+   500.85
+  ],
+  [
+   "CROMPTON",
+   12362.9,
+   "Consumer Durables",
+   "Household Appliances",
+   192.0
+  ],
+  [
+   "STOVEKRAFT",
+   2415.7,
+   "Consumer Durables",
+   "Household Appliances",
+   729.65
+  ],
+  [
+   "LAOPALA",
+   1663.2,
+   "Consumer Durables",
+   "Glass - Consumer",
+   149.84
+  ],
+  [
+   "CAMPUS",
+   6222.0,
+   "Consumer Durables",
+   "Footwear",
+   203.56
+  ],
+  [
+   "ASIANTILES",
+   1174.9,
+   "Consumer Durables",
+   "Ceramics",
+   39.63
+  ],
+  [
+   "BOSCH-HCIL",
+   4649.2,
+   "Consumer Durables",
+   "Household Appliances",
+   1709.9
+  ],
+  [
+   "POKARNA",
+   2014.0,
+   "Consumer Durables",
+   "Granites & Marbles",
+   649.6
+  ],
+  [
+   "KAJARIACER",
+   19230.7,
+   "Consumer Durables",
+   "Ceramics",
+   1207.2
+  ],
+  [
+   "CARYSIL",
+   2461.1,
+   "Consumer Durables",
+   "Household Appliances",
+   865.05
+  ],
+  [
+   "KANSAINER",
+   15286.9,
+   "Consumer Durables",
+   "Paints",
+   189.03
+  ],
+  [
+   "CELLO",
+   8047.9,
+   "Consumer Durables",
+   "Houseware",
+   364.35
+  ],
+  [
+   "SKYGOLD",
+   13837.2,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   893.45
+  ],
+  [
+   "KDDL",
+   5666.5,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   4606.9
+  ],
+  [
+   "JSWDULUX",
+   1218.9,
+   "Consumer Durables",
+   "Paints",
+   267.65
+  ],
+  [
+   "THANGAMAYL",
+   11519.2,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   3706.3
+  ],
+  [
+   "BAJAJELEC",
+   3223.7,
+   "Consumer Durables",
+   "Household Appliances",
+   279.35
+  ],
+  [
+   "VIPIND",
+   3443.4,
+   "Consumer Durables",
+   "Plastic Products - Consumer",
+   242.41
+  ],
+  [
+   "IFBIND",
+   4658.4,
+   "Consumer Durables",
+   "Household Appliances",
+   1128.5
+  ],
+  [
+   "HINDWAREAP",
+   1479.2,
+   "Consumer Durables",
+   "Sanitary Ware",
+   176.83
+  ],
+  [
+   "BUTTERFLY",
+   1039.3,
+   "Consumer Durables",
+   "Household Appliances",
+   581.25
+  ],
+  [
+   "GOLDIAM",
+   3174.7,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   281.15
+  ],
+  [
+   "ETHOSLTD",
+   7459.5,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   2787.8
+  ],
+  [
+   "SOMANYCERA",
+   2180.0,
+   "Consumer Durables",
+   "Ceramics",
+   531.7
+  ],
+  [
+   "VGUARD",
+   13294.9,
+   "Consumer Durables",
+   "Household Appliances",
+   304.3
+  ],
+  [
+   "CERA",
+   6435.9,
+   "Consumer Durables",
+   "Sanitary Ware",
+   4990.0
+  ],
+  [
+   "RESPONIND",
+   3560.8,
+   "Consumer Durables",
+   "Furniture, Home Furnishing",
+   133.56
+  ],
+  [
+   "VAIBHAVGBL",
+   2509.0,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   149.97
+  ],
+  [
+   "WHIRLPOOL",
+   10256.2,
+   "Consumer Durables",
+   "Household Appliances",
+   808.4
+  ],
+  [
+   "SHAILY",
+   15834.6,
+   "Consumer Durables",
+   "Plastic Products - Consumer",
+   3442.3
+  ],
+  [
+   "MAYURUNIQ",
+   2942.4,
+   "Consumer Durables",
+   "Leather And Leather Products",
+   677.15
+  ],
+  [
+   "BATAINDIA",
+   7684.7,
+   "Consumer Durables",
+   "Footwear",
+   597.9
+  ],
+  [
+   "INDIGOPNTS",
+   5363.2,
+   "Consumer Durables",
+   "Paints",
+   1123.6
+  ],
+  [
+   "LGHL",
+   1442.7,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   288.0
+  ],
+  [
+   "RELAXO",
+   6619.5,
+   "Consumer Durables",
+   "Footwear",
+   265.95
+  ],
+  [
+   "IKIO",
+   1463.2,
+   "Consumer Durables",
+   "Consumer Electronics",
+   189.33
+  ],
+  [
+   "PCJEWELLER",
+   14868.6,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   15.16
+  ],
+  [
+   "NILKAMAL",
+   2989.4,
+   "Consumer Durables",
+   "Plastic Products - Consumer",
+   2003.3
+  ],
+  [
+   "SIRCA",
+   2267.5,
+   "Consumer Durables",
+   "Paints",
+   399.25
+  ],
+  [
+   "RGL",
+   1570.7,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   146.29
+  ],
+  [
+   "BIL",
+   1392.7,
+   "Consumer Durables",
+   "Leather And Leather Products",
+   1038.5
+  ],
+  [
+   "GREENPANEL",
+   1918.9,
+   "Consumer Durables",
+   "Plywood Boards/ Laminates",
+   156.48
+  ],
+  [
+   "SAFARI",
+   7484.8,
+   "Consumer Durables",
+   "Plastic Products - Consumer",
+   1527.5
+  ],
+  [
+   "CENTURYPLY",
+   13725.5,
+   "Consumer Durables",
+   "Plywood Boards/ Laminates",
+   616.8
+  ],
+  [
+   "NITCO",
+   1923.6,
+   "Consumer Durables",
+   "Ceramics",
+   76.16
+  ],
+  [
+   "ORIENTELEC",
+   3882.0,
+   "Consumer Durables",
+   "Household Appliances",
+   181.91
+  ],
+  [
+   "STYLAMIND",
+   5528.1,
+   "Consumer Durables",
+   "Plywood Boards/ Laminates",
+   3261.8
+  ],
+  [
+   "SENCO",
+   4898.8,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   299.0
+  ],
+  [
+   "PGEL",
+   16232.8,
+   "Consumer Durables",
+   "Consumer Electronics",
+   568.4
+  ],
+  [
+   "REDTAPE",
+   5905.0,
+   "Consumer Durables",
+   "Footwear",
+   106.82
+  ],
+  [
+   "TBZ",
+   3779.3,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   566.35
+  ],
+  [
+   "DPABHUSHAN",
+   4305.8,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   1886.2
+  ],
+  [
+   "MOTISONS",
+   1458.3,
+   "Consumer Durables",
+   "Gems, Jewellery And Watches",
+   12.82
+  ],
+  [
+   "BOROLTD",
+   3826.8,
+   "Consumer Durables",
+   "Houseware",
+   320.0
+  ]
+ ],
+ "exhaustion_queue": [
+  {
+   "sector": "Consumer Services",
+   "order": [
+    "SAMHI",
+    "SAPPHIRE",
+    "ABFRL",
+    "SIS",
+    "DELTACORP",
+    "IMAGICAA",
+    "JUSTDIAL",
+    "BLS",
+    "RBA",
+    "DEVYANI",
+    "GOCOLORS",
+    "ASIANHOTNR",
+    "CHALET",
+    "NIITMTS",
+    "ORIENTHOT",
+    "YATRA",
+    "LEMONTREE",
+    "MEDPLUS",
+    "RTNINDIA",
+    "VMART",
+    "WESTLIFE",
+    "MANYAVAR",
+    "EIHAHOTELS",
+    "KALAMANDIR",
+    "ITDC",
+    "WONDERLA",
+    "MHRIL",
+    "UFBL",
+    "ARVINDFASN",
+    "EASEMYTRIP",
+    "MATRIMONY",
+    "EMIL",
+    "TAJGVK",
+    "THOMASCOOK",
+    "V2RETAIL",
+    "INDIAMART",
+    "SHOPERSTOP",
+    "CARTRADE"
+   ]
+  },
+  {
+   "sector": "Diversified",
+   "order": [
+    "TTKHLTCARE",
+    "DCMSHRIRAM",
+    "BALMLAWRIE"
+   ]
+  },
+  {
+   "sector": "Information Technology",
+   "order": [
+    "BSOFT",
+    "E2E",
+    "63MOONS",
+    "AURUM",
+    "DSSL",
+    "ZENSARTECH",
+    "IZMO",
+    "ZAGGLE",
+    "CONTROLPR",
+    "MASTEK",
+    "NINSYS",
+    "SUBEXLTD",
+    "PANACHE",
+    "HAPPSTMNDS",
+    "AURIONPRO",
+    "NEWGEN",
+    "RAMCOSYS",
+    "NUCLEUS",
+    "DLINKINDIA",
+    "TANLA",
+    "LATENTVIEW",
+    "DATAMATICS",
+    "INFOBEAN",
+    "EXPLEOSOL",
+    "RSYSTEMS",
+    "NELCO",
+    "SASKEN",
+    "ACCELYA",
+    "CYIENT",
+    "MAPMYINDIA",
+    "BCG",
+    "SILVERTUC",
+    "SONATSOFTW",
+    "EMUDHRA",
+    "SAKSOFT",
+    "BBOX"
+   ]
+  },
+  {
+   "sector": "Media, Entertainment & Publication",
+   "order": [
+    "JAGRAN",
+    "MPSLTD",
+    "BALAJITELE",
+    "DEN",
+    "ZEEL",
+    "SAREGAMA",
+    "NAZARA",
+    "TIPSMUSIC",
+    "PVRINOX",
+    "PFOCUS",
+    "HATHWAY",
+    "NETWORK18",
+    "DBCORP"
+   ]
+  },
+  {
+   "sector": "Metals & Mining",
+   "order": [
+    "PRAKASH",
+    "KIOCL",
+    "GMDCLTD",
+    "MAITHANALL",
+    "ASHAPURMIN",
+    "NSLNISP",
+    "JAIBALAJI",
+    "SARDAEN",
+    "NRL",
+    "SANDUMA",
+    "ORISSAMINE",
+    "MOIL",
+    "POCL",
+    "IMFA",
+    "MMP",
+    "GRAVITA"
+   ]
+  },
+  {
+   "sector": "Power",
+   "order": [
+    "GMRP&UI",
+    "CESC",
+    "RTNPOWER",
+    "RPOWER",
+    "NAVA",
+    "KPIGREEN",
+    "PTC",
+    "JPPOWER",
+    "RELINFRA",
+    "GIPCL"
+   ]
+  },
+  {
+   "sector": "Realty",
+   "order": [
+    "UNITECH",
+    "PVP",
+    "MANINFRA",
+    "TARC",
+    "ANANTRAJ",
+    "KOLTEPATIL",
+    "MAHLIFE",
+    "SOBHA",
+    "SUNTECK",
+    "ARVSMART",
+    "SIGNATURE",
+    "DBREALTY",
+    "ABREL",
+    "HUBTOWN",
+    "GANESHHOU",
+    "AJMERA",
+    "EMBDL",
+    "ASHIANA",
+    "RUSTOMJEE",
+    "MAXESTATES",
+    "SHRIRAMPPS",
+    "OMAXE",
+    "PURVA",
+    "BRIGADE",
+    "MARATHON",
+    "ALEMBICLTD"
+   ]
+  },
+  {
+   "sector": "Services",
+   "order": [
+    "ALLCARGO",
+    "VRLLOG",
+    "ECLERX",
+    "MMTC",
+    "SCI",
+    "BLUEDART",
+    "TCIEXP",
+    "HGS",
+    "UDS",
+    "BFUTILITIE",
+    "IBULLSLTD",
+    "RPSGVENT",
+    "DREDGECORP",
+    "RIIL",
+    "NESCO",
+    "QUESS",
+    "HEMIPROP",
+    "TVSSCS",
+    "MSTCLTD",
+    "GPPL",
+    "MAHLOG",
+    "KAPSTON",
+    "SANGHVIMOV",
+    "ONEPOINT",
+    "TEAMLEASE",
+    "ALLDIGI",
+    "GATEWAY",
+    "NAVKARCORP",
+    "CNL",
+    "KERNEX",
+    "SEAMECLTD",
+    "TEXINFRA",
+    "INOXGREEN",
+    "TCI",
+    "CMSINFO"
+   ]
+  },
+  {
+   "sector": "Telecommunication",
+   "order": [
+    "OPTIEMUS",
+    "TTML",
+    "ROUTE",
+    "TEJASNET",
+    "MTNL",
+    "RAILTEL",
+    "GTLINFRA"
+   ]
+  },
+  {
+   "sector": "Textiles",
+   "order": [
+    "ALOKINDS",
+    "VTL",
+    "FAZE3Q",
+    "KITEX",
+    "RUBYMILLS",
+    "BOMDYEING",
+    "SIYSIL",
+    "GHCLTEXTIL",
+    "UNITEDPOLY",
+    "AYMSYNTEX",
+    "GOKEX",
+    "RAJRILTD",
+    "DOLLAR",
+    "PGIL",
+    "NAHARSPING",
+    "PDSL",
+    "GARFIBRES",
+    "TRIDENT",
+    "KKCL",
+    "GANECOS",
+    "JINDWORLD",
+    "INDORAMA",
+    "RSWM",
+    "NITINSPIN",
+    "SPAL",
+    "ARVIND",
+    "FILATEX",
+    "LUXIND",
+    "CENTENKA",
+    "IRISDOREME",
+    "SANGAMIND",
+    "SPORTKING",
+    "ICIL",
+    "SBC",
+    "CANTABIL"
+   ]
+  },
+  {
+   "sector": "Utilities",
+   "order": [
+    "REFEX",
+    "WABAG",
+    "IONEXCHANG",
+    "EMSLIMITED"
+   ]
+  },
+  {
+   "sector": "Construction",
+   "order": [
+    "GPTINFRA",
+    "INDIANHUME",
+    "RAMKY",
+    "WELENT",
+    "RITES",
+    "BLKASHYAP",
+    "IRCON",
+    "HGINFRA",
+    "AHLUCONT",
+    "PNCINFRA",
+    "TECHNOE",
+    "HCC",
+    "CAPACITE",
+    "ISGEC",
+    "PATELENG",
+    "VINDHYATEL",
+    "SWSOLAR",
+    "ASHOKA",
+    "GRINFRA",
+    "DBL",
+    "PSPPROJECT",
+    "KNRCON",
+    "POWERMECH",
+    "MBECL",
+    "NCC",
+    "SIMPLEXINF",
+    "ENGINERSIN",
+    "JKIL",
+    "BGRENERGY"
+   ]
+  }
+ ]
+}

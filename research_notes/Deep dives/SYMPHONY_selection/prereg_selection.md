@@ -78,3 +78,37 @@ subjects only. Nothing else about any name in a candidate sector was looked at f
    Starting price for every dated call = the latest available close on the day the calls are written (two sources).
 
 ## Frame and walk log
+(appended 2026-12-04 ~19:50 UTC, after the frame, the draw and the checks; folder renamed DD13_selection -> SYMPHONY_selection)
+Prereg text above, up to and including the "## Frame and walk log" heading: sha256 d54a738030e825d7d2b1d148c3d66f7024f52392463468db7b0858dc5710c2c2
+(committed and pushed as daad3aa BEFORE the frame was built; hash re-checked before this append). Draw script: session scratchpad `dd13/scripts/draw.py`
+(full output in selection_order.json, incl. the unused rule-7 queue for the other 12 sectors).
+**Sector set (rule 1):** 13 map sectors after removing the 9 covered ones: Construction, Consumer Durables, Consumer Services, Diversified, Information Technology,
+"Media, Entertainment & Publication", Metals & Mining, Power, Realty, Services, Telecommunication, Textiles, Utilities. random.Random(20261216).choice -> **Consumer Durables**.
+56 eligible (>= 5, no second sector).
+**Bhavcopy (rule 2):** `sec_bhavdata_full_04122026.csv` fetched from the cloud with fein_common.http_get (3,563 rows); every row DATE1 = 04-Dec-2026 ->
+**frame close = 04-Dec-2026**. Frame: 1,547 universe symbols, 1 unpriced; **811** in Rs 1,000-20,000 cr; 0 in-band names missing from the map; 34 excluded names
+present in the band (none in Consumer Durables except GREENLAM, LANDMARK... see selection_order.json `excluded_present`; all dropped by rule 4).
+Fresh random.Random(20261216).shuffle -> order starts: WEL, SYMPHONY, TTKPRESTIG, CROMPTON, STOVEKRAFT, LAOPALA, ... (56 names).
+**NSE access:** tools/nse_fetch.py (plain "Mozilla/5.0", unchanged) answered 200 from the cloud on 04-Dec-2026 ~19:40 UTC for transcripts, annual_reports,
+announcements and pledge; the rule-6a NSE-unreachable fallback was therefore NOT needed. No workaround of any kind was used. Raw output in nse_checks/.
+
+| # | Symbol | Mcap Rs cr | Result | Reason |
+|---|---|---|---|---|
+| 1 | WEL (Wonder Electricals Ltd) | 1,179 | skip (a, documents) | NSE transcript list: **1** earnings-call transcript (21-Nov-2024) < 2 (5 ARs on NSE). Not checked further. |
+| 2 | **SYMPHONY** (Symphony Ltd; Bakeri family, Ahmedabad; map: Consumer Durables / Household Appliances; BSE 517385) | 3,597 (close Rs 523.95, 04-Dec-2026) | **SUBJECT** | see below |
+
+SYMPHONY checks: **a** pass - 268 NSE announcements 04-Dec-2024 -> 04-Dec-2026: no scheme, merger, delisting, open offer or NCLT/IBC admission. The one NCLT item
+(06-Dec-2025) is the company's own application to rectify its register of members after the 2015-16 Sharepro (former RTA) share-transfer fraud - dismissed
+04-Dec-2025 (company = victim/applicant). Q2 FY27 in eps_history (event 29-Oct-2026). **FY26 AR on NSE (11-Jul-2026)**, 16 ARs; **20 earnings-call transcripts**
+(May-2022 -> Q2 FY27, 03-Nov-2026).
+**b** pass - no forensic audit, SEBI/ED/SFIO, search, default or INC item. "Change in Auditors" 07-May-2025 = statutory-auditor rotation (Deloitte Haskins & Sells
+retiring -> B S R & Co. LLP for 5 years from the 38th AGM), not a mid-term resignation. Tax orders (Bihar VAT Rs 20,718 FY2011-12; GST/CE Daman valuation order
+Nov-2025 under challenge; income-tax orders Feb-2025; GST UP Apr-2026; Gujarat HC GST interest) = soft items for the dive. Audit opinions FY25/FY26 to read in the dive.
+**c** pass - NSE pledge API (shp 30-Sep-2026): promoter holding 73.43%, promoter shares pledged 0.00% (depository-wide "percSharesPledged" 4.02 not used, as in dd12).
+**d** pass - Q2 FY27 SUE +0.16 (consolidated, 6 prior changes) -> quintile 3 (event 29-Oct-2026). (Q1 FY27 SUE -0.04 -> Q2, event 04-Aug-2026, outside the 63-day
+window; Q4 FY26 SUE not computable - EPS -31.87, missing year-ago quarter in eps_history.)
+**e** pass - solvency_screen 04-Dec-2026 (FY26 consolidated): India grade not red; **S3 fired** (short-term borrowings 144 > cash 52 + 0.5 x CFO -81) and **S4 fired**
+(dividends 82 > FCF -96 while debt 142 -> 173); S1 0, S2 0 (ICR 5.89x). India S5 = >= 2 of S1/S2/S4 -> 0 (the US definition incl. S3 would fire S5 - noted for the dive).
+**Skips: 1** - WEL (1 earnings-call transcript on NSE).
+Comparability note (L53): no scheme in the last 2 years; the FY26 loss quarter (Q4 FY26 EPS -31.87) is to be decomposed in the dive (exceptional vs operating).
+Unverified items: none at selection.
