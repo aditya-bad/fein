@@ -1,0 +1,19 @@
+Extracted **139** forward-looking, measurable management promises (including reaffirmed guidance, analyst-prompted confirmations, and comparisons against measurable bases) across all 8 Deepak Nitrite earnings call transcripts:
+
+- **[promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/promises.jsonl)**: 139 JSONL records with exact verbatim quotes, `call_date`, `speaker`, `category`, `metric`, `target`, `deadline`, `page_or_line` (`docs/FILE.txt, PAGE n, L...`), `number_source` (`125` management, `14` analyst), and `publicly_reported` (`92` yes, `47` no).
+- **[summary.md](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/summary.md)**: Per-call promise counts, the 3 most important promises from each call with exact page/line citations, and cross-call tracking of timeline shifts, capex/debt revisions, measurable base comparisons, and analyst-sourced confirmations.
+
+### Per-Call Counts
+| Call Date | Quarter | Source Transcript | Promises |
+|-----------|---------|-------------------|---------:|
+| 2025-02-17 | Q3 & 9M FY25 | [DEEPAKNTR_TR_2025-02-21.txt](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/docs/DEEPAKNTR_TR_2025-02-21.txt) | 19 |
+| 2025-05-29 | Q4 & FY25 | [DEEPAKNTR_TR_2025-06-03.txt](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/docs/DEEPAKNTR_TR_2025-06-03.txt) | 19 |
+| 2025-08-14 | Q1 FY26 | [DEEPAKNTR_TR_2025-08-21.txt](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/docs/DEEPAKNTR_TR_2025-08-21.txt) | 24 |
+| 2025-11-14 | Q2 & H1 FY26 | [DEEPAKNTR_TR_2025-11-20.txt](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/docs/DEEPAKNTR_TR_2025-11-20.txt) | 20 |
+| 2026-02-13 | Q3 & 9M FY26 | [DEEPAKNTR_TR_2026-02-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/docs/DEEPAKNTR_TR_2026-02-18.txt) | 15 |
+| 2026-05-18 | Q4 & FY26 | [DEEPAKNTR_TR_2026-05-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/docs/DEEPAKNTR_TR_2026-05-22.txt) | 10 |
+| 2026-08-06 | Q1 FY27 | [DEEPAKNTR_TR_2026-08-11.txt](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/docs/DEEPAKNTR_TR_2026-08-11.txt) | 14 |
+| 2026-10-30 | Q2 & H1 FY27 | [DEEPAKNTR_TR_2026-11-04.txt](file:///home/aditya/Desktop/money/agy-work/q/j41e820d4ef/docs/DEEPAKNTR_TR_2026-11-04.txt) | 18 |
+| **Total** | | **8 transcripts** | **139** |
+
+--stderr--
