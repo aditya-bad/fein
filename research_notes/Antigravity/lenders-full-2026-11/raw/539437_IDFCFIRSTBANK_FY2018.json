@@ -1,0 +1,63 @@
+{
+ "lender": "539437_IDFCFIRSTBANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.31,
+   "unit": "%",
+   "page": 139,
+   "snippet": "18.39 Sector-wise advances ... March 31, 2018 ... Total (A)+(B) 53,752.82 1,779.05 3.31%",
+   "note": "Standalone Gross NPA % of gross advances as at 31 March 2018 (Gross NPAs INR 1,779.05 crore / Outstanding total advances INR 53,752.82 crore = 3.31%), from Note 18.39 (PDF page 139, printed report page 137). Also printed verbatim on page 39 (Board's Report Key Performance Indicators, report page 37): 'Gross NPA % 3.31%' (FY17: 2.99%)."
+  },
+  "nnpa_pct": {
+   "value": 1.69,
+   "unit": "%",
+   "page": 122,
+   "snippet": "18.12 Asset quality ... As at March 31, 2018 ... i Net NPAs to net advances (%) 1.69% 1.14%",
+   "note": "Standalone Net NPAs to net advances (%) as at 31 March 2018 from Note 18.12 (PDF page 122, printed report page 120; closing Net NPAs INR 891.16 crore). Also printed on page 39 (Board's Report Key Performance Indicators, report page 37): 'Net NPA % 1.69%' (FY17: 1.14%)."
+  },
+  "crar_pct": {
+   "value": 18.0,
+   "unit": "%",
+   "page": 115,
+   "snippet": "18.2 Capital adequacy ... Total capital ratio (CRAR) (%) * 18.00% 18.90%",
+   "note": "Standalone Basel III Capital Adequacy Ratio (CRAR) as at 31 March 2018 from Note 18.2 (PDF page 115, printed report page 113; Total capital INR 15,220.45 crore / Total RWA INR 84,581.50 crore; footnote states CRAR for FY 2017-18 is after considering the impact of proposed dividend of INR 307.78 crore). Also printed on page 39 and page 41."
+  },
+  "tier1_pct": {
+   "value": 17.68,
+   "unit": "%",
+   "page": 115,
+   "snippet": "Common equity Tier I capital ratio (%) 17.68% 18.54% | Tier I capital ratio (%) 17.68% 18.54%",
+   "note": "Both Tier I capital ratio (%) and Common Equity Tier I (CET1) capital ratio (%) are printed as 17.68% as at 31 March 2018 under Basel III in Note 18.2 (PDF page 115, printed report page 113), since entire Tier I capital of INR 14,948.76 crore is CET1 capital (no AT1 capital; RWA INR 84,581.50 crore). Also printed on page 41 ('with Tier I being 17.68%')."
+  },
+  "alm_liab_lt1y": {
+   "value": 71060.02,
+   "unit": "INR crore",
+   "page": 131,
+   "snippet": "18.23 Maturity pattern of certain items of assets and liabilities ... as at March 31, 2018 (` in crore): Deposits: 131.28, 3,532.06, 1,914.93, 3,168.11, 10,753.05, 7,806.14, 5,539.84, 8,125.81 (<=1y); Borrowings: -, 15,710.88, 3,791.93, 3,045.75, 1,907.49, 882.15, 765.90, 3,984.70 (<=1y)",
+   "note": "Sum of Deposits and Borrowings across the 8 buckets up to 1 year (Day 1 through Over 6 Months & up to 1 year) in Note 18.23 (PDF page 131, printed report page 129). Component totals (<=1y): Deposits = 40,971.22 INR crore (Total 48,198.20); Borrowings = 30,088.80 INR crore (Total 57,287.07). Bucket totals (Deposits + Borrowings, INR crore): Day 1 = 131.28; 2 to 7 days = 19,242.94; 8 to 14 days = 5,706.86; 15 to 30 days = 6,213.86; 31 days to 2 months = 12,660.54; 2 to 3 months = 8,688.29; Over 3 months & up to 6 months = 6,305.74; Over 6 months & up to 1 year = 12,110.51; Total <=1y = 71,060.02 INR crore. Foreign Currency liabilities memo line (<=1y sum = 2,798.32 INR crore: 0.16 + 261.64 + 1.25 + 329.95 + 607.66 + 305.65 + 25.19 + 1,266.82; Total 3,276.38) is excluded to avoid double-counting since Deposits and Borrowings already reconcile to 100% of Balance Sheet Schedules 3 and 4 (footnote confirms FCY liabilities includes ECB borrowings)."
+  },
+  "alm_assets_lt1y": {
+   "value": 51320.25,
+   "unit": "INR crore",
+   "page": 131,
+   "snippet": "18.23 Maturity pattern of certain items of assets and liabilities ... as at March 31, 2018 (` in crore): Advances: 869.58, 558.01, 918.79, 1,688.80, 2,351.39, 1,557.14, 3,626.13, 3,216.19 (<=1y); Investments: 1,974.05, 16,481.47, 4,664.79, 3,353.14, 1,343.57, 1,975.12, 1,740.97, 5,001.11 (<=1y)",
+   "note": "Sum of Advances and Investments across the 8 buckets up to 1 year (Day 1 through Over 6 Months & up to 1 year) in Note 18.23 (PDF page 131, printed report page 129). Component totals (<=1y): Advances = 14,786.03 INR crore (Total 52,164.89); Investments = 36,534.22 INR crore (Total 61,201.53). Bucket totals (Advances + Investments, INR crore): Day 1 = 2,843.63; 2 to 7 days = 17,039.48; 8 to 14 days = 5,583.58; 15 to 30 days = 5,041.94; 31 days to 2 months = 3,694.96; 2 to 3 months = 3,532.26; Over 3 months & up to 6 months = 5,367.10; Over 6 months & up to 1 year = 8,217.30; Total <=1y = 51,320.25 INR crore. Foreign Currency assets memo line (<=1y sum = 1,976.13 INR crore: 7.62 + 485.43 + 3.67 + 1,196.55 + 94.45 + 119.83 + 55.83 + 12.75; Total 2,192.80) is excluded to avoid double-counting since Advances and Investments already reconcile to 100% of Balance Sheet Schedules 9 and 8."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "Schedule 4 Borrowings ... As at March 31, 2018 (` in Thousands) ... TOTAL (I+II) 572,870,654",
+   "note": "Commercial paper (CP) borrowing amount: not in document. Total standalone borrowings as at 31 March 2018: INR 572,870,654 thousand (INR 57,287.07 crore) printed on PDF page 102 (Schedule 4 Borrowings, printed report page 100), PDF page 98 (Balance Sheet, report page 96), and PDF page 131 (Note 18.23, report page 129). Schedule 4 contains no CP borrowing disclosure; Note 18.45 on PDF page 142 (report page 140) states the Bank's short-term borrowings are via Certificate of Deposits and Term Deposits. Commercial papers are mentioned only on the investments/asset side (Schedule 8 Investments on page 104, Accounting Policy 17.3 on page 109, and HQLA description in Note 18.45 on page 142)."
+  },
+  "top20_conc_pct": {
+   "value": 30.61,
+   "unit": "%",
+   "page": 138,
+   "snippet": "18.36 Concentration of deposits, advances, exposures and NPAs ... ii Concentration of advances * ... Total advances to twenty largest borrowers 25,782.34 | Percentage of advances to twenty largest borrowers to total advances of the bank 30.61%",
+   "note": "Top-20 borrowers' share of total advances (credit exposure funded and non-funded, including derivative exposure per CEM) as at 31 March 2018 from Note 18.36(ii) (PDF page 138, printed report page 136): 30.61% (INR 25,782.34 crore). Also printed in Note 18.36 on the same page (page 138): (i) Concentration of deposits \u2014 twenty largest depositors' share of total deposits = 37.16% (INR 17,910.62 crore); (iii) Concentration of exposures \u2014 twenty largest borrowers/customers' share of total exposure = 22.73% (INR 32,997.18 crore)."
+  }
+ },
+ "notes": "All values extracted from IDFC Bank Limited (539437_IDFCFIRSTBANK) Annual Report 2017-18 (docs/539437_IDFCFIRSTBANK_AR_FY2018.txt), standalone financial statements as at 31 March 2018. Page numbers correspond to '=== PAGE n ===' markers in the text file (printed report page numbers are noted alongside in field notes). No pages in this file were tagged [OCR]."
+}

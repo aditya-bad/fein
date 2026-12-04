@@ -1,0 +1,63 @@
+{
+ "lender": "534690_LAKSHMIVILASBANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 1.97,
+   "unit": "%",
+   "page": 60,
+   "snippet": "Gross NPA to gross advances (%)   1.97%",
+   "note": "Standalone as at 31.03.2016 (Basel III Pillar III Asset Quality table, PDF page 60 / printed page 57). Also printed as 1.97% in Directors' Report (p. 7), Schedule 18 Note 4.9 Sector-wise Advances (p. 47: Gross NPA INR 391.25 crore / O/s Total Advances INR 19,818.93 crore), and MD&A (p. 79)."
+  },
+  "nnpa_pct": {
+   "value": 1.18,
+   "unit": "%",
+   "page": 32,
+   "snippet": "(i)   Net NPAs to Net Advances (%)   1.18%   1.85%",
+   "note": "Standalone as at 31.03.2016 (Schedule 18 Note 2.4.1 Non-Performing Assets, PDF page 32 / printed page 29; 2015-16 column = 1.18%, 2014-15 = 1.85%). Also printed as 1.18% in Pillar III Asset Quality (p. 60), Directors' Report (p. 7), and MD&A (p. 79)."
+  },
+  "crar_pct": {
+   "value": 10.67,
+   "unit": "%",
+   "page": 29,
+   "snippet": "iv) Total Capital Ratio (CRAR) (%)   10.67   11.34",
+   "note": "Standalone Basel III Total Capital Ratio (CRAR) as at 31.03.2016 (Schedule 18 Note 2.1 Capital, PDF page 29 / printed page 26; 2015-16 column = 10.67%, 2014-15 = 11.34%). Also printed as 10.67% on pp. 7, 53, 68, 78, and 79 (p. 79 also notes 10.98% under Basel II)."
+  },
+  "tier1_pct": {
+   "value": 8.69,
+   "unit": "%",
+   "page": 29,
+   "snippet": "i)   Common Equity Tier 1 Capital Ratio (%) - (Basel-III)   8.69   9.33 | ii)   Tier 1 Capital Ratio (%)   8.69   9.33",
+   "note": "Tier 1 Capital Ratio (Basel III) as at 31.03.2016 (Schedule 18 Note 2.1 Capital, PDF page 29 / printed page 26; 2015-16 column). Both Tier 1 Capital Ratio and Common Equity Tier 1 (CET1) Capital Ratio are printed as 8.69% because the Bank had nil Additional Tier 1 capital (confirmed on p. 52 and p. 68). Also printed on pp. 7 and 78."
+  },
+  "alm_liab_lt1y": {
+   "value": 11482.74,
+   "unit": "INR crore",
+   "page": 36,
+   "snippet": "2.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities (` in crore) ... Deposits: 280.17, 525.09, 793.08, 579.69, 2843.73, 2342.24, 4063.93 (Total 25430.96); Borrowings: 0.00, 24.81, 0.00, 0.00, 30.00, 0.00, 0.00 (Total 723.01)",
+   "note": "Sum of the 7 maturity buckets up to 1 year (1 Day; 2 to 7 days; 8 to 14 days; 15 to 28 days; 29 days to 3 months; Over 3 months & upto 6 months; Over 6 months & upto 1 year) from Schedule 18 Note 2.6 (PDF p. 36 / printed p. 33) for FY2015-16 (INR crore): Deposits <=1y = 280.17 + 525.09 + 793.08 + 579.69 + 2843.73 + 2342.24 + 4063.93 = 11,427.93 crore; Borrowings <=1y = 0.00 + 24.81 + 0.00 + 0.00 + 30.00 + 0.00 + 0.00 = 54.81 crore; Total (Deposits + Borrowings) <=1y = 11,482.74 crore (combined bucket totals: 280.17, 549.90, 793.08, 579.69, 2873.73, 2342.24, 4063.93). Foreign Currency Liabilities row is excluded from the primary sum to avoid double-counting because Deposits (25,430.96 crore) and Borrowings (723.01 crore) totals equal 100% of Balance Sheet Schedules 3 & 4; for reference, Foreign Currency Liabilities <=1y = 31.27 + 0.00 + 0.00 + 0.10 + 6.94 + 6.63 + 13.17 = 58.11 crore (if added, total = 11,540.85 crore)."
+  },
+  "alm_assets_lt1y": {
+   "value": 8316.31,
+   "unit": "INR crore",
+   "page": 36,
+   "snippet": "2.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities (` in crore) ... Advances (Net): 230.48, 461.11, 262.48, 629.64, 1879.01, 1195.63, 3212.66 (Total 19643.74); Investments (Net): 82.71, 68.81, 74.61, 74.50, 100.07, 30.01, 14.59 (Total 6545.41)",
+   "note": "Sum of the 7 maturity buckets up to 1 year (1 Day; 2 to 7 days; 8 to 14 days; 15 to 28 days; 29 days to 3 months; Over 3 months & upto 6 months; Over 6 months & upto 1 year) from the same Schedule 18 Note 2.6 table (PDF p. 36 / printed p. 33) for FY2015-16 (INR crore): Advances (Net) <=1y = 230.48 + 461.11 + 262.48 + 629.64 + 1879.01 + 1195.63 + 3212.66 = 7,871.01 crore; Investments (Net) <=1y = 82.71 + 68.81 + 74.61 + 74.50 + 100.07 + 30.01 + 14.59 = 445.30 crore; Total (Advances + Investments) <=1y = 8,316.31 crore (combined bucket totals: 313.19, 529.92, 337.09, 704.14, 1979.08, 1225.64, 3227.25). Foreign Currency Assets row is excluded from the primary sum to avoid double-counting because Advances (19,643.74 crore) and Investments (6,545.41 crore) totals equal 100% of Balance Sheet Schedules 9 & 8; for reference, Foreign Currency Assets <=1y = 90.57 + 0.13 + 5.41 + 7.24 + 26.25 + 16.41 + 11.41 = 157.42 crore (if added, total = 8,473.73 crore). Note: Pillar III (p. 60) separately gives a contractual maturity breakdown for all asset categories (in INR lacs) without a corresponding liabilities table."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "SCHEDULE 4 - BORROWINGS ... 3. Other Institutions & Agencies* 723,00,78 ... * Includes unsecured Tier II bonds of ` 498.20 Crs ... 723,00,78",
+   "note": "Commercial Paper (CP) borrowing amount is not in document (no CP borrowings are disclosed; the only occurrence of 'Commercial Paper' in the report is on p. 23 under Schedule 8 - Investments [an asset line: 'VI. Others [including Commercial Paper, Mutual Funds, Security Receipt, Units, etc.] 260,91,83' in INR 000's]). Printed Total Borrowings as at 31.03.2016 = INR 723,00,78 thousand (INR 723.01 crore) on p. 19 (Balance Sheet) and p. 22 (Schedule 4 - Borrowings). Schedule 4 (p. 22) discloses unsecured Tier II bonds of INR 498.20 crore (itemized on p. 73: INR 49,820.00 lacs), and the Cash Flow Statement (p. 74) discloses Refinances of INR 224,80,78 thousand (INR 224.81 crore), which together account for 100% of Total Borrowings (498,20,00 + 224,80,78 = 723,00,78 thousand)."
+  },
+  "top20_conc_pct": {
+   "value": 11.43,
+   "unit": "%",
+   "page": 46,
+   "snippet": "4.8.2 Concentration of Advances: ($ in crore) Total Advances to twenty largest borrowers 2,525.83 | Percentage of Advances to twenty largest borrowers to Total Advances of the bank 11.43%",
+   "note": "Top-20 borrowers' share of Total Advances as at 31.03.2016 (Schedule 18 Note 4.8.2, PDF p. 46 / printed p. 43; amount INR 2,525.83 crore; '$' in raw text is the extracted glyph for the Indian Rupee symbol). Also printed on p. 46: Note 4.8.3 Concentration of Exposures \u2014 top-20 borrowers/customers' share of Total Exposure = 12.86% (INR 2,902.26 crore); Note 4.8.1 Concentration of Deposits \u2014 top-20 depositors' share of Total Deposits = 17.38% (INR 4,420.97 crore)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2016; Lakshmi Vilas Bank has no subsidiaries (confirmed on p. 52, Table DF-1). Page numbers refer to the '=== PAGE n ===' markers in docs/534690_LAKSHMIVILASBANK_AR_FY2016.txt (none of the cited pages are tagged [OCR]). In the extracted text, both '`' and '$' appear where the PDF encodes the Indian Rupee symbol."
+}

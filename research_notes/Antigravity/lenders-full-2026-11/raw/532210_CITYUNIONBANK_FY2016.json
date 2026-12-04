@@ -1,0 +1,63 @@
+{
+ "lender": "532210_CITYUNIONBANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 2.41,
+   "unit": "%",
+   "page": 126,
+   "snippet": "The NPA ratios are as under\nl Gross NPA to Gross Advances   2.41%",
+   "note": "Standalone as at 31 March 2016 (Gross NPA INR 511.98 crore / Gross Advances INR 21,253.10 crore). Also printed on page 9 ('The Gross and Net NPA for the current year stood at 2.41% and 1.53% respectively') and page 102 (Note 10.10 Sector-wise Advances, Total A+B: 2.41%)."
+  },
+  "nnpa_pct": {
+   "value": 1.53,
+   "unit": "%",
+   "page": 89,
+   "snippet": "(i)   Net NPAs to Net Advances (%)   1.53%   1.30%",
+   "note": "Standalone as at 31 March 2016 (Net NPA INR 323.15 crore; previous year 31 March 2015 was 1.30%), Note 4.1 Non-Performing Assets. Also printed on page 9 (1.53%) and page 126 ('l Net NPAs to Net Advances   1.53%')."
+  },
+  "crar_pct": {
+   "value": 15.58,
+   "unit": "%",
+   "page": 85,
+   "snippet": "iv)   Total Capital Ratio (CRAR) (%)   15.80%   15.58%   16.59%   16.52%",
+   "note": "Basel III Total Capital Ratio (CRAR) as at 31 March 2016 is 15.58% (columns in Note 1 Capital are 31st March 2016 Basel II 15.80%, Basel III 15.58%; 31st March 2015 Basel II 16.59%, Basel III 16.52%). Basel III CRAR of 15.58% is also printed on page 11, page 122 ('Total CRAR %   15.58'), and page 136 ('Total capital (as a percentage of risk weighted assets)   15.58%'). Basel II CRAR as at 31 March 2016 is 15.80% (pages 11 and 85)."
+  },
+  "tier1_pct": {
+   "value": 15.09,
+   "unit": "%",
+   "page": 85,
+   "snippet": "i)   Common Equity Tier 1 Capital Ratio (%)   15.28%   15.09%   16.07%   16.03%\nii)   Tier 1 Capital Ratio (%)   15.28%   15.09%   16.07%   16.03%",
+   "note": "Both Tier-1 Capital Ratio and Common Equity Tier 1 (CET1) Capital Ratio under Basel III as at 31 March 2016 are 15.09% (Additional Tier 1 capital is Nil). Also printed on page 122 ('Common Equity Tier I CRAR %   15.09' and 'Tier I CRAR %   15.09') and page 136 (15.09% for both CET1 and Tier 1). Under Basel II (page 85), both CET1 and Tier 1 Capital Ratio are 15.28%."
+  },
+  "alm_liab_lt1y": {
+   "value": 7427.64,
+   "unit": "INR crore",
+   "page": 91,
+   "snippet": "Maturity Pattern of certain items of Assets and Liabilities - 31st March, 2016   (` in crore)\n1 Day   147.69   36.73   1200.31   0.07   88.52   55.61\n2 to 7 days   470.72   315.92   219.08   0.00   324.94   254.54\n8 to 14 days   979.09   1005.66   207.76   0.00   20.81   12.16\n15 to 30 Days   475.62   333.82   468.89   30.00   1,075.67   1,022.46\n31 days to 60 days   530.84   131.39   575.95   0.00   71.90   32.04\n61 days to 90 days   682.12   273.07   501.25   0.00   145.37   158.10\nOver 3 months & upto 6 months   1571.68   501.96   1076.35   18.12   635.88   569.57\nOver 6 months & upto 1 year   2503.57   1487.11   419.49   18.12   808.85   874.05",
+   "note": "Sum of Deposits + Borrowings maturing within 1 year from Note 6 Asset Liability Management (page 91, INR crore). Bucket totals (Deposits + Borrowings): 1 Day: 147.69 + 0.07 = 147.76; 2 to 7 days: 470.72 + 0.00 = 470.72; 8 to 14 days: 979.09 + 0.00 = 979.09; 15 to 30 Days: 475.62 + 30.00 = 505.62; 31 to 60 days: 530.84 + 0.00 = 530.84; 61 to 90 days: 682.12 + 0.00 = 682.12; Over 3m to 6m: 1571.68 + 18.12 = 1589.80; Over 6m to 1y: 2503.57 + 18.12 = 2521.69. Component subtotals <= 1y: Deposits = 7361.33 crore (of 27158.13 total), Borrowings = 66.31 crore (of 112.55 total), sum = 7427.64 crore. Foreign Currency Liabilities (memorandum column; <= 1y sum = 55.61 + 254.54 + 12.16 + 1022.46 + 32.04 + 158.10 + 569.57 + 874.05 = 2978.53 crore of 3281.12 total) is not added because Total Deposits (27158.13) and Total Borrowings (112.55) already equal 100% of balance-sheet deposits and borrowings."
+  },
+  "alm_assets_lt1y": {
+   "value": 8754.74,
+   "unit": "INR crore",
+   "page": 91,
+   "snippet": "Maturity Pattern of certain items of Assets and Liabilities - 31st March, 2016   (` in crore)\n1 Day   147.69   36.73   1200.31   0.07   88.52   55.61\n2 to 7 days   470.72   315.92   219.08   0.00   324.94   254.54\n8 to 14 days   979.09   1005.66   207.76   0.00   20.81   12.16\n15 to 30 Days   475.62   333.82   468.89   30.00   1,075.67   1,022.46\n31 days to 60 days   530.84   131.39   575.95   0.00   71.90   32.04\n61 days to 90 days   682.12   273.07   501.25   0.00   145.37   158.10\nOver 3 months & upto 6 months   1571.68   501.96   1076.35   18.12   635.88   569.57\nOver 6 months & upto 1 year   2503.57   1487.11   419.49   18.12   808.85   874.05",
+   "note": "Sum of Advances + Investments maturing within 1 year from the same Note 6 ALM table (page 91, INR crore). Bucket totals (Advances + Investments): 1 Day: 36.73 + 1200.31 = 1237.04; 2 to 7 days: 315.92 + 219.08 = 535.00; 8 to 14 days: 1005.66 + 207.76 = 1213.42; 15 to 30 Days: 333.82 + 468.89 = 802.71; 31 to 60 days: 131.39 + 575.95 = 707.34; 61 to 90 days: 273.07 + 501.25 = 774.32; Over 3m to 6m: 501.96 + 1076.35 = 1578.31; Over 6m to 1y: 1487.11 + 419.49 = 1906.60. Component subtotals <= 1y: Advances = 4085.66 crore (of 21056.92 total), Investments = 4669.08 crore (of 6324.45 total), sum = 8754.74 crore. Foreign Currency Assets (memorandum column; <= 1y sum = 88.52 + 324.94 + 20.81 + 1075.67 + 71.90 + 145.37 + 635.88 + 808.85 = 3171.94 crore of 3219.69 total) is not added to avoid double-counting. Separately, Basel III Pillar 3 disclosures on page 125 ('Residual contractual maturity breakdown of assets - 31.03.2016', assets-only table) include Cash/RBI/Bank balances and Fixed & Other Assets alongside the same Advances and Investments buckets, yielding total balance-sheet assets <= 1y = 1757.13 + 602.01 + 1223.96 + 1304.36 + 827.09 + 879.49 + 2219.99 + 2526.91 = 11340.94 crore (of 31251.96 total)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "SCHEDULE - 4   BORROWINGS\nI.   Borrowings in India\n   i) Reserve Bank of India   Nil   20,00,00\n   ii) Other Banks   6,76   9,94\n   iii) Other institutions and agencies   72,47,81   108,71,70\n   iv) Subordinated debt   40,00,00   40,00,00\nII.   Borrowings from outside India   Nil   Nil\nTotal   112,54,57   168,81,64",
+   "note": "Commercial paper borrowing amount is not in document; therefore commercial paper as % of total borrowings is not in document. Printed Total Borrowings as at 31 March 2016 is INR 112,54,57 thousand (INR 112.55 crore) on page 77 (Balance Sheet) and page 80 (Schedule 4 Borrowings, shown in snippet; also INR 112.55 crore on page 91 and INR 1,125.46 million on page 138). No Commercial Paper borrowing amount is printed anywhere in the report. (The only numeric mention of Commercial Papers is on page 138 under Assets -> Investments -> 'of which : Others (Commercial Papers, Mutual Funds etc.)   3647.36' in INR million, which is an investment asset line, not borrowings.)"
+  },
+  "top20_conc_pct": {
+   "value": 5.25,
+   "unit": "%",
+   "page": 101,
+   "snippet": "10.9.2 Concentration of Advances   (` in crore)\nTotal Advances to twenty largest borrowers   1117.85   1071.38\nPercentage of Advances to twenty largest borrowers to Total Advances of the Bank   5.25%   5.92%",
+   "note": "Top-20 borrowers' share of total advances (Note 10.9.2, page 101: INR 1,117.85 crore, 5.25% as at 31 March 2016). Also printed on page 101 as at 31 March 2016: top-20 borrowers/customers' share of total exposures is 5.92% (INR 1,648.22 crore, Note 10.9.3) and top-20 depositors' share of total deposits is 11.28% (INR 3,062.98 crore, Note 10.9.1)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2016 (City Union Bank Limited has no subsidiaries, per pages 81, 98, 119, and 138). Page numbers refer to '=== PAGE n ===' markers in docs/532210_CITYUNIONBANK_AR_FY2016.txt. None of the cited pages are tagged [OCR]. Capital adequacy ratios use Basel III (the active RBI regulatory framework as at 31 March 2016), with Basel II figures noted alongside. ALM <=1y figures are computed strictly from Note 6 (page 91) covering Deposits + Borrowings (liabilities) and Advances + Investments (assets), excluding memorandum Foreign Currency columns to avoid double-counting; Pillar 3 total-asset maturity breakdown (page 125) is also documented in the note."
+}

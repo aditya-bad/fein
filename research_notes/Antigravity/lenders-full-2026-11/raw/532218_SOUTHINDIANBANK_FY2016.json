@@ -1,0 +1,63 @@
+{
+ "lender": "532218_SOUTHINDIANBANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.77,
+   "unit": "%",
+   "page": 12,
+   "snippet": "Gross NPA as % of Gross Advances   3.77   1.71",
+   "note": "As at 31 March 2016 (standalone; the Bank has no subsidiaries/associates per page 113). Printed page 9 (=== PAGE 12 ===, Directors' Report - Performance of the Bank, 2015-16 vs 2014-15). Also printed as 3.77% on page 13 (Directors' Report), page 98 (Schedule 18 Note A.21 Sector-wise Advances: Total (A+B) Gross Advances \u20b941,470.79 crore, Gross NPAs \u20b91,562.36 crore, 3.77%), and page 116 (Basel III Pillar 3: 'Gross NPA to Gross Advance: 3.77 %')."
+  },
+  "nnpa_pct": {
+   "value": 2.89,
+   "unit": "%",
+   "page": 89,
+   "snippet": "(i) Net NPAs to Net Advances [%]   2.89   0.96",
+   "note": "As at 31 March 2016 (standalone), Schedule 18 Note A.8 Movements in non-performing advances (funded) (printed page 86, 31-Mar-16 vs 31-Mar-15; Net NPA \u20b91,185.26 crore). Also printed as 2.89% on page 97 (Schedule 18 Note A.19 Asset quality ratios), page 12, page 13, and page 116 (Basel III Pillar 3)."
+  },
+  "crar_pct": {
+   "value": 11.82,
+   "unit": "%",
+   "page": 86,
+   "snippet": "IV Total Capital Ratio (CRAR) (%)   11.82   12.01",
+   "note": "Basel III Total Capital Ratio (CRAR) as at 31 March 2016 (standalone), Schedule 18 Note A.1 Capital Adequacy Ratio (printed page 83, March 31, 2016 vs March 31, 2015; Total Capital \u20b94,398.66 crore / Total Risk Weighted Assets \u20b937,199.34 crore). Also printed on page 12, page 13, page 113, and page 123."
+  },
+  "tier1_pct": {
+   "value": 9.83,
+   "unit": "%",
+   "page": 86,
+   "snippet": "I Common Equity Tier I Capital Ratio (%)   9.83   10.43 | II Tier I Capital Ratio (%)   9.83   10.43",
+   "note": "Both Tier I Capital Ratio (%) and Common Equity Tier I (CET1) Capital Ratio (%) are printed as 9.83% as at 31 March 2016 under Basel III (Additional Tier I capital is Nil; Tier I Capital = CET1 Capital = \u20b93,656.94 crore), Schedule 18 Note A.1 (printed page 83). Also printed as 9.83% on page 13 (Directors' Report) and page 123 (Basel III Pillar 3 Composition of Capital, rows 61-62). Note: page 113 Pillar 3 table contains an apparent print label typo printing 'Tier- I CRAR % 1.99 %' for Tier II CRAR alongside 'Common Equity Tier- I CRAR % 9.83 %'."
+  },
+  "alm_liab_lt1y": {
+   "value": 37038.37,
+   "unit": "INR crore",
+   "page": 96,
+   "snippet": "15. Maturity Pattern of key assets and liabilities: As at March 31, 2016: [` in crore] | Deposits: 212.74, 930.69, 863.88, 1,290.92, 8,709.88, 6,860.07, 16,672.03 (Total 55,720.73) | Borrowings: 63.69, -, -, -, 927.57, 336.27, 170.63 (Total 2,314.95)",
+   "note": "Sum of key liabilities (Deposits + Borrowings) across the 7 buckets maturing up to 1 year from Schedule 18 Note A.15 (printed page 93), in INR crore: Day 1 = 276.43 (212.74 + 63.69); 2-7 days = 930.69 (930.69 + 0); 8-14 days = 863.88 (863.88 + 0); 15-28 days = 1,290.92 (1,290.92 + 0); 29 days and upto 3 months = 9,637.45 (8,709.88 + 927.57); Over 3 months and upto 6 months = 7,196.34 (6,860.07 + 336.27); Over 6 months and upto 1 year = 16,842.66 (16,672.03 + 170.63). Row subtotals <= 1 year: Deposits = 35,540.21 + Borrowings = 1,498.16 = 37,038.37 crore. Foreign Currency-Liabilities (<= 1y sum = 1,518.45 crore; total = 2,313.90 crore) are excluded as a memo subset already included within Deposits (matches Balance Sheet Schedule 3 total \u20b955,720.73 crore) and Borrowings (matches Schedule 4 total \u20b92,314.96 crore)."
+  },
+  "alm_assets_lt1y": {
+   "value": 23051.15,
+   "unit": "INR crore",
+   "page": 96,
+   "snippet": "15. Maturity Pattern of key assets and liabilities: As at March 31, 2016: [` in crore] | Advances: 1,863.66, 214.98, 270.17, 863.03, 5,289.95, 4,753.82, 8,593.20 (Total 41,085.75) | Investments: -, 191.00, 162.05, 45.05, 301.53, 108.48, 394.23 (Total 14,618.93)",
+   "note": "Sum of key assets (Advances + Investments) across the 7 buckets maturing up to 1 year from the same Schedule 18 Note A.15 table (printed page 93), in INR crore: Day 1 = 1,863.66 (1,863.66 + 0); 2-7 days = 405.98 (214.98 + 191.00); 8-14 days = 432.22 (270.17 + 162.05); 15-28 days = 908.08 (863.03 + 45.05); 29 days and upto 3 months = 5,591.48 (5,289.95 + 301.53); Over 3 months and upto 6 months = 4,862.30 (4,753.82 + 108.48); Over 6 months and upto 1 year = 8,987.43 (8,593.20 + 394.23). Row subtotals <= 1 year: Advances = 21,848.81 + Investments = 1,202.34 = 23,051.15 crore. Foreign Currency-Assets (<= 1y sum = 1,033.75 crore; total = 1,042.98 crore) are excluded as a memo subset already reflected in balance sheet asset heads. (Basel III Pillar 3 Table 3(d) on page 116 also presents an assets-only residual contractual maturity breakdown including Cash & RBI, Balances with Banks, Fixed Assets, and Other Assets, with no liabilities side.)"
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 75,
+   "snippet": "SCHEDULE 4 - BORROWINGS ... TOTAL   23,149,560   22,324,748",
+   "note": "Commercial Paper (CP) borrowing amount: not in document. Total Borrowings as at 31 March 2016: \u20b923,149,560 thousand (\u20b92,314.96 crore) on page 69 (Balance Sheet, printed p. 66) and page 75 (Schedule 4 - Borrowings, printed p. 72; also \u20b92,314.95 crore on page 96 Note A.15 and \u20b923,149.56 million on pages 125-126). Schedule 4 breaks borrowings into Borrowings in India from RBI (Nil), Other Banks (\u20b9350,116 thousand), Other Institutions & Agencies (\u20b911,230,814 thousand, including \u20b9500 crore Lower Tier II Bonds per Schedule 18 Note B.9 on page 111), and Borrowings outside India from other banks (\u20b911,568,630 thousand). No CP borrowing line item is printed; the only mentions of 'Commercial Papers' in the report (pages 125-126) are under Assets/Investments ('Others (Commercial Papers, Mutual Funds etc.)' of \u20b92,298.72 million), not borrowings."
+  },
+  "top20_conc_pct": {
+   "value": 13.28,
+   "unit": "%",
+   "page": 97,
+   "snippet": "Total Advances to twenty largest borrowers   5507.79   5,962.53 | Percentage of Advances to twenty largest borrowers to Total Advances of the bank   13.28%   13.50%",
+   "note": "Top-20 borrowers' share of total advances (computed as Credit Exposure including derivatives per RBI Exposure Norms) as at 31 March 2016: 13.28% (\u20b95,507.79 crore), Schedule 18 Note A.20(ii) (printed page 94). The same note on page 97 also prints: top-20 borrowers'/customers' share of total exposure (credit + investment exposure) = 9.89% (\u20b95,565.01 crore, Note A.20(iii)); and top-20 depositors' share of total deposits (excluding holders of certificates of deposit) = 9.10% (\u20b95,070.41 crore, Note A.20(i))."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2016 for The South Indian Bank Limited (the Bank has no subsidiaries or associate companies per page 113). Page numbers refer to the '=== PAGE n ===' markers in docs/532218_SOUTHINDIANBANK_AR_FY2016.txt (with printed report page numbers noted for cross-reference). None of the financial statement or note pages used for extraction were OCR-tagged."
+}

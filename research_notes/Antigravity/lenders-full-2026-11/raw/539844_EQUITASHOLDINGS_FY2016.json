@@ -1,0 +1,63 @@
+{
+ "lender": "539844_EQUITASHOLDINGS",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 1.34,
+   "unit": "%",
+   "page": 18,
+   "snippet": "GNPA moved from 1.08% as of FY15 to 1.34% as of FY16 due to NPA recognition norms of EFL moving to 5 months from Q1FY16 as against 6 months upto FY15",
+   "note": "Consolidated figure (PDF page 18 / printed page 14, MD&A Business Performance). Standalone Equitas Holdings Limited is a non-systemically important Core Investment Company (CIC-non-SI) with no external loan portfolio and Nil loans to subsidiaries as at 31 March 2016; only consolidated GNPA % is printed. Corroborated by Consolidated Note 36 (PDF page 151 / printed page 140): Gross NPA (Sub-Standard Rs. 4,373.57 lakhs + Doubtful Rs. 2,440.53 lakhs = Rs. 6,814.10 lakhs) divided by Total Gross Receivables under Financing Activities (Rs. 5,07,020.83 lakhs) = 1.34%."
+  },
+  "nnpa_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "",
+   "note": "Net NPA % is not printed anywhere in the report. The chart 'Non Performing Assets Movement' on PDF page 18 (printed page 14) includes 'NNPA %' in its legend and Y-axis ticks (0.00% to 1.60%) without printing the numeric data point. Consolidated Note 36 (PDF page 151 / printed page 140) prints only absolute amounts (in Rs. lakhs): Net NPA Rs. 4,780.45 lakhs (Gross NPA Rs. 6,814.10 lakhs less NPA provision Rs. 2,033.65 lakhs), Total Gross Receivables Rs. 5,07,020.83 lakhs, and Total Net Receivables (after standard and NPA provisions) Rs. 5,01,028.47 lakhs."
+  },
+  "crar_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "",
+   "note": "Neither standalone nor consolidated CRAR for Equitas Holdings Limited is printed (EHL standalone is a CIC-non-SI exempt from registration under Section 45-IA of the RBI Act, 1934). Individual CRARs as at 31 March 2016 are printed in MD&A for the three lending subsidiaries: (1) Equitas Micro Finance Limited (EMFL): 21.70% (PDF page 20 / printed page 16: \"As at the end of year, EMFL's Capital to Risk Adjusted Assets (CRAR) was comfortable at 21.70% against the regulatory requirement of 15%.\"); (2) Equitas Finance Limited (EFL): 29.63% (PDF page 25 / printed page 21: \"As at the end of the year, the Capital to Risk Adjusted Assets Ratio [CRAR] stood comfortably at 29.63% as against the RBI requirement of 15%.\"); (3) Equitas Housing Finance Limited (EHFL): 31.17% (PDF page 27 / printed page 23: \"The paid-up capital of EHFL was Rs.40 crore, the Capital to Risk Adjusted Assets (CRAR) was at 31.17 % at the end of the financial year.\")."
+  },
+  "tier1_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "",
+   "note": "Neither Tier-1 % nor CET1 % is printed anywhere in the report (standalone, consolidated, or subsidiary level)."
+  },
+  "alm_liab_lt1y": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "No maturity-pattern / ALM bucket table is printed in either the Standalone or Consolidated financial statements. Standalone EHL is an exempt CIC-non-SI without RBI NBFC ALM annexures; MD&A discusses ALM only qualitatively for EMFL (PDF page 22 / printed page 18) and EFL (PDF page 26 / printed page 22) without any maturity table."
+  },
+  "alm_assets_lt1y": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "No maturity-pattern / ALM bucket table is printed in either the Standalone or Consolidated financial statements."
+  },
+  "cp_share_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 131,
+   "snippet": "Commercial Papers - Unsecured   -   900.00",
+   "note": "Consolidated basis as at 31 March 2016 (standalone EHL has Nil borrowings \u2014 MGT-9 PDF page 65, CARO clause (viii) PDF page 73, Standalone Balance Sheet PDF page 74). Printed Commercial Papers outstanding as at 31 March 2016: Rs. 0 lakhs ('-' / Nil; vs Rs. 900.00 lakhs as at 31 March 2015) in Consolidated Note 9 'Short-Term Borrowings' (PDF page 131 / printed page 120), corroborated by Nil unamortised discount on Commercial Papers in Consolidated Note 24 (PDF page 140 / printed page 129). (MD&A PDF page 25 notes EFL raised Rs. 25 crore via Commercial Paper during FY16, which was not outstanding as at 31 March 2016.) Printed Consolidated Total Borrowings as at 31 March 2016: Rs. 468,328.30 lakhs, comprising Long-Term Borrowings Rs. 260,875.24 lakhs (Consolidated Balance Sheet PDF page 109 / printed page 98; Note 6, PDF page 130 / printed page 119), Short-Term Borrowings Rs. 23,517.72 lakhs (PDF page 109; Note 9, PDF page 131 / printed page 120), and Current Maturities of Long-Term Borrowings Rs. 183,935.34 lakhs (PDF page 109; Note 10, PDF page 132 / printed page 121). CP share = 0 / 468,328.30 = 0.0%."
+  },
+  "top20_conc_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "",
+   "note": "Neither top-20 borrowers' share of total advances/exposure nor top-20 depositors' share of deposits is printed in the report. Standalone EHL has not accepted any public deposits during FY 2015-16 (Directors' Report, PDF page 9 / printed page 5) and its NBFC subsidiaries are non-deposit-taking."
+  }
+ },
+ "notes": "Equitas Holdings Limited (EHL) as at 31 March 2016 was a Non-Systemically Important Core Investment Company (CIC-non-SI) exempt from registration under Section 45-IA of the RBI Act, 1934 (PDF pages 9, 78, 113). Standalone EHL held equity investments in four wholly owned subsidiaries (EMFL, EFL, EHFL, ETPL), had Nil borrowings (PDF pages 65, 73, 74), and had Nil external or subsidiary loans outstanding as at 31 March 2016 (PDF pages 16, 94, 101). Consequently, standalone prudential lending disclosures (NPA, CRAR, Tier-1, ALM maturity pattern, concentration) do not appear in the report, and consolidated figures are extracted where printed (gnpa_pct and cp_share_pct). Page numbers in 'page' refer to the '=== PAGE n ===' markers in docs/539844_EQUITASHOLDINGS_AR_FY2016.txt (printed report page numbers are also noted in each field's note). Only pages 1, 2, and 158 are tagged [OCR] (cover letter, cover page, back cover); all extracted financial data come from non-OCR text pages."
+}

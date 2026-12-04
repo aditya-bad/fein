@@ -1,0 +1,63 @@
+{
+ "lender": "590003_KARURVYSYABANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 6.56,
+   "unit": "%",
+   "page": 148,
+   "snippet": "c) NPA Ratios | i. Gross NPAs to gross advances (%) 6.56%",
+   "note": "Standalone as on 31.03.2018 (PDF page 148, printed report page 146, Basel III - Pillar 3 Disclosures Section 4.7). Also printed in audited Schedule 18 Note 5.9 'Sector-wise Advances' on PDF page 128 (printed page 126): 'Total (A+B) 45,973.14 3,015.76 6.56%' (Gross NPAs INR 3,015.76 crore / Gross Advances INR 45,973.14 crore)."
+  },
+  "nnpa_pct": {
+   "value": 4.16,
+   "unit": "%",
+   "page": 112,
+   "snippet": "1. Net NPAs to Net Advances (%) 4.16% 2.53%",
+   "note": "Standalone as on 31.03.2018 (PDF page 112, printed report page 110, Schedule 18 Note 3.4.1 'Non-Performing Asset'; FY2016-17 comparative was 2.53%; Net NPA closing balance INR 1,862.83 crore). Also printed on PDF page 148 (printed page 146, Pillar 3 Section 4.7(c)(ii)) and PDF page 15 (printed page 13, Directors' Report)."
+  },
+  "crar_pct": {
+   "value": 14.43,
+   "unit": "%",
+   "page": 107,
+   "snippet": "4 Total Capital ratio (CRAR) (%) 14.43 12.54",
+   "note": "Standalone Basel III Capital Adequacy Ratio as on 31.03.2018 (PDF page 107, printed report page 105, Schedule 18 Note 3.1 'Capital'; FY2016-17 was 12.54%). Also printed on PDF page 144 (printed page 142, Pillar 3 Section 2.2 'CRAR % 14.43%'), PDF page 17 (printed page 15, Directors' Report), and PDF page 183 (printed page 181, Decade of Progress)."
+  },
+  "tier1_pct": {
+   "value": 13.92,
+   "unit": "%",
+   "page": 107,
+   "snippet": "1 Common Equity Tier 1 capital ratio (%) 13.92 11.85 | 2 Tier 1 capital ratio (%) 13.92 11.85",
+   "note": "Tier 1 capital ratio (%) under Basel III as on 31.03.2018 (PDF page 107, printed report page 105, Schedule 18 Note 3.1 'Capital'). Both Tier 1 capital ratio (%) and Common Equity Tier 1 (CET1) capital ratio (%) are printed and equal 13.92% (Additional Tier 1 capital is Nil). Also printed on PDF page 144 (printed page 142, Pillar 3 Section 2.2: 'Tier-I CRAR % 13.92%', 'CET 1 % 13.92%')."
+  },
+  "alm_liab_lt1y": {
+   "value": 16280.77,
+   "unit": "INR crore",
+   "page": 118,
+   "snippet": "3.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: As on 31.03.2018 (`. in crore) | 1 day: Deposits 81.49, Borrowings 348.02 | 2 to 7 days: 452.80, 1,553.84 | 8 to 14 days: 481.97, Nil | 15 to 30 days: 855.25, Nil | 31 days to 2 months: 1,524.43, Nil | More than 2 months and up to 3 months: 2,009.52, 97.76 | Over 3 months to 6 months: 2,581.80, 65.18 | Over 6 months to 1 year: 6,228.71, Nil",
+   "note": "Sum of Deposits + Borrowings maturing within 1 year from Schedule 18 Note 3.6 (PDF page 118, printed page 116), in INR crore. Bucket totals (Deposits + Borrowings): 1 day = 429.51 (81.49 + 348.02); 2 to 7 days = 2,006.64 (452.80 + 1,553.84); 8 to 14 days = 481.97 (481.97 + 0); 15 to 30 days = 855.25 (855.25 + 0); 31 days to 2 months = 1,524.43 (1,524.43 + 0); >2m to 3m = 2,107.28 (2,009.52 + 97.76); >3m to 6m = 2,646.98 (2,581.80 + 65.18); >6m to 1y = 6,228.71 (6,228.71 + 0). Column subtotals <=1y: Deposits = 14,215.97 crore, Borrowings = 2,064.80 crore; sum = 16,280.77 crore. Foreign Currency Liabilities <=1y = 941.44 crore (508.78 + 1.36 + 1.26 + 4.29 + 175.56 + 2.48 + 96.60 + 151.11) is excluded to avoid double-counting because Deposits (total 56,890.09 crore) and Borrowings (total 2,381.67 crore) match Balance Sheet Schedules 3 & 4 across all currencies (if FC Liabilities were added, the sum would be 17,222.21 crore)."
+  },
+  "alm_assets_lt1y": {
+   "value": 25070.22,
+   "unit": "INR crore",
+   "page": 118,
+   "snippet": "3.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: As on 31.03.2018 (`. in crore) | 1 day: Gross Advances 2,753.19, Gross Investments 2,975.02 | 2 to 7 days: 245.20, 318.78 | 8 to 14 days: 430.02, 172.56 | 15 to 30 days: 920.09, 422.05 | 31 days to 2 months: 1,259.04, 692.02 | More than 2 months and up to 3 months: 1,907.83, 715.92 | Over 3 months to 6 months: 3,433.68, 1,093.25 | Over 6 months to 1 year: 5,480.20, 2,251.37",
+   "note": "Sum of Gross Advances + Gross Investments maturing within 1 year from the same Schedule 18 Note 3.6 table (PDF page 118, printed page 116), in INR crore. Bucket totals (Gross Advances + Gross Investments): 1 day = 5,728.21 (2,753.19 + 2,975.02); 2 to 7 days = 563.98 (245.20 + 318.78); 8 to 14 days = 602.58 (430.02 + 172.56); 15 to 30 days = 1,342.14 (920.09 + 422.05); 31 days to 2 months = 1,951.06 (1,259.04 + 692.02); >2m to 3m = 2,623.75 (1,907.83 + 715.92); >3m to 6m = 4,526.93 (3,433.68 + 1,093.25); >6m to 1y = 7,731.57 (5,480.20 + 2,251.37). Column subtotals <=1y: Gross Advances = 16,429.25 crore, Gross Investments = 8,640.97 crore; sum = 25,070.22 crore. Foreign Currency Assets <=1y = 2,018.15 crore (635.11 + 35.67 + 24.06 + 126.63 + 136.69 + 232.18 + 815.87 + 11.94) is excluded to avoid double-counting with total Gross Advances (45,973.14 crore) and Gross Investments (15,992.25 crore) across all currencies (if FC Assets were added, the sum would be 27,088.37 crore). Separately, Pillar 3 Section 4.6 (PDF page 148, printed page 146) reports an assets-only residual contractual maturity table including Cash, RBI/bank balances, and Other Assets with <=1y total = INR 285,407 million (INR 28,540.70 crore), with no liabilities breakdown."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "SCHEDULE 4 - BORROWINGS (000's omitted) ... TOTAL I & II 2381 67 45",
+   "note": "Commercial paper (CP) amount is not in document (not printed anywhere in the FY2018 annual report; Karur Vysya Bank is a Scheduled Commercial Bank and reports a Certificate of Deposits programme of INR 30 bn on PDF page 17 / printed page 15, not Commercial Paper). Total borrowings as on 31.03.2018 are printed as INR 2,38,16,745 thousand (INR 2,381.67 crore) on PDF page 96 (Balance Sheet, printed page 94: 'Borrowings 4 2381 67 45'), PDF page 99 (Schedule 4 - Borrowings, printed page 97: RBI 830 00 00, Other Banks Nil, Other Institutions and Agencies 1238 73 70, Subordinated debt bonds 150 00 00, Borrowings outside India 162 93 75, TOTAL I & II 2381 67 45), and PDF page 118 (ALM table, printed page 116: 2,381.67 crore)."
+  },
+  "top20_conc_pct": {
+   "value": 8.54,
+   "unit": "%",
+   "page": 128,
+   "snippet": "5.8.2 Concentration of Advances (`. in crore) | Total Advances to Twenty Largest Borrowers 4,711.85 | Percentage of Advances to Twenty Largest Borrowers to Total Advances of the Bank 8.54% 10.01%",
+   "note": "Top-20 borrowers' share of total advances as on 31.03.2018 is 8.54% (INR 4,711.85 crore; Schedule 18 Note 5.8.2, PDF page 128, printed page 126). Also printed on the same PDF page 128 (printed page 126) as on 31.03.2018: top-20 borrowers'/customers' share of total exposure = 8.37% (INR 4,783.16 crore; Note 5.8.3 'Concentration of Exposures') and top-20 depositors' share of total deposits = 6.25% (INR 3,553.25 crore; Note 5.8.1 'Concentration of Deposits')."
+  }
+ },
+ "notes": "All figures are standalone as on 31 March 2018 (The Karur Vysya Bank Limited has no subsidiaries or associates per Directors' Report PDF page 18 / printed page 16 and Pillar 3 Scope of Application PDF page 142 / printed page 140). Page numbers in 'page' correspond to the '=== PAGE n ===' markers in docs/590003_KARURVYSYABANK_AR_FY2018.txt; printed report page numbers (typically n-2) are also noted in each field's note. None of the financial statement, Schedule 18, or Pillar 3 pages used for extraction were tagged [OCR]."
+}

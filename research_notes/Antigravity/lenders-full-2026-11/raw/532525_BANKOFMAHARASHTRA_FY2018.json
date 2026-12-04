@@ -1,0 +1,63 @@
+{
+ "lender": "532525_BANKOFMAHARASHTRA",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 19.48,
+   "unit": "%",
+   "page": 13,
+   "snippet": "Gross NPA   18433   17189   7.24% | % to Gross advances   19.48%   16.93%",
+   "note": "Standalone as at 31.03.2018 (31.03.2017: 16.93%), Directors' Report Position of Non-Performing Assets (PDF p. 13 / report p. 10). Corroborated identically at 19.48% in audited Schedule 18 Note 7.7 Sector-Wise Advances (PDF p. 87 / report p. 84: Gross NPAs Rs. 18,433.24 crore / Outstanding Total Advances Rs. 94,645.20 crore = 19.48%), Basel III Disclosures Table DF-3 item 5(C) (PDF p. 113 / report p. 110: '% of Gross NPAs to Gross Advances 19.48%'), MD & CEO Statement (PDF p. 8 / report p. 5), and Progress at a Glance (PDF p. 10 / report p. 7)."
+  },
+  "nnpa_pct": {
+   "value": 11.24,
+   "unit": "%",
+   "page": 78,
+   "snippet": "(i) Net NPAs to Net Advances (%)   11.24   11.76",
+   "note": "Standalone as at 31.03.2018 (31.03.2017: 11.76%), audited Schedule 18 Note 4.1 Non-Performing Assets (PDF p. 78 / report p. 75); Net NPA closing balance Rs. 9,641.19 crore. Also printed identically as 11.24% on PDF p. 8 (MD & CEO Statement), p. 10 (Progress at a Glance), p. 13 (Directors' Report), and p. 113 (Basel III Disclosures Table DF-3 item 5(C))."
+  },
+  "crar_pct": {
+   "value": 11.0,
+   "unit": "%",
+   "page": 72,
+   "snippet": "iv)   Total Capital Ratio (CRAR) (%)   11.00   11.18",
+   "note": "Standalone Basel III Total Capital Ratio (CRAR, including CCB) as at 31.03.2018 from audited Schedule 18 Note 1 Capital (PDF p. 72 / report p. 69; 31.03.2017: 11.18%). The unrounded 3-decimal Basel III figure is printed as 11.003% in Directors' Report s. 2.14 (PDF p. 16 / report p. 13), Basel III Disclosures Table DF-2 Standalone (PDF p. 109 / report p. 106), and Table DF-11 row 63 (PDF p. 124 / report p. 121). Note: Progress at a Glance (p. 10) and Directors' Report Table 2.11 (p. 16) also print 11.00% under a '(Basel II)' label, while s. 2.14 (p. 16) and MD Statement (p. 8) explicitly confirm 11.00% / 11.003% is as per Basel III norms."
+  },
+  "tier1_pct": {
+   "value": 9.01,
+   "unit": "%",
+   "page": 72,
+   "snippet": "ii)   Tier 1 Capital Ratio (%)   9.01   9.01",
+   "note": "Tier-1 Capital Ratio (standalone, Basel III, including CCB) as at 31.03.2018 from audited Schedule 18 Note 1 Capital (PDF p. 72 / report p. 69; 31.03.2017: 9.01%). Unrounded 3-decimal Basel III Tier-1 ratio (incl. CCB) is printed as 9.008% in Basel III Table DF-2 (PDF p. 109 / report p. 106) and Table DF-11 row 62 (PDF p. 124 / report p. 121). Separately, Common Equity Tier 1 (CET1) ratio including CCB is printed as 8.97% in Schedule 18 Note 1 (p. 72) and MD Statement (p. 8), and as 8.974% (7.099% excl. CCB + 1.875% CCB) on pp. 16, 109, and 124."
+  },
+  "alm_liab_lt1y": {
+   "value": 76888.29,
+   "unit": "Rs. Crore",
+   "page": 84,
+   "snippet": "Deposits: 1003.91, 2385.40, 2466.80, 5238.05, 7548.37, 8278.83, 18830.69, 30400.57 (Total 138981.18); Borrowings: 48.31, 0.00, 0.00, 200.00, 192.95, 0.00, 158.41, 136.00 (Total 4150.32)",
+   "note": "Standalone Schedule 18 Note 6 'Maturity pattern of certain items of Assets and Liabilities' (PDF p. 84 / report p. 81), sum of Deposits (<=1y: 76,152.62 Rs. Crore) + Borrowings (<=1y: 735.67 Rs. Crore) across the 8 buckets up to 1 year: 1 day (1,003.91 + 48.31 = 1,052.22), 2 to 7 days (2,385.40 + 0.00 = 2,385.40), 8 to 14 days (2,466.80 + 0.00 = 2,466.80), 15 to 30 days (5,238.05 + 200.00 = 5,438.05), 31 days to 2 months (7,548.37 + 192.95 = 7,741.32), Over 2 months to 3 months (8,278.83 + 0.00 = 8,278.83), Over 3 months to 6 months (18,830.69 + 158.41 = 18,989.10), Over 6 months to 1 year (30,400.57 + 136.00 = 30,536.57). Foreign Currency Liabilities (memo row <=1y: 108.72 + 1,785.19 + 60.94 + 1,620.33 + 589.48 + 905.29 + 766.42 + 600.48 = 6,436.85 Rs. Crore; row total 6,660.19) are excluded to avoid double-counting FX deposits/borrowings already inside total Deposits (138,981.18 = 100% of Schedule 3) and Borrowings (4,150.32, incl. 48.31 overseas borrowings in 1d) and off-balance-sheet FX forwards; if Foreign Currency Liabilities were also added, the <=1y sum would be 83,325.14 Rs. Crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 34965.68,
+   "unit": "Rs. Crore",
+   "page": 84,
+   "snippet": "Advances: 729.72, 997.91, 1080.33, 5613.49, 2988.75, 2295.98, 7409.09, 6521.84 (Total 94645.20); Investments: 5.00, 138.35, 0.00, 459.08, 103.03, 994.22, 229.34, 5399.55 (Total 44162.86)",
+   "note": "Standalone Schedule 18 Note 6 'Maturity pattern of certain items of Assets and Liabilities' (PDF p. 84 / report p. 81), sum of Advances (<=1y: 27,637.11 Rs. Crore) + Investments (<=1y: 7,328.57 Rs. Crore) across the 8 buckets up to 1 year: 1 day (729.72 + 5.00 = 734.72), 2 to 7 days (997.91 + 138.35 = 1,136.26), 8 to 14 days (1,080.33 + 0.00 = 1,080.33), 15 to 30 days (5,613.49 + 459.08 = 6,072.57), 31 days to 2 months (2,988.75 + 103.03 = 3,091.78), Over 2 months to 3 months (2,295.98 + 994.22 = 3,290.20), Over 3 months to 6 months (7,409.09 + 229.34 = 7,638.43), Over 6 months to 1 year (6,521.84 + 5,399.55 = 11,921.39). Verified identically (at 10x in Rs. million) in Basel III Table DF-3 item 4 (PDF p. 113 / report p. 110). Foreign Currency Assets (memo row <=1y: 105.32 + 1,377.30 + 80.94 + 1,652.73 + 669.29 + 1,094.44 + 840.12 + 838.23 = 6,658.37 Rs. Crore; row total 6,658.37) are excluded to avoid double-counting FX advances already inside Gross Advances (94,645.20) and off-balance-sheet FX forwards; if Foreign Currency Assets were also added, the <=1y sum would be 41,624.05 Rs. Crore."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 59,
+   "snippet": "TOTAL (I Je II)   4063,71,48   8136,65,21",
+   "note": "No Commercial Paper (CP) borrowing is printed in the report. Total standalone Borrowings as at 31.03.2018 = Rs. 4063,71,48 thousand (Rs. 4,063.71 crore) per Balance Sheet (PDF p. 55 / report p. 52), Schedule 4 Borrowings (PDF pp. 58-59 / report pp. 55-56), and Directors' Report s. 2.6 (PDF p. 14 / report p. 11), which gives the complete breakdown: Refinance Rs. 715.36 crore (NABARD 280.00, EXIM 67.57, NHB 185.26, MUDRA 182.53), Bonds & debentures capital instruments Rs. 3,300.00 crore (IPDI 70.00, Hybrid 400.00, Subordinated 1,830.00, Infra 1,000.00), Borrowings outside India Rs. 48.31 crore, Others Rs. 0.05 crore, CBLO Rs. 0.00. Commercial Paper figures printed elsewhere are NOT Bank borrowings: (1) Schedule 8 Investments (PDF p. 61 / report p. 58) shows Commercial Papers held as investments (assets) of Rs. 286,50,77 thousand (Rs. 286.51 crore); (2) Directors' Report s. 2.5 Merchant Banking (PDF p. 14 / report p. 11) reports Rs. 36,445 crore of client Commercial Paper handled as Issuing and Paying Agent (IPA)."
+  },
+  "top20_conc_pct": {
+   "value": 12.99,
+   "unit": "%",
+   "page": 86,
+   "snippet": "Total Advances of Twenty largest borrowers   12290.00   14524.85 | Percentage of Advances of Twenty largest borrowers to Total Advances of the Bank   12.99%   14.31%",
+   "note": "Top-20 largest borrowers' share of Total Advances of the Bank as at 31.03.2018 (Rs. 12,290.00 crore / 12.99%; 31.03.2017: 14.31%), audited standalone Schedule 18 Note 7.2 (PDF p. 86 / report p. 83). Two additional top-20 concentration ratios are printed in Note 7: (a) Note 7.3 Concentration of Exposure (PDF p. 86 / report p. 83): top-20 borrowers'/customers' share of Total Exposure = 11.99% (Rs. 14,744.89 crore; 31.03.2017: 15.26%); (b) Note 7.1 Concentration of Deposits (PDF p. 85 / report p. 82): top-20 depositors' share of Total Deposits = 6.26% (Rs. 8,700.22 crore; 31.03.2017: 5.64%)."
+  }
+ },
+ "notes": "All extracted figures are standalone as at 31 March 2018 from Bank of Maharashtra Annual Report 2017-18 (docs/532525_BANKOFMAHARASHTRA_AR_FY2018.txt). Page numbers in 'page' refer to the PDF/document '=== PAGE n ===' markers (report printed page numbers are noted in each field's note; offset is 3 pages). None of the financial statement, Notes on Accounts, or Basel III disclosure pages used here were tagged [OCR] (only PDF p. 1 and the last page carry [OCR])."
+}

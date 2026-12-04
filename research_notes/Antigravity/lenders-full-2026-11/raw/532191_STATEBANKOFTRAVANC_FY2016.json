@@ -1,0 +1,63 @@
+{
+ "lender": "532191_STATEBANKOFTRAVANC",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 4.78,
+   "unit": "%",
+   "page": 114,
+   "snippet": "(h) NPA Ratios | Gross NPA to Gross Advance   4.78",
+   "note": "Standalone as at 31 March 2016 (Bank has no subsidiaries; see Table DF-1, p. 110). Also printed identically on p. 12 (Directors' Report, Section 2.18 Asset Quality: 'The Gross NPA level of the Bank as on 31st March, 2016 stood at `3200 crore and its percentage to Gross Advance stood at 4.78%') and p. 79 (Schedule 18, Note 10.9 Sector-wise Advance: Total (A+B) Outstanding Total Advances `67,004.42 crore, Gross NPAs `3,199.96 crore, Percentage of Gross NPA as to Total Advances 4.78)."
+  },
+  "nnpa_pct": {
+   "value": 2.77,
+   "unit": "%",
+   "page": 59,
+   "snippet": "4.1 Non-Performing Assets (` in Crore) | i. Net NPAs to Net Advances (%)   2.77   2.04",
+   "note": "Standalone as at 31 March 2016 (previous year 31.03.2015: 2.04%). Closing Net NPAs printed as `1,813.67 crore on p. 59 (Note 4.1(iii)(d)). Also printed identically on p. 12 (Section 2.18: '2.77%'), p. 114 (Table DF-3, item (h): 'Net NPA to Net Advance 2.77'), and p. 155 (10-Year Financial Highlights: 'Net NPA to Net Advances (%) 2.77')."
+  },
+  "crar_pct": {
+   "value": 11.6,
+   "unit": "%",
+   "page": 52,
+   "snippet": "1.1 Capital Adequacy Ratio (BASEL - III) | iv) Total Capital ratio (CRAR)   11.60%   10.89%",
+   "note": "Standalone Basel III CRAR as at 31 March 2016 (printed as 11.60%; previous year 10.89%). Also printed on p. 9 (Section 2.5: '11.60%'), p. 112 (Table DF-2: 'Total Capital ratio 11.60'), p. 130 (Table DF-11, row 63: '11.60%'), and p. 155 (Financial Highlights: Basel III 11.60%). Note: Basel II CRAR is also separately mentioned as 12.50% on p. 9 and p. 155."
+  },
+  "tier1_pct": {
+   "value": 9.19,
+   "unit": "%",
+   "page": 52,
+   "snippet": "1.1 Capital Adequacy Ratio (BASEL - III) | i) Common Equity Tier 1 capital ratio 8.90% | ii) Tier 1 capital ratio 9.19%",
+   "note": "This is the Basel III Tier 1 capital ratio (9.19% as at 31 March 2016; previous year 8.90%). Common Equity Tier 1 (CET1) capital ratio is separately printed as 8.90% on p. 52, p. 112 (Table DF-2), and p. 130 (Table DF-11). Tier 1 capital ratio of 9.19% is also printed on p. 112, p. 130, and p. 155."
+  },
+  "alm_liab_lt1y": {
+   "value": 17576.46,
+   "unit": "INR Crore",
+   "page": 63,
+   "snippet": "6. ASSET LIABILITY MANAGEMENT | Maturity Pattern of certain items of Assets and Liabilities as at 31.03.2016 (` in Crore) | Deposits: 480.36, 1091.89, 1026.65, 879.82, 1428.92, 1449.94, 3580.34, 7638.54 [Total 101118.80] | Borrowings: 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00 [Total 2949.44]",
+   "note": "Sum of Deposits + Borrowings across the 8 buckets maturing within 1 year (in INR Crore): Day 1 (480.36 + 0.00 = 480.36) + 2 to 7 days (1091.89 + 0.00 = 1091.89) + 8 to 14 days (1026.65 + 0.00 = 1026.65) + 15 to 30 days (879.82 + 0.00 = 879.82) + 31 days & up to 2 months (1428.92 + 0.00 = 1428.92) + Over 2 months & up to 3 months (1449.94 + 0.00 = 1449.94) + Over 3 months & up to 6 months (3580.34 + 0.00 = 3580.34) + Over 6 months & up to 1 year (7638.54 + 0.00 = 7638.54) = 17576.46 INR Crore (Deposits <=1y = 17576.46; Borrowings <=1y = 0.00). The 'Foreign Currency Liabilities' memo row on p. 63 (buckets <=1y: 54.53 + 70.43 + 86.59 + 13.12 + 13.58 + 29.22 + 264.89 + 700.38 = 1232.74 INR Crore; Total = 3092.45 INR Crore) is excluded to avoid double-counting because Deposits Total (101118.80) and Borrowings Total (2949.44) already equal 100% of Balance Sheet Deposits and Borrowings (Schedules 3 & 4, p. 39); including the memo row would yield 18809.20 INR Crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 45798.84,
+   "unit": "INR Crore",
+   "page": 63,
+   "snippet": "6. ASSET LIABILITY MANAGEMENT | Maturity Pattern of certain items of Assets and Liabilities as at 31.03.2016 (` in Crore) | Advances: 147.08, 408.23, 500.69, 2584.42, 4284.06, 5245.30, 4917.89, 12163.36 [Total 65466.27] | Investments: 7161.81, 191.65, 460.17, 496.19, 1829.23, 1829.23, 1498.27, 2081.26 [Total 36061.83]",
+   "note": "Sum of Advances + Investments across the 8 buckets maturing within 1 year from the same ALM table on p. 63 (in INR Crore): Day 1 (147.08 + 7161.81 = 7308.89) + 2 to 7 days (408.23 + 191.65 = 599.88) + 8 to 14 days (500.69 + 460.17 = 960.86) + 15 to 30 days (2584.42 + 496.19 = 3080.61) + 31 days & up to 2 months (4284.06 + 1829.23 = 6113.29) + Over 2 months & up to 3 months (5245.30 + 1829.23 = 7074.53) + Over 3 months & up to 6 months (4917.89 + 1498.27 = 6416.16) + Over 6 months & up to 1 year (12163.36 + 2081.26 = 14244.62) = 45798.84 INR Crore (Advances <=1y = 30251.03; Investments <=1y = 15547.81). The 'Foreign Currency Assets' memo row on p. 63 (buckets <=1y: 584.36 + 607.29 + 40.74 + 613.98 + 296.29 + 98.05 + 160.93 + 980.64 = 3382.28 INR Crore; Total = 3957.49 INR Crore) is excluded as an overlapping memo line because Advances Total (65466.27) and Investments Total (36061.83) already equal 100% of Balance Sheet Advances and Investments (Schedules 8 & 9, p. 40); including the memo row would yield 49181.12 INR Crore. Note: Pillar 3 Table B on p. 116 ('Residual Contractual Maturity Break Down of Assets', assets-only) additionally includes Cash, Balances with RBI, and Balances with other Banks, giving total assets <=1y = 11767.93 + 3303.83 + 6130.89 + 7125.26 + 6506.45 + 14387.83 = 49222.19 INR Crore."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 39,
+   "snippet": "Schedule 4 - BORROWINGS (` in thousands) | I. Borrowings in India: i) Reserve Bank of India -, ii) Other Banks -, iii) Other Institutions & Agencies 8844375, iv) Capital Instruments 20650000 | II. Borrowings outside India - | Total 29494375",
+   "note": "Commercial Paper (CP) borrowing amount is not printed in the document. Total Borrowings as at 31 March 2016 is printed as `29,494,375 thousand on p. 36 (Balance Sheet) and p. 39 (Schedule 4 - Borrowings), and as `2,949.44 crore on p. 63 (ALM table, which also shows `0.00 borrowings maturing within 1 year) and p. 133 (Table DF-12). The only mentions of Commercial Papers in the report are on the investment/asset side (p. 45 valuation policy; p. 134 Investments 'Others (Commercial Papers, Mutual Funds etc.)' = `7,524.59 crore)."
+  },
+  "top20_conc_pct": {
+   "value": 13.24,
+   "unit": "%",
+   "page": 78,
+   "snippet": "10.8 Concentration of Deposits, Advances, Exposures and NPAs | Concentration of Advances* (` in Crore) | Total Advances to twenty largest borrowers 11258.99 | Percentage of Advances to twenty largest borrowers to Total Advances of the Bank 13.24%",
+   "note": "This value (13.24%) is top-20 borrowers' share of total advances (computed per RBI definition of Credit Exposure including derivatives). Also printed on p. 78 (Note 10.8) as at FY2015-16: top-20 borrowers/customers' share of total exposures (credit + investment exposure) = 9.38% (`11,401.26 crore), and top-20 depositors' share of total deposits = 7.86% (`7,943.03 crore; also stated on p. 84, Note 11(d))."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2016 from State Bank of Travancore Annual Report 2015-16 (docs/532191_STATEBANKOFTRAVANC_AR_FY2016.txt). Per Pillar 3 Table DF-1 (p. 110), the Bank has no subsidiaries, so standalone and consolidated scope are identical. No pages in the extracted text are tagged [OCR]. All arithmetic sums for ALM buckets were verified against printed row totals and Balance Sheet schedules."
+}

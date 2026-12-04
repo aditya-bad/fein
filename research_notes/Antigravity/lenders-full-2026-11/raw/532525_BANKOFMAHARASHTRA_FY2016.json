@@ -1,0 +1,63 @@
+{
+ "lender": "532525_BANKOFMAHARASHTRA",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 9.34,
+   "unit": "%",
+   "page": 114,
+   "snippet": "% of Gross NPAs to Gross Advances 9.34",
+   "note": "Standalone as on 31.03.2016 from Basel III Pillar 3 Table DF-3 Note 5(C) (PDF page 114, printed page 111). Consistently printed as 9.34% on PDF pages 8 (Chairman's Message, printed p. 5), 11 (Progress at a Glance, printed p. 8), 14 (Directors' Report 2.4, printed p. 11), and 92 (Schedule 18 Note 7.7 Sector-Wise Advances, printed p. 89: Gross NPAs \u20b910,385.85 crore / Gross Advances \u20b9111,240.28 crore = 9.34%)."
+  },
+  "nnpa_pct": {
+   "value": 6.35,
+   "unit": "%",
+   "page": 114,
+   "snippet": "% of Net NPAs to Net Advances 6.35",
+   "note": "Standalone as on 31.03.2016 from Basel III Pillar 3 Table DF-3 Note 5(C) (PDF page 114, printed page 111). Consistently printed as 6.35% on PDF pages 8 (Chairman's Message, printed p. 5), 11 (Progress at a Glance, printed p. 8), and 14 (Directors' Report 2.4, printed p. 11), and matches audited Net NPAs (\u20b96,832.03 crore, p. 82 & p. 114) / audited Net Advances (\u20b9107,562.67 crore, Balance Sheet Schedule 9 p. 59) = 6.35%. Discrepancy in report: Schedule 18 Note 4.1(i) (PDF p. 82, printed p. 79) prints '6.40' for 'Net NPAs to Net Advances (%)' despite printing Net closing Balance of Net NPAs as \u20b96,832.03 crore directly below it in Note 4.1(iii)."
+  },
+  "crar_pct": {
+   "value": 11.2,
+   "unit": "%",
+   "page": 77,
+   "snippet": "iv) Total Capital Ratio (CRAR) (%) 11.20 11.94",
+   "note": "Standalone Basel III Total Capital Ratio (CRAR, including CCB) as on 31.03.2016 from Schedule 18 Notes on Accounts, Note 1 Capital (PDF page 77, printed page 74; FY2015: 11.94%). Also printed as 11.20% on PDF pages 9 (Chairman's Message, Basel III), 11 (Progress at a Glance, mislabeled Basel II), 16 (Directors' Report 2.14, mislabeled Basel II), 17 (Directors' Report 2.17, Basel III), 109 (Pillar 3 Table DF-2(D)), and 126 (Pillar 3 Table DF-11 row 63)."
+  },
+  "tier1_pct": {
+   "value": 9.02,
+   "unit": "%",
+   "page": 77,
+   "snippet": "ii) Tier 1 Capital Ratio (%) 9.02** 8.76",
+   "note": "Tier 1 Capital Ratio (%) under Basel III (standalone as on 31.03.2016) from Schedule 18 Note 1 Capital (PDF page 77, printed page 74; FY2015: 8.76%; also printed as 9.02% on PDF p. 16 Directors' Report 2.14, p. 109 Table DF-2(D), and p. 126 Table DF-11 row 62). Common Equity Tier 1 (CET1) Capital Ratio (%) is separately printed as 7.88% on the same table (PDF p. 77 Note 1(i), p. 109 Table DF-2(D), and p. 126 Table DF-11 row 61). Footnote ** states Revaluation Reserve is reckoned as part of CET1 at a 55% discount as on 31.03.2016 per RBI circular dated 1 March 2016. (Directors' Report 2.17 on PDF p. 17 loosely labels 9.02% as 'Common Equity Tier 1 Ratio'.)"
+  },
+  "alm_liab_lt1y": {
+   "value": 80125.53,
+   "unit": "INR crore",
+   "page": 88,
+   "snippet": "Maturity pattern of certain items of Assets and Liabilities (` in Crore) ... Deposits 867.99 3775.22 2385.44 6272.36 22692.12 15318.71 26440.30 ... Borrowings 73.37 17.43 26.78 590.48 924.90 131.45 608.98",
+   "note": "Sum of printed Deposits (<=1y) + Borrowings (<=1y) from Schedule 18 Note 6 ALM table (PDF page 88, printed page 85, ` in Crore) across the 7 buckets up to 1 year (1 day, 2-7d, 8-14d, 15-28d, 29d-3m, >3m-6m, >6m-1y): Deposits = 867.99 + 3775.22 + 2385.44 + 6272.36 + 22692.12 + 15318.71 + 26440.30 = 77752.14 crore (total row 138989.82); Borrowings (as labeled) = 73.37 + 17.43 + 26.78 + 590.48 + 924.90 + 131.45 + 608.98 = 2373.39 crore (printed row total 2373.38, 0.01 rounding difference); sum = 80125.53 crore. Foreign Currency Liabilities (as labeled, memo line excluded to avoid double-counting) = 29.34 + 549.74 + 0.00 + 24.80 + 0.00 + 484.00 + 453.23 = 1541.11 crore (total row 9315.40); adding it would give 81666.64 crore. PRINTING ANOMALY IN REPORT: The bottom 3 rows on p. 88 appear cyclically mislabeled: the row labeled 'Borrowings' (2373.38 crore, all <=1y) exactly matches 'Foreign Currency Assets' in Pillar 3 Table DF-3 Note 4 on PDF p. 113 (23733.78 million = 2373.38 crore), while the row labeled 'Foreign Currency Liabilities' (total 9315.40 crore, with 4628.21 crore >5y) closely aligns with Schedule 4 Borrowings (9228.10 crore, incl. 5100 crore long-term bonds). If the 9315.40 crore row were used as Borrowings, Deposits + Borrowings (<=1y) = 77752.14 + 1541.11 = 79293.25 crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 45660.41,
+   "unit": "INR crore",
+   "page": 88,
+   "snippet": "Investments 11.00 754.71 699.24 357.16 737.04 465.77 1329.74 ... Advances 1071.15 1529.32 1867.88 8012.48 7761.46 11423.33 9640.13",
+   "note": "Sum of printed Investments (<=1y) + Advances (<=1y) from Schedule 18 Note 6 ALM table (PDF page 88, printed page 85, ` in Crore; corroborated in ` million in Pillar 3 Table DF-3 Note 4 on PDF p. 113) across the 7 buckets up to 1 year (1 day, 2-7d, 8-14d, 15-28d, 29d-3m, >3m-6m, >6m-1y): Investments = 11.00 + 754.71 + 699.24 + 357.16 + 737.04 + 465.77 + 1329.74 = 4354.66 crore (total row 36331.92); Advances = 1071.15 + 1529.32 + 1867.88 + 8012.48 + 7761.46 + 11423.33 + 9640.13 = 41305.75 crore (total row 111240.28); sum = 45660.41 crore. Foreign Currency Assets (memo line excluded to avoid double-counting) as labeled on p. 88 = 355.51 + 0.53 + 0.47 + 3.10 + 38.00 + 39.01 + 64.26 = 500.88 crore (total row 895.55; including it would give 46161.29 crore), whereas Pillar 3 Table DF-3 Note 4 on PDF p. 113 prints Foreign Currency Assets (<=1y) = 23733.78 million = 2373.38 crore (matching the row labeled 'Borrowings' on p. 88; including it would give 48033.79 crore)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "SCHEDULE - 4 : BORROWINGS ( ` in thousands) ... TOTAL (I & II) 9228,10,29 11126,72,45",
+   "note": "No Commercial Paper (CP) borrowing is printed in the report (scheduled commercial banks in India do not issue CP). Printed Total Borrowings as on 31.03.2016 = \u20b99,228.10 crore (9228,10,29 in ` thousands on Standalone Balance Sheet PDF p. 59 [printed p. 56] and Schedule 4 Borrowings PDF pp. 62-63 [printed pp. 59-60]; also \u20b99,228.10 crores in Directors' Report 2.7 on PDF p. 14 [printed p. 11]). Schedule 4 breaks Total Borrowings entirely into RBI (500,00,00), Other Banks (Nil), Other Institutions and Agencies (3620,76,67), IPDI (1295,00,00), Hybrid Debt Capital Instruments (1250,00,00), Subordinated Debt Bonds (1555,00,00), Infra Bonds (1000,00,00), and Borrowings Outside India (7,33,62). Commercial Papers appear only as an asset under Schedule 8 Investments (330,87,11 in ` thousands = \u20b9330.87 crore, PDF p. 65 [printed p. 62]) and as client CP issues handled as Issuing & Paying Agent (\u20b954,060 crore during FY16, PDF p. 14 [printed p. 11])."
+  },
+  "top20_conc_pct": {
+   "value": 13.96,
+   "unit": "%",
+   "page": 91,
+   "snippet": "Percentage of Advances of Twenty largest borrowers to Total Advances of the Bank 13.96% 14.65%",
+   "note": "Top-20 borrowers' share of total advances (standalone as on 31.03.2016) from Schedule 18 Note 7.2 Concentration of Advances (PDF pp. 90-91, printed pp. 87-88): Total Advances of Twenty largest borrowers = \u20b915,530.01 crore (13.96% of total advances; FY2015: 14.65%). Also printed in Schedule 18 Note 7: Note 7.3 Concentration of Exposure (PDF p. 91, printed p. 88) gives top-20 borrowers'/customers' share of total exposure = 13.40% (\u20b920,052.01 crore; FY2015: 13.77%), and Note 7.1 Concentration of Deposits (PDF p. 90, printed p. 87) gives top-20 depositors' share of total deposits = 9.85% (\u20b913,693.14 crore; FY2015: 9.09%)."
+  }
+ },
+ "notes": "All figures are standalone Bank of Maharashtra values as at 31 March 2016 from docs/532525_BANKOFMAHARASHTRA_AR_FY2016.txt. Page numbers in 'page' refer to the PDF page markers ('=== PAGE n ==='); corresponding printed report page numbers are noted in each field's note. None of the cited pages are tagged [OCR]. Three reporting anomalies in the original annual report are documented in field notes: (1) Net NPA % is printed as 6.35% in four places (PDF pp. 8, 11, 14, 114) matching Net NPA 6832.03 / Net Advances 107562.67, whereas Schedule 18 Note 4.1(i) on PDF p. 82 prints 6.40; (2) the bottom three rows of the ALM maturity table on PDF p. 88 ('Borrowings', 'Foreign Currency Assets', 'Foreign Currency Liabilities') appear cyclically mislabeled when cross-checked against Pillar 3 Table DF-3 Note 4 (PDF p. 113) and Schedule 4 Borrowings (PDF pp. 62-63); (3) Directors' Report 2.17 (PDF p. 17) labels 9.02% as CET1, whereas audited Schedule 18 Note 1 (PDF p. 77) and Pillar 3 (PDF pp. 109, 126) confirm Tier 1 = 9.02% and CET1 = 7.88%."
+}

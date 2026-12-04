@@ -1,0 +1,63 @@
+{
+ "lender": "524000_POONAWALLAFINCORP",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Gross NPA % of gross advances is not printed anywhere in the report. Only Net NPAs to Net Advances (8.7%) and absolute Gross NPA closing balance (1,25,073.53 INR lacs as at 31 March 2016) are printed in Note 35(m) Movement of NPAs (PDF page 112 / printed page 109) and Schedule Annexed to the Balance Sheet item 7(i) (PDF page 121 / printed page 118)."
+  },
+  "nnpa_pct": {
+   "value": 8.7,
+   "unit": "%",
+   "page": 112,
+   "snippet": "i) Net NPAs to Net Advances (%) 8.7% 6.1%",
+   "note": "Standalone, as at 31 March 2016 (Note 35(m) Movement of NPAs, PDF page 112 / printed page 109). The Company classifies NPAs at 4 months overdue."
+  },
+  "crar_pct": {
+   "value": 18.7,
+   "unit": "%",
+   "page": 105,
+   "snippet": "(i) CRAR (%) 18.7 16.3",
+   "note": "Standalone, as at 31 March 2016 (Note 35(a) Capital, PDF page 105 / printed page 102). Also reported as 18.7% in MD&A (PDF page 10 / printed page 7) and Key Performance Indicators (PDF page 5 / printed page 2)."
+  },
+  "tier1_pct": {
+   "value": 14.6,
+   "unit": "%",
+   "page": 105,
+   "snippet": "(ii) CRAR -Tier I Capital (%) 14.6 11.1",
+   "note": "Tier-1 capital ratio (printed as 'CRAR -Tier I Capital (%)'; CET1 % is not printed), standalone, as at 31 March 2016 (Note 35(a) Capital, PDF page 105 / printed page 102)."
+  },
+  "alm_liab_lt1y": {
+   "value": 379329.49,
+   "unit": "INR lacs",
+   "page": 109,
+   "snippet": "Borrowings* 41,995.82 20,563.69 97,470.74 62,335.20 1,56,964.04 3,74,128.27 1,24,557.03 1,04,477.20 9,82,491.99; Foreign currency liabilities -",
+   "note": "Standalone, as at 31 March 2016 (Note 35(e) Asset Liability Management Maturity pattern of certain items of Assets and Liabilities, PDF page 109 / printed page 106). Sum of 5 buckets maturing within 1 year for Borrowings (Foreign currency liabilities = 0): 1 day to 30/31 days = 41,995.82 + Over 1 month upto 2 months = 20,563.69 + Over 2 months upto 3 months = 97,470.74 + Over 3 months to 6 months = 62,335.20 + Over 6 months to 1 year = 1,56,964.04 = 3,79,329.49 INR lacs. Note: 'Deposits placed' (total 18,044.06 INR lacs) in the same table are bank fixed deposits placed (assets matching Notes 15 & 18) since the Company is a non-deposit-taking NBFC, so they are included in alm_assets_lt1y, not liabilities. Per footnote *, CC/WCDL borrowings of 5,37,878.24 INR lacs are distributed over the maturity pattern of assets on finance."
+  },
+  "alm_assets_lt1y": {
+   "value": 444827.89,
+   "unit": "INR lacs",
+   "page": 109,
+   "snippet": "Deposits placed 2,205.36 1,440.38 2,558.73 4,192.07 6,941.78 ... 18,044.06; Advances 80,272.35 33,079.66 35,582.67 96,568.17 1,79,389.50 ... 11,67,867.43; Investments 186.67 185.46 244.97 801.20 1,178.92 ... 45,814.80",
+   "note": "Standalone, as at 31 March 2016 (Note 35(e) ALM Maturity pattern, PDF page 109 / printed page 106). Sum of 5 buckets maturing within 1 year across all asset rows (Deposits placed + Advances + Investments; Foreign currency assets = 0): 1 day to 30/31 days = 82,664.38 (2,205.36 + 80,272.35 + 186.67) + Over 1 month upto 2 months = 34,705.50 (1,440.38 + 33,079.66 + 185.46) + Over 2 months upto 3 months = 38,386.37 (2,558.73 + 35,582.67 + 244.97) + Over 3 months to 6 months = 1,01,561.44 (4,192.07 + 96,568.17 + 801.20) + Over 6 months to 1 year = 1,87,510.20 (6,941.78 + 1,79,389.50 + 1,178.92) = 4,44,827.89 INR lacs. Row subtotals <=1y: Deposits placed = 17,338.32, Advances = 4,24,892.35, Investments = 2,597.22 (Advances + Investments excluding Deposits placed = 4,27,489.57 INR lacs)."
+  },
+  "cp_share_pct": {
+   "value": 5.86,
+   "unit": "%",
+   "page": 92,
+   "snippet": "Commercial papers Unsecured Face value 59,000.00 Less: Unmatured discounting charges 1,466.41 = 57,533.59 (PDF p. 92); Borrowings* Total 9,82,491.99 (PDF p. 109)",
+   "note": "Computed from printed standalone figures as at 31 March 2016 (percentage itself is not directly printed): Commercial papers carrying value = 57,533.59 INR lacs (Note 8 Short-term borrowings, PDF page 92 / printed page 89; also Schedule Annexed to Balance Sheet item 1(e), PDF page 119 / printed page 116; face value 59,000.00 INR lacs less unmatured discounting charges 1,466.41 INR lacs) divided by Total Borrowings = 9,82,491.99 INR lacs (printed as Borrowings* Total in Note 35(e), PDF page 109 / printed page 106; reconciles exactly to Long-term borrowings 2,60,363.35 [PDF p. 75] + Short-term borrowings 5,95,411.83 [PDF p. 75] + Current maturities of long-term borrowings 1,26,716.81 [Note 10, PDF p. 93]). 57,533.59 / 9,82,491.99 = 5.8559%, rounded to 5.86%."
+  },
+  "top20_conc_pct": {
+   "value": 3.2,
+   "unit": "%",
+   "page": 111,
+   "snippet": "Percentage of advances to twenty largest borrowers to total advances 3.2; Percentage of exposures to twenty largest borrowers/ customers to total exposure on borrowers/ customers 3.2",
+   "note": "Top-20 borrowers' share of total advances (3.2%) and of total exposure to borrowers/customers (3.2%; both 36,618.49 INR lacs), standalone, as at 31 March 2016 (Note 35(l) Concentration of Deposits, Advances, Exposures and NPAs, PDF page 111 / printed page 108). Top-20 depositors is not applicable as the Company is a non-deposit-taking NBFC."
+  }
+ },
+ "notes": "Entity in FY2016 Annual Report is Magma Fincorp Limited (subsequently renamed Poonawalla Fincorp Limited; BSE code 524000). All extracted figures are standalone as at 31 March 2016 from native-text (non-OCR) financial statement pages. Page numbers in 'page' refer to PDF '=== PAGE n ===' markers; corresponding printed report page numbers are included in each field's 'note'."
+}

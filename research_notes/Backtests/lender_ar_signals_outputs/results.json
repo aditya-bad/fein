@@ -1,0 +1,766 @@
+{
+ "prereg": "research_notes/Backtests/lender_ar_signals_prereg.md",
+ "n": 107,
+ "events": 29,
+ "perm_events": 21,
+ "coverage_signal_known": {
+  "GNPA": 92,
+  "LOWCAP": 103,
+  "ALMGAP": 98,
+  "CPHEAVY": 105,
+  "CONC20": 92
+ },
+ "rows_complete": 81,
+ "univariate": {
+  "GNPA": {
+   "n_on": 46,
+   "rate_on": 0.283,
+   "rate_off": 0.262,
+   "perm_on": 0.217,
+   "perm_off": 0.18,
+   "by_cohort": {
+    "FY2016": {
+     "on": [
+      21,
+      9
+     ],
+     "off": [
+      31,
+      9
+     ]
+    },
+    "FY2018": {
+     "on": [
+      25,
+      4
+     ],
+     "off": [
+      30,
+      7
+     ]
+    }
+   }
+  },
+  "LOWCAP": {
+   "n_on": 29,
+   "rate_on": 0.448,
+   "rate_off": 0.205,
+   "perm_on": 0.379,
+   "perm_off": 0.128,
+   "by_cohort": {
+    "FY2016": {
+     "on": [
+      14,
+      9
+     ],
+     "off": [
+      38,
+      9
+     ]
+    },
+    "FY2018": {
+     "on": [
+      15,
+      4
+     ],
+     "off": [
+      40,
+      7
+     ]
+    }
+   }
+  },
+  "ALMGAP": {
+   "n_on": 47,
+   "rate_on": 0.255,
+   "rate_off": 0.283,
+   "perm_on": 0.234,
+   "perm_off": 0.167,
+   "by_cohort": {
+    "FY2016": {
+     "on": [
+      23,
+      9
+     ],
+     "off": [
+      29,
+      9
+     ]
+    },
+    "FY2018": {
+     "on": [
+      24,
+      3
+     ],
+     "off": [
+      31,
+      8
+     ]
+    }
+   }
+  },
+  "CPHEAVY": {
+   "n_on": 6,
+   "rate_on": 0.167,
+   "rate_off": 0.277,
+   "perm_on": 0.0,
+   "perm_off": 0.208,
+   "by_cohort": {
+    "FY2016": {
+     "on": [
+      2,
+      0
+     ],
+     "off": [
+      50,
+      18
+     ]
+    },
+    "FY2018": {
+     "on": [
+      4,
+      1
+     ],
+     "off": [
+      51,
+      10
+     ]
+    }
+   }
+  },
+  "CONC20": {
+   "n_on": 14,
+   "rate_on": 0.357,
+   "rate_off": 0.258,
+   "perm_on": 0.357,
+   "perm_off": 0.172,
+   "by_cohort": {
+    "FY2016": {
+     "on": [
+      6,
+      4
+     ],
+     "off": [
+      46,
+      14
+     ]
+    },
+    "FY2018": {
+     "on": [
+      8,
+      1
+     ],
+     "off": [
+      47,
+      10
+     ]
+    }
+   }
+  },
+  "THINCAP": {
+   "n_on": 48,
+   "rate_on": 0.354,
+   "rate_off": 0.203,
+   "perm_on": 0.312,
+   "perm_off": 0.102,
+   "by_cohort": {
+    "FY2016": {
+     "on": [
+      26,
+      12
+     ],
+     "off": [
+      26,
+      6
+     ]
+    },
+    "FY2018": {
+     "on": [
+      22,
+      5
+     ],
+     "off": [
+      33,
+      6
+     ]
+    }
+   }
+  },
+  "WHOLESALE": {
+   "n_on": 47,
+   "rate_on": 0.34,
+   "rate_off": 0.217,
+   "perm_on": 0.234,
+   "perm_off": 0.167,
+   "by_cohort": {
+    "FY2016": {
+     "on": [
+      21,
+      8
+     ],
+     "off": [
+      31,
+      10
+     ]
+    },
+    "FY2018": {
+     "on": [
+      26,
+      8
+     ],
+     "off": [
+      29,
+      3
+     ]
+    }
+   }
+  },
+  "MISS": {
+   "n_on": 26,
+   "rate_on": 0.423,
+   "rate_off": 0.222,
+   "perm_on": 0.269,
+   "perm_off": 0.173,
+   "by_cohort": {
+    "FY2016": {
+     "on": [
+      13,
+      8
+     ],
+     "off": [
+      39,
+      10
+     ]
+    },
+    "FY2018": {
+     "on": [
+      13,
+      3
+     ],
+     "off": [
+      42,
+      8
+     ]
+    }
+   }
+  }
+ },
+ "primary": {
+  "label": "primary: 5-yr blow-up, AR+controls+MISS, missing->0",
+  "n": 107,
+  "events": 29,
+  "feats": [
+   "GNPA",
+   "LOWCAP",
+   "ALMGAP",
+   "CPHEAVY",
+   "CONC20",
+   "THINCAP",
+   "WHOLESALE",
+   "MISS"
+  ],
+  "loco": {
+   "FY2016": {
+    "n": 52,
+    "events": 18,
+    "realised": 0.3462,
+    "coef_fit_on_other": {
+     "const": -1.899,
+     "GNPA": -0.056,
+     "LOWCAP": 0.559,
+     "ALMGAP": -0.589,
+     "CPHEAVY": -0.075,
+     "CONC20": -0.357,
+     "THINCAP": 0.351,
+     "WHOLESALE": 1.008,
+     "MISS": -0.074
+    },
+    "brier_model": 0.242,
+    "brier_class_0271": 0.232,
+    "brier_train_rate": 0.2477,
+    "mean_pred": 0.1918,
+    "auc_within": 0.611
+   },
+   "FY2018": {
+    "n": 55,
+    "events": 11,
+    "realised": 0.2,
+    "coef_fit_on_other": {
+     "const": -2.16,
+     "GNPA": 0.489,
+     "LOWCAP": 1.354,
+     "ALMGAP": -0.161,
+     "CPHEAVY": -0.57,
+     "CONC20": 1.172,
+     "THINCAP": 0.601,
+     "WHOLESALE": 0.196,
+     "MISS": 1.614
+    },
+    "brier_model": 0.1932,
+    "brier_class_0271": 0.165,
+    "brier_train_rate": 0.1814,
+    "mean_pred": 0.3307,
+    "auc_within": 0.57
+   }
+  },
+  "pooled": {
+   "brier_model": 0.2169,
+   "brier_class_0271": 0.1976,
+   "auc_pooled": 0.552
+  },
+  "mean_within_auc": 0.591,
+  "positive_in_both_fits": {
+   "GNPA": false,
+   "LOWCAP": true,
+   "ALMGAP": false,
+   "CPHEAVY": false,
+   "CONC20": false,
+   "THINCAP": true,
+   "WHOLESALE": true,
+   "MISS": false
+  },
+  "sign_flips": {
+   "GNPA": true,
+   "LOWCAP": false,
+   "ALMGAP": false,
+   "CPHEAVY": false,
+   "CONC20": true,
+   "THINCAP": false,
+   "WHOLESALE": false,
+   "MISS": true
+  },
+  "full_fit": {
+   "const": -2.307,
+   "GNPA": 0.216,
+   "LOWCAP": 1.177,
+   "ALMGAP": -0.503,
+   "CPHEAVY": -0.537,
+   "CONC20": 0.568,
+   "THINCAP": 0.828,
+   "WHOLESALE": 0.776,
+   "MISS": 0.953
+  },
+  "rule": {
+   "brier_beats_0271_both": false,
+   "mean_within_auc_ge_065": false,
+   "ar_signals_sign_stable_positive": [
+    "LOWCAP"
+   ],
+   "adopted": false
+  },
+  "bootstrap": {
+   "brier_diff_FY2016_ci95": [
+    -0.044,
+    0.0718
+   ],
+   "brier_diff_FY2018_ci95": [
+    -0.0253,
+    0.0772
+   ],
+   "mean_auc_ci95": [
+    0.3885,
+    0.79
+   ],
+   "draws_used": 1000
+  }
+ },
+ "sens_complete_case": {
+  "label": "sensitivity: complete-case, 5-yr blow-up",
+  "n": 81,
+  "events": 18,
+  "feats": [
+   "GNPA",
+   "LOWCAP",
+   "ALMGAP",
+   "CPHEAVY",
+   "CONC20",
+   "THINCAP",
+   "WHOLESALE"
+  ],
+  "loco": {
+   "FY2016": {
+    "n": 39,
+    "events": 10,
+    "realised": 0.2564,
+    "coef_fit_on_other": {
+     "const": -1.936,
+     "GNPA": -0.117,
+     "LOWCAP": 0.706,
+     "ALMGAP": -0.53,
+     "CPHEAVY": 0.073,
+     "CONC20": -0.161,
+     "THINCAP": 0.489,
+     "WHOLESALE": 0.783
+    },
+    "brier_model": 0.1841,
+    "brier_class_0271": 0.1909,
+    "brier_train_rate": 0.195,
+    "mean_pred": 0.1811,
+    "auc_within": 0.66
+   },
+   "FY2018": {
+    "n": 42,
+    "events": 8,
+    "realised": 0.1905,
+    "coef_fit_on_other": {
+     "const": -2.712,
+     "GNPA": 0.919,
+     "LOWCAP": 1.506,
+     "ALMGAP": 0.097,
+     "CPHEAVY": 0.0,
+     "CONC20": 1.193,
+     "THINCAP": 0.312,
+     "WHOLESALE": 0.017
+    },
+    "brier_model": 0.1829,
+    "brier_class_0271": 0.1607,
+    "brier_train_rate": 0.1585,
+    "mean_pred": 0.2556,
+    "auc_within": 0.585
+   }
+  },
+  "pooled": {
+   "brier_model": 0.1834,
+   "brier_class_0271": 0.1752,
+   "auc_pooled": 0.613
+  },
+  "mean_within_auc": 0.623,
+  "positive_in_both_fits": {
+   "GNPA": false,
+   "LOWCAP": true,
+   "ALMGAP": false,
+   "CPHEAVY": false,
+   "CONC20": false,
+   "THINCAP": true,
+   "WHOLESALE": true
+  },
+  "sign_flips": {
+   "GNPA": true,
+   "LOWCAP": false,
+   "ALMGAP": true,
+   "CPHEAVY": true,
+   "CONC20": true,
+   "THINCAP": false,
+   "WHOLESALE": false
+  },
+  "full_fit": {
+   "const": -2.604,
+   "GNPA": 0.432,
+   "LOWCAP": 1.415,
+   "ALMGAP": -0.398,
+   "CPHEAVY": 0.116,
+   "CONC20": 0.649,
+   "THINCAP": 0.682,
+   "WHOLESALE": 0.675
+  },
+  "rule": {
+   "brier_beats_0271_both": false,
+   "mean_within_auc_ge_065": false,
+   "ar_signals_sign_stable_positive": [
+    "LOWCAP"
+   ],
+   "adopted": false
+  },
+  "bootstrap": {
+   "brier_diff_FY2016_ci95": [
+    -0.0547,
+    0.0557
+   ],
+   "brier_diff_FY2018_ci95": [
+    -0.031,
+    0.0785
+   ],
+   "mean_auc_ci95": [
+    0.3475,
+    0.844
+   ],
+   "draws_used": 998
+  }
+ },
+ "secondary_permanent": {
+  "label": "secondary: permanent blow-up (r5<=0.5), missing->0",
+  "n": 107,
+  "events": 21,
+  "feats": [
+   "GNPA",
+   "LOWCAP",
+   "ALMGAP",
+   "CPHEAVY",
+   "CONC20",
+   "THINCAP",
+   "WHOLESALE",
+   "MISS"
+  ],
+  "loco": {
+   "FY2016": {
+    "n": 52,
+    "events": 16,
+    "realised": 0.3077,
+    "coef_fit_on_other": {
+     "const": -2.751,
+     "GNPA": -0.623,
+     "LOWCAP": 0.424,
+     "ALMGAP": -0.119,
+     "CPHEAVY": -0.42,
+     "CONC20": 0.196,
+     "THINCAP": 0.611,
+     "WHOLESALE": 0.755,
+     "MISS": -0.217
+    },
+    "brier_model": 0.2504,
+    "brier_class_0271": 0.2144,
+    "brier_train_rate": 0.26,
+    "mean_pred": 0.0919,
+    "auc_within": 0.674
+   },
+   "FY2018": {
+    "n": 55,
+    "events": 5,
+    "realised": 0.0909,
+    "coef_fit_on_other": {
+     "const": -2.698,
+     "GNPA": 0.541,
+     "LOWCAP": 1.364,
+     "ALMGAP": -0.001,
+     "CPHEAVY": -0.353,
+     "CONC20": 1.403,
+     "THINCAP": 1.011,
+     "WHOLESALE": 0.398,
+     "MISS": 1.114
+    },
+    "brier_model": 0.1413,
+    "brier_class_0271": 0.1151,
+    "brier_train_rate": 0.1296,
+    "mean_pred": 0.2917,
+    "auc_within": 0.62
+   }
+  },
+  "pooled": {
+   "brier_model": 0.1943,
+   "brier_class_0271": 0.1633,
+   "auc_pooled": 0.48
+  },
+  "mean_within_auc": 0.647,
+  "positive_in_both_fits": {
+   "GNPA": false,
+   "LOWCAP": true,
+   "ALMGAP": false,
+   "CPHEAVY": false,
+   "CONC20": true,
+   "THINCAP": true,
+   "WHOLESALE": true,
+   "MISS": false
+  },
+  "sign_flips": {
+   "GNPA": true,
+   "LOWCAP": false,
+   "ALMGAP": false,
+   "CPHEAVY": false,
+   "CONC20": false,
+   "THINCAP": false,
+   "WHOLESALE": false,
+   "MISS": true
+  },
+  "full_fit": {
+   "const": -3.029,
+   "GNPA": -0.058,
+   "LOWCAP": 1.175,
+   "ALMGAP": -0.144,
+   "CPHEAVY": -0.764,
+   "CONC20": 1.216,
+   "THINCAP": 1.305,
+   "WHOLESALE": 0.615,
+   "MISS": 0.701
+  },
+  "rule": {
+   "brier_beats_0271_both": false,
+   "mean_within_auc_ge_065": false,
+   "ar_signals_sign_stable_positive": [
+    "LOWCAP",
+    "CONC20"
+   ],
+   "adopted": false
+  },
+  "bootstrap": {
+   "brier_diff_FY2016_ci95": [
+    -0.0232,
+    0.0982
+   ],
+   "brier_diff_FY2018_ci95": [
+    -0.0281,
+    0.0828
+   ],
+   "mean_auc_ci95": [
+    0.3785,
+    0.863
+   ],
+   "draws_used": 998
+  }
+ },
+ "secondary_permanent_complete_case": {
+  "label": "secondary, complete-case",
+  "n": 81,
+  "events": 14,
+  "feats": [
+   "GNPA",
+   "LOWCAP",
+   "ALMGAP",
+   "CPHEAVY",
+   "CONC20",
+   "THINCAP",
+   "WHOLESALE"
+  ],
+  "loco": {
+   "FY2016": {
+    "n": 39,
+    "events": 10,
+    "realised": 0.2564,
+    "coef_fit_on_other": {
+     "const": -2.736,
+     "GNPA": -0.688,
+     "LOWCAP": 0.523,
+     "ALMGAP": -0.076,
+     "CPHEAVY": -0.401,
+     "CONC20": 0.274,
+     "THINCAP": 0.677,
+     "WHOLESALE": 0.696
+    },
+    "brier_model": 0.2158,
+    "brier_class_0271": 0.1909,
+    "brier_train_rate": 0.2166,
+    "mean_pred": 0.0885,
+    "auc_within": 0.578
+   },
+   "FY2018": {
+    "n": 42,
+    "events": 4,
+    "realised": 0.0952,
+    "coef_fit_on_other": {
+     "const": -2.712,
+     "GNPA": 0.919,
+     "LOWCAP": 1.506,
+     "ALMGAP": 0.097,
+     "CPHEAVY": 0.0,
+     "CONC20": 1.193,
+     "THINCAP": 0.312,
+     "WHOLESALE": 0.017
+    },
+    "brier_model": 0.1406,
+    "brier_class_0271": 0.1171,
+    "brier_train_rate": 0.1121,
+    "mean_pred": 0.2556,
+    "auc_within": 0.572
+   }
+  },
+  "pooled": {
+   "brier_model": 0.1768,
+   "brier_class_0271": 0.1526,
+   "auc_pooled": 0.492
+  },
+  "mean_within_auc": 0.575,
+  "positive_in_both_fits": {
+   "GNPA": false,
+   "LOWCAP": true,
+   "ALMGAP": false,
+   "CPHEAVY": false,
+   "CONC20": true,
+   "THINCAP": true,
+   "WHOLESALE": true
+  },
+  "sign_flips": {
+   "GNPA": true,
+   "LOWCAP": false,
+   "ALMGAP": true,
+   "CPHEAVY": false,
+   "CONC20": false,
+   "THINCAP": false,
+   "WHOLESALE": false
+  },
+  "full_fit": {
+   "const": -2.984,
+   "GNPA": 0.121,
+   "LOWCAP": 1.423,
+   "ALMGAP": -0.098,
+   "CPHEAVY": -0.476,
+   "CONC20": 1.102,
+   "THINCAP": 0.821,
+   "WHOLESALE": 0.432
+  },
+  "rule": {
+   "brier_beats_0271_both": false,
+   "mean_within_auc_ge_065": false,
+   "ar_signals_sign_stable_positive": [
+    "LOWCAP",
+    "CONC20"
+   ],
+   "adopted": false
+  }
+ },
+ "reference_controls_only": {
+  "label": "reference: L58 controls only (THINCAP+WHOLESALE)",
+  "n": 107,
+  "events": 29,
+  "feats": [
+   "THINCAP",
+   "WHOLESALE"
+  ],
+  "loco": {
+   "FY2016": {
+    "n": 52,
+    "events": 18,
+    "realised": 0.3462,
+    "coef_fit_on_other": {
+     "const": -2.087,
+     "THINCAP": 0.425,
+     "WHOLESALE": 0.986
+    },
+    "brier_model": 0.2418,
+    "brier_class_0271": 0.232,
+    "brier_train_rate": 0.2477,
+    "mean_pred": 0.1956,
+    "auc_within": 0.6
+   },
+   "FY2018": {
+    "n": 55,
+    "events": 11,
+    "realised": 0.2,
+    "coef_fit_on_other": {
+     "const": -1.283,
+     "THINCAP": 0.888,
+     "WHOLESALE": 0.437
+    },
+    "brier_model": 0.172,
+    "brier_class_0271": 0.165,
+    "brier_train_rate": 0.1814,
+    "mean_pred": 0.3332,
+    "auc_within": 0.618
+   }
+  },
+  "pooled": {
+   "brier_model": 0.2059,
+   "brier_class_0271": 0.1976,
+   "auc_pooled": 0.519
+  },
+  "mean_within_auc": 0.609,
+  "positive_in_both_fits": {
+   "THINCAP": true,
+   "WHOLESALE": true
+  },
+  "sign_flips": {
+   "THINCAP": false,
+   "WHOLESALE": false
+  },
+  "full_fit": {
+   "const": -1.797,
+   "THINCAP": 0.895,
+   "WHOLESALE": 0.806
+  },
+  "rule": {
+   "brier_beats_0271_both": false,
+   "mean_within_auc_ge_065": false,
+   "ar_signals_sign_stable_positive": [],
+   "adopted": false
+  }
+ },
+ "verdict": "not adopted"
+}

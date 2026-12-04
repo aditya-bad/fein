@@ -1,0 +1,63 @@
+{
+ "lender": "532418_ANDHRABANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 8.39,
+   "unit": "%",
+   "page": 78,
+   "snippet": "h) NPA Ratios: (` in Cr.) 31.03.2016 | Gross NPA to Gross Advances (%) 8.39%",
+   "note": "Standalone (Solo) as on 31.03.2016 from Basel III Pillar III Disclosures Table DF-3(h) (PDF page 78, printed page 75; Table DF-1 on page 66 confirms DF-3 pertains to Andhra Bank Solo). Corroborated identically in audited Standalone Schedule 18 Note 3.9 Sector-wise Advances on page 268 (printed page 265: Total Gross NPAs Rs 11,443.62 crore / Total Advances Rs 136,370.62 crore = 8.39%), Directors' Report page 30 (printed page 27) and page 52 (printed page 49), and MD & CEO's Letter page 6 (printed page 3)."
+  },
+  "nnpa_pct": {
+   "value": 4.61,
+   "unit": "%",
+   "page": 244,
+   "snippet": "1.4.1 Non-Performing Assets (` in crore) | Particulars 2015-16 2014-15 | (i) Net NPA to Net Advances (%) 4.61 2.93",
+   "note": "Standalone audited Schedule 18 - Notes on Accounts, Note 1.4.1 (PDF page 244, printed page 241), as on 31.03.2016 (Net NPAs Rs 6,035.65 crore). Corroborated identically on page 6 (printed page 3), page 30 (printed page 27), page 52 (printed page 49), page 78 (Table DF-3(h), printed page 75), and page 282 (Key Performance Ratios, printed page 279)."
+  },
+  "crar_pct": {
+   "value": 11.58,
+   "unit": "%",
+   "page": 238,
+   "snippet": "1.1. Capital | Particulars 31st March-2016 BASEL \u2013 II BASEL- III | iv) Total Capital ratio (CRAR) (%) 11.86 11.58",
+   "note": "Standalone Basel III Total CRAR (%) as on 31.03.2016 from audited Schedule 18 - Notes on Accounts, Note 1.1 (PDF page 238, printed page 235). Also printed on page 70 (Basel III Pillar III Table DF-2 Solo: Total CRAR 11.58%), page 6, page 30, page 32, and page 282. Standalone Basel II CRAR is also printed on page 238 as 11.86%; Consolidated Basel III CRAR is 11.64% (page 70 and Consolidated Note I.A)."
+  },
+  "tier1_pct": {
+   "value": 8.81,
+   "unit": "%",
+   "page": 70,
+   "snippet": "(e) Capital Adequacy Ratios (solo) | Common Equity Tier I 7.77% | Tier 1 CRAR (%) 8.81% | Total CRAR (%) 11.58%",
+   "note": "Tier-1 CRAR (%) under Basel III (solo/standalone as on 31.03.2016) from Basel III Pillar III Disclosures Table DF-2 (PDF page 70, printed page 67). CET1 ratio is also printed as 7.77% on page 70 and in Schedule 18 Note 1.1 on page 238 (printed page 235). Note: Schedule 18 Note 1.1 (page 238) mislabels the Basel III Additional Tier-1 ratio (1.04%) as 'Tier I capital ratio (%)' and omits the combined Tier-1 total row (7.77% CET1 + 1.04% AT1 = 8.81% Tier-1, plus 2.77% Tier-II = 11.58% Total CRAR); Basel II standalone Tier-I ratio is printed as 8.96% on page 238."
+  },
+  "alm_liab_lt1y": {
+   "value": 119099.44,
+   "unit": "INR crore",
+   "page": 250,
+   "snippet": "Maturity pattern of certain items of Assets & Liabilities as on 31.03.2016 (` in crore) | Deposits: 983.87, 5987.29, 2647.10, 5514.56, 21603.54, 30631.46, 48152.10 | Borrowings: 299.78, 2450.61, 0.00, 0.00, 496.91, 282.26, 49.96",
+   "note": "Standalone Schedule 18 Note 1.6 Asset Liability Management (PDF page 250, printed page 247; also Hindi table on page 249). Sum of Deposits + Borrowings across the 7 buckets maturing within 1 year (in INR crore): Day 1 = 1283.65 (983.87 + 299.78), 2-7 days = 8437.90 (5987.29 + 2450.61), 8-14 days = 2647.10 (2647.10 + 0.00), 15-28 days = 5514.56 (5514.56 + 0.00), 29 days-3 months = 22100.45 (21603.54 + 496.91), Over 3 months & upto 6 months = 30913.72 (30631.46 + 282.26), Over 6 months & upto 1 year = 48202.06 (48152.10 + 49.96). Row subtotals <= 1 year: Deposits = 115519.92, Borrowings = 3579.52; Total = 119099.44 INR crore. Memo row 'Foreign Currency Liabilities' <= 1 year = 997.50 INR crore (buckets: 85.31, 0.78, 3.30, 6.55, 515.69, 293.79, 92.08; total 1298.05) is excluded because total Deposits (174302.40) and Borrowings (9715.59) already match 100% of Balance Sheet Deposits and Borrowings (including Borrowings Outside India of 768.56 crore), so adding Foreign Currency Liabilities would double-count; if mechanically included, the sum would be 120096.94 INR crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 46587.13,
+   "unit": "INR crore",
+   "page": 250,
+   "snippet": "Maturity pattern of certain items of Assets & Liabilities as on 31.03.2016 (` in crore) | Loans / Advances: 306.14, 762.41, 1908.32, 1587.17, 11116.46, 10139.21, 13443.06 | Investments: 18.39, 2342.47, 912.05, 1136.83, 2478.38, 155.41, 280.83",
+   "note": "Standalone Schedule 18 Note 1.6 Asset Liability Management (PDF page 250, printed page 247; also Hindi table on page 249). Sum of Loans/Advances + Investments across the 7 buckets maturing within 1 year (in INR crore): Day 1 = 324.53 (306.14 + 18.39), 2-7 days = 3104.88 (762.41 + 2342.47), 8-14 days = 2820.37 (1908.32 + 912.05), 15-28 days = 2724.00 (1587.17 + 1136.83), 29 days-3 months = 13594.84 (11116.46 + 2478.38), Over 3 months & upto 6 months = 10294.62 (10139.21 + 155.41), Over 6 months & upto 1 year = 13723.89 (13443.06 + 280.83). Row subtotals <= 1 year: Loans/Advances = 39262.77, Investments = 7324.36; Total = 46587.13 INR crore. Memo row 'Foreign Currency Assets' <= 1 year = 2174.17 INR crore (buckets: 281.56, 23.14, 48.96, 145.43, 498.49, 1176.59, 0.00; total 2174.17) is excluded as a foreign-currency memo subset to avoid double-counting with Advances (130787.89) and Gross Investments (54151.85); if mechanically included, the sum would be 48761.30 INR crore."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 219,
+   "snippet": "SCHEDULE - 4 :: BORROWINGS (` in `000) | As on 31.03.2016 | TOTAL SCHEDULE - 4 9715,59,20",
+   "note": "Commercial paper (CP) borrowing amount: not in document. Andhra Bank is a scheduled commercial bank; Schedule 4 - Borrowings on page 219 (printed page 216) breaks down all borrowings (RBI, other banks, other institutions/agencies, subordinated debts, IPDI, Upper Tier II, Infra Bonds, AT1 bonds, Tier-II Basel-III bonds, and borrowings outside India) with no Commercial Paper line item. Commercial Papers are only referenced on the asset/investment side (pages 100, 104, 230, 274). Printed standalone total borrowings as on 31.03.2016: Rs 9715,59,20 thousand (Rs 9,715.59 crore) on page 215 (Standalone Balance Sheet, printed page 212) and page 219 (Schedule 4 - Borrowings, printed page 216), and Rs 9,715.59 crore on page 250 (Note 1.6 ALM table, printed page 247)."
+  },
+  "top20_conc_pct": {
+   "value": 14.8,
+   "unit": "%",
+   "page": 268,
+   "snippet": "3.8.2 Concentration of Advances*: (` in crore) | Total Advances to twenty largest borrowers 20194 | Percentage of Advances to twenty largest borrowers to Total Advances of the bank 14.80",
+   "note": "Top-20 borrowers' share of total advances (14.80%, Rs 20,194 crore as on 31.03.2016) from audited Standalone Schedule 18 Note 3.8.2 (PDF page 268, printed page 265; previous year 11.88% / Rs 17,361 crore). Also printed on the same page 268: Note 3.8.3 Concentration of Exposures \u2014 top-20 borrowers'/customers' share of total exposures = 10.36% (Rs 20,524 crore); Note 3.8.1 Concentration of Deposits \u2014 top-20 depositors' share of total deposits = 10.30% (Rs 17,956 crore)."
+  }
+ },
+ "notes": "All figures are standalone (solo) as at 31 March 2016 for Andhra Bank (BSE 532418) from docs/532418_ANDHRABANK_AR_FY2016.txt. Page numbers in 'page' fields correspond to the '=== PAGE n ===' PDF page markers in the text file (printed report footer page numbers are noted in each field's 'note'). No pages in this file were tagged [OCR]. ALM within-1-year totals sum the 7 buckets up to 'Over 6 months & upto 1 year' from Schedule 18 Note 1.6 (page 250), excluding the memo Foreign Currency Assets/Liabilities rows to avoid double-counting (memo amounts are also stated explicitly in the notes). Commercial paper borrowings are not printed in the document."
+}

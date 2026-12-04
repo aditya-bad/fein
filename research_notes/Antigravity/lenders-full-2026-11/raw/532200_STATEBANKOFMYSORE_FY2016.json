@@ -1,0 +1,63 @@
+{
+ "lender": "532200_STATEBANKOFMYSORE",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 6.56,
+   "unit": "%",
+   "page": 180,
+   "snippet": "i) Gross NPAs to gross advances (%)   6.56%",
+   "note": "Standalone as at 31 March 2016 (State Bank of Mysore has no subsidiaries; see Table DF-1, PDF page 176). PDF page 180 (printed page 177), Basel III Disclosures Table DF-3. Also printed identically as 6.56% on PDF page 13 (printed page 10, Section 2.2 Key Performance Indicators), PDF page 183 (printed page 180, Part A: Gross NPAs Rs. 3,635.56 crore / Gross Advances Rs. 55,417.91 crore = 6.56%), and PDF page 207 (printed page 204, 10-year highlights)."
+  },
+  "nnpa_pct": {
+   "value": 4.18,
+   "unit": "%",
+   "page": 125,
+   "snippet": "(i) ... 4.18   2.16 | Net NPAs to Net Advances (%)",
+   "note": "Standalone as at 31 March 2016. PDF page 125 (printed page 122), Schedule 18 Note 4.1 Non-Performing Assets (2015-16: 4.18%, 2014-15: 2.16%; Net NPAs Rs. 2,257.18 crore). Also printed identically as 4.18% on PDF page 13 (printed page 10), PDF page 180 (printed page 177, Table DF-3), PDF page 183 (printed page 180, Part A: Net NPAs Rs. 2,257.18 crore / Net Advances Rs. 53,954.18 crore = 4.18%), and PDF page 207 (printed page 204)."
+  },
+  "crar_pct": {
+   "value": 12.43,
+   "unit": "%",
+   "page": 118,
+   "snippet": "iv) ... 12.43   11.42 | Total Capital Ratio (CRAR) (%)",
+   "note": "Standalone Basel III Total Capital Ratio (CRAR) as at 31 March 2016. PDF page 118 (printed page 115), Schedule 18 Note 1 Capital (2015-16: 12.43%, 2014-15: 11.42%). Also printed identically as 12.43% on PDF page 44 (printed page 41, Section 8.1.1), PDF page 178 (printed page 175, Table DF-2: Total Capital Rs. 6,724.10 crore / RWA Rs. 54,091.44 crore), PDF page 193 (printed page 190, Table DF-11 row 63), and PDF page 207 (printed page 204). Note: CRAR under Basel II guidelines is printed as 12.93% on PDF page 44 and PDF page 193."
+  },
+  "tier1_pct": {
+   "value": 9.28,
+   "unit": "%",
+   "page": 118,
+   "snippet": "ii) ... Tier 1 capital ratio (%)   9.28   8.36",
+   "note": "Tier-1 capital ratio (%) under Basel III as at 31 March 2016. PDF page 118 (printed page 115), Schedule 18 Note 1 Capital (2015-16: 9.28%, 2014-15: 8.36%). Common Equity Tier 1 (CET1) capital ratio is also printed separately in the same table (row i, PDF page 118) as 9.01% (2014-15: 8.21%), and AT1 is printed as 0.27% on PDF page 44 (9.01% + 0.27% = 9.28%). Tier-1 ratio of 9.28% is also printed on PDF page 178 (Table DF-2: Tier-1 capital Rs. 5,018.31 crore / RWA Rs. 54,091.44 crore) and PDF page 193 (Table DF-11 row 62; Basel II Tier-1 is 8.81%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 20876,
+   "unit": "INR crore",
+   "page": 131,
+   "snippet": "6. ASSET LIABILITY MANAGEMENT | Maturity pattern of certain items of Assets and Liabilities (` in crores) | Deposits: 326 1640 730 1236 1881 2714 4025 6482 ... Total 70569 | Borrowings: 4 1038 0 166 0 331 232 71 ... Total 4295",
+   "note": "Sum of Deposits + Borrowings maturing within 1 year (first 8 buckets: 1 day through Over 6 months and upto 1 year) from Schedule 18 Note 6, PDF page 131 (printed page 128), in INR crore. Bucket breakdown (Deposits + Borrowings = Combined): 1 day: 326 + 4 = 330; 2-7 days: 1640 + 1038 = 2678; 8-14 days: 730 + 0 = 730; 15-30 days: 1236 + 166 = 1402; 31 days to 2 months: 1881 + 0 = 1881; >2m to 3m: 2714 + 331 = 3045; >3m to 6m: 4025 + 232 = 4257; >6m to 1 year: 6482 + 71 = 6553. Subtotals <= 1 year: Deposits = 19,034 INR crore; Borrowings = 1,842 INR crore; Total = 20,876 INR crore. The memo row Foreign Currency Liabilities maturing <= 1 year is 1,369 INR crore (673 + 2 + 1 + 167 + 0 + 336 + 175 + 15) and is excluded to avoid double-counting FC deposits and FC borrowings already captured in Deposits (total 70,569 vs Balance Sheet 70,568.29 cr) and Borrowings (total 4,295 vs Balance Sheet 4,294.75 cr); including it would give 22,245 INR crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 16351,
+   "unit": "INR crore",
+   "page": 131,
+   "snippet": "Loans and advances: 250 640 774 781 2162 3335 1800 3750 ... Total 53954 | Investments: 0 65 84 83 451 350 619 1207 ... Total 20229",
+   "note": "Sum of Loans & Advances + Investments maturing within 1 year (first 8 buckets: 1 day through Over 6 months and upto 1 year) from the same Schedule 18 Note 6 table, PDF page 131 (printed page 128), in INR crore. Bucket breakdown (Loans & Advances + Investments = Combined): 1 day: 250 + 0 = 250; 2-7 days: 640 + 65 = 705; 8-14 days: 774 + 84 = 858; 15-30 days: 781 + 83 = 864; 31 days to 2 months: 2162 + 451 = 2613; >2m to 3m: 3335 + 350 = 3685; >3m to 6m: 1800 + 619 = 2419; >6m to 1 year: 3750 + 1207 = 4957. Subtotals <= 1 year: Loans and advances = 13,492 INR crore; Investments = 2,859 INR crore; Total = 16,351 INR crore. The memo row Foreign Currency Assets maturing <= 1 year is 1,687 INR crore (820 + 7 + 42 + 60 + 9 + 433 + 316 + 0) and is excluded to avoid double-counting FC advances/investments; including it would give 18,038 INR crore. For reference, Basel III Table DF-4(e) (PDF page 184 / printed page 181, assets-only residual contractual maturity breakdown covering all balance sheet assets totaling 82,975.00 cr) reports total asset inflows <= 1 year of 29,018.40 INR crore (6,236.10 + 1,789.77 + 8,641.29 + 6,712.67 + 5,638.57)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 86,
+   "snippet": "SCHEDULE 4 \u2013 BORROWINGS ... Total (I + II)   4294,74,90   5688,34,79",
+   "note": "No Commercial Paper (CP) borrowing amount is printed in Schedule 4 \u2013 Borrowings (PDF page 86 / printed page 83) or anywhere else in the report (commercial banks in India do not issue CP). Total Borrowings as on 31-03-2016 is printed as Rs. 4294,74,90 thousand (Rs. 4,294.75 crore) on PDF page 82 (Balance Sheet, printed page 79) and PDF page 86 (Schedule 4 \u2013 Borrowings, printed page 83; comprising RBI 838,00,00, Other Banks 199,90,80, Other Institutions & Agencies 694,29,11, IPDI Tier I 260,00,00, Subordinated Debt Tier II 1640,00,00, Borrowings outside India 662,55,00), and Rs. 4,294.75 crore on PDF page 195 (Table DF-12). Note: 'Commercial Paper' of Rs. 48,36,04 thousand (Rs. 48.36 crore) printed on PDF page 88 (Schedule 8 \u2013 Investments, printed page 85) is an investment asset held by the Bank, not a borrowing."
+  },
+  "top20_conc_pct": {
+   "value": 20.29,
+   "unit": "%",
+   "page": 157,
+   "snippet": "11.8.3 Concentration of Exposures ... Percentage of Exposures to twenty largest borrowers/customers to Total Exposure of the bank on borrowers/customers   20.29%   22.42%",
+   "note": "Top-20 borrowers/customers' share of Total Exposure as at 31 March 2016: 20.29% (Rs. 11,252.17 crore), from Schedule 18 Note 11.8.3, PDF page 157 (printed page 154). Also printed on the same PDF page 157: Note 11.8.2 Concentration of Advances (top-20 borrowers' share of Total Advances) = 20.23% (Rs. 11,208.67 crore; note the report has a copy-paste typo in the English/Hindi row label under 11.8.2 reading 'Deposits... depositors' while the heading and Kannada text specify Advances); and Note 11.8.1 Concentration of Deposits (top-20 depositors' share of Total Deposits) = 8.06% (Rs. 5,689.21 crore)."
+  }
+ },
+ "notes": "All extracted values are standalone figures as at 31 March 2016 (FY2015-16) from docs/532200_STATEBANKOFMYSORE_AR_FY2016.txt. State Bank of Mysore had no subsidiaries as at 31 March 2016 (Table DF-1, PDF page 176), so standalone statements are the only financial statements. All page numbers in the 'page' fields refer to the '=== PAGE n ===' PDF page markers in the source text file; printed report page numbers are also given in each field's 'note'. None of the extracted pages were tagged [OCR]."
+}

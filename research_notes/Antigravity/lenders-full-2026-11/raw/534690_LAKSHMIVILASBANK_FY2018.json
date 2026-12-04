@@ -1,0 +1,63 @@
+{
+ "lender": "534690_LAKSHMIVILASBANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 9.98,
+   "unit": "%",
+   "page": 68,
+   "snippet": "Gross NPA to gross advances (%)   9.98%",
+   "note": "Standalone as at 31 March 2018 (PDF page 68 / printed report page 63, Basel III Pillar 3 Disclosures - Asset Quality; Gross NPA Rs. 2,69,421.15 lacs = Rs. 2,694.21 crore). Also printed in Schedule 18 Note 5.9 (PDF page 55 / printed p. 50: 'Total (A+B) 27004.53 2694.21 9.98%') and MD&A (PDF page 88 / printed p. 83: 'Gross NPA 9.98% (PY 2.67%)')."
+  },
+  "nnpa_pct": {
+   "value": 5.66,
+   "unit": "%",
+   "page": 40,
+   "snippet": "(i)   Net NPAs to Net Advances (%)   5.66%   1.76%",
+   "note": "Standalone as at 31 March 2018 (PDF page 40 / printed report page 35, Schedule 18 Note 3.4.1 Non-Performing Assets; Net NPA closing balance Rs. 1,457.89 crore). Also printed on PDF page 68 / printed p. 63 (Pillar 3 Asset Quality: 'Net NPAs to Net advances (%) 5.66%') and PDF page 88 / printed p. 83 (MD&A: 'Net NPA 5.66% (PY 1.76%)')."
+  },
+  "crar_pct": {
+   "value": 9.81,
+   "unit": "%",
+   "page": 36,
+   "snippet": "iv) Total Capital Ratio (CRAR) (%)   9.81   10.38",
+   "note": "Basel III standalone CRAR as at 31 March 2018 (PDF page 36 / printed report page 31, Schedule 18 Note 3.1 CAPITAL). Also printed on PDF page 10 (printed p. 5, Directors' Report), PDF pages 62-63 (printed pp. 57-58, Pillar 3 Table DF-2), PDF page 76 (printed p. 71, Pillar 3 Table DF-11), and PDF pages 87-88 (printed pp. 82-83, MD&A)."
+  },
+  "tier1_pct": {
+   "value": 8.05,
+   "unit": "%",
+   "page": 36,
+   "snippet": "i)   Common Equity Tier 1 Capital Ratio (%) - (Basel-III)   8.05   8.75 | ii)   Tier 1 Capital Ratio (%)   8.05   8.75",
+   "note": "Tier-1 Capital Ratio under Basel III is 8.05% (and Common Equity Tier 1 / CET1 ratio is also 8.05%, as Additional Tier 1 capital is NIL), standalone as at 31 March 2018 (PDF page 36 / printed report page 31, Schedule 18 Note 3.1 CAPITAL). Also corroborated on PDF pages 10, 62, 63, 76, and 87."
+  },
+  "alm_liab_lt1y": {
+   "value": 18988.71,
+   "unit": "INR crore",
+   "page": 44,
+   "snippet": "Deposits   359.64   831.86   539.16   943.90   3488.14   3158.11   6323.82   10161.05   934.14   6569.66 33309.48 | Borrowings   0.00   2569.08   500.00   100.00   50.00   00.00   125.00   300.00   50.50   318.20   4012.78",
+   "note": "Sum of Deposits + Borrowings maturing within 1 year from Schedule 18 Note 3.6 'Maturity pattern of certain items of assets and liabilities' (PDF page 44 / printed report page 39, in INR crore). Buckets added (Deposits + Borrowings = bucket total): 1 Day: 359.64 + 0.00 = 359.64; 2 to 7 days: 831.86 + 2569.08 = 3400.94; 8 to 14 days: 539.16 + 500.00 = 1039.16; 15 to 28 days: 943.90 + 100.00 = 1043.90; 29 days to 3 months: 3488.14 + 50.00 = 3538.14; Over 3 months & upto 6 months: 3158.11 + 0.00 = 3158.11; Over 6 months & upto 1 year: 6323.82 + 125.00 = 6448.82. Row subtotals <= 1y: Deposits = 15,644.63 crore, Borrowings = 3,344.08 crore; combined = 18,988.71 crore. Foreign Currency Liabilities (<= 1y: 29.10 + 0.00 + 0.00 + 0.11 + 2.17 + 7.74 + 16.82 = 55.94 crore; row total 104.95 crore) are excluded to avoid double-counting as total Balance Sheet Deposits (33,309.48 crore) and Borrowings (4,012.78 crore) already include foreign currency items; if FC Liabilities were added, total would be 19,044.65 crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 11334.82,
+   "unit": "INR crore",
+   "page": 44,
+   "snippet": "Advances (Net)   246.04   489.99   526.89   2303.97   1814.82   2641.65   1041.43   9909.34   3099.45   3694.63 25768.20 | Investments (Net)   15.93   221.40   0.00   0.00   18.05   53.45   1961.20   566.29   383.80   7547.63   10767.75",
+   "note": "Sum of Advances (Net) + Investments (Net) maturing within 1 year from Schedule 18 Note 3.6 'Maturity pattern of certain items of assets and liabilities' (PDF page 44 / printed report page 39, in INR crore). Buckets added (Advances + Investments = bucket total): 1 Day: 246.04 + 15.93 = 261.97; 2 to 7 days: 489.99 + 221.40 = 711.39; 8 to 14 days: 526.89 + 0.00 = 526.89; 15 to 28 days: 2303.97 + 0.00 = 2303.97; 29 days to 3 months: 1814.82 + 18.05 = 1832.87; Over 3 months & upto 6 months: 2641.65 + 53.45 = 2695.10; Over 6 months & upto 1 year: 1041.43 + 1961.20 = 3002.63. Row subtotals <= 1y: Advances (Net) = 9,064.79 crore, Investments (Net) = 2,270.03 crore; combined = 11,334.82 crore. Foreign Currency Assets (<= 1y: 19.86 + 0.16 + 1.92 + 3.53 + 24.74 + 27.47 + 0.00 = 77.68 crore; printed row total 77.67 crore) are excluded to avoid double-counting against total Balance Sheet Advances (25,768.20 crore) and Investments (10,767.75 crore); if FC Assets were added, total would be 11,412.50 crore. Note: Pillar 3 (PDF page 68 / printed p. 63) separately prints an assets-only 'Residual Contractual maturity breakdown of assets' table (in INR lacs) without liabilities."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "SCHEDULE 4 - BORROWINGS | I. BORROWINGS IN INDIA: 1. Reserve Bank of India 2070,00,00; 2. Other Banks 275,00,00; 3. Other Institutions & Agencies* 1667,78,03; Total 4012,78,03 (` 000's)",
+   "note": "Commercial Paper (CP) borrowing amount is not printed anywhere in the report (not in document). Printed Total Borrowings as at 31 March 2018 = INR 4012,78,03 thousand (INR 4,012.78 crore) on PDF page 25 (Balance Sheet, printed p. 20), PDF page 29 (Schedule 4 - Borrowings, printed p. 24), and PDF page 44 (Note 3.6 ALM table, printed p. 39). The only mention of 'Commercial Paper' in the document is on PDF page 30 (printed p. 25) inside Schedule 8 - Investments (an asset, not a borrowing): 'VI. Others [including Commercial Paper, Mutual Funds, Security Receipt, Units, etc.] 353,74,08' (INR '000s), without a separate CP figure."
+  },
+  "top20_conc_pct": {
+   "value": 12.3,
+   "unit": "%",
+   "page": 54,
+   "snippet": "5.8.2 Concentration of Advances: ($ in crore) | Total Advances to twenty largest borrowers 3,609.81 | Percentage of Advances to twenty largest borrowers to Total Advances of the bank 12.30",
+   "note": "Top-20 borrowers' share of total advances = 12.30% (Rs. 3,609.81 crore) as at 31 March 2018 (PDF page 54 / printed report page 49, Schedule 18 Note 5.8.2). Also printed on the same page: Note 5.8.3 top-20 borrowers/customers' share of total exposures = 13.03% (Rs. 3,986.94 crore), and Note 5.8.1 top-20 depositors' share of total deposits = 17.09% (Rs. 5,692.98 crore)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2018; Lakshmi Vilas Bank has no subsidiaries (PDF page 62 / printed p. 57, Pillar 3 Table DF-1). Page numbers in 'page' refer to the '=== PAGE n ===' markers in docs/534690_LAKSHMIVILASBANK_AR_FY2018.txt, with corresponding printed report page numbers noted in each field's 'note'. None of the extracted financial pages were [OCR]-tagged. In the raw text extraction, the Indian Rupee symbol frequently appears as '$' or '`'."
+}

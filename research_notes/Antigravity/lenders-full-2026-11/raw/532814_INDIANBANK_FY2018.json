@@ -1,0 +1,63 @@
+{
+ "lender": "532814_INDIANBANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 7.37,
+   "unit": "%",
+   "page": 230,
+   "snippet": "10.10 Sector-wise Advances ... Percentage of Gross NPAs to Total Advances in that sector ... Total (A+B) 162725.58 11990.13 7.37",
+   "note": "Standalone as at 31 March 2018 (PDF page 230 / printed page 223, Schedule 18 Note 10.10). Also printed verbatim as 'Gross NPAs to gross advances 7.37%' under Solo-Global in Basel III Pillar 3 Disclosures (PDF page 312 / printed page 305), in Directors' Report (PDF page 22 / printed page 15), and Performance Highlights (PDF page 6)."
+  },
+  "nnpa_pct": {
+   "value": 3.81,
+   "unit": "%",
+   "page": 190,
+   "snippet": "4.1. 1 Non-Performing Assets ... (I) Net NPAs to Net Advances (%) 3.81 4.39",
+   "note": "Standalone as at 31 March 2018 (2017-18 column = 3.81%, 2016-17 = 4.39%; PDF page 190 / printed page 183, Schedule 18 Note 4.1.1). Also printed on PDF page 6 (Performance Highlights), PDF page 22 / printed page 15 (Directors' Report), and PDF page 312 / printed page 305 (Pillar 3 Solo-Global: 'Net NPAs to net advances 3.81%')."
+  },
+  "crar_pct": {
+   "value": 12.55,
+   "unit": "%",
+   "page": 180,
+   "snippet": "SCHEDULE 18 - NOTES ON ACCOUNTS 1. CAPITAL ... iv) Total Capital ratio (CRAR) (%) 12.55 13.64",
+   "note": "Standalone Basel III Total Capital ratio (CRAR) as at 31 March 2018 (31.03.2017: 13.64%; PDF page 180 / printed page 173, Schedule 18 Note 1). Also printed on PDF page 6, PDF page 24 / printed page 17 (Directors' Report), and PDF page 300 / printed page 293 (Pillar 3 Solo-Global: 12.55%; Consolidated: 12.76%)."
+  },
+  "tier1_pct": {
+   "value": 11.33,
+   "unit": "%",
+   "page": 180,
+   "snippet": "ii) Tier I Capital ratio (%) 11.33 12.20",
+   "note": "Tier-1 Capital ratio (Basel III, standalone) as at 31 March 2018 (31.03.2017: 12.20%; PDF page 180 / printed page 173, Schedule 18 Note 1). Common Equity Tier 1 (CET1) capital ratio is also printed separately in the same table as 11.00% (31.03.2017: 11.82%). Also confirmed on PDF page 24 / printed page 17 and PDF page 300 / printed page 293 (Solo-Global Tier 1: 11.33%, CET1: 11.00%; Consolidated Tier 1: 11.54%, CET1: 11.22%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 119482.79,
+   "unit": "INR crore",
+   "page": 196,
+   "snippet": "6. Asset Liability Management - Maturity Pattern of certain items of Assets and Liabilities (Amount in ` crore): Deposits 1235.82 3906.27 3809.82 5538.76 13633.39 12753.49 19262.39 41682.70 ... Total 208294.22; Borrowings 76.28 9146.58 4500.00 2565.19 257.48 149.79 0.00 964.83 ... Total 19760.17",
+   "note": "Sum of Deposits + Borrowings across the 8 buckets maturing up to 1 year (PDF page 196 / printed page 189, Schedule 18 Note 6, in INR crore): Deposits <=1y = 101,822.64 (1d: 1,235.82 + 2-7d: 3,906.27 + 8-14d: 3,809.82 + 15-30d: 5,538.76 + 31d-2m: 13,633.39 + >2m-3m: 12,753.49 + >3m-6m: 19,262.39 + >6m-1y: 41,682.70) + Borrowings <=1y = 17,660.15 (1d: 76.28 + 2-7d: 9,146.58 + 8-14d: 4,500.00 + 15-30d: 2,565.19 + 31d-2m: 257.48 + >2m-3m: 149.79 + >3m-6m: 0.00 + >6m-1y: 964.83) = 119,482.79 INR crore. Combined bucket totals (INR crore): 1 day: 1,312.10; 2-7 days: 13,052.85; 8-14 days: 8,309.82; 15-30 days: 8,103.95; 31 days-2 months: 13,890.87; Over 2-3 months: 12,903.28; Over 3-6 months: 19,262.39; Over 6 months-1 year: 42,647.53. Foreign Currency Liabilities (<=1y memo sum: 5,909.93 INR crore; total: 8,988.69 INR crore) are excluded from the sum because Deposits (208,294.22 cr) and Borrowings (19,760.17 cr) already match full global Balance Sheet Schedules 3 and 4."
+  },
+  "alm_assets_lt1y": {
+   "value": 104984.44,
+   "unit": "INR crore",
+   "page": 196,
+   "snippet": "Advances 1640.27 2177.36 7747.27 6291.78 10050.54 8696.23 12875.33 25232.65 ... Total 156568.93; Investments* 8907.35 1295.74 2079.47 1741.32 1609.83 1621.02 3497.80 9520.48 ... Total 71157.76 (*Excludes 50% of listed equities of R 240.01 Crore)",
+   "note": "Sum of Advances + Investments* across the 8 buckets maturing up to 1 year (PDF page 196 / printed page 189, Schedule 18 Note 6, in INR crore): Advances <=1y = 74,711.43 (1d: 1,640.27 + 2-7d: 2,177.36 + 8-14d: 7,747.27 + 15-30d: 6,291.78 + 31d-2m: 10,050.54 + >2m-3m: 8,696.23 + >3m-6m: 12,875.33 + >6m-1y: 25,232.65) + Investments* <=1y = 30,273.01 (1d: 8,907.35 + 2-7d: 1,295.74 + 8-14d: 2,079.47 + 15-30d: 1,741.32 + 31d-2m: 1,609.83 + >2m-3m: 1,621.02 + >3m-6m: 3,497.80 + >6m-1y: 9,520.48) = 104,984.44 INR crore. Combined bucket totals (INR crore): 1 day: 10,547.62; 2-7 days: 3,473.10; 8-14 days: 9,826.74; 15-30 days: 8,033.10; 31 days-2 months: 11,660.37; Over 2-3 months: 10,317.25; Over 3-6 months: 16,373.13; Over 6 months-1 year: 34,753.13. Investments* excludes 50% of listed equities (INR 240.01 crore). Foreign Currency Assets (<=1y memo sum: 9,422.87 INR crore; total: 11,416.12 INR crore) are excluded to avoid double-counting global Advances (156,568.93 cr) and Investments* (71,157.76 cr). Identical bucket values (in INR million) appear on PDF page 312 / printed page 305."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "SCHEDULE 4 - BORROWINGS (` in Thousands) ... TOTAL (I+II) 19760 17 07 [PDF p. 163]; Commercial paper borrowings: not in document",
+   "note": "Commercial paper (CP) borrowings are not printed in the document (Indian scheduled commercial banks do not report CP under borrowings). Printed standalone Total Borrowings as at 31 March 2018 = INR 19,760,17,07 thousand (INR 19,760.17 crore) on PDF page 159 / printed page 152 (Balance Sheet) and PDF page 163 / printed page 156 (Schedule 4 - Borrowings: RBI 15000 00 00, Other Banks 1 52, Other Institutions & Agencies 3801 24 22 [incl. Tier II subordinated debt 1600 00 00 and Tier I PDI 500 00 00], Borrowings outside India 958 91 33); also printed as INR 19,760.17 crore on PDF page 196 / printed page 189 (ALM table) and INR 197,601.70 million on PDF page 336 / printed page 329 (DF-12). The only mentions of Commercial Papers in the report are on the Assets side under Investments (valuation policy on PDF page 172 / printed page 165, and aggregated with Mutual Funds etc. as 'Others (Commercial Papers, Mutual Funds etc.) 5412.64' INR million under Investments in DF-12 on PDF pages 336 & 340)."
+  },
+  "top20_conc_pct": {
+   "value": 15.63,
+   "unit": "%",
+   "page": 228,
+   "snippet": "10.9.2 Concentration of Advances (Amount in ` crore) ... Total Advances to twenty largest borrowers 25428.47 ... Percentage of Advances of twenty largest borrowers to total Advances of the Bank 15.63% 15.89%",
+   "note": "Top-20 borrowers' share of total advances (standalone) as at 31 March 2018 (PDF page 228 / printed page 221, Schedule 18 Note 10.9.2). On the same page, the Bank also prints: (1) Note 10.9.3 Concentration of Exposures \u2014 top-20 borrowers/customers' share of total exposures = 13.52% (INR 31,947.45 crore; FY2017: 12.87%); and (2) Note 10.9.1 Concentration of Deposits \u2014 top-20 depositors' share of total deposits (domestic only) = 10.09% (INR 20,407.94 crore; FY2017: 6.44%)."
+  }
+ },
+ "notes": "All extracted figures are standalone Indian Bank figures as at 31 March 2018 from docs/532814_INDIANBANK_AR_FY2018.txt. Page numbers in 'page' correspond to the '=== PAGE n ===' markers in the text file; corresponding printed annual report page numbers (offset by 7 pages in the financial statements section) are noted in each field's 'note'. None of the cited pages are OCR-tagged."
+}

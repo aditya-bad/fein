@@ -1,0 +1,63 @@
+{
+ "lender": "540065_RBLBANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 0.98,
+   "unit": "%",
+   "page": 76,
+   "snippet": "Gross NPAs to gross advances 0.98%",
+   "note": "Standalone as at 31 March 2016 (RBL Bank has no subsidiaries). Printed in Basel III Disclosures Section III(c) Asset Quality on Page 76 (printed page 146); also confirmed as 0.98% in Schedule 18 Note 25(v) Sector Wise Advances on Page 67 (Gross NPAs INR 208.05 crore / Total Advances INR 21,316.18 crore), Directors' Report on Page 30, and MD&A on Page 26."
+  },
+  "nnpa_pct": {
+   "value": 0.59,
+   "unit": "%",
+   "page": 62,
+   "snippet": "(i) Net NPAs to Net Advances (%) 0.59% 0.27%",
+   "note": "Standalone as at 31 March 2016 (FY2015-16: 0.59%; FY2014-15: 0.27%). Printed in Schedule 18 Note 11(i) Asset Quality on Page 62 (printed page 119); also confirmed as 0.59% in Basel III Disclosures on Page 76, Directors' Report on Page 30, and MD&A on Page 26."
+  },
+  "crar_pct": {
+   "value": 12.94,
+   "unit": "%",
+   "page": 59,
+   "snippet": "iv) Total capital ratio (CRAR) (%) 12.94% 13.13%",
+   "note": "Standalone Basel III Total Capital Ratio (CRAR) as at 31 March 2016 (FY2015-16: 12.94%; FY2014-15: 13.13%). Printed in Schedule 18 Note 7(a) Capital Adequacy on Page 59 (printed page 112); also confirmed on Pages 27, 30, 71, 72, and 83."
+  },
+  "tier1_pct": {
+   "value": 11.1,
+   "unit": "%",
+   "page": 59,
+   "snippet": "i) Common Equity Tier 1 capital ratio (%) 11.10% 12.74% | ii) Tier I capital ratio (%) 11.10% 12.74%",
+   "note": "Both Tier I capital ratio and Common Equity Tier 1 (CET1) capital ratio are printed as 11.10% as at 31 March 2016 under Basel III (Additional Tier 1 capital is NIL). Printed in Schedule 18 Note 7(a) Capital Adequacy on Page 59 (printed page 112); also confirmed on Pages 27, 71, 72, and 83."
+  },
+  "alm_liab_lt1y": {
+   "value": 24998.23,
+   "unit": "INR crore",
+   "page": 64,
+   "snippet": "14. Maturity Pattern: Maturity pattern of certain items of assets and liabilities is given below: (v in crore) As at March 31, 2016 ... 1 day ... Over 6 months to 1 year",
+   "note": "Sum of all liability items (Deposits INR + Borrowings INR + Foreign currency Liabilities) across the 7 buckets maturing within 1 year in Schedule 18 Note 14 (Page 64, printed page 123; INR crore). Bucket totals (Deposits INR + Borrowings INR + FC Liabilities): 1 day = 155.34 (142.00 + 6.79 + 6.55); 2 to 7 days = 4,250.92 (1,097.04 + 3,136.53 + 17.35); 8 to 14 days = 2,694.36 (886.19 + 1,800.00 + 8.17); 15 to 28 days = 1,318.25 (1,299.18 + 0.00 + 19.07); 29 days to 3 months = 7,903.51 (7,258.36 + 545.00 + 100.15); Over 3 months to 6 months = 4,064.43 (2,703.30 + 743.26 + 617.87); Over 6 months to 1 year = 4,611.42 (3,593.95 + 555.45 + 462.02). Column subtotals <=1y: Deposits (INR) 16,980.02 + Borrowings (INR) 6,787.03 + Foreign currency Liabilities 1,231.18 = 24,998.23 INR crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 23041.4,
+   "unit": "INR crore",
+   "page": 64,
+   "snippet": "14. Maturity Pattern: Maturity pattern of certain items of assets and liabilities is given below: (v in crore) As at March 31, 2016 ... 1 day ... Over 6 months to 1 year",
+   "note": "From the same Schedule 18 Note 14 Maturity Pattern table (Page 64, printed page 123; INR crore). Sum of all asset items (Loans & Advances INR + Investments INR + Foreign currency Assets) across the 7 buckets maturing within 1 year. Bucket totals (Loans & Advances INR + Investments INR + FC Assets): 1 day = 4,866.19 (212.28 + 4,443.33 + 210.58); 2 to 7 days = 682.24 (305.82 + 325.88 + 50.54); 8 to 14 days = 944.22 (560.81 + 348.93 + 34.48); 15 to 28 days = 1,074.24 (476.81 + 544.86 + 52.57); 29 days to 3 months = 5,405.33 (2,318.65 + 2,876.82 + 209.86); Over 3 months to 6 months = 2,700.08 (1,624.32 + 965.58 + 110.18); Over 6 months to 1 year = 7,369.10 (5,259.63 + 1,530.23 + 579.24). Column subtotals <=1y: Loans & Advances (INR) 10,758.32 + Investments (INR) 11,035.63 + Foreign currency Assets 1,247.45 = 23,041.40 INR crore. (For reference, the separate asset-only Basel III Pillar 3 table on Page 75 includes Cash/RBI balances and Other/Fixed assets and sums to INR 244,891.97 million = INR 24,489.20 crore <=1y.)"
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 49,
+   "snippet": "SCHEDULE 4 - BORROWINGS (v in '000s) ... Total (1 + 2) 105,362,239 69,626,975",
+   "note": "Commercial paper as a borrowing liability is not in document (scheduled commercial banks in India do not issue commercial paper). Total Borrowings as at 31 March 2016 are printed as INR 105,362,239 thousand (INR 10,536.22 crore) on Balance Sheet Page 47 (printed page 88) and Schedule 4 - Borrowings Page 49 (printed page 92), comprising Borrowings in India: RBI (34,170,000), Other Banks (16,550,244), Other Institutions and Agencies (43,409,754), Subordinated debt (4,000,000), and Borrowings outside India (7,232,241), with no CP line item. Note: Schedule 8 - Investments on Page 50 reports 'Commercial paper & Certificates of deposit' of INR 9,833,729 thousand as an investment asset held by the Bank, not a borrowing."
+  },
+  "top20_conc_pct": {
+   "value": 14.0,
+   "unit": "%",
+   "page": 66,
+   "snippet": "Percentage of Advances to twenty largest borrowers to Total Advances 14.00% 13.65%",
+   "note": "Top-20 borrowers' share of Total Advances is printed as 14.00% (INR 4,635.29 crore, excluding 100% cash-backed exposures) in Schedule 18 Note 25(ii) on Page 66 (printed page 127). On the same Page 66, the Bank also prints: (a) Top-20 borrowers/customers' share of Total Exposure = 13.42% (INR 5,003.69 crore; Note 25(iii)), and (b) Top-20 depositors' share of Total Deposits = 22.88% (INR 5,572.13 crore; Note 25(i))."
+  }
+ },
+ "notes": "Standalone figures as at 31 March 2016 from RBL Bank Limited 73rd Annual Report 2015-16 (docs/540065_RBLBANK_AR_FY2016.txt). Per Page 71 (Basel III Disclosures Section I), the Bank has no subsidiaries or associates, so only standalone financial statements exist. Page numbers refer to the '=== PAGE n ===' markers in the text file; none of the cited financial statement or Basel III pages are tagged [OCR]. In the source text, the Indian Rupee symbol (\u20b9) is rendered as 'v' due to PDF font encoding."
+}

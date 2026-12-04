@@ -1,0 +1,63 @@
+{
+ "lender": "533519_LTFINANCE",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.05,
+   "unit": "%",
+   "page": 15,
+   "snippet": "Gross non-performing assets (GNPAs) decreased marginally from 3.08% to 3.05% (on 150 days-past-due basis).",
+   "note": "Consolidated (lending business), on 150 days-past-due basis, from Chairman's Message (PDF page 15 / printed p. 14); also shown as 3.05% (150 days) on PDF page 17 / printed p. 16. Standalone L&T Finance Holdings Ltd is a non-operating NBFC-CIC with nil ('-') Gross NPAs (Note 24.15 item 6, PDF page 135 / printed p. 134) and no standalone GNPA % printed."
+  },
+  "nnpa_pct": {
+   "value": 2.05,
+   "unit": "%",
+   "page": 15,
+   "snippet": "Net NPAs decreased from 2.10% to 2.05%, while provision coverage ratio also improved marginally from 33% to 34%.",
+   "note": "Consolidated (lending business), on 150 days-past-due basis, from Chairman's Message (PDF page 15 / printed p. 14). Standalone L&T Finance Holdings Ltd is a non-operating NBFC-CIC with nil ('-') Net NPAs (Note 24.15 item 6, PDF page 135 / printed p. 134) and no standalone NNPA % printed."
+  },
+  "crar_pct": {
+   "value": 86.1,
+   "unit": "%",
+   "page": 131,
+   "snippet": "1) Capital Risk Adequacy Ratio : Items 2015-16 2014-15 i) CRAR (%) 86.10% 87.97%",
+   "note": "Standalone NBFC-ND-SI CRAR as at 31 March 2016 from Note 24.14(1) (PDF page 131 / printed p. 130); comprises Tier I 65.42% + Tier II 20.68%. Note 24.17(iii) (PDF page 136 / printed p. 135) also reports CIC Compliance Capital Adequacy Ratio [Adjusted Net Worth/Risk Weighted Assets] of 65.42% (excluding Tier II capital). No consolidated CRAR is printed."
+  },
+  "tier1_pct": {
+   "value": 65.42,
+   "unit": "%",
+   "page": 131,
+   "snippet": "Items 2015-16 2014-15 ii) CRAR \u2013 Tier I Capital (%) 65.42% 63.49%",
+   "note": "Standalone Tier-1 capital ratio (printed as 'CRAR \u2013 Tier I Capital (%)', not CET1) from Note 24.14(1) (PDF page 131 / printed p. 130); equals CIC Capital Adequacy Ratio [Adjusted Net Worth/Risk Weighted Assets] of 65.42% in Note 24.17(iii) (PDF page 136 / printed p. 135). No consolidated Tier-1 % is printed."
+  },
+  "alm_liab_lt1y": {
+   "value": 60491.59,
+   "unit": "INR Lakhs",
+   "page": 132,
+   "snippet": "Liabilities: Borrowings from banks 491.59 - - - - - - - 491.59; Market Borrowings 11,500.00 30,500.00 18,000.00 - - - - - 60,000.00",
+   "note": "Standalone ALM table (Note 24.14(3), 'Maturity pattern of certain items of assets and liabilities (` in Lakhs)', As at March 31, 2016, PDF page 132 / printed p. 131). Bucket totals added (INR Lakhs): 1 day to 30/31 days = 11,991.59 (491.59 + 11,500.00); Over 1m to 2m = 30,500.00; Over 2m upto 3m = 18,000.00; Over 3m to 6m = 0; Over 6m to 1y = 0. Total liabilities maturing <= 1 year = 11,991.59 + 30,500.00 + 18,000.00 = 60,491.59 INR Lakhs (Market Borrowings at face value 60,000.00 vs net carrying value 59,267.58 on Balance Sheet). No consolidated ALM table is printed."
+  },
+  "alm_assets_lt1y": {
+   "value": 80015.28,
+   "unit": "INR Lakhs",
+   "page": 132,
+   "snippet": "Assets: Advances 5.00 658.80 1,058.15 2,596.00 24,764.61 320.00 - - 29,402.56; Investments 50,432.72 - - - 500.00 - - 506,168.39 557,101.11",
+   "note": "Standalone ALM table (Note 24.14(3), 'Maturity pattern of certain items of assets and liabilities (` in Lakhs)', As at March 31, 2016, PDF page 132 / printed p. 131). Bucket totals added (INR Lakhs): 1 day to 30/31 days = 50,437.72 (5.00 + 50,432.72); Over 1m to 2m = 658.80; Over 2m upto 3m = 1,058.15; Over 3m to 6m = 2,596.00; Over 6m to 1y = 25,264.61 (24,764.61 + 500.00). Total assets maturing <= 1 year = 50,437.72 + 658.80 + 1,058.15 + 2,596.00 + 25,264.61 = 80,015.28 INR Lakhs (Advances <=1y: 29,082.56 + Investments <=1y: 50,932.72). No consolidated ALM table is printed."
+  },
+  "cp_share_pct": {
+   "value": 99.18,
+   "unit": "%",
+   "page": 114,
+   "snippet": "7 Short term borrowings (` in Lakhs) As at March 31, 2016 ... Commercial Papers Face Value 60,000.00 Less : Unexpired discount 732.42 59,267.58 Cash Credit 491.59 Total short term borrowings 59,759.17",
+   "note": "Standalone basis (computed from printed carrying amounts net of unexpired discount): Commercial Papers = 59,267.58 INR Lakhs (Note 7, PDF page 114 / printed p. 113; also Note 24.15 item 1(e), PDF page 133 / printed p. 132); Total Borrowings = 59,759.17 INR Lakhs (Standalone Balance Sheet, PDF page 103 / printed p. 102, and Note 7, PDF page 114 / printed p. 113; nil long-term borrowings or current maturities of long-term borrowings). Ratio = 59,267.58 / 59,759.17 = 99.1774% (~99.18%). Face-value basis (ALM table, page 132): 60,000.00 / 60,491.59 = 99.19%. For reference, Consolidated basis: Commercial Papers net of unexpired discounting charge = 603,342.20 INR Lakhs (Face Value 617,400.00 less 14,057.80, Note 8, PDF page 169 / printed p. 168); Consolidated Total Borrowings = 5,161,565.80 INR Lakhs (Long-term 3,703,112.74 + Short-term 669,552.90 + Current maturities of long-term 788,900.16, Consolidated Balance Sheet, PDF page 141 / printed p. 140), giving 11.69%."
+  },
+  "top20_conc_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Not printed in the document. L&T Finance Holdings Ltd is a non-deposit taking NBFC-CIC ('The Company has not accepted any deposits from the public since inception', PDF page 49 / printed p. 48). Neither standalone RBI disclosures (Notes 24.14-24.17, PDF pages 131-136) nor consolidated financial statements print a top-20 borrowers' share of advances/exposure or top-20 depositors' share of deposits."
+  }
+ },
+ "notes": "Entity is L&T Finance Holdings Limited (BSE: 533519), a registered non-operating Core Investment Company (NBFC-CIC) that conducts lending through wholly-owned subsidiaries (L&T Finance Ltd., L&T Infrastructure Finance Company Ltd., L&T FinCorp Ltd., Family Credit Ltd., L&T Housing Finance Ltd., L&T Infra Debt Fund Ltd.). Page numbers in 'page' correspond to the '=== PAGE n ===' PDF page markers in docs/533519_LTFINANCE_AR_FY2016.txt (printed report page numbers are generally n-1 because PDF page 1 is the stock exchange cover letter). No pages are tagged [OCR]. Standalone figures are reported wherever printed (crar_pct, tier1_pct, alm_liab_lt1y, alm_assets_lt1y, cp_share_pct); consolidated figures are reported for gnpa_pct and nnpa_pct because standalone GNPA/NNPA percentages are not printed (standalone NPAs are nil)."
+}

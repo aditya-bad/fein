@@ -1,0 +1,63 @@
+{
+ "lender": "532814_INDIANBANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 6.66,
+   "unit": "%",
+   "page": 199,
+   "snippet": "8.14 Sector-wise Advances ... Total (A+B)   132632.14   8827.04   6.66   128831.69   5670.44   4.40",
+   "note": "Standalone Gross NPAs to Gross Advances as at 31.03.2016 from Schedule 18 - Notes on Accounts, Note 8.14 (PDF page 199, printed page 193; Gross NPAs INR 8,827.04 crore / Total Advances INR 132,632.14 crore = 6.66%). Also explicitly printed verbatim as 'Gross NPAs to gross advances   6.66%' in Basel III Pillar 3 Disclosures (Solo-Global) on PDF page 303 (printed page 297), in Directors' Report on PDF page 21 (printed page 15), and in Performance Highlights on PDF page 5."
+  },
+  "nnpa_pct": {
+   "value": 4.2,
+   "unit": "%",
+   "page": 179,
+   "snippet": "4.1. 1 Non-Performing Assets ... (I) Net NPAs to Net Advances (%)   4.20   2.50",
+   "note": "Standalone Net NPAs to Net Advances as at 31.03.2016 (printed as 4.20%) from Schedule 18 - Notes on Accounts, Note 4.1.1 (PDF page 179, printed page 173). Also confirmed on PDF page 303 (Pillar 3 Solo-Global, printed page 297: 'Net NPAs to net advances   4.20%'), Directors' Report on PDF page 21 (printed page 15), and Performance Highlights on PDF page 5."
+  },
+  "crar_pct": {
+   "value": 13.2,
+   "unit": "%",
+   "page": 169,
+   "snippet": "1. CAPITAL ... ii)   CRAR (%)   Basel II   13.67   13.24   Basel III   13.20   12.86",
+   "note": "Standalone CRAR under Basel III (printed as 13.20%) as at 31.03.2016 from Schedule 18 - Notes on Accounts, Note 1 (PDF page 169, printed page 163). Basel II CRAR is also printed as 13.67%. Confirmed in Directors' Report on PDF page 23 (printed page 17), Basel III Pillar 3 Table DF-2 (Solo-Global) on PDF page 291 (printed page 285), and Performance Highlights on PDF page 5."
+  },
+  "tier1_pct": {
+   "value": 12.08,
+   "unit": "%",
+   "page": 169,
+   "snippet": "1. CAPITAL ... i)   Common Equity Tier 1 capital ratio (%)   11.68   10.61 ... iii)   CRAR - Tier I Capital (%)   Basel II   12.29   10.72   Basel III   12.08   10.61",
+   "note": "Tier-1 Capital ratio (CRAR - Tier I Capital under Basel III = 12.08%) as at 31.03.2016, standalone, from Schedule 18 - Notes on Accounts, Note 1 (PDF page 169, printed page 163). Common Equity Tier 1 (CET1) ratio is also separately printed as 11.68% (Basel III), and Basel II Tier-I CRAR is printed as 12.29%. Confirmed on PDF page 23 (Directors' Report, printed page 17) and PDF page 291 (Pillar 3 Table DF-2 Solo-Global, printed page 285)."
+  },
+  "alm_liab_lt1y": {
+   "value": 62219.0,
+   "unit": "INR crore",
+   "page": 187,
+   "snippet": "6. Asset Liability Management - Maturity Pattern of certain items of Assets and Liabilities ... (Amount in ` crore) ... Deposits   999.33 2209.04 2070.09 1990.50   7232.30   8117.29   17938.78   19652.43 ... 178285.84 | Borrowings   21.35   0.00   0.00   0.00   145.76   212.02   506.85   1123.26 ... 3509.32",
+   "note": "Standalone liabilities (Deposits + Borrowings) maturing within 1 year as at 31.03.2016 from Schedule 18 - Notes on Accounts, Note 6 (PDF page 187, printed page 181; cross-checked with Hindi table on PDF page 186). Unit: INR crore. Bucket totals added (<= 1 year): Deposits = 999.33 (1 day) + 2209.04 (2-7 days) + 2070.09 (8-14 days) + 1990.50 (15 to 30 days) + 7232.30 (31 days to 2 months) + 8117.29 (Over 2 to 3 months) + 17938.78 (Over 3 months to 6 months) + 19652.43 (Over 6 months to 1 year) = 60209.76 INR crore; Borrowings = 21.35 (1 day) + 0.00 (2-7 days) + 0.00 (8-14 days) + 0.00 (15 to 30 days) + 145.76 (31 days to 2 months) + 212.02 (Over 2 to 3 months) + 506.85 (Over 3 months to 6 months) + 1123.26 (Over 6 months to 1 year) = 2009.24 INR crore. Combined per-bucket liability totals (INR crore): 1 day = 1020.68, 2-7 days = 2209.04, 8-14 days = 2070.09, 15-30 days = 1990.50, 31 days-2 months = 7378.06, Over 2-3 months = 8329.31, Over 3-6 months = 18445.63, Over 6 months-1 year = 20775.69; Sum = 62219.00 INR crore. Foreign Currency Liabilities are shown under 'of which' (already included in Deposits/Borrowings) and are not double-counted."
+  },
+  "alm_assets_lt1y": {
+   "value": 78987.13,
+   "unit": "INR crore",
+   "page": 187,
+   "snippet": "Investments*   4024.04 1941.23   990.08   969.13   1586.51   2194.38   3530.13   5125.57 ... 54539.10 | Advances   1446.24 1590.39 7143.69 4785.52   7083.04   7409.41   9405.54   19762.23 ... 129049.08",
+   "note": "Standalone assets (Investments* + Advances) maturing within 1 year as at 31.03.2016 from Schedule 18 - Notes on Accounts, Note 6 (PDF page 187, printed page 181; cross-checked with Hindi table on PDF page 186 and Pillar 3 Table DF-3(e) on PDF page 303). Unit: INR crore. Bucket totals added (<= 1 year): Investments* = 4024.04 (1 day) + 1941.23 (2-7 days) + 990.08 (8-14 days) + 969.13 (15 to 30 days) + 1586.51 (31 days to 2 months) + 2194.38 (Over 2 to 3 months) + 3530.13 (Over 3 months to 6 months) + 5125.57 (Over 6 months to 1 year) = 20361.07 INR crore; Advances = 1446.24 (1 day) + 1590.39 (2-7 days) + 7143.69 (8-14 days) + 4785.52 (15 to 30 days) + 7083.04 (31 days to 2 months) + 7409.41 (Over 2 to 3 months) + 9405.54 (Over 3 months to 6 months) + 19762.23 (Over 6 months to 1 year) = 58626.06 INR crore. Combined per-bucket asset totals (INR crore): 1 day = 5470.28, 2-7 days = 3531.62, 8-14 days = 8133.77, 15-30 days = 5754.65, 31 days-2 months = 8669.55, Over 2-3 months = 9603.79, Over 3-6 months = 12935.67, Over 6 months-1 year = 24887.80; Sum = 78987.13 INR crore. Footnote: '*Includes Repo(LAF) securities of R 3942.59 crore, Reverse Repo(LAF) securities of R 2288.00 crore and excludes 50% of listed equities of R 409.56 crore'. Foreign Currency Assets are shown under 'of which' (already included in Investments/Advances) and are not double-counted."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "SCHEDULE 4 - BORROWINGS (` in Thousands) ... I. BORROWINGS IN INDIA ... TOTAL 1500 10 29 | II. BORROWINGS OUTSIDE INDIA ** 2009 21 36 | TOTAL (I+II) 3509 31 65",
+   "note": "Commercial paper (CP) borrowing amount is not in document: no CP borrowings are reported in Schedule 4 (Borrowings) or Notes on Accounts (the only mentions of Commercial Papers in the report relate to the Bank's Investments on the asset side, e.g., accounting policy on PDF page 161 and DF-12 Investments 'Others (Commercial Papers, Mutual Funds etc.)' INR 27,701.64 million on PDF pages 327 & 331). Printed Standalone Total Borrowings as at 31.03.2016: INR 3509 31 65 thousand (INR 3,509.32 crore) on PDF page 148 (Balance Sheet, printed page 142) and PDF page 152 (Schedule 4 - Borrowings, printed page 146; also INR 3,509.32 crore in ALM table on PDF page 187 and INR 35,093.16 million in DF-12 on PDF page 329). Schedule 4 breakdown: Borrowings in India INR 1,500.10 crore (RBI: 0; Other Banks: INR 0.01 crore; Other Institutions & Agencies: INR 1,500.09 crore, including INR 1,000.00 crore Tier II Subordinated debt and INR 500.00 crore Tier I Perpetual Debt Instrument) and Borrowings outside India INR 2,009.21 crore."
+  },
+  "top20_conc_pct": {
+   "value": 15.48,
+   "unit": "%",
+   "page": 199,
+   "snippet": "8.13.2 Concentration of Advances ... Total Advances to twenty largest borrowers   20529.84   17045.61 | Percentage of Advances of twenty largest borrowers to total Advances of the Bank   15.48%   11.80%",
+   "note": "Top-20 borrowers' share of total advances (standalone) as at 31.03.2016 from Schedule 18 - Notes on Accounts, Note 8.13.2 (PDF page 199, printed page 193; Total Advances to twenty largest borrowers = INR 20,529.84 crore). On the same page (Note 8.13), the report also prints: (a) Note 8.13.3 Concentration of Exposures: Percentage of Exposures of twenty largest borrowers/customers to Total Exposures = 13.18% (INR 25,524.58 crore); and (b) Note 8.13.1 Concentration of Deposits: Percentage of Deposits of twenty largest depositors (domestic only) to total Deposits of the Bank = 6.10% (INR 10,536.60 crore)."
+  }
+ },
+ "notes": "All figures extracted are standalone (Indian Bank) as at 31 March 2016 from docs/532814_INDIANBANK_AR_FY2016.txt. Page numbers in 'page' refer to the '=== PAGE n ===' markers in the text file (PDF page numbers); corresponding printed report page numbers are noted in each field's note (offset is +6 across the financial statements). None of the pages used for extraction were tagged [OCR]; all numbers were cross-checked across Schedules, Notes on Accounts, Hindi mirror tables, and Basel III Pillar 3 Disclosures."
+}

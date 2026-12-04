@@ -1,0 +1,63 @@
+{
+ "lender": "532636_IIFLFINANCE",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 1.44,
+   "unit": "%",
+   "page": 74,
+   "snippet": "Gross NPA and Net NPA ratios were at 1.44% and 0.54%, respectively, for the financial year ended March 31, 2016. Against gross NPA of ` 2,554 million, specific provisions stand at ` 1,591 million.",
+   "note": "Consolidated NBFC/financing business (India Infoline Finance Ltd., consolidated with its HFC subsidiary India Infoline Housing Finance Ltd.); IIFL Holdings Ltd. standalone was a non-NBFC holding company (not registered u/s 45-IA of the RBI Act, 1934, PDF page 102) with no standalone NPA ratio printed. Also printed as 1.44% on PDF page 24 (report p. 21) and PDF page 73 (report p. 70: 'Gross Non-Performing Assets (GNPA) marginally increased to 1.44% from 1.27% in FY2014-15'). PDF page 74 corresponds to printed report page 71."
+  },
+  "nnpa_pct": {
+   "value": 0.54,
+   "unit": "%",
+   "page": 74,
+   "snippet": "Gross NPA and Net NPA ratios were at 1.44% and 0.54%, respectively, for the financial year ended March 31, 2016.",
+   "note": "Consolidated NBFC/financing business (India Infoline Finance Ltd., consolidated with its HFC subsidiary India Infoline Housing Finance Ltd.); no standalone Net NPA ratio is printed for IIFL Holdings Ltd. Also printed as 0.54% on PDF page 24 (report p. 21) and PDF page 73 (report p. 70: 'Net NPAs remained flat at 0.54%'), and rounded as 0.5% on PDF page 18 (report p. 15). PDF page 74 corresponds to printed report page 71."
+  },
+  "crar_pct": {
+   "value": 17.71,
+   "unit": "%",
+   "page": 73,
+   "snippet": "India Infoline Finance Ltd\u2019s capital adequacy ratio stood at 17.71% as at March 31, 2016, while the Tier I capital ratio was 11.66%.",
+   "note": "Printed for the principal NBFC subsidiary, India Infoline Finance Ltd., as at March 31, 2016 (IIFL Holdings Ltd. standalone was a non-NBFC holding company and does not report a CRAR). On the same PDF page 73 (report p. 70), the housing finance subsidiary India Infoline Housing Finance Ltd.\u2019s capital adequacy ratio is printed as 16.75% as on March 31, 2016. Also printed on PDF page 24 (report p. 21) as 'Total CAGR was 17.71%, including Tier I capital of 11.66%' (apparent typo 'CAGR' for CRAR)."
+  },
+  "tier1_pct": {
+   "value": 11.66,
+   "unit": "%",
+   "page": 73,
+   "snippet": "India Infoline Finance Ltd\u2019s capital adequacy ratio stood at 17.71% as at March 31, 2016, while the Tier I capital ratio was 11.66%.",
+   "note": "Tier I capital ratio (not CET1), printed for the principal NBFC subsidiary India Infoline Finance Ltd. as at March 31, 2016 (also printed on PDF page 24 / report p. 21 as 'Tier I capital of 11.66%'). No Tier I ratio is printed for IIFL Holdings Ltd. standalone or for India Infoline Housing Finance Ltd."
+  },
+  "alm_liab_lt1y": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "No maturity-pattern / ALM table is printed in the annual report. In FY2015-16, IIFL Holdings Ltd. was a non-NBFC holding company (not required to be registered under Section 45-IA of the RBI Act, 1934, per Auditors' Report Annexure A para 16 on PDF page 102 / report p. 99), so RBI NBFC ALM maturity-pattern tables are not included. Only narrative descriptions of ALCO governance appear on PDF pages 75 and 77 (report pp. 72, 74)."
+  },
+  "alm_assets_lt1y": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "No maturity-pattern / ALM table is printed in the annual report (see alm_liab_lt1y note). Only narrative descriptions of ALCO governance appear on PDF pages 75 and 77 (report pp. 72, 74)."
+  },
+  "cp_share_pct": {
+   "value": 19,
+   "unit": "%",
+   "page": 75,
+   "snippet": "Out of the total, 19% of the funding was through commercial paper, 46% through cash credit and term loan, and 35% was through NCDs.",
+   "note": "Printed consolidated funding share in MD&A \u2014 Resource Mobilisation (PDF page 75 / report p. 72). Commercial Paper amount is not printed separately from Inter Corporate Loans in the financial statements: Consolidated Note 9 (Short Term Borrowings, PDF page 151 / report p. 148) prints 'Commercial Paper & Inter Corporate Loan' as Rs 29,614.64 million as at March 31, 2016. Total consolidated borrowings as at March 31, 2016 are Rs 159,475.95 million from Consolidated Balance Sheet (PDF page 131 / report p. 128) and Notes 6, 7, 9 (PDF pages 141, 150, 151): Long-term Borrowings Rs 90,203.09 million + Short-Term Borrowings Rs 35,995.09 million + Current portion of long term borrowing Rs 33,277.77 million (matching PDF page 75 MD&A Secured loans Rs 117,430 million + Unsecured loans Rs 42,046 million = Rs 159,476 million; 29,614.64 / 159,475.95 = 18.57%, which rounds to the printed 19%). Standalone IIFL Holdings Ltd. had Rs 500.00 million of Long-term borrowings (NCDs) and nil Short-term borrowings / nil CP (PDF pages 105, 111 / report pp. 102, 108)."
+  },
+  "top20_conc_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Neither top-20 borrowers' share of advances/exposure nor top-20 depositors' share of deposits is printed in the annual report. IIFL Holdings Ltd. was a non-NBFC holding company (not registered u/s 45-IA of the RBI Act, 1934, PDF page 102) and did not accept public deposits (Directors' Report para 26(1), PDF pages 44-45; Auditors' Report Annexure A para 5, PDF page 101)."
+  }
+ },
+ "notes": "This FY2015-16 Annual Report (BSE Scrip Code 532636) is for IIFL Holdings Limited (the holding company prior to its later restructuring/renaming to IIFL Finance Limited). Standalone IIFL Holdings Limited was engaged in Merchant Banking, Investment Advisory, and holding investments in subsidiaries, and was not registered as an NBFC under Section 45-IA of the RBI Act, 1934 (PDF page 102 / report p. 99; PDF page 108 / report p. 105). Lending operations were housed in wholly owned subsidiaries India Infoline Finance Limited (NBFC) and India Infoline Housing Finance Limited (HFC). Accordingly, lending ratios (GNPA, NNPA, CRAR, Tier I, CP share of funding) are printed only on a consolidated/NBFC-subsidiary basis in the Overview and MD&A (PDF pages 24, 73-75), and RBI NBFC statutory annexures (ALM maturity-pattern table and top-20 borrower/depositor concentration disclosures) are not present in this annual report. All page numbers in 'page' refer to the '=== PAGE n ===' markers in docs/532636_IIFLFINANCE_AR_FY2016.txt (which are offset by +3 from printed report page numbers in the main body)."
+}

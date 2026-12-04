@@ -1,0 +1,63 @@
+{
+ "lender": "500469_FEDERALBANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 2.84,
+   "unit": "%",
+   "page": 133,
+   "snippet": "1.8.9 Sector wise advances and NPA ... Total (A+B)   58790.64   1667.77   2.84   51951.37   1057.73   2.04",
+   "note": "Standalone as at 31 March 2016 (Schedule 18, Note 1.8.9, printed page 132; Gross Advances Rs. 58,790.64 crore, Gross NPAs Rs. 1,667.77 crore). Also printed verbatim on page 164 (Pillar 3 Asset Quality: 'Gross NPAs to gross advances (%) 2.84'), page 17 (Directors' Report), page 51 (MD&A), and page 64 (MD&A)."
+  },
+  "nnpa_pct": {
+   "value": 1.64,
+   "unit": "%",
+   "page": 121,
+   "snippet": "1.6.1 Net non-performing assets | 31 March, 2016 (%) | Net non-performing assets as a percentage of net advances.   1.64   0.73",
+   "note": "Standalone as at 31 March 2016 (Schedule 18, Note 1.6.1, printed page 120; Net NPA Rs. 950.01 crore per Note 1.6.3 on page 121; Net Advances Rs. 58,090.14 crore per Balance Sheet page 93 [OCR] / Schedule 9 page 102). Also printed on pages 17, 51, 64, and 164 ('Net NPAs to net advances (%) 1.64')."
+  },
+  "crar_pct": {
+   "value": 13.93,
+   "unit": "%",
+   "page": 113,
+   "snippet": "1.1. Capital Adequacy Ratio ... Total CRAR   13.93%   15.46%",
+   "note": "Standalone Basel III Total CRAR as at 31 March 2016 (Schedule 18, Note 1.1, printed page 112; Total Capital Rs. 8,125.48 crore, Total RWA Rs. 58,330.10 crore). Also printed on pages 16, 17, 51, and 157 (Pillar 3 Table DF-2: Standalone 13.93%, Consolidated 14.27%)."
+  },
+  "tier1_pct": {
+   "value": 13.36,
+   "unit": "%",
+   "page": 113,
+   "snippet": "Capital Ratios | Common Equity Tier 1   13.36%   14.81% | Tier 1 Capital   13.36%   14.81%",
+   "note": "Both Tier 1 Capital ratio and Common Equity Tier 1 (CET1) ratio are printed in Schedule 18, Note 1.1 (standalone, Basel III, printed page 112) and both equal 13.36% (no Additional Tier 1 capital; CET1 = Tier 1 Capital = Rs. 7,791.84 crore; Total RWA = Rs. 58,330.10 crore). Also confirmed on page 157 (Pillar 3 Table DF-2: Standalone CET1 and Tier I = 13.36%; Consolidated = 13.66%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 32157.32,
+   "unit": "INR Crore",
+   "page": 129,
+   "snippet": "1.7. Asset Liability Management | Year ended 31 March, 2016 (` in Crore) | Day 1: Deposits 393.88, Borrowings 299.79 ... Over 6 months and upto 1 Year: Deposits 15635.80, Borrowings 402.44 | Total: Deposits 79171.71, Borrowings 2176.57",
+   "note": "Standalone maturity pattern (Schedule 18, Note 1.7, printed page 128), summing Deposits + Borrowings across the seven <=1 year buckets (in INR Crore): Day 1: 393.88 + 299.79 = 693.67; 2-7 days: 798.44 + 866.63 = 1,665.07; 8-14 days: 747.78 + 0 = 747.78; 15-28 days: 1,608.96 + 0 = 1,608.96; 29 days to 3 months: 5,451.07 + 86.85 = 5,537.92; Over 3 months and upto 6 months: 5,609.57 + 256.11 = 5,865.68; Over 6 months and upto 1 Year: 15,635.80 + 402.44 = 16,038.24. Column subtotals (<=1y): Deposits 30,245.50 + Borrowings 1,911.82 = 32,157.32 INR Crore. Foreign Currency Liabilities (<=1y sum: 555.07 + 15.94 + 11.68 + 20.63 + 119.31 + 186.52 + 439.00 = 1,348.15 INR Crore; total 2,465.08 INR Crore) are excluded to avoid double-counting since Total Deposits (79,171.71 Cr) and Total Borrowings (2,176.57 Cr) already match total Balance Sheet Deposits and Borrowings (including foreign currency items)."
+  },
+  "alm_assets_lt1y": {
+   "value": 25758.23,
+   "unit": "INR Crore",
+   "page": 129,
+   "snippet": "1.7. Asset Liability Management | Year ended 31 March, 2016 (` in Crore) | Day 1: Advances 890.51, Investments - ... Over 6 months and upto 1 Year: Advances 7301.15, Investments 1011.78 | Total: Advances 58090.15, Investments 22217.49",
+   "note": "From the same standalone maturity-pattern table (Schedule 18, Note 1.7, printed page 128), summing Advances + Investments across the seven <=1 year buckets (in INR Crore): Day 1: 890.51 + 0 = 890.51; 2-7 days: 1,123.87 + 2,070.36 = 3,194.23; 8-14 days: 1,223.87 + 459.14 = 1,683.01; 15-28 days: 506.28 + 338.60 = 844.88; 29 days to 3 months: 3,114.63 + 1,374.29 = 4,488.92; Over 3 months and upto 6 months: 5,032.02 + 1,311.73 = 6,343.75; Over 6 months and upto 1 Year: 7,301.15 + 1,011.78 = 8,312.93. Column subtotals (<=1y): Advances 19,192.33 + Investments 6,565.90 = 25,758.23 INR Crore. Foreign Currency Assets (<=1y sum: 211.77 + 1,099.85 + 6.72 + 40.52 + 320.01 + 847.54 + 344.40 = 2,870.81 INR Crore; total 3,115.30 INR Crore) are excluded to avoid double-counting. Separately, Pillar 3 on page 164 (printed page 163) reports an assets-only 'Residual Contractual Maturity Breakdown of Assets' (covering Cash, RBI, Banks, Investments, Advances, Fixed & Other Assets, total Rs. 914,300.30 Mn) whose <=1y sum is 300,127.35 INR Million (30,012.74 INR Crore: 19,609.99 + 44,479.58 + 17,420.47 + 9,143.88 + 47,405.95 + 68,214.57 + 93,852.91 Mn)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 99,
+   "snippet": "SCHEDULE 4 - BORROWINGS | I. Borrowings in India: i. Reserve Bank of India -, ii. Other Banks # 472,000, iii. Other institutions and agencies ## 16,694,986 | II. Borrowings outside India 4,598,680 | Total 21,765,666",
+   "note": "Commercial paper borrowing amount is not in document (Federal Bank is a scheduled commercial bank and reports no commercial paper borrowings in Schedule 4 - Borrowings on page 99 or elsewhere in the notes). Total standalone borrowings as at 31 March 2016 = Rs. 21,765,666 Thousands (Rs. 2,176.57 crore) on page 99 (Schedule 4, printed page 98) and page 93 [OCR] (Balance Sheet, printed page 92). Note: 'Commercial Paper 11,092,995' (Rs. in Thousands, i.e., Rs. 1,109.30 crore) appears on page 101 (printed page 100) under Schedule 8 - Investments (and page 193 in Consolidated Schedule 8), which represents commercial paper held as an investment asset, not a borrowing."
+  },
+  "top20_conc_pct": {
+   "value": 16.29,
+   "unit": "%",
+   "page": 132,
+   "snippet": "1.8.5 Information on Concentration of advances: Total advances to Twenty Largest Borrowers 11514.35 | Percentage of advances to twenty largest Borrowers to total advances of the bank 16.29%",
+   "note": "Top-20 borrowers' share of total advances (standalone as at 31 March 2016; Schedule 18, Note 1.8.5, printed page 131; Rs. 11,514.35 crore; advance computed per RBI Credit Exposure definition). Also printed on the same page 132: (i) Note 1.8.6 Concentration of exposure \u2014 top-20 borrowers/customers' share of total exposure = 16.93% (Rs. 12,863.21 crore); (ii) Note 1.8.4 Concentration of deposits \u2014 top-20 depositors' share of total deposits = 2.93% (Rs. 2,318.46 crore, excluding CD holders)."
+  }
+ },
+ "notes": "All figures extracted are standalone as at 31 March 2016 from The Federal Bank Limited Annual Report FY2015-16 (docs/500469_FEDERALBANK_AR_FY2016.txt). Page numbers in the 'page' field refer to the '=== PAGE n ===' markers in the text file (printed report page numbers are noted in each field's 'note'). None of the primary audited Schedule 18 / Schedule 4 pages cited (pages 99, 113, 121, 129, 132, 133) are tagged [OCR]; the Balance Sheet on page 93 is tagged [OCR] and its borrowings total (21,765,666 in Rs. Thousands) was cross-verified against non-OCR Schedule 4 on page 99 and Note 1.7 on page 129 (2,176.57 Rs. Crore)."
+}

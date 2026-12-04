@@ -1,0 +1,63 @@
+{
+ "lender": "523756_SREIINFRASTRUCTURE",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 4.02,
+   "unit": "%",
+   "page": 37,
+   "snippet": "Gross NPA on a consolidated basis decreased from 4.71 per cent to 4.02 per cent, whereas net NPA decreased from 3.84 per cent to 3.09 percent as on March 31, 2015 and March 31, 2016 respectively.",
+   "note": "Consolidated basis as at 31 March 2016 (PDF page 37, printed page 35; also shown as 4.02% in the 10-year performance summary on PDF page 41, printed page 39). Standalone Gross NPA % is not printed in the document (only standalone Gross NPA amount is printed: Rs. 80,426 Lacs in Annexure II item 21 on PDF page 204 and item 10 on PDF page 199, and Rs. 80,425 Lacs in Note 14 on PDF page 170). Reported on consolidated basis per instruction ('standalone unless only consolidated is given'). Separately, 50:50 JV Srei Equipment Finance Limited had GNPA of 2.95% on PDF page 54."
+  },
+  "nnpa_pct": {
+   "value": 4.76,
+   "unit": "%",
+   "page": 204,
+   "snippet": "i)   Net NPAs to Net Advances (%)*   4.76%   5.34% ... *Net NPA to Advances",
+   "note": "Standalone basis as at 31 March 2016 from Annexure II item 21 'Movement of NPAs' (PDF page 204, printed page 202; FY2015: 5.34%). Footnote states '*Net NPA to Advances'. Closing standalone Net NPAs = Rs. 63,890 Lacs. (Consolidated Net NPA is separately printed as 3.09% on PDF page 37 / printed page 35 and PDF page 41 / printed page 39.)"
+  },
+  "crar_pct": {
+   "value": 17.54,
+   "unit": "%",
+   "page": 195,
+   "snippet": "i)   CRAR (%)   17.54   16.97",
+   "note": "Standalone basis as at 31 March 2016 from Annexure II item 1 'Capital to Risk Assets Ratio (CRAR)' (PDF page 195, printed page 193; FY2015: 16.97%). Also corroborated as 17.54% on PDF pages 36, 41, 45, and 58."
+  },
+  "tier1_pct": {
+   "value": 12.51,
+   "unit": "%",
+   "page": 195,
+   "snippet": "ii)   CRAR \u2013 Tier I Capital (%)   12.51   11.21",
+   "note": "Tier-1 CRAR ('CRAR \u2013 Tier I Capital (%)', not CET1) on a standalone basis as at 31 March 2016 from Annexure II item 1 (PDF page 195, printed page 193; FY2015: 11.21%; Tier II CRAR is 5.03%). Also corroborated on PDF pages 45 and 58."
+  },
+  "alm_liab_lt1y": {
+   "value": 412902,
+   "unit": "Rs. in Lacs",
+   "page": 196,
+   "snippet": "Deposits (Unclaimed) 16 - - - - ; Borrowings 90,252 20,938 62,329 68,449 1,48,627 ; Foreign Currency Liabilities 4,196 - 3,781 2,037 12,277",
+   "note": "Standalone ALM maturity pattern table (Annexure II item 3, PDF page 196, printed page 194, unit: Rs. in Lacs). Bucket totals added across all 3 liability rows (Deposits (Unclaimed) + Borrowings + Foreign Currency Liabilities) for buckets <= 1 year: 1 day to 30/31 days = 94,464 (16 + 90,252 + 4,196); Over 1 month to 2 months = 20,938 (0 + 20,938 + 0); Over 2 months to 3 months = 66,110 (0 + 62,329 + 3,781); Over 3 months to 6 months = 70,486 (0 + 68,449 + 2,037); Over 6 months to 1 year = 1,60,904 (0 + 1,48,627 + 12,277). Total = 94,464 + 20,938 + 66,110 + 70,486 + 1,60,904 = 4,12,902 Rs. in Lacs (Rs. 4,129.02 Crore). By row (<=1y): Deposits (Unclaimed) 16 + Borrowings 3,90,595 + Foreign Currency Liabilities 22,291 = 4,12,902. Verified that Borrowings total (13,79,112) + Foreign Currency Liabilities total (80,805) = 14,59,917, reconciling exactly to total standalone Balance Sheet borrowings (confirming disjoint rows)."
+  },
+  "alm_assets_lt1y": {
+   "value": 516924,
+   "unit": "Rs. in Lacs",
+   "page": 196,
+   "snippet": "Advances (refer note-1 below) 1,35,546 22,840 27,924 69,088 1,00,523 ; Investments (including Current Investments & Stock for trade)(refer note-2 below) 1,59,801 - 1,202 - - ; Foreign Currency Assets - - - - -",
+   "note": "Standalone ALM maturity pattern table (Annexure II item 3, PDF page 196, printed page 194, unit: Rs. in Lacs). Bucket totals added across all 3 asset rows (Advances + Investments + Foreign Currency Assets) for buckets <= 1 year: 1 day to 30/31 days = 2,95,347 (1,35,546 + 1,59,801 + 0); Over 1 month to 2 months = 22,840 (22,840 + 0 + 0); Over 2 months to 3 months = 29,126 (27,924 + 1,202 + 0); Over 3 months to 6 months = 69,088 (69,088 + 0 + 0); Over 6 months to 1 year = 1,00,523 (1,00,523 + 0 + 0). Total = 2,95,347 + 22,840 + 29,126 + 69,088 + 1,00,523 = 5,16,924 Rs. in Lacs (Rs. 5,169.24 Crore). By row (<=1y): Advances 3,55,921 + Investments 1,61,003 + Foreign Currency Assets 0 = 5,16,924."
+  },
+  "cp_share_pct": {
+   "value": 3.07,
+   "unit": "%",
+   "page": 161,
+   "snippet": "Commercial Papers (refer Note No. 8.2) - From Others [net of prepaid discount for Rs. 1,046 Lacs (Previous year Rs. 427 Lacs)]   44,819   7,923",
+   "note": "Computed from printed standalone carrying values as at 31 March 2016: Commercial Papers = Rs. 44,819 Lacs (Note 8 'Short-Term Borrowings', PDF page 161 / printed page 159; also Rs. 44,819 Lacs in Annexure II item 4(e), PDF page 196 / printed page 194) divided by Total Borrowings = Rs. 14,59,917 Lacs, sum of printed standalone Balance Sheet lines on PDF page 138 (printed page 136): Long-Term Borrowings Rs. 4,73,136 Lacs (Note 4, PDF page 150) + Short-Term Borrowings Rs. 8,27,305 Lacs (Note 8, PDF page 161) + Current Maturities of Long-Term Borrowings Rs. 1,59,476 Lacs (Note 4, PDF page 150). Ratio = 44,819 / 14,59,917 = 3.07% (3.06997%). Note 8.2 (PDF page 161) also prints Face Value of Commercial Paper outstanding as Rs. 45,865 Lacs (3.14% of Rs. 14,59,917 Lacs). In Annexure II item 4 (PDF page 196, inclusive of interest accrued thereon but not paid), Commercial Papers is Rs. 44,819 Lacs out of Rs. 14,81,420 Lacs total (3.03%)."
+  },
+  "top20_conc_pct": {
+   "value": 51.16,
+   "unit": "%",
+   "page": 203,
+   "snippet": "Total Advances to twenty largest borrowers   6,87,386 | Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC   51.16%",
+   "note": "Top-20 borrowers' share of total advances on a standalone basis as at 31 March 2016 from Annexure II item 17 'Concentration of Advances' (PDF page 203, printed page 201; Rs. 6,87,386 Lacs). Separately, Annexure II item 18 'Concentration of Exposures' on the same page (PDF page 203) prints top-20 borrowers/customers' share of total exposure as 43.60% (Rs. 7,06,526 Lacs). Top-20 depositors' share is not applicable/not printed as the Company is a non-deposit taking NBFC (NBFC-ND-SI)."
+  }
+ },
+ "notes": "All page numbers correspond to '=== PAGE n ===' (PDF page numbers; printed report page numbers are 2 lower in the financial statements and MD&A, e.g. PDF page 195 = printed page 193). None of the pages extracted from are tagged [OCR]. All values are standalone as at 31 March 2016, except gnpa_pct which is printed only on a consolidated basis (4.02% on PDF page 37 / page 41; standalone Gross NPA % is not printed in the document)."
+}

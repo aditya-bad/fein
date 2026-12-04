@@ -1,0 +1,63 @@
+{
+ "lender": "531595_CAPRIGLOBALCAPITAL",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 1.68,
+   "unit": "%",
+   "page": 53,
+   "snippet": "The Gross NPA of the Company stood at 1.68% and the Net NPA was at 1.44% as of March 31, 2018, which is well within the industry averages.",
+   "note": "Standalone Gross NPA % of gross advances as at 31 March 2018 from Directors' Report (PDF PAGE 53 / printed p. 50). Consistent with standalone Gross NPAs of Rs. 4,386.33 Lakh (Note 35(7), PAGE 122; Note 37.12(h)(ii), PAGE 129) divided by standalone loan book of Rs. 2,61,328.02 Lakh (Directors' Report, PAGE 53; Note 35(2)/(5), PAGES 121-122): 4,386.33 / 2,61,328.02 = 1.6785% (1.68%). Note: 2.23% on PAGE 45 and PAGE 128 is MSME segment-only NPA %."
+  },
+  "nnpa_pct": {
+   "value": 1.44,
+   "unit": "%",
+   "page": 129,
+   "snippet": "i) Net NPAs to Net Advances (%)   1.44%   0.84%",
+   "note": "Standalone Net NPAs to Net Advances (%) as at 31 March 2018 from Note 37.12(h) Movement of NPAs (PDF PAGE 129 / printed p. 126; FY2017: 0.84%). Also printed in Directors' Report (PAGE 53 / printed p. 50): 'the Net NPA was at 1.44% as of March 31, 2018'. Closing Net NPAs: Rs. 3,743.01 Lakh (PAGE 129; Rs. 3,743.02 Lakh in Note 35(7), PAGE 122)."
+  },
+  "crar_pct": {
+   "value": 39.29,
+   "unit": "%",
+   "page": 124,
+   "snippet": "37.1 Disclosure for CRAR :- ... i) CRAR (%)   39.29%   52.97%",
+   "note": "Standalone CRAR (%) as at 31 March 2018 from Note 37.1 (PDF PAGE 124 / printed p. 121; FY2017: 52.97%). Also printed in MDA (PAGE 44, PAGE 50) and Directors' Report (PAGE 54): 'Capital Adequacy Ratio (CAR), as of March 31, 2018, stood at 39.29%'."
+  },
+  "tier1_pct": {
+   "value": 38.43,
+   "unit": "%",
+   "page": 124,
+   "snippet": "ii) CRAR - Tier I Capital (%)   38.43%   52.13%",
+   "note": "Printed as Tier I Capital (%) (not CET1 %), standalone as at 31 March 2018 from Note 37.1 (PDF PAGE 124 / printed p. 121; FY2017: 52.13%). Tier II Capital (%) is 0.86% (38.43% + 0.86% = 39.29%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 52211.38,
+   "unit": "INR Lakh",
+   "page": 125,
+   "snippet": "37.5 Maturity Pattern of Assets & Liabilities as at March 31, 2018 (` In Lakh) | Borrowing from Banks(Refer Note iii) 520.16 2,790.66 3,894.16 8,454.80 20,051.60 ... 121,574.11 | Market Borrowings - 5,000.00 5,000.00 5,000.00 1,500.00 ... 22,500.00 | Foreign Currency liabilities -",
+   "note": "Sum of <=1 year buckets in Note 37.5 (PDF PAGE 125 / printed p. 122, INR Lakh): 1 Day to 30/31 days = 520.16 (520.16 + 0); Over 1M to 2M = 7,790.66 (2,790.66 + 5,000.00); Over 2M to 3M = 8,894.16 (3,894.16 + 5,000.00); Over 3M to 6M = 13,454.80 (8,454.80 + 5,000.00); Over 6M to 1Y = 21,551.60 (20,051.60 + 1,500.00). Bucket sum = 520.16 + 7,790.66 + 8,894.16 + 13,454.80 + 21,551.60 = 52,211.38 INR Lakh (Borrowing from Banks <=1Y: 35,711.38; Market Borrowings <=1Y: 16,500.00; Foreign Currency liabilities: 0)."
+  },
+  "alm_assets_lt1y": {
+   "value": 47649.51,
+   "unit": "INR Lakh",
+   "page": 125,
+   "snippet": "Advances 12,378.43 6,241.57 1,232.49 4,529.15 18,216.36 ... 256,943.29 | Investments 124.24 2,104.24 2,450.31 372.72 7,818.08 12,869.58 | Foreign Currency assets -",
+   "note": "Sum of <=1 year buckets in Note 37.5 (PDF PAGE 125 / printed p. 122, INR Lakh): 1 Day to 30/31 days = 12,502.67 (12,378.43 + 124.24); Over 1M to 2M = 8,345.81 (6,241.57 + 2,104.24); Over 2M to 3M = 3,682.80 (1,232.49 + 2,450.31); Over 3M to 6M = 4,901.87 (4,529.15 + 372.72); Over 6M to 1Y = 18,216.36 (18,216.36 + 0). Bucket sum = 12,502.67 + 8,345.81 + 3,682.80 + 4,901.87 + 18,216.36 = 47,649.51 INR Lakh (Advances <=1Y: 42,598.00; Investments <=1Y: 5,051.51; Foreign Currency assets: 0). Column alignment verification for Investments: Note 10 (PAGE 109) reports Current Investments = 5,051.50 Lakh (CARE shares 745.43 + NTPC bonds 1,980.00 + GE Shipping bonds net of diminution 2,326.07; matching 124.24 + 2,104.24 + 2,450.31 + 372.72 = 5,051.51 across the first four <=1Y buckets, 0.01 rounding) and Non-Current Investments in subsidiaries = 7,818.08 Lakh (>1Y / Over 5 Years; total 12,869.58 Lakh)."
+  },
+  "cp_share_pct": {
+   "value": 10.09,
+   "unit": "%",
+   "page": 120,
+   "snippet": "e) Commercial Paper   14,778.07   - ... Total   146,442.66   -",
+   "note": "Computed from printed standalone carrying values as at 31 March 2018 (ratio not directly printed): Commercial Paper = Rs. 14,778.07 Lakh (Note 35(1)(e), PDF PAGE 120 / printed p. 117; also Note 7 Short Term Borrowings, PAGE 107 / printed p. 104, net of unamortised discount of Rs. 221.93 Lakh, face value Rs. 15,000.00 Lakh) / Total Borrowings = Rs. 146,442.66 Lakh (Note 35(1) Total, PDF PAGE 120 / printed p. 117: Secured Debentures 10,000.00 + Term Loans 121,574.11 + Commercial Paper 14,778.07 + Cash Credit & Overdraft 90.48 = 146,442.66 Lakh; reconciles with Balance Sheet Notes 4, 5 & 7 on PAGES 97, 105-107: Long Term Borrowings 94,349.10 + Current Maturities of Long-term Borrowings 37,225.00 + Short Term Borrowings 14,868.55 = 146,442.65 Lakh within 0.01 rounding). 14,778.07 / 146,442.66 * 100 = 10.0914% (10.09%). (MGT-9 Indebtedness on PAGE 69 reports face/principal values: Unsecured Principal 15,000.00 Lakh out of Total Principal 1,46,574.11 Lakh / Total incl. accrued interest 1,46,683.62 Lakh.)"
+  },
+  "top20_conc_pct": {
+   "value": 19.43,
+   "unit": "%",
+   "page": 128,
+   "snippet": "Total Advances to twenty largest borrowers 50,767.10 46,405.22 | Percentage of Advances to twenty largest borrowers to Total Advances of the Company 19.43% 25.55%",
+   "note": "Top-20 borrowers' share of Total Advances (standalone as at 31 March 2018) from Note 37.12(d) Concentration of Advances (PDF PAGE 128 / printed p. 125; FY2017: 25.55%). Also printed on PAGE 128 under Note 37.12(e) Concentration of Exposures: Total Exposure to twenty largest borrowers/customers = Rs. 75,203.10 Lakh, or 22.19% of Total Exposure of the NBFC on borrowers/customers (FY2017: 32.74%). Per Note 37.12(c) (PAGE 128), there are no public deposits (non-deposit taking NBFC)."
+  }
+ },
+ "notes": "All figures are standalone for Capri Global Capital Limited (NBFC-ND-SI) as at 31 March 2018 from docs/531595_CAPRIGLOBALCAPITAL_AR_FY2018.txt. Page numbers correspond to the '=== PAGE n ===' markers in the text file (which are offset by +3 relative to the printed report page numbers due to the BSE/NSE cover letter and cover pages). None of the cited pages were tagged [OCR]."
+}

@@ -1,0 +1,63 @@
+{
+ "lender": "533398_MUTHOOTFINANCE",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 2.88,
+   "unit": "%",
+   "page": 159,
+   "snippet": "l) Sector-wise NPAs as on 31st March, 2016 | Percentage of NPAs to Total Advances in that sector as on March 31,2016: 1 Agriculture & allied activities: Nil; 2 MSME: Nil; 3 Corporate borrowers: Nil; 4 Services: Nil; 5 Unsecured personal loans: Nil; 6 Auto loans (commercial vehicles): Nil; 7 Other loans: 2.88% (March 31, 2015: 2.19%)",
+   "note": "Standalone, printed page 148 (PDF page 159), Note 42(l). No separate headline 'Gross NPA %' line is printed in Key Ratios (p. 20) or Note 42(m) Movement of NPAs (p. 159); however, in Note 42(l) all other six sectors are Nil and 'Other loans' represents the entire loan book, with 2.88% printed as Percentage of NPAs to Total Advances. Consistent with printed Gross NPAs of INR 7,024,612,600.00 (Note 40(7) p. 154; Note 42(m)(ii) p. 159; Note 8.1 p. 126) divided by Total Retail Loan Assets/Advances of INR 243,789,088,270.31 (Note 15.1 p. 130; Note 42(c) p. 156) = 2.8814%."
+  },
+  "nnpa_pct": {
+   "value": 2.46,
+   "unit": "%",
+   "page": 159,
+   "snippet": "m) Movement of NPAs | As at 31st March, 2016 | i) Net NPAs to Net Advances (%) 2.46% (As at 31st March, 2015: 1.88%)",
+   "note": "Standalone, printed page 148 (PDF page 159), Note 42(m)(i). Also printed on PDF page 20 (printed page 9) under Key ratios: 'Net NPA: 2.46' for 2015-16."
+  },
+  "crar_pct": {
+   "value": 24.48,
+   "unit": "%",
+   "page": 155,
+   "snippet": "a) Capital | As at 31st March, 2016 | i) CRAR (%) 24.48 (As at 31st March, 2015: 24.78)",
+   "note": "Standalone, printed page 144 (PDF page 155), Note 42(a)(i). Also printed in Key ratios (PDF page 20 / printed p. 9), Board's Report Section 11 (PDF page 48 / printed p. 37), and MD&A (PDF page 99 / printed p. 88)."
+  },
+  "tier1_pct": {
+   "value": 20.92,
+   "unit": "%",
+   "page": 155,
+   "snippet": "a) Capital | As at 31st March, 2016 | ii) CRAR-Tier I capital (%) 20.92 (As at 31st March, 2015: 19.96)",
+   "note": "Printed as Tier I capital (%) (not CET1 %). Standalone, printed page 144 (PDF page 155), Note 42(a)(ii). Also printed in Board's Report Section 11 (PDF page 48 / printed p. 37: 'Tier I capital adequacy ratio stood at 20.92%') and MD&A (PDF page 99 / printed p. 88)."
+  },
+  "alm_liab_lt1y": {
+   "value": 126882345513.6,
+   "unit": "INR",
+   "page": 156,
+   "snippet": "c) Asset Liability Management | Maturity pattern of certain items of assets and liabilities (INR) | As at 31st March, 2016 | Liabilities | Deposits: - | Borrowings from Banks/Financial Institutions: 336,049.22 | 290,373.35 | 249,809.58 | 706,984.40 | 76,872,051,297.05 (Total: 76,876,563,916.70) | Market Borrowings: 5,823,267,938.00 | 3,848,953,000.00 | 2,796,787,000.00 | 14,624,868,000.00 | 22,914,835,062.00 (Total: 102,768,367,000.00)",
+   "note": "Standalone, printed page 145 (PDF page 156), Note 42(c), amounts in exact INR (Rupees). Sum of the 5 buckets maturing within 1 year across all printed liability rows (Deposits = 0; Borrowings from Banks/FI + Market Borrowings): (1) 1 to 30/31 days: 336,049.22 + 5,823,267,938.00 = 5,823,603,987.22; (2) Over 1 month to 2 months: 290,373.35 + 3,848,953,000.00 = 3,849,243,373.35; (3) Over 2 months to 3 months: 249,809.58 + 2,796,787,000.00 = 2,797,036,809.58; (4) Over 3 months to 6 months: 706,984.40 + 14,624,868,000.00 = 14,625,574,984.40; (5) Over 6 months to 1 year: 76,872,051,297.05 + 22,914,835,062.00 = 99,786,886,359.05. Row subtotals <=1y: Borrowings from Banks/FI = 76,873,634,513.60 INR; Market Borrowings = 50,008,711,000.00 INR; Combined total <=1y = 126,882,345,513.60 INR (INR 12,688.23 Crores)."
+  },
+  "alm_assets_lt1y": {
+   "value": 224320655645.11,
+   "unit": "INR",
+   "page": 156,
+   "snippet": "As at 31st March, 2016 | Assets | Advances: 46,307,495,419.78 | 39,006,833,185.33 | 21,985,254,582.98 | 51,194,839,943.64 | 65,826,232,513.38 (Over 1-3y: 19,468,432,625.20; Total: 243,789,088,270.31) | Investments: - in all <=1y buckets (Total: 595,864,940.00) | Foreign Currency assets: - in all <=1y buckets (Total: 386,753,469.97)",
+   "note": "Standalone, printed page 145 (PDF page 156), Note 42(c), amounts in exact INR (Rupees). Sum of the 5 buckets maturing within 1 year across all printed asset rows (Investments = 0 and Foreign Currency assets = 0 in all <=1y buckets; Advances only): (1) 1 to 30/31 days: 46,307,495,419.78; (2) Over 1 month to 2 months: 39,006,833,185.33; (3) Over 2 months to 3 months: 21,985,254,582.98; (4) Over 3 months to 6 months: 51,194,839,943.64; (5) Over 6 months to 1 year: 65,826,232,513.38. Total <=1y = 224,320,655,645.11 INR (INR 22,432.07 Crores), also verified as Printed Total 243,789,088,270.31 minus Over 1-3y 19,468,432,625.20."
+  },
+  "cp_share_pct": {
+   "value": 0,
+   "unit": "%",
+   "page": 152,
+   "snippet": "(1) Loans and advances availed by the non-banking financial company inclusive of interest accrued thereon but not paid :- ... (e) Commercial Paper NIL NIL NIL NIL",
+   "note": "Standalone. Printed Commercial Paper outstanding as at 31 March 2016 = NIL (INR 0) in Note 40(1)(e) on PDF page 152 (printed p. 141), also confirmed by Note 5.1 Borrowings (PDF pages 118-119 / printed pp. 107-108, no CP line) and Cash Flow Statement (PDF page 110 / printed p. 99: 'Increase / (Decrease) in Commercial Papers: -'). Printed Total Borrowings as at 31 March 2016: (a) Principal borrowings = INR 186,409,499,998.12 in MGT-9 Section V Indebtedness (PDF page 63 / printed p. 52: 'Indebtedness at the end of the financial year - i) Principal Amount: 186,409,499,998.12'), matching Note 5.1 'Total (1)+(2)' (Non-Current 52,762,585,403.10 + Current 133,646,914,595.02, PDF page 119 / printed p. 108); (b) Total borrowings inclusive of interest due/accrued = INR 207,829,808,187.74 in MGT-9 Section V (PDF page 63 / printed p. 52), matching the sum of Note 40(1) items (PDF page 152 / printed p. 141); (c) Balance Sheet face lines Long-term borrowings (52,762,585,403.10) + Short-term borrowings (83,635,160,020.65) = INR 136,397,745,423.75 (PDF page 107 / printed p. 96, excluding current maturities of long-term debt of 49,272,351,574.37 and unpaid matured debentures of 739,403,000.00 shown in Note 7, PDF pp. 124-125). With CP = NIL, CP share = 0% under all definitions. Note: CRISIL A1+ (INR 4,000 Cr) and ICRA A1+ (INR 200 Cr) figures on PDF pages 18 and 47 are rated program limits, not outstanding CP."
+  },
+  "top20_conc_pct": {
+   "value": 0.3,
+   "unit": "%",
+   "page": 158,
+   "snippet": "i) Concentration of Advances | As at 31st March, 2016 | Total Advances to twenty largest borrowers 731,081,619.00 | Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC 0.30% (As at 31st March, 2015: 0.27%)",
+   "note": "Top-20 borrowers' share of total advances (and identically, top-20 borrowers/customers' share of total exposures in Note 42(j) on PDF page 159 / printed p. 148: 'Total Exposures to twenty largest borrowers/customers 731,081,619.00; Percentage of Exposures to twenty largest borrowers/Customers to Total Advances of the NBFC on borrowers/Customers: 0.30%'). Standalone, printed page 147 (PDF page 158), Note 42(i). Top-20 depositors is not applicable because Muthoot Finance is a Systemically Important Non-Deposit taking NBFC with no public deposits (Board's Report Section 12, PDF page 48 / printed p. 37)."
+  }
+ },
+ "notes": "All values are standalone figures as at 31 March 2016 extracted from docs/533398_MUTHOOTFINANCE_AR_FY2016.txt. Page numbers in 'page' refer to the '=== PAGE n ===' markers in the text file (corresponding printed Annual Report page numbers are noted in each field's 'note'). None of the financial statement or RBI disclosure pages used here were tagged [OCR] (only AGM Notice pages 2-10 carried [OCR] tags)."
+}

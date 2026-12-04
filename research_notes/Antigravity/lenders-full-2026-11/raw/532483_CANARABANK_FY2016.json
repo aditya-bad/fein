@@ -1,0 +1,63 @@
+{
+ "lender": "532483_CANARABANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 9.4,
+   "unit": "%",
+   "page": 217,
+   "snippet": "6.6.5 Sector-wise Advances (` in Crore) ... Total (A+B) | Outstanding total Advances: 336547.87 | Gross NPA: 31637.83 | Percentage of Gross NPA to Total Advances in that sector: 9.40%",
+   "note": "Standalone as at 31.03.2016 (Schedule 18, Note 6.6.5, PDF page 217 / report page 215). Also printed as 'Gross NPA Ratio: 9.40' on PDF page 41 (Progress at a Glance) and 'Accordingly, the gross NPA ratio has increased to 9.40% from 3.89% as at March 2015' on PDF page 57 (Directors' Report). Consolidated/Group Pillar 3 disclosure on PDF page 252 prints 9.44%."
+  },
+  "nnpa_pct": {
+   "value": 6.42,
+   "unit": "%",
+   "page": 183,
+   "snippet": "4.4.1 Non-Performing Assets: (` in Crore) Particulars 31.03.2016 31.03.2015 | (i) Net NPAs to Net Advances (%) 6.42 2.65",
+   "note": "Standalone as at 31.03.2016 (Schedule 18, Note 4.4.1, PDF page 183 / report page 181; closing Net NPAs Rs 20,832.91 Crore). Also printed on PDF page 41 ('Net NPA Ratio: 6.42') and PDF page 57 ('the net NPA ratio has gone up to 6.42% from 2.65% a year ago'). Consolidated/Group Pillar 3 disclosure on PDF page 252 prints 6.44%."
+  },
+  "crar_pct": {
+   "value": 11.08,
+   "unit": "%",
+   "page": 174,
+   "snippet": "4.1 Capital: (` in Crore) Basel III Particulars 31.03.2016 31.03.2015 ... (iv) Total Capital Ratio (%) 11.08 10.56",
+   "note": "Standalone Basel III Total Capital Ratio (CRAR) as at 31.03.2016 (Schedule 18, Note 4.1, PDF page 174 / report page 172). Also printed as 11.08% on PDF page 41, PDF page 50 ('CRAR (%) 11.08'), and PDF page 237 ('Stand alone (Parent Bank) CRAR - CRAR 11.08%'). Group CRAR on PDF page 237 is 11.17%."
+  },
+  "tier1_pct": {
+   "value": 8.8,
+   "unit": "%",
+   "page": 174,
+   "snippet": "4.1 Capital: (` in Crore) Basel III Particulars 31.03.2016 31.03.2015 | (i) Common Equity Tier 1 Capital Ratio (%) 8.18 7.37 | (ii) Tier 1 Capital Ratio (%) 8.80 8.02",
+   "note": "Tier 1 Capital Ratio (Basel III, standalone as at 31.03.2016; Schedule 18, Note 4.1, PDF page 174 / report page 172). Common Equity Tier 1 (CET1) Capital Ratio is also separately printed as 8.18% (AT1 is 0.62% on PDF page 50). Confirmed on PDF page 50 ('Tier I capital ratio was at 8.80%') and PDF page 237 ('Stand alone (Parent Bank) CRAR - Tier 1 Ratio 8.80%, CET 1 Ratio 8.18%'). Group Tier 1 Ratio is 8.89% (CET1 8.26%) on PDF page 237."
+  },
+  "alm_liab_lt1y": {
+   "value": 250420.66,
+   "unit": "INR Crore",
+   "page": 190,
+   "snippet": "4.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: (` in Crore) ... 1 day: Deposits 5825.91, Borrowings 0.00; 2 to 7 days: 21929.52, 337.24; 8 to 14 days: 15420.38, 616.54; 15 to 30 days: 16077.75, 480.35; 31 days to 2 months: 26275.24, 1420.58; Over 2 months to 3 months: 28855.36, 1634.37; Over 3 months to 6 months: 40479.94, 4330.69; Over 6 months to 1 year: 85376.03, 1360.76",
+   "note": "Standalone as at 31.03.2016 (Schedule 18, Note 4.6, PDF page 190 / report page 188). Sum of Deposits + Borrowings across the 8 buckets maturing within 1 year (INR Crore): 1 day = 5825.91 (5825.91 + 0.00); 2-7 days = 22266.76 (21929.52 + 337.24); 8-14 days = 16036.92 (15420.38 + 616.54); 15-30 days = 16558.10 (16077.75 + 480.35); 31 days-2 months = 27695.82 (26275.24 + 1420.58); 2-3 months = 30489.73 (28855.36 + 1634.37); 3-6 months = 44810.63 (40479.94 + 4330.69); 6 months-1 year = 86736.79 (85376.03 + 1360.76). Column subtotals <=1y: Deposits = 240240.13 Crore (out of 479791.56 total), Borrowings = 10180.53 Crore (out of 26873.31 total); sum = 250420.66 Crore. The separate 'Foreign Currency Liabilities' column <=1y sums to 37087.92 Crore (1472.76 + 2902.73 + 1224.56 + 3443.71 + 5728.80 + 4946.24 + 10134.91 + 7234.21, out of 45531.39 total) and is excluded from the sum to avoid double-counting, as Deposits and Borrowings already equal 100% of total Balance Sheet Deposits and Borrowings (including overseas/foreign-currency liabilities)."
+  },
+  "alm_assets_lt1y": {
+   "value": 127232.09,
+   "unit": "INR Crore",
+   "page": 190,
+   "snippet": "4.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: (` in Crore) ... 1 day: Advances 9764.30, Investments 445.76; 2 to 7 days: 7937.15, 198.16; 8 to 14 days: 10056.91, 383.78; 15 to 30 days: 9853.60, 279.70; 31 days to 2 months: 19515.60, 1094.72; Over 2 months to 3 months: 15596.44, 733.41; Over 3 months to 6 months: 18253.19, 1121.30; Over 6 months to 1 year: 28160.42, 3837.65",
+   "note": "Standalone as at 31.03.2016 (Schedule 18, Note 4.6, PDF page 190 / report page 188). Sum of Advances + Investments across the 8 buckets maturing within 1 year (INR Crore): 1 day = 10210.06 (9764.30 + 445.76); 2-7 days = 8135.31 (7937.15 + 198.16); 8-14 days = 10440.69 (10056.91 + 383.78); 15-30 days = 10133.30 (9853.60 + 279.70); 31 days-2 months = 20610.32 (19515.60 + 1094.72); 2-3 months = 16329.85 (15596.44 + 733.41); 3-6 months = 19374.49 (18253.19 + 1121.30); 6 months-1 year = 31998.07 (28160.42 + 3837.65). Column subtotals <=1y: Advances = 119137.61 Crore (out of 324714.82 total), Investments = 8094.48 Crore (out of 142309.30 total); sum = 127232.09 Crore. The separate 'Foreign Currency Assets' column <=1y sums to 47367.67 Crore (10365.97 + 1537.67 + 1244.02 + 3612.39 + 5008.40 + 7414.64 + 9179.74 + 9004.84, out of 54374.25 total) and is excluded from the sum to avoid double-counting overseas/foreign-currency Advances and Investments (since Advances and Investments already equal 100% of Balance Sheet Schedules 9 and 8), though note Foreign Currency Assets also include foreign-currency balances with banks outside India not covered under Advances/Investments."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 157,
+   "snippet": "SCHEDULE 4 - BORROWINGS | I. BORROWINGS IN INDIA: i. RESERVE BANK OF INDIA -; ii. OTHER BANKS -; iii. OTHER INSTITUTIONS AND AGENCIES 559 32 32; iv. UNSECURED REDEEMABLE BONDS (IPDI AND SUB-ORDINATED DEBT) 11989 60 00; Total 12548 92 32 | II. BORROWINGS OUTSIDE INDIA: i. OTHER BANKS 12668 03 48; ii. UNSECURED REDEEMABLE BONDS (SUB-ORDINATED DEBT) 1656 35 84; Total 14324 39 32 | Total 26873 31 64 (` '000)",
+   "note": "Commercial Paper (CP) borrowing amount is not in document. Total Standalone Borrowings as at 31.03.2016 are printed as Rs 26,873,31,64 thousand (Rs 26,873.32 Crore) on PDF page 153 (Balance Sheet, Schedule 4) and PDF page 157 (Schedule 4 - Borrowings; also Rs 26,873.31 Crore in Note 4.6 ALM table on PDF page 190). Neither Standalone Schedule 4 (PDF page 157) nor Consolidated Schedule 4 (PDF page 347, total Rs 26,963,42,32 thousand) reports any Commercial Paper under Borrowings. The only references to Commercial Papers in the report are as investments held on the Assets side (Consolidated Schedule 8 Investments on PDF page 349 and Basel III reconciliation on PDF page 287)."
+  },
+  "top20_conc_pct": {
+   "value": 8.89,
+   "unit": "%",
+   "page": 215,
+   "snippet": "6.6.2 Concentration of Advances: (` in Crore) | Total Advances to twenty largest borrowers: 28865.40 (31.03.2016) 32236.39 (31.03.2015) | Percentage of Advances to twenty largest borrowers to Total Advances of the Bank: 8.89% (31.03.2016) 9.77% (31.03.2015)",
+   "note": "Top-20 borrowers' share of total advances (standalone as at 31.03.2016; Schedule 18, Note 6.6.2, PDF page 215 / report page 213). Two additional top-20 concentration percentages are also printed on a standalone basis as at 31.03.2016: (1) Top-20 borrowers'/customers' share of total exposures = 9.20% (Rs 56,608.69 Crore; Note 6.6.3, PDF page 216 / report page 214), and (2) Top-20 depositors' share of total deposits = 13.66% (Rs 65,542.30 Crore; Note 6.6.1, PDF page 215 / report page 213)."
+  }
+ },
+ "notes": "All values are extracted on a Standalone basis as at 31 March 2016 from Canara Bank's Annual Report 2015-16 (docs/532483_CANARABANK_AR_FY2016.txt). Page numbers refer to the '=== PAGE n ===' markers in the text file (PDF pages, which are report page number + 2; none of the extracted financial pages were tagged [OCR]). Commercial Paper borrowing is not reported under Borrowings (Schedule 4); Indian banks hold CPs as investments rather than issuing them as borrowings. For ALM <= 1 year, Deposits + Borrowings (250,420.66 Crore) and Advances + Investments (127,232.09 Crore) are summed without adding the memorandum Foreign Currency Liabilities (37,087.92 Crore) and Foreign Currency Assets (47,367.67 Crore) columns to avoid double-counting."
+}

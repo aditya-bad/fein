@@ -1,0 +1,63 @@
+{
+ "lender": "541336_INDOSTARCAPITALFIN",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 1.3,
+   "unit": "%",
+   "page": 13,
+   "snippet": "Gross & Net NPAs (%) | Gross: 1.3, Net: 1.1 (FY18*, *90 DPD); also Page 10: \"Our Non Performing Loans (NPL) currently stands at 1.3% by FY2018.\"",
+   "note": "Printed in the Financial Highlights chart (PDF p. 13 / report p. 11) and CEO's Message (PDF p. 10 / report p. 8). In the audited Standalone Notes, Note 33 VI (PDF p. 129 / report p. 127) prints Gross NPA closing balance of \u20b976,79,37,476 (not as a %), which divided by standalone gross advances of \u20b959,60,02,88,427 (PDF p. 132 / report p. 130) equals 1.29%, matching the printed 1.3%. FY2017 Gross NPA was 1.4% (120 DPD). Note that no OCR pages were used for any extracted numbers."
+  },
+  "nnpa_pct": {
+   "value": 1.1,
+   "unit": "%",
+   "page": 129,
+   "snippet": "VI - Movement of NPAs | Net NPAs to Net Advances (%) 1.1% (As at March 31, 2018)",
+   "note": "Standalone audited Note 33 VI (PDF p. 129 / report p. 127); closing Net NPAs \u20b963,96,86,936. Also printed in Board's Report standalone highlights (PDF p. 46 / report p. 44: \"net NPA of 1.1% as on March 31, 2018\"), At a Glance (PDF p. 7), and Financial Highlights chart (PDF p. 13). Previous year (FY2017): 1.2%."
+  },
+  "crar_pct": {
+   "value": 28.3,
+   "unit": "%",
+   "page": 126,
+   "snippet": "NOTE 29 - CAPITAL TO RISK ASSETS RATIO DISCLOSURE | (i) CRAR (%) 28.3 (As at March 31, 2018 Audited)",
+   "note": "Standalone audited Note 29 (PDF p. 126 / report p. 124). Also printed in Board's Report (PDF p. 50 / report p. 48: \"CRAR of your Company stood at 28.3%\") and At a Glance (PDF p. 7). Previous year (FY2017): 33.8%."
+  },
+  "tier1_pct": {
+   "value": 28.0,
+   "unit": "%",
+   "page": 126,
+   "snippet": "NOTE 29 - CAPITAL TO RISK ASSETS RATIO DISCLOSURE | (ii) CRAR \u2013 Tier I capital (%) 28.0 (As at March 31, 2018 Audited)",
+   "note": "Printed as Tier-1 (Tier I) capital % (not CET1 %). Standalone audited Note 29 (PDF p. 126 / report p. 124). Also printed in Board's Report (PDF p. 50 / report p. 48: \"Tier I Capital to Risk Assets Ratio was 28.0%\"). Tier II capital was 0.3%. Previous year (FY2017): 33.4%."
+  },
+  "alm_liab_lt1y": {
+   "value": 28073111974,
+   "unit": "INR",
+   "page": 127,
+   "snippet": "NOTE 30- ASSET LIABILITY MANAGEMENT (Amount in `) | Liabilities: Borrowings from banks: 3,91,12,69,943 | 74,37,50,000 | 36,73,61,111 | 1,23,81,94,444 | 3,00,48,53,954; Market borrowings: 3,59,18,78,080 | 4,06,73,25,782 | 5,88,80,02,143 | 3,17,46,99,627 | 2,08,57,76,890",
+   "note": "Standalone audited Note 30 (PDF p. 127 / report p. 125), in INR (\u20b928,07,31,11,974 or \u20b92,807.31 crore). Sum of the 5 buckets maturing within 1 year across both liability rows (Borrowings from banks + Market borrowings). Bucket totals added (INR): (1) 1 day to 30/31 days: 7,50,31,48,023 (3,91,12,69,943 + 3,59,18,78,080); (2) Over 1 month to 2 months: 4,81,10,75,782 (74,37,50,000 + 4,06,73,25,782); (3) Over 2 months upto 3 months: 6,25,53,63,254 (36,73,61,111 + 5,88,80,02,143); (4) Over 3 months upto 6 months: 4,41,28,94,071 (1,23,81,94,444 + 3,17,46,99,627); (5) Over 6 months to 1 year: 5,09,06,30,844 (3,00,48,53,954 + 2,08,57,76,890). Row subtotals <=1y: Borrowings from banks = \u20b99,26,54,29,452; Market borrowings = \u20b918,80,76,82,522."
+  },
+  "alm_assets_lt1y": {
+   "value": 19936057651,
+   "unit": "INR",
+   "page": 127,
+   "snippet": "NOTE 30- ASSET LIABILITY MANAGEMENT (Amount in `) | Assets: Loans & advances: 82,44,22,352 | 52,43,93,605 | 49,95,12,484 | 1,93,72,19,785 | 7,35,81,58,207; Investments: 7,02,33,29,090 | 19,15,08,957 | 20,12,45,224 | 59,17,86,111 | 78,44,81,836",
+   "note": "Standalone audited Note 30 (PDF p. 127 / report p. 125), in INR (\u20b919,93,60,57,651 or \u20b91,993.61 crore). Sum of the 5 buckets maturing within 1 year across both asset rows (Loans & advances + Investments). Bucket totals added (INR): (1) 1 day to 30/31 days: 7,84,77,51,442 (82,44,22,352 + 7,02,33,29,090); (2) Over 1 month to 2 months: 71,59,02,562 (52,43,93,605 + 19,15,08,957); (3) Over 2 months upto 3 months: 70,07,57,708 (49,95,12,484 + 20,12,45,224); (4) Over 3 months upto 6 months: 2,52,90,05,896 (1,93,72,19,785 + 59,17,86,111); (5) Over 6 months to 1 year: 8,14,26,40,043 (7,35,81,58,207 + 78,44,81,836). Row subtotals <=1y: Loans & advances = \u20b911,14,37,06,433; Investments = \u20b98,79,23,51,218."
+  },
+  "cp_share_pct": {
+   "value": 26.12,
+   "unit": "%",
+   "page": 111,
+   "snippet": "NOTE 8- SHORT TERM BORROWINGS (Amount in `) | Commercial papers: i) From banks 2,00,00,00,000; ii) Other than banks 10,85,00,00,000; Less: Unamortised discount (25,26,91,264) = 12,59,73,08,736; Total Short-term borrowings 18,63,05,78,095",
+   "note": "Not printed directly as a %; computed from printed audited standalone balances as at March 31, 2018. Commercial paper (net of unamortised discount) = \u20b912,59,73,08,736 (Note 8, PDF p. 111 / report p. 109; also RBI Disclosure item (1)(e), PDF p. 132 / report p. 130). Total standalone borrowings (carrying value, ex-accrued interest) = \u20b948,22,75,81,362 = Long-term borrowings \u20b919,91,97,18,704 (Balance Sheet PDF p. 98 & Note 5 PDF p. 107) + Short-term borrowings \u20b918,63,05,78,095 (Balance Sheet PDF p. 98 & Note 8 PDF p. 111) + Current maturities of long term debts \u20b99,67,72,84,563 (Note 5 PDF p. 107 & Note 6 PDF p. 110); reconciles to Note 30 total borrowings (\u20b948,22,75,81,363, PDF p. 127) and Debt:Equity 2.25:1 (PDF p. 50). Ratio = 12,59,73,08,736 / 48,22,75,81,362 = 26.12%. Alternative printed bases: (a) Face-value principal: gross CP \u20b912,85,00,00,000 (\u20b91,285 crore, PDF p. 49 & p. 111) / MGT-9 Total Principal Indebtedness \u20b94,84,802.73 lacs (PDF p. 70 / report p. 68) = 26.51%; (b) RBI Disclosure inclusive of interest accrued (PDF p. 132): CP \u20b912,59,73,08,736 / sum of borrowings \u20b948,81,97,08,792 = 25.80%."
+  },
+  "top20_conc_pct": {
+   "value": 61.5,
+   "unit": "%",
+   "page": 128,
+   "snippet": "II - Concentration of Advances | 1 Total Advances to twenty largest borrowers 36,64,93,25,851 | 2 Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC 61.5%",
+   "note": "Top-20 borrowers' share of total advances (Standalone audited Note 33 II, PDF p. 128 / report p. 126; FY2017: 60.4%). Note 33 III (PDF p. 129 / report p. 127) also prints top-20 borrowers' share of total exposures = 59.4% (\u20b940,48,33,25,851; FY2017: 63.6%). IndoStar is a non-deposit taking NBFC with Nil public deposits (PDF p. 49 & p. 132), so top-20 depositors is not applicable."
+  }
+ },
+ "notes": "All figures are as at 31 March 2018 on a standalone audited basis for IndoStar Capital Finance Limited (from Standalone Financial Statements & RBI Disclosures, PDF pages 98-133), except gnpa_pct (1.3%) which is printed as a percentage only in the CEO's Message (PDF p. 10) and Financial Highlights chart (PDF p. 13) and reconciles exactly to standalone Gross NPA \u20b976,79,37,476 (PDF p. 129) / standalone gross advances \u20b959,60,02,88,427 (PDF p. 132) = 1.29% (~1.3%). Page numbers in 'page' correspond to the '=== PAGE n ===' markers in docs/541336_INDOSTARCAPITALFIN_AR_FY2018.txt (which are PDF page numbers, offset by +2 from printed report page numbers). Only page 169 of the file is tagged [OCR], so no extracted values come from OCR."
+}

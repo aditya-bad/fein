@@ -1,0 +1,63 @@
+{
+ "lender": "532218_SOUTHINDIANBANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.59,
+   "unit": "%",
+   "page": 11,
+   "snippet": "Gross NPA as % of Gross Advances   3.59   2.45",
+   "note": "Standalone, as at 31 March 2018 (Directors' Report Performance Highlights, PDF page 11 / printed page 9; columns 2017-18 vs 2016-17). Corroborated identically in audited Schedule 18 Note A.22 Sector-wise Advances on page 118 (printed p. 116: 'Total (A+B) 55,109.00 1,980.30 3.59%'), MD&A on page 59 (printed p. 57: '3.59%'), and Basel III Pillar 3 Disclosures on page 142 (printed p. 140: 'Gross NPA to Gross Advance (%) 3.59%')."
+  },
+  "nnpa_pct": {
+   "value": 2.6,
+   "unit": "%",
+   "page": 108,
+   "snippet": "(i)   Net NPAs to Net Advances [%]   2.60   1.45",
+   "note": "Standalone, as at 31 March 2018 (audited Schedule 18 Note A.9 Movements in non-performing advances, PDF page 108 / printed page 106; columns March 31, 2018 vs March 31, 2017; printed as 2.60%). Corroborated identically in Schedule 18 Note A.20 Asset quality ratios on page 117 (printed p. 115: '2.60'), Directors' Report on page 11 (printed p. 9: '2.60'), MD&A on page 59 (printed p. 57: '2.60%'), and Basel III Pillar 3 Disclosures on page 142 (printed p. 140: 'Net NPA to Net Advance (%) 2.60%')."
+  },
+  "crar_pct": {
+   "value": 12.7,
+   "unit": "%",
+   "page": 103,
+   "snippet": "IV   Total Capital Ratio (CRAR) (%)   12.70   12.37",
+   "note": "Standalone, Basel III, as at 31 March 2018 (audited Schedule 18 Note A.1 Capital Adequacy Ratio, PDF page 103 / printed page 101; columns March 31, 2018 vs March 31, 2017; printed as 12.70%). Total Capital = INR 6,104.04 Crore; Total Risk Weighted Assets = INR 48,081.53 Crore. Corroborated identically on page 11 (12.70), page 12 (12.70), page 59 (12.70%), and page 137 (Basel III Pillar 3: 'Total CRAR % 12.70 %')."
+  },
+  "tier1_pct": {
+   "value": 10.41,
+   "unit": "%",
+   "page": 103,
+   "snippet": "I   Common Equity Tier I Capital Ratio (%)   10.41   10.88 | II   Tier I Capital Ratio (%)   10.41   10.88",
+   "note": "Standalone, Basel III, as at 31 March 2018 (audited Schedule 18 Note A.1 Capital Adequacy Ratio, PDF page 103 / printed page 101). Both Tier I Capital Ratio (%) and Common Equity Tier I (CET1) Capital Ratio (%) are printed and are identically 10.41% (Tier I Capital = CET1 Capital = INR 5,005.56 Crore; Additional Tier I capital is Nil). Corroborated on page 12 ('Tier I CRAR constitutes 10.41%') and page 137 (Basel III Pillar 3: 'Common Equity Tier-I CRAR % 10.41 %', 'Tier-I CRAR % 10.41 %')."
+  },
+  "alm_liab_lt1y": {
+   "value": 22965.72,
+   "unit": "INR Crore",
+   "page": 116,
+   "snippet": "Deposits   144.07   392.52   764.19   2,014.14   4,169.18   5,010.58   3,371.39   5,246.27 ... 72,029.59 | Borrowings   71.76   1,282.72   -   410.60   -   -   53.30   35.00 ... 4,043.38",
+   "note": "From audited Schedule 18 Note A.16 'Maturity Pattern of key assets and liabilities' as at March 31, 2018 (PDF page 116 / printed page 114, unit: INR Crore). Sum of the 8 buckets maturing within 1 year (Deposits + Borrowings): Day 1 = 215.83 (144.07 + 71.76); 2-7 days = 1,675.24 (392.52 + 1,282.72); 8-14 days = 764.19 (764.19 + 0); 15-30 days = 2,424.74 (2,014.14 + 410.60); 31 days up to 2 months = 4,169.18 (4,169.18 + 0); Over 2 up to 3 months = 5,010.58 (5,010.58 + 0); Over 3 up to 6 months = 3,424.69 (3,371.39 + 53.30); Over 6 up to 12 months = 5,281.27 (5,246.27 + 35.00). Component subtotals <= 1y: Deposits = 21,112.34 INR Crore; Borrowings = 1,853.38 INR Crore; Total = 22,965.72 INR Crore. Memorandum row 'Foreign Currency-Liabilities' (<= 1y buckets: 114.57 + 11.80 + 3.21 + 430.92 + 113.67 + 59.54 + 137.35 + 376.17 = 1,247.23 INR Crore; total 2,086.67 INR Crore) is excluded to avoid double-counting as FC deposits and overseas borrowings are already included in Deposits (72,029.59 = Schedule 3) and Borrowings (4,043.38 = Schedule 4)."
+  },
+  "alm_assets_lt1y": {
+   "value": 30923.66,
+   "unit": "INR Crore",
+   "page": 116,
+   "snippet": "Advances   1,134.84   1,055.67   658.63   1,761.75   3,642.57   2,756.17   5,176.35   8,235.69 ... 54,562.89 | Investments   1,100.31   1,485.34   146.31   377.56   761.22   965.40   611.23   1,054.62 ... 18,363.08",
+   "note": "From the same table: audited Schedule 18 Note A.16 'Maturity Pattern of key assets and liabilities' as at March 31, 2018 (PDF page 116 / printed page 114, unit: INR Crore). Sum of the 8 buckets maturing within 1 year (Advances + Investments): Day 1 = 2,235.15 (1,134.84 + 1,100.31); 2-7 days = 2,541.01 (1,055.67 + 1,485.34); 8-14 days = 804.94 (658.63 + 146.31); 15-30 days = 2,139.31 (1,761.75 + 377.56); 31 days up to 2 months = 4,403.79 (3,642.57 + 761.22); Over 2 up to 3 months = 3,721.57 (2,756.17 + 965.40); Over 3 up to 6 months = 5,787.58 (5,176.35 + 611.23); Over 6 up to 12 months = 9,290.31 (8,235.69 + 1,054.62). Component subtotals <= 1y: Advances = 24,421.67 INR Crore; Investments = 6,501.99 INR Crore; Total = 30,923.66 INR Crore. Memorandum row 'Foreign Currency-Assets' (<= 1y buckets: 280.72 + 145.64 + 66.40 + 111.16 + 207.54 + 66.92 + 212.57 + 689.10 = 1,780.05 INR Crore; total 1,780.05 INR Crore) is excluded to avoid double-counting. (Separately, Basel III Pillar 3 Table on page 141 / printed p. 139 'Residual Contractual Maturity breakdown of Assets' in INR Million adds Cash & RBI 11,700.11, Balances with Banks 9,628.12, and Other Assets 18,674.28 <= 1y to Advances 244,216.75 and Investments 65,019.89 = 349,239.15 INR Million or 34,923.92 INR Crore, but contains no liabilities breakdown.)"
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "SCHEDULE 4 - BORROWINGS ... TOTAL   40,433,800",
+   "note": "Commercial paper (CP) borrowing amount is not printed in the document. Printed Total Borrowings as at 31 March 2018: INR 40,433,800 thousand (INR 4,043.38 Crore) on page 86 (Balance Sheet, printed p. 84) and page 92 (Schedule 4 - Borrowings, printed p. 90), INR 4,043.38 Crore on page 116 (Note A.16), and INR 40,433.8 Million on page 150 (Basel III Table DF-12). Schedule 4 (page 92) and DF-12 (page 150) break borrowings into RBI, Other Banks, Other Institutions and Agencies, Borrowings outside India, and Subordinated Capital Instruments, with no Commercial Paper borrowing line. The only occurrence of 'Commercial Papers' in the report is on page 151 (printed p. 149) under Assets -> Investments ('of which: Others (Commercial Papers, Mutual Funds etc.) 11,165.306' INR Million), which is an asset holding grouped with mutual funds/security receipts, not a borrowing."
+  },
+  "top20_conc_pct": {
+   "value": 8.77,
+   "unit": "%",
+   "page": 117,
+   "snippet": "Percentage of Advances to twenty largest borrowers to Total Advances of the bank   8.77%   10.21%",
+   "note": "Top-20 borrowers' share of Total Advances as at 31 March 2018 (audited Schedule 18 Note A.21(ii) Concentration of Advances, PDF page 117 / printed page 115; Total Advances to twenty largest borrowers = INR 5,816.42 Crore, computed per RBI credit exposure definition including derivatives). Also printed on the same page (page 117 / printed p. 115): Note A.21(iii) Concentration of Exposures (top-20 borrowers/customers share of Total Exposure) = 7.06% (INR 6,012.07 Crore); Note A.21(i) Concentration of Deposits (top-20 depositors' share of Total Deposits, excluding certificate of deposit holders) = 8.60% (INR 6,194.33 Crore)."
+  }
+ },
+ "notes": "Source: docs/532218_SOUTHINDIANBANK_AR_FY2018.txt (90th Annual Report FY2017-18 of The South Indian Bank Limited, as at 31 March 2018). The Bank has no subsidiaries or associate companies (page 137 / printed p. 135), so all figures are standalone. No pages in the file are tagged [OCR]. All page numbers in the 'page' field correspond to the '=== PAGE n ===' markers in the text file, with printed report page numbers also noted."
+}

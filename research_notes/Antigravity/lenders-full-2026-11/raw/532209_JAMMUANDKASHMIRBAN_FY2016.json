@@ -1,0 +1,63 @@
+{
+ "lender": "532209_JAMMUANDKASHMIRBAN",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 8.32,
+   "unit": "%",
+   "page": 83,
+   "snippet": "TOTAL (A+B)   52493.74   4368.61   8.32   46300.54   2764.08   5.97",
+   "note": "Standalone Schedule 18 (Notes on Accounts), Note 34 'Sector Wise Advances' (PDF page 83 / printed page 81): Gross NPA Rs. 4,368.61 Crore on Outstanding Total (Gross) Advances Rs. 52,493.74 Crore = 8.32% as on 31.03.2016 (previous year 5.97%). Also printed verbatim in Basel III Pillar 3 Table DF-3 item 2.7 'NPA Ratios' on page 147 ('\u2022 Gross NPAs to gross advances   8.32') and in Management Discussion & Analysis on page 35 ('8.32 percent of advances')."
+  },
+  "nnpa_pct": {
+   "value": 4.31,
+   "unit": "%",
+   "page": 67,
+   "snippet": "(i)   Net NPAs to Net Advances (%)   4.31%   2.77%",
+   "note": "Standalone Schedule 18 (Notes on Accounts), Note 12.1 'Non Performing Assets' (PDF page 67 / printed page 65) as on 31.03.2016 (previous year 2.77%). Net NPAs closing balance = Rs. 2,163.95 Crore. Also confirmed in Basel III Pillar 3 Table DF-3 item 2.7 on page 147 ('\u2022 Net NPAs to net advances   4.31')."
+  },
+  "crar_pct": {
+   "value": 11.81,
+   "unit": "%",
+   "page": 62,
+   "snippet": "iv)   Total Capital ratio (CRAR) (%)   11.81   12.57",
+   "note": "Standalone Schedule 18 (Notes on Accounts), Note 4 'Capital' under BASEL-III (PDF page 62 / printed page 60) as on 31.03.2016 (previous year 12.57%). Also confirmed in Directors' Report on page 12 ('11.81 percent'), Basel III Pillar 3 Table DF-2 item 2.4 on page 145 ('11.81%'), and Basel III Capital Ratios row 63 on page 156 ('11.81')."
+  },
+  "tier1_pct": {
+   "value": 10.6,
+   "unit": "%",
+   "page": 62,
+   "snippet": "i)   Common Equity Tier I Capital ratio (%)   10.60   11.26 | ii)   Tier I Capital Ratio %   10.60   11.26",
+   "note": "Tier I Capital Ratio under Basel III (Standalone Schedule 18, Note 4 'Capital', PDF page 62 / printed page 60; previous year 11.26%). Common Equity Tier I (CET1) Capital ratio is also printed as 10.60% on the same page because Additional Tier 1 capital is nil (confirmed on page 155, row 44). Also confirmed on pages 12, 145, and 156."
+  },
+  "alm_liab_lt1y": {
+   "value": 19847.66,
+   "unit": "INR Crore",
+   "page": 71,
+   "snippet": "DEPOSITS   149.56 1507.69 1398.91 1286.35   1772.83   3943.27 8324.05 ... 69390.25 | BORROWINGS   1210.00   0.00   0.00   0.00   0.00   0.00   255.00 ... 2240.00",
+   "note": "Standalone Schedule 18, Note 18(i) 'Maturity pattern of certain items of assets and liabilities as on 31.03.2016' (` in Crores, PDF page 71 / printed page 69). Sum of DEPOSITS + BORROWINGS across the 7 buckets maturing within 1 year: Day 1 = 149.56 + 1210.00 = 1359.56; 2 to 7 Days = 1507.69 + 0.00 = 1507.69; 8 to 14 Days = 1398.91 + 0.00 = 1398.91; 15 to 28 Days = 1286.35 + 0.00 = 1286.35; 29 Days Upto 3 months = 1772.83 + 0.00 = 1772.83; Over 3 Months & Upto 6 months = 3943.27 + 0.00 = 3943.27; Over 6 Months & Upto 1 year = 8324.05 + 255.00 = 8579.05. Subtotals <= 1y: Deposits = 18382.66 Cr, Borrowings = 1465.00 Cr; Combined = 19847.66 Cr. (Note: Separate sub-table 'Details of Foreign currency Assets/Liabilities' on page 72 shows Total FC Liabilities <= 1y = 5119.10 Cr across 401.43 + 109.16 + 1243.17 + 382.20 + 2983.14 Cr, not added to avoid double-counting/mixing off-BS forex contracts.)"
+  },
+  "alm_assets_lt1y": {
+   "value": 24488.88,
+   "unit": "INR Crore",
+   "page": 71,
+   "snippet": "ADVANCES   1970.66 498.53 246.14   178.80   4616.19 3867.00 6032.27 ... 50193.29 | INVESTMENTS   1871.37   49.17 328.41   107.36   1571.87   1309.42   1841.69 ... 20353.62",
+   "note": "Standalone Schedule 18, Note 18(i) 'Maturity pattern of certain items of assets and liabilities as on 31.03.2016' (` in Crores, PDF page 71 / printed page 69). Sum of ADVANCES + INVESTMENTS across the 7 buckets maturing within 1 year: Day 1 = 1970.66 + 1871.37 = 3842.03; 2 to 7 Days = 498.53 + 49.17 = 547.70; 8 to 14 Days = 246.14 + 328.41 = 574.55; 15 to 28 Days = 178.80 + 107.36 = 286.16; 29 Days Upto 3 months = 4616.19 + 1571.87 = 6188.06; Over 3 Months & Upto 6 months = 3867.00 + 1309.42 = 5176.42; Over 6 Months & Upto 1 year = 6032.27 + 1841.69 = 7873.96. Subtotals <= 1y: Advances = 17409.59 Cr, Investments = 7079.29 Cr; Combined = 24488.88 Cr. (Note: Separate sub-table 'Details of Foreign currency Assets/Liabilities' on page 71 shows Total FC Assets <= 1y = 5084.99 Cr. Also, Basel III Pillar 3 Annexure-B 'Residual contractual maturity of assets' on page 164 reports all Balance Sheet asset inflows <= 1y = Rs. 261,624.1 million = Rs. 26,162.41 Crore, which includes Cash, RBI/bank balances, and accrued interest, but has no corresponding liabilities table.)"
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 53,
+   "snippet": "SCHEDULE 4 - BORROWINGS ... i) Reserve Bank of India 1,450,000 | ii) Other Banks 4,300,001 | iii) Unsecured Redeemable Debentures/Bonds (Subordinate Debts for Tier II Capital) 6,000,000 | iv) Other Institutions & Agencies 10,650,000 | GRAND TOTAL (I & II) 22,400,001",
+   "note": "No Commercial Paper borrowing/issuance is printed in the report (commercial banks in India do not issue CP). Total Borrowings as at 31.03.2016 is Rs. 22,400,001 thousand (Rs. 2,240.00 Crore) on page 50 (Standalone Balance Sheet) and page 53 (Schedule 4 - Borrowings, ` '000' Omitted). Note that 'e) Commercial Paper 465,766' (` '000' Omitted, i.e., Rs. 46.58 Crore) on page 54 is under Schedule 8 - Investments (an asset held by the Bank, not a borrowing)."
+  },
+  "top20_conc_pct": {
+   "value": 27.61,
+   "unit": "%",
+   "page": 82,
+   "snippet": "33.2   Concentration of Advances (` in Crores) | Total Advances to 20 largest borrowers   13857 | Percentage of advances of 20 largest borrowers to Total Advances of the Bank   27.61%",
+   "note": "Top-20 borrowers' share of Total Advances of the Bank (Standalone Schedule 18, Note 33.2, PDF page 82 / printed page 80; Rs. 13,857 Crore). Also printed in Note 33: Top-20 borrowers' share of Total Exposures = 20.99% (Rs. 14,810 Crore, Note 33.3, page 83), and Top-20 depositors' share of Total Deposits = 18.81% (Rs. 13,052 Crore, Note 33.1, page 82)."
+  }
+ },
+ "notes": "All values extracted from Standalone Audited Financial Statements and Notes on Accounts (Schedule 18) of The Jammu & Kashmir Bank Limited as at 31 March 2016 (FY2015-16), cross-checked against Directors' Report and Basel III Pillar 3 disclosures. Page numbers refer to the '=== PAGE n ===' markers in docs/532209_JAMMUANDKASHMIRBAN_AR_FY2016.txt (none of the cited pages were tagged [OCR]). Consolidated Notes on Accounts report identical figures for these disclosures."
+}

@@ -1,0 +1,63 @@
+{
+ "lender": "523756_SREIINFRASTRUCTURE",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 2.4,
+   "unit": "%",
+   "page": 57,
+   "snippet": "Gross NPA on a consolidated basis decreased from 2.93% as on March 31, 2017 to 2.40% as on March 31, 2018, whereas net NPA decreased from 2% as on March 31, 2017 to 1.75% as on March 31, 2018.",
+   "note": "Consolidated basis (also printed on p. 30 as gross NPL 2.40% and p. 60 as Gross NPA# 2.40% with footnote '# Calculated on Total Assets'). Overall standalone Gross NPA % of gross advances is not printed in the report: standalone Annexure II Item 21 (p. 226) prints only Closing Gross NPAs of Rs. 55,582 Lacs and Net NPAs to Net Advances of 3.12%, while standalone Item 20 Sector-wise NPAs (p. 225) prints 4.35% for Corporate borrowers (all other sectors '-') as 'Percentage of NPAs to Total Advances in that sector'."
+  },
+  "nnpa_pct": {
+   "value": 3.12,
+   "unit": "%",
+   "page": 226,
+   "snippet": "21. Movement of NPAs ... i) Net NPAs to Net Advances (%) 3.12% 3.02%",
+   "note": "Standalone basis as at 31 March 2018 (Annexure II to Notes to Financial Statements, Item 21(i), report page 207; Closing Net NPAs Rs. 41,983 Lacs). Consolidated Net NPA is separately printed as 1.75% on pp. 30, 57, and 60 (p. 60 notes '# Calculated on Total Assets')."
+  },
+  "crar_pct": {
+   "value": 17.6,
+   "unit": "%",
+   "page": 218,
+   "snippet": "1. Capital to Risk Assets Ratio (CRAR) ... i) CRAR (%) 17.60 18.94",
+   "note": "Standalone basis as at 31 March 2018 (Annexure II to Notes to Financial Statements, Item 1(i), report page 199). Also stated as 17.60% on pp. 52, 60, 64, and 74."
+  },
+  "tier1_pct": {
+   "value": 13.71,
+   "unit": "%",
+   "page": 218,
+   "snippet": "ii) CRAR \u2013 Tier I Capital (%) 13.71 13.81",
+   "note": "Tier-I Capital CRAR (standalone) as at 31 March 2018 (Annexure II to Notes to Financial Statements, Item 1(ii), report page 199). Tier-I % is printed (not CET1 %). Also stated on pp. 52, 64, and 74."
+  },
+  "alm_liab_lt1y": {
+   "value": 472834,
+   "unit": "Rs. in Lacs",
+   "page": 218,
+   "snippet": "3. Asset Liability Management - Maturity pattern of certain items of assets and liabilities as at 31st March, 2018 (Rs. in Lacs): Deposits (Unclaimed) 1, -, -, -, -; Borrowings 49,087, 33,417, 45,917, 1,45,043, 1,89,932; Foreign Currency Liabilities 2,172, -, 2,832, 529, 3,904.",
+   "note": "Standalone ALM table (Annexure II Item 3, report page 199). Foreign Currency Liabilities (total Rs. 52,417 Lacs) are separate from rupee Borrowings (total Rs. 13,44,601 Lacs), as their sum equals total Balance Sheet borrowings of Rs. 13,97,018 Lacs. Bucket totals added (<=1 year, Rs. in Lacs): Upto 30/31 days = 51,260 (1 + 49,087 + 2,172); Over 1m upto 2m = 33,417 (0 + 33,417 + 0); Over 2m upto 3m = 48,749 (0 + 45,917 + 2,832); Over 3m upto 6m = 1,45,572 (0 + 1,45,043 + 529); Over 6m upto 1y = 1,93,836 (0 + 1,89,932 + 3,904); Sum = 4,72,834 Rs. in Lacs (Deposits 1 + Borrowings 4,63,396 + Foreign Currency Liabilities 9,437). Per Note 3 to the table, bank working capital facilities are apportioned in the ratio of the maturity pattern of Advances."
+  },
+  "alm_assets_lt1y": {
+   "value": 490738,
+   "unit": "Rs. in Lacs",
+   "page": 218,
+   "snippet": "Advances (refer Note\u20131 below) 52,712, 30,879, 49,037, 1,36,168, 2,10,077; Investments (including Current Investments & Stock for trade) -, 11,134, 731, -, -; Foreign Currency Assets -, -, -, -, -.",
+   "note": "Standalone ALM table (Annexure II Item 3, report page 199). Bucket totals added (<=1 year, Rs. in Lacs): Upto 30/31 days = 52,712 (52,712 + 0 + 0); Over 1m upto 2m = 42,013 (30,879 + 11,134 + 0); Over 2m upto 3m = 49,768 (49,037 + 731 + 0); Over 3m upto 6m = 1,36,168 (1,36,168 + 0 + 0); Over 6m upto 1y = 2,10,077 (2,10,077 + 0 + 0); Sum = 4,90,738 Rs. in Lacs (Advances 4,78,873 + Investments 11,865 + Foreign Currency Assets 0)."
+  },
+  "cp_share_pct": {
+   "value": 5.69,
+   "unit": "%",
+   "page": 182,
+   "snippet": "Note 8 Short-Term Borrowings: Commercial Papers (refer Note No. 8.2) - From Others [net of prepaid discount for Rs. 2,424 lacs] 79,486 ... Balance Sheet (p. 161): Long-Term Borrowings 4,34,591; Short-Term Borrowings 8,35,704; Current Maturities of Long-Term Borrowings 1,26,723.",
+   "note": "Standalone basis as at 31 March 2018. Printed Commercial Paper carrying value = Rs. 79,486 Lacs (Note 8, p. 182; also Annexure II Item 4(e), p. 219; face value = Rs. 81,910 Lacs per Note 8.2, p. 182). Printed Total Standalone Borrowings = Rs. 13,97,018 Lacs from Standalone Balance Sheet (p. 161: Long-Term Borrowings Rs. 4,34,591 Lacs + Short-Term Borrowings Rs. 8,35,704 Lacs + Current Maturities of Long-Term Borrowings Rs. 1,26,723 Lacs; also Note 4 Total Rs. 5,61,314 Lacs on p. 172 + Note 8 Total Rs. 8,35,704 Lacs on p. 182). Computed share: 79,486 / 13,97,018 = 5.69% (using CP face value Rs. 81,910 Lacs gives 5.86%; using Annexure II Item 4 borrowings inclusive of accrued interest of Rs. 14,18,800 Lacs on p. 219 gives 5.60%)."
+  },
+  "top20_conc_pct": {
+   "value": 48.72,
+   "unit": "%",
+   "page": 225,
+   "snippet": "17. Concentration of Advances ... Total Advances to twenty largest borrowers 6,56,467 ... Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC 48.72% 49.60%",
+   "note": "Top-20 borrowers' share of Total Advances (standalone, Annexure II Item 17, report page 206). Item 18 (Concentration of Exposures) on the same page (p. 225) also prints top-20 borrowers'/customers' share of Total Exposure as 46.34% (Rs. 7,02,578 Lacs). Company is a non-deposit-taking NBFC-ND-SI (no top-20 depositors disclosure)."
+  }
+ },
+ "notes": "All figures are as at 31 March 2018 on a standalone basis for Srei Infrastructure Finance Limited, except gnpa_pct where only consolidated Gross NPA % (2.40%, pp. 30, 57, 60; p. 60 notes '# Calculated on Total Assets') is printed as an overall ratio (standalone Annexure II prints Gross NPA amount Rs. 55,582 Lacs on p. 226 and sector-wise Corporate borrowers NPA of 4.35% on p. 225, but not overall standalone Gross NPA % of gross advances). Page numbers refer to the '=== PAGE n ===' markers in docs/523756_SREIINFRASTRUCTURE_AR_FY2018.txt; none of the extracted pages were tagged [OCR]."
+}

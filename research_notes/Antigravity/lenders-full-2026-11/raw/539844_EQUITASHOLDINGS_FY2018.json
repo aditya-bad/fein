@@ -1,0 +1,63 @@
+{
+ "lender": "539844_EQUITASHOLDINGS",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 2.72,
+   "unit": "%",
+   "page": 42,
+   "snippet": "Gross NPA [on Loan outstanding] and Net NPA [on Loan outstanding] of the Bank stood at 2.72% and 1.44% respectively as at March 2018 as against 3.53% and 1.47% as of March 2017.",
+   "note": "Consolidated / banking subsidiary (Equitas Small Finance Bank Limited, ESFBL) figure as at 31 March 2018; also printed on page 5 (printed p. 3, 'FINANCIAL HIGHLIGHTS [CONSOLIDATED]': 'GNPA [#] & [$] ... 2.72%' for 2017-18) and page 9 (printed p. 7, chart). No standalone GNPA % is printed: Equitas Holdings Limited (EHL) standalone is a Core Investment Company (CIC-ND-SI) whose Note 31.1 (page 107, printed p. 95) reports absolute 'Gross Non-Performing Assets: Nil' on standalone unsecured loans of Rs. 12,170.00 lakh solely to subsidiary ESFBL. Consolidated Note 35 (page 154, printed p. 142) reports Gross NPA of Rs. 21,173.84 lakh on Gross Receivables under financing activities of Rs. 780,013.98 lakh."
+  },
+  "nnpa_pct": {
+   "value": 1.44,
+   "unit": "%",
+   "page": 42,
+   "snippet": "Gross NPA [on Loan outstanding] and Net NPA [on Loan outstanding] of the Bank stood at 2.72% and 1.44% respectively as at March 2018 as against 3.53% and 1.47% as of March 2017.",
+   "note": "Consolidated / banking subsidiary (ESFBL) figure as at 31 March 2018; also printed on page 5 (printed p. 3, 'FINANCIAL HIGHLIGHTS [CONSOLIDATED]': 'NNPA [#] & [$] ... 1.44%' for 2017-18) and page 9 (printed p. 7, chart). No standalone NNPA % is printed; EHL standalone Note 31.1 (page 107, printed p. 95) reports absolute 'Net Non-Performing Assets: Nil'."
+  },
+  "crar_pct": {
+   "value": 89.71,
+   "unit": "%",
+   "page": 15,
+   "snippet": "The Capital Adequacy Ratio of the Company was 89.71% as of March 31, 2018 as against the minimum capital adequacy requirements of 30% stipulated by RBI.",
+   "note": "Standalone Equitas Holdings Limited (CIC-ND-SI) Capital Adequacy Ratio as at 31 March 2018, reported in the Directors' Report (page 15, printed p. 3) against RBI's 30% minimum capital ratio for CICs. Consolidated / banking subsidiary (ESFBL) CRAR is not printed in this report (page 39, printed p. 27 only mentions the 15% regulatory minimum CAR applicable to SFBs)."
+  },
+  "tier1_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Neither Tier-1 % nor CET1 % is printed anywhere in the report (standalone or consolidated). Standalone EHL (CIC-ND-SI) reports only its overall Capital Adequacy Ratio of 89.71% on page 15 (printed p. 3), and ESFBL's bank-level capital adequacy breakdown is not included in this annual report."
+  },
+  "alm_liab_lt1y": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "No maturity-pattern / ALM bucket table is printed in the report (standalone or consolidated). Standalone EHL is a CIC-ND-SI with Nil borrowings; Consolidated financial statements follow Schedule III (Current vs Non-Current only, page 115) and Note 32 (page 153, printed p. 141) reports only future minimum operating lease rentals, not an ALM maturity table. Subsidiary ESFBL's standalone banking disclosures are published separately."
+  },
+  "alm_assets_lt1y": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "No maturity-pattern / ALM bucket table is printed in the report (standalone or consolidated)."
+  },
+  "cp_share_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 132,
+   "snippet": "Unsecured | - Commercial paper | - | 41,500.00",
+   "note": "Consolidated basis (since standalone EHL has Nil borrowings). Standalone: Commercial Paper = Nil and Total Borrowings = Nil as at 31 March 2018 (MGT-9 Section V Indebtedness, page 33 [printed p. 21]: 'Indebtedness at the end of the Financial Year: NIL'; Auditor's Report CARO clause (viii), page 76 [printed p. 64]; Standalone Balance Sheet, page 79 [printed p. 67]; Note 31.1 Liabilities side, page 106 [printed p. 94]: '(e) Commercial Paper ... Nil'). Consolidated: Printed Commercial Paper borrowings as at 31 March 2018 = '-' (Nil / Rs. 0.00 lakh; vs Rs. 41,500.00 lakh as at 31 March 2017) in Consolidated Note 8 'Short-term borrowings' on page 132 (printed p. 120) (also confirmed by 'Unamortised discount on Commercial Paper: -' in Note 22, page 141 [printed p. 129]). Printed Consolidated Total Borrowings as at 31 March 2018: (1) Page 5 (printed p. 3, 'FINANCIAL HIGHLIGHTS [CONSOLIDATED]'): 'Borrowings (excl. customer deposits)' = Rs. 5,887 Crore (plus 'Customer Deposits' = Rs. 4,719 Crore); (2) Consolidated Balance Sheet (page 115, printed p. 103) and Notes 6, 8, 10 (pages 131-133, printed pp. 119-121): Long-Term borrowings Rs. 365,392.65 lakh (incl. Rs. 62,619.54 lakh deposits) + Short-term borrowings Rs. 623,260.22 lakh (incl. Rs. 492,499.77 lakh deposits) + Current maturities of long-term borrowings Rs. 72,017.24 lakh (Rs. 7,500.00 + Rs. 7,762.24 + Rs. 56,755.00 lakh) = Rs. 1,060,670.11 lakh (Rs. 10,606.70 Crore). Under either borrowings denominator, CP share = 0.0%. Note: Consolidated Note 18 (page 138, printed p. 126) shows 'Investment in Commercial Paper [unquoted]' of Rs. 86,640.53 lakh, which is an investment asset, not a borrowing."
+  },
+  "top20_conc_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Neither top-20 borrowers' share of advances/exposure nor top-20 depositors' share of deposits is printed anywhere in the report (standalone or consolidated). Standalone EHL is a CIC-ND-SI with a single inter-company loan of Rs. 12,170.00 lakh to subsidiary ESFBL (Note 31.1, page 107) and zero public deposits; bank-level RBI concentration disclosures for ESFBL are not included in EHL's annual report."
+  }
+ },
+ "notes": "Source: docs/539844_EQUITASHOLDINGS_AR_FY2018.txt (Equitas Holdings Limited 11th Annual Report 2017-18; PDF pages 1-159 marked '=== PAGE n ==='). Only pages 2 and 159 are tagged [OCR]; all financial statements and narrative pages are native text. Entity structure note: Equitas Holdings Limited (EHL, standalone) is a Non-Deposit taking Systemically Important Core Investment Company (CIC-ND-SI) with zero borrowings, zero public deposits, and a single loan of Rs. 12,170.00 lakh to its wholly-owned banking subsidiary Equitas Small Finance Bank Limited (ESFBL). Accordingly, crar_pct (89.71%) is EHL standalone (CIC capital adequacy ratio, page 15), while gnpa_pct (2.72%), nnpa_pct (1.44%), and cp_share_pct (0.0%) are Consolidated / ESFBL figures because no standalone percentage (or non-zero standalone borrowing base) exists. Bank-level Schedule 18 RBI disclosures for ESFBL (Tier-1/CET1, ALM maturity buckets, Top-20 borrower/depositor concentration) are not reproduced in EHL's Annual Report (page 17 notes that audited financial statements of subsidiaries are hosted separately on the Company's website)."
+}

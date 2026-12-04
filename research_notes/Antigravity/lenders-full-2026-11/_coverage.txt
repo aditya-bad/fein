@@ -1,0 +1,9 @@
+104/107 lender-years done
+gnpa_pct: 92/104
+nnpa_pct: 100/104
+crar_pct: 102/104
+tier1_pct: 100/104
+alm_liab_lt1y: 97/104
+alm_assets_lt1y: 98/104
+cp_share_pct: 49/104
+top20_conc_pct: 91/104

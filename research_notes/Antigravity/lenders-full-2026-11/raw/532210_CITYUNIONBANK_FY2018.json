@@ -1,0 +1,63 @@
+{
+ "lender": "532210_CITYUNIONBANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.03,
+   "unit": "%",
+   "page": 157,
+   "snippet": "The NPA ratios are as under : ] Gross NPA to Gross Advances 3.03%",
+   "note": "Standalone as at 31 March 2018 (Basel III Table DF-3, page 157 / printed p. 154). Also printed as 3.03% in audited Notes on Accounts Note 10.11 Sector-wise Advances on page 132 (Total Gross Advances Rs. 28,238.58 crore, Gross NPAs Rs. 856.55 crore) and in Directors' Report on page 22 (PY: 2.83%)."
+  },
+  "nnpa_pct": {
+   "value": 1.7,
+   "unit": "%",
+   "page": 117,
+   "snippet": "(i) Net NPAs to Net Advances (%) 1.70% 1.71%",
+   "note": "Standalone as at 31 March 2018 (audited Notes on Accounts Note 4.1 Non-Performing Assets, page 117 / printed p. 114; Net NPAs Rs. 474.78 crore; PY: 1.71%). Also printed as 1.70% in Basel III Table DF-3 on page 157 and Directors' Report on page 22."
+  },
+  "crar_pct": {
+   "value": 16.22,
+   "unit": "%",
+   "page": 112,
+   "snippet": "iv) Total Capital Ratio (CRAR) (%) 16.22% 15.83%",
+   "note": "Basel III Total Capital Ratio (CRAR) as at 31 March 2018 (audited Notes on Accounts Note 1 Capital, page 112 / printed p. 109; PY: 15.83%). Also printed as 16.22% on page 23 (Directors' Report, which additionally prints Basel II CRAR of 16.46%), page 153 (Table DF-2), and page 166 (Table DF-11)."
+  },
+  "tier1_pct": {
+   "value": 15.79,
+   "unit": "%",
+   "page": 112,
+   "snippet": "ii) Tier 1 Capital Ratio (%) 15.79% 15.35%",
+   "note": "Tier 1 Capital Ratio (Basel III) as at 31 March 2018 (audited Notes on Accounts Note 1 Capital, page 112 / printed p. 109; PY: 15.35%). Also printed as 15.79% on page 153 (Table DF-2) and page 166 (Table DF-11). Note 1 (page 112) and Table DF-2 (page 153) also print Common Equity Tier 1 (CET1) Capital Ratio as 13.92% excluding the 1.875% Capital Conservation Buffer (15.79% including CCB in Table DF-11 on page 166, as Additional Tier 1 capital is nil)."
+  },
+  "alm_liab_lt1y": {
+   "value": 9212.86,
+   "unit": "INR crore",
+   "page": 120,
+   "snippet": "6. ASSET LIABILITY MANAGEMENT Maturity Pattern of certain items of Assets and Liabilities - 31st March, 2018 (` in crore) ... Total 32852.62 27852.79 7879.11 1735.88 2667.07 2701.56",
+   "note": "Sum of Deposits + Borrowings maturing within 1 year (8 buckets from '1 Day' through 'Over 6 months & upto 1 year') from Note 6 ALM table on page 120 (printed p. 117), in Rs. crore. Deposits <=1y = 280.60 (1 Day) + 542.63 (2 to 7 days) + 1496.24 (8 to 14 days) + 382.41 (15 to 30 Days) + 616.99 (31 days to 60 days) + 819.03 (61 days to 90 days) + 1321.05 (Over 3 months & upto 6 months) + 2466.21 (Over 6 months & upto 1 year) = 7925.16 crore (total Deposits = 32852.62 crore). Borrowings <=1y = 233.70 (1 Day) + 380.00 (2 to 7 days) + 500.00 (8 to 14 days) + 174.00 (15 to 30 Days) + 0.00 + 0.00 + 0.00 + 0.00 = 1287.70 crore (total Borrowings = 1735.88 crore). Combined <=1y = 7925.16 + 1287.70 = 9212.86 crore. Memo column 'Foreign Currency Liabilities' (<=1y sum = 10.37 + 94.37 + 4.84 + 322.08 + 31.36 + 795.08 + 703.74 + 518.20 = 2480.04 crore; total = 2701.56 crore) is excluded to avoid double-counting because Deposits and Borrowings already equal full Balance Sheet Schedule 3 & 4 totals (if included, sum would be 11692.90 crore)."
+  },
+  "alm_assets_lt1y": {
+   "value": 15084.45,
+   "unit": "INR crore",
+   "page": 120,
+   "snippet": "6. ASSET LIABILITY MANAGEMENT Maturity Pattern of certain items of Assets and Liabilities - 31st March, 2018 (` in crore) ... Total 32852.62 27852.79 7879.11 1735.88 2667.07 2701.56",
+   "note": "Sum of Advances + Investments maturing within 1 year (8 buckets from '1 Day' through 'Over 6 months & upto 1 year') from the same Note 6 ALM table on page 120 (printed p. 117), in Rs. crore. Advances <=1y = 51.34 (1 Day) + 1109.45 (2 to 7 days) + 1487.05 (8 to 14 days) + 527.48 (15 to 30 Days) + 432.52 (31 days to 60 days) + 612.77 (61 days to 90 days) + 1173.63 (Over 3 months & upto 6 months) + 2986.67 (Over 6 months & upto 1 year) = 8380.91 crore (total Advances = 27852.79 crore). Investments <=1y = 1994.88 (1 Day) + 524.36 (2 to 7 days) + 819.08 (8 to 14 days) + 866.37 (15 to 30 Days) + 634.94 (31 days to 60 days) + 509.14 (61 days to 90 days) + 1147.92 (Over 3 months & upto 6 months) + 206.85 (Over 6 months & upto 1 year) = 6703.54 crore (total Investments = 7879.11 crore). Combined <=1y = 8380.91 + 6703.54 = 15084.45 crore. Memo column 'Foreign Currency Assets' (<=1y sum = 18.06 + 248.70 + 30.09 + 363.71 + 141.20 + 752.10 + 672.05 + 359.28 = 2585.19 crore; total = 2667.07 crore) is excluded to avoid double-counting (if included, sum would be 17669.64 crore). Note: Basel III Table DF-3 on page 156 ('Residual contractual maturity breakdown of Assets as on 31st March, 2018', assets-only table) also adds Cash/RBI/Bank balances and Fixed & Other Assets, giving total assets <=1y = 2512.26 + 1862.44 + 2350.07 + 1684.90 + 1205.80 + 1594.89 + 2889.35 + 3698.06 = 17797.77 crore (out of 39937.25 crore total assets)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "SCHEDULE - 4 BORROWINGS ... Total (I & II) 1735,88,05 530,99,73",
+   "note": "No Commercial Paper borrowing amount is printed in the document. Printed Total Borrowings as at 31 March 2018 are Rs. 1735,88,05 thousand (Rs. 1,735.88 crore) on page 103 (Balance Sheet) and page 106 (Schedule 4 Borrowings: Reserve Bank of India 1054,00,00; Other Banks Nil; Other Institutions and Agencies 681,88,05; Subordinated Debt Nil; Borrowings from outside India Nil; Secured Borrowings included above 123,69,88 [CBLO per page 47]), and Rs. 17,358.81 million on page 168 (Table DF-12). The only mentions of Commercial Papers in the report are on the Investments (asset) side: valuation policy on page 142 (Note 5.3(iii)) and Investments breakdown on page 168 (Table DF-12: 'of which : Others (Commercial Papers, Mutual Funds etc.) 2093.15' Rs. in million)."
+  },
+  "top20_conc_pct": {
+   "value": 6.0,
+   "unit": "%",
+   "page": 131,
+   "snippet": "10.10.2 Concentration of Advances (` in crore) ... Total Advances to twenty largest borrowers 1695.53 ... Percentage of Advances to twenty largest borrowers to Total Advances of the Bank 6.00%",
+   "note": "Top-20 borrowers' share of Total Advances as at 31 March 2018 (Note 10.10.2, page 131 / printed p. 128; Rs. 1,695.53 crore; PY: 5.23%). On the same page 131, the Bank also prints: Note 10.10.3 top-20 borrowers'/customers' share of Total Exposures = 5.82% (Rs. 1,918.33 crore; PY: 5.81%), and Note 10.10.1 top-20 depositors' share of Total Deposits = 7.60% (Rs. 2,495.76 crore; PY: 9.75%)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2018 from City Union Bank Limited Annual Report FY2017-18 (docs/532210_CITYUNIONBANK_AR_FY2018.txt); per Note 9(ix) on page 126 (printed p. 123), the Bank has no Subsidiaries, Joint Ventures, or Associates, so Consolidated Financial Statements are not applicable. Page numbers refer to the '=== PAGE n ===' PDF page markers (printed footer page numbers are offset by 3). None of the pages cited are tagged [OCR]."
+}

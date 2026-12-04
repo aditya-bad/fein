@@ -1,0 +1,63 @@
+{
+ "lender": "511766_MUTHOOTCAPITALSERV",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 4.59,
+   "unit": "%",
+   "page": 16,
+   "snippet": "Financial year ended 31st March 2014 2015 2016 2017 2018 ... GNPA (%) 2.23 3.94 5.21 2 / 6.163 / 4.594 ... 4 3-month norm is followed for GNPA and NNPA for the year 2018.",
+   "note": "Printed on PDF page 16 (report page 9) in 'Growth Over Last 5 Years at a Glance' as 4.59% with superscript footnote 4 (rendered as '4.594' in text extraction; footnote 4 indicates 3-month NPA recognition norm for FY2018). Consistent with Gross NPA of 879,126 INR thousands (printed '87 91 26' in Note 10.L.vi, page 133; '\u20b9 87 91.27 lakhs' on page 22) divided by total gross advances of 19,160,027 INR thousands (printed '1916 00 27' in Note 11.9, page 137) = 4.59%."
+  },
+  "nnpa_pct": {
+   "value": 3.02,
+   "unit": "%",
+   "page": 133,
+   "snippet": "vi . Movement of NPAs ... (i) Net NPAs to Net Advances (%) 3.02% 4.85%",
+   "note": "Printed in RBI Disclosure Note 10.L.vi 'Movement of NPAs' on PDF page 133 (report page 126) for 2017-2018 (3.02% vs 4.85% in 2016-2017). Also printed on page 16 (report page 9) as 3.02% with superscript footnote 4 (rendered as '3.024'; 3-month norm)."
+  },
+  "crar_pct": {
+   "value": 22.04,
+   "unit": "%",
+   "page": 125,
+   "snippet": "A. Capital ... Particulars March 31, 2018 March 31, 2017 i) Capital to Risk Weighted Asset Ratio (%) 22.04% 16.98%",
+   "note": "Printed in RBI Disclosure Note 10.1.A 'Capital' on PDF page 125 (report page 118) as at March 31, 2018. Also confirmed on pages 16, 21, 22 (Board's Report), and 58 (MD&A)."
+  },
+  "tier1_pct": {
+   "value": 19.69,
+   "unit": "%",
+   "page": 125,
+   "snippet": "ii) Capital to Risk Weighted Asset Ratio - Tier I Capital (%) 19.69% 13.61%",
+   "note": "Tier-1 capital ratio (Capital to Risk Weighted Asset Ratio - Tier I Capital %; CET1 % is not separately printed). Printed in RBI Disclosure Note 10.1.A 'Capital' on PDF page 125 (report page 118) as at March 31, 2018. Also confirmed on page 22 ('Tier I CAR stood at 19.69%') and page 58 ('19.69% was from Tier \u2013 1 capital')."
+  },
+  "alm_liab_lt1y": {
+   "value": 13575841,
+   "unit": "INR thousands",
+   "page": 129,
+   "snippet": "E. Asset Liability Management Maturity Pattern of certain items of Assets and Liabilities (\u20b9 in \u2018000) ... Borrowings ... Total 103 94 42 7 55 78 112 14 69 451 52 52 682 41 00 42 09 40 52 27 83 6 86 12 1458 81 76",
+   "note": "Sum of the five <=1 year maturity buckets from the Borrowings Total row on PDF page 129 (report page 122), unit \u20b9 in '000 (INR thousands), inclusive of interest accrued (Note 2): 30/31 days = 1,039,442 (printed '103 94 42') + Over 1 month upto 2 months = 75,578 ('7 55 78') + Over 2 months upto 3 months = 1,121,469 ('112 14 69') + Over 3 months upto 6 months = 4,515,252 ('451 52 52') + Over 6 months upto 1 year = 6,824,100 ('682 41 00') = 13,575,841 INR thousands (\u20b9135,758.41 lakhs / \u20b91,357.58 crore). Total borrowings in the table = 14,588,176 INR thousands ('1458 81 76')."
+  },
+  "alm_assets_lt1y": {
+   "value": 10886398,
+   "unit": "INR thousands",
+   "page": 129,
+   "snippet": "E. Asset Liability Management Maturity Pattern of certain items of Assets and Liabilities (\u20b9 in \u2018000) ... Assets ... Total 205 65 20 82 37 45 86 21 35 253 09 59 460 94 46 820 43 92 7 28 30 1916 00 27 / Investments - 1 39 34 35 - 19 13 24 94 3 61 24 1 00 01 18 22 12 / Total 205 65 20 82 38 84 86 55 70 253 09 59 460 94 65 833 68 86 10 89 54 1 00 01 1934 22 39",
+   "note": "Sum of the five <=1 year maturity buckets from the grand Total Assets row (Advances + Investments) on PDF page 129 (report page 122), unit \u20b9 in '000 (INR thousands), inclusive of interest accrued (Note 2): 30/31 days = 2,056,520 (printed '205 65 20') + Over 1 month upto 2 months = 823,884 ('82 38 84') + Over 2 months upto 3 months = 865,570 ('86 55 70') + Over 3 months upto 6 months = 2,530,959 ('253 09 59') + Over 6 months upto 1 year = 4,609,465 ('460 94 65') = 10,886,398 INR thousands (\u20b9108,863.98 lakhs / \u20b91,088.64 crore). Comprises Advances <=1y of 10,882,805 INR thousands (2,056,520 + 823,745 + 862,135 + 2,530,959 + 4,609,446) plus Investments <=1y of 3,593 INR thousands (0 + 139 + 3,435 + 0 + 19). Total assets in the table = 19,342,239 INR thousands ('1934 22 39')."
+  },
+  "cp_share_pct": {
+   "value": 10.1,
+   "unit": "%",
+   "page": 58,
+   "snippet": "b) Borrowing Profile (excluding interest accrued) ... 31st March, 2018 ... Amount (\u20b9 in lakhs) % of Total ... Commercial Paper 145 23 10.1 ... Total 1444 52 100",
+   "note": "Printed directly as 10.1% on PDF page 58 (report page 51, MD&A Borrowing Profile excluding interest accrued) and in the pie chart on page 59 (report page 52), based on printed Commercial Paper of \u20b914,523 lakhs ('145 23', page 58) and Total Borrowings excluding interest accrued of \u20b9144,452 lakhs ('1444 52', pages 58 and 59; 14,523 / 144,452 = 10.05%, printed rounded to 10.1%). In the audited financial statements, Commercial Paper (discounted value outstanding) is printed as 1,452,309 INR thousands ('145 23 09') in Note 2.5 (page 104), Note 2.5.4 (page 105), Note 10.1.E (page 129), and Note 11.1 (page 134), and as \u20b914,523.09 lakhs ('145 23.09') in the Board's Report (page 23). Total borrowings inclusive of interest accrued is printed as 14,588,176 INR thousands ('1458 81 76') in Note 10.1.E (page 129) and Note 11.1 (page 134: Outstanding 14,552,414 + Overdue 35,762; also \u20b9145,882 lakhs on page 16), on which basis CP share would be 9.96% (not separately printed)."
+  },
+  "top20_conc_pct": {
+   "value": 11.16,
+   "unit": "%",
+   "page": 132,
+   "snippet": "ii. Concentration of Advances ... Total Advances to twenty largest borrowers 213 77 05 ... Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC 11.16% 15.10% / iii. Concentration of Exposures ... Total Exposure to twenty largest borrowers / customers 213 77 05 ... Percentage of Exposures to twenty largest borrowers / customers to Total Exposure of the NBFC on borrowers / customers 11.16% 15.10%",
+   "note": "Top-20 borrowers' share of Total Advances (Note 10.L.ii) and also Top-20 borrowers/customers' share of Total Exposures (Note 10.L.iii), both printed as 11.16% (2,137,705 INR thousands, printed '213 77 05') on PDF page 132 (report page 125) for FY2017-18. Separately, Top-20 depositors' share of Total Deposits (Note 10.L.i, PDF page 131 / report page 124) is printed as 7.81% (68,773 INR thousands, printed '6 87 73')."
+  }
+ },
+ "notes": "Standalone figures as at 31 March 2018 (Muthoot Capital Services Limited has no subsidiaries, joint ventures, or associates; see Board's Report Section 6, page 25, and Note 10.M-N, page 133). Page numbers in 'page' refer to the '=== PAGE n ===' markers in docs/511766_MUTHOOTCAPITALSERV_AR_FY2018.txt; printed report page numbers are also noted where helpful. None of the extracted pages are tagged [OCR]."
+}

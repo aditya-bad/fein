@@ -1,0 +1,63 @@
+{
+ "lender": "532480_ALLAHABADBANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 15.96,
+   "unit": "%",
+   "page": 212,
+   "snippet": "Total (A+B)   166435.86   26562.79   15.96   158103.37 20687.83   13.09",
+   "note": "Standalone Gross NPAs to Gross Advances as at 31 March 2018 from Schedule 18 Note 5.9 (Sector-wise NPAs, printed page 210 / === PAGE 212 ===): Gross NPAs Rs 26,562.79 crore on Outstanding Total Advances Rs 166,435.86 crore = 15.96% (FY17: 13.09%). Also printed verbatim on === PAGE 8 === (Directors' Report, 'Gross NPA Percentage and Net NPA Percentage were 15.96% (FY17: 13.09%) & 8.04% (FY17: 8.92%) respectively') and === PAGE 63 === (Table DF-3 C.1: 'Gross NPAs to Gross Advances 15.96%')."
+  },
+  "nnpa_pct": {
+   "value": 8.04,
+   "unit": "%",
+   "page": 187,
+   "snippet": "Net NPAs to Net Advances (%)   8.04   8.92",
+   "note": "Standalone Net NPAs to Net Advances as at 31 March 2018 from Schedule 18 Note 3.4.1 (Non-Performing Assets, printed page 185 / === PAGE 187 ===): 8.04% (FY17: 8.92%); closing Net NPA Rs 12,229.13 crore. Also printed on === PAGE 8 === (Directors' Report) and === PAGE 63 === (Table DF-3 C.2: 'Net NPAs to Net Advances 8.04%')."
+  },
+  "crar_pct": {
+   "value": 8.69,
+   "unit": "%",
+   "page": 182,
+   "snippet": "iv)   Total Capital ratio (CRAR) (%)   8.69   11.45",
+   "note": "Standalone Total Capital Ratio (CRAR) under Basel-III regulations as at 31 March 2018 from Schedule 18 Note 3.1 (Capital, printed page 180 / === PAGE 182 ===): 8.69% (FY17: 11.45%). Also printed on === PAGE 7 === (Directors' Report) and === PAGE 57 === (Table DF-2: Standalone Total CRAR 8.69%, Consolidated Total CRAR 8.83%). For reference, Basel-II standalone CRAR is additionally disclosed on === PAGE 183 === (Note 3.1) as 9.30% (FY17: 10.90%)."
+  },
+  "tier1_pct": {
+   "value": 6.69,
+   "unit": "%",
+   "page": 182,
+   "snippet": "ii)   Tier 1 capital ratio (%)   6.69   8.49",
+   "note": "Tier-1 capital ratio (%) (standalone, Basel-III) as at 31 March 2018 from Schedule 18 Note 3.1 (Capital, printed page 180 / === PAGE 182 ===): 6.69% (FY17: 8.49%). Common Equity Tier 1 (CET1) capital ratio (%) is also separately printed on the same page as 5.57% (FY17: 8.20%). On === PAGE 57 === (Table DF-2), Standalone Tier 1 CRAR is 6.69% (Consolidated: 6.83%) and Standalone CET1 is 5.57% (Consolidated: 5.71%). Under Basel-II (=== PAGE 183 ===), standalone Tier-1 CRAR is 5.50%."
+  },
+  "alm_liab_lt1y": {
+   "value": 105247.46,
+   "unit": "INR crore",
+   "page": 194,
+   "snippet": "Maturity pattern of certain items of assets and liabilities as on 31.03.2018 (` in crore)",
+   "note": "Standalone liabilities maturing within 1 year (Deposits + Borrowings across the 8 buckets from Day 1 through Over 6 months & upto 1 year) from Schedule 18 Note 3.6 (Asset Liability Management, printed page 192 / === PAGE 194 ===), in INR crore. Bucket totals added (Deposits + Borrowings = Bucket Total): Day 1: 2220.58 + 0.41 = 2220.99; 2 to 7 days: 5291.57 + 8293.26 = 13584.83; 8 to 14 days: 3563.11 + 195.53 = 3758.64; 15 to 30 days: 4629.25 + 228.11 = 4857.36; 31 days and upto 2 months: 8928.78 + 642.72 = 9571.50; More than 2 months and upto 3 months: 7803.40 + 419.17 = 8222.57; Over 3 months & upto 6 months: 21713.25 + 542.63 = 22255.88; Over 6 months & upto 1 year: 39345.48 + 1430.21 = 40775.69. Column subtotals <= 1 year: Deposits = 93495.42 crore (total Deposits = 213603.83 crore) + Borrowings = 11752.04 crore (total Borrowings = 21400.52 crore) = 105247.46 crore. Note: The 'Foreign Currency Liabilities' column (<= 1 year sum = 8672.57 crore; total = 18086.41 crore) is a memorandum disclosure that overlaps with Deposits and Borrowings (which already include overseas/FCY deposits and borrowings, matching full Balance Sheet Schedules 3 & 4) and is excluded to avoid double-counting."
+  },
+  "alm_assets_lt1y": {
+   "value": 63013.79,
+   "unit": "INR crore",
+   "page": 194,
+   "snippet": "Maturity pattern of certain items of assets and liabilities as on 31.03.2018 (` in crore)",
+   "note": "Standalone assets maturing within 1 year (Advances + Investments across the 8 buckets from Day 1 through Over 6 months & upto 1 year) from the same Schedule 18 Note 3.6 ALM table (printed page 192 / === PAGE 194 ===), in INR crore. Bucket totals added (Advances + Investments = Bucket Total): Day 1: 1237.94 + 19854.22 = 21092.16; 2 to 7 days: 1474.67 + 440.83 = 1915.50; 8 to 14 days: 560.56 + 224.59 = 785.15; 15 to 30 days: 980.70 + 1577.55 = 2558.25; 31 days and upto 2 months: 1939.63 + 986.45 = 2926.08; More than 2 months and upto 3 months: 1102.79 + 1455.36 = 2558.15; Over 3 months & upto 6 months: 15568.07 + 166.19 = 15734.26; Over 6 months & upto 1 year: 12130.34 + 3313.90 = 15444.24. Column subtotals <= 1 year: Advances = 34994.70 crore (total Advances = 152060.74 crore) + Investments = 28019.09 crore (total Investments = 67714.02 crore) = 63013.79 crore. Note: The 'Foreign Currency Assets' column (<= 1 year sum = 10939.85 crore; total = 21134.54 crore) is a memorandum disclosure overlapping with Advances and Investments and is excluded to avoid double-counting. For reference, Basel-III Table DF-3 B on === PAGE 63 === ('Residual Contractual Maturity Breakdown of Assets', in INR Million, assets only, no liabilities) includes Cash & RBI Balances, Bank Balances, Advances, Investments, Fixed Assets, and Other Assets, with <= 1 year Grand Total = 768,394 million (INR 76,839.40 crore; buckets: 226962 + 83744 + 26030 + 34493 + 28891 + 18935 + 186510 + 162829)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": 164,
+   "snippet": "SCHEDULE 4 - BORROWINGS ... Total :(I+II)   214,005,155   146,703,247",
+   "note": "Commercial paper (CP) borrowings amount: not in document. No commercial paper liability/borrowing is printed in Schedule 4 - Borrowings (=== PAGE 164 ===, printed page 162) or elsewhere in the report (consistent with Indian scheduled commercial banks not issuing CP). Total Borrowings (standalone) as at 31 March 2018 is printed as INR 214,005,155 ('000) (i.e., INR 21,400.52 crore) on === PAGE 160 === (Balance Sheet, Schedule 4) and === PAGE 164 === (Schedule 4 - Borrowings, comprising Borrowings in India of 146,060,167 '000 [RBI 79,543,600; Other Banks NIL; Other Institutions & Agencies 5,016,567; Subordinated/Perpetual Debt capital instruments 61,500,000] and Borrowings outside India of 67,944,988 '000), and as 21,400.52 crore in Note 3.6 (=== PAGE 194 ===). The only mention of 'Commercial Papers' in the report is under Assets -> Investments ('Others (Commercial Papers, Mutual Funds etc.)') on === PAGE 93 === and === PAGE 95 ===."
+  },
+  "top20_conc_pct": {
+   "value": 15.78,
+   "unit": "%",
+   "page": 211,
+   "snippet": "Percentage of advances to twenty largest borrowers to total advances of the bank   15.78   14.43",
+   "note": "Top-20 borrowers' share of total advances (standalone) as at 31 March 2018 from Schedule 18 Note 5.8.2 (Concentration of Advances, printed page 209 / === PAGE 211 ===): 15.78% (Total advances to twenty largest borrowers: INR 31,455.05 crore; FY17: 14.43%). On the same page (=== PAGE 211 ===), the Bank also discloses: (1) Note 5.8.3 Concentration of Exposures \u2014 Percentage of exposure to twenty largest borrowers/customers to total exposure of the bank on borrowers/customers = 14.49% (INR 34,011.16 crore; FY17: 13.76%); and (2) Note 5.8.1 Concentration of Deposits \u2014 Percentage of deposits of twenty largest depositors to total deposits of the bank = 5.22% (INR 11,152.38 crore; FY17: 6.17%)."
+  }
+ },
+ "notes": "All extracted values are standalone figures as at 31 March 2018 (FY2018) from Allahabad Bank's FY2017-18 Annual Report (docs/532480_ALLAHABADBANK_AR_FY2018.txt). Page numbers in 'page' fields refer to the '=== PAGE n ===' markers in the text file (which are 2 higher than the report's printed footer page numbers; both are noted where applicable). None of the pages used for extraction were tagged [OCR]."
+}

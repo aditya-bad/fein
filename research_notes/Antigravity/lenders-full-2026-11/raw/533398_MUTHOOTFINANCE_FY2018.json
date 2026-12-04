@@ -1,0 +1,63 @@
+{
+ "lender": "533398_MUTHOOTFINANCE",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "not in document",
+   "note": "Overall standalone Gross NPA % of gross advances is not printed anywhere in the FY2018 Annual Report. The report prints absolute Gross Non-Performing Assets of INR 20,329,056,076.41 (Note 8.1, PDF p. 137 / report p. 128; Note 42.7, PDF p. 170 / report p. 161; Note 42.9.o, PDF p. 176 / report p. 167) and total Loan Assets / Gross Advances of INR 291,384,140,415.41 (Note 17.1, PDF p. 143 / report p. 134; Note 42.9.e, PDF p. 173 / report p. 164), as well as sector-wise NPA percentages of 0.05% (Corporate borrowers) and 6.93% (Other loans) in Note 42.9.n (PDF p. 176 / report p. 167), but does not print a standalone total Gross NPA %. (Note: 0.76% printed on PDF pp. 33 & 51 refers to subsidiary Belstar Investment and Finance Private Limited.)"
+  },
+  "nnpa_pct": {
+   "value": 6.21,
+   "unit": "%",
+   "page": 176,
+   "snippet": "9. o) Movement of NPAs ... (i) Net NPAs to Net Advances (%) 6.21% 1.69%",
+   "note": "Standalone audited RBI disclosure in Note 42, item 9.o(i) (PDF p. 176 / report p. 167) as at/year ended March 31, 2018 (Net NPAs INR 17,951,472,666.41 / Net Advances INR 289,006,557,005.00 = 6.21%). Note that Corporate Overview 'KEY RATIOS' (PDF p. 24 / report p. 15) separately prints 'Net NPA 6.16' for 2017-18, which corresponds to Net NPAs divided by Gross Loan Assets (17,951,472,666.41 / 291,384,140,415.41 = 6.16%)."
+  },
+  "crar_pct": {
+   "value": 26.59,
+   "unit": "%",
+   "page": 171,
+   "snippet": "9. a) Capital ... As at March 31, 2018 ... i) CRAR (%) 26.59 24.88",
+   "note": "Standalone audited RBI disclosure in Note 42, item 9.a(i) (PDF p. 171 / report p. 162) as at March 31, 2018. Also printed in Key Ratios (PDF p. 24), Board's Report item 11 (PDF p. 50), and MD&A (PDF p. 106)."
+  },
+  "tier1_pct": {
+   "value": 24.75,
+   "unit": "%",
+   "page": 171,
+   "snippet": "ii) CRAR-Tier I capital (%) 24.75 21.78",
+   "note": "Tier-1 capital ratio ('CRAR-Tier I capital (%)', not CET1) from standalone audited RBI disclosure in Note 42, item 9.a(ii) (PDF p. 171 / report p. 162) as at March 31, 2018. Tier-II capital ratio is 1.84% (total CRAR 26.59%). Also printed in Board's Report item 11 (PDF p. 50) and MD&A (PDF p. 106)."
+  },
+  "alm_liab_lt1y": {
+   "value": 167563799549.59,
+   "unit": "INR",
+   "page": 173,
+   "snippet": "9. e) Asset Liability Management | Maturity pattern of certain items of assets and liabilities ... As at March 31, 2018 | Liabilities | Deposits - | Borrowings 3,479,170,925.00 17,197,160,536.00 14,585,310,409.00 5,629,608,336.00 126,672,549,343.59 ... Total 212,679,756,027.59 | Foreign Currency Liabilities -",
+   "note": "Standalone Note 42, item 9.e (PDF p. 173 / report p. 164), table unit INR (exact Rupees). Sum of the five <=1 year maturity buckets for Liabilities (Deposits = 0, Foreign Currency Liabilities = 0, Borrowings only): 1 to 30/31 days: 3,479,170,925.00 + Over 1 to 2 months: 17,197,160,536.00 + Over 2 to 3 months: 14,585,310,409.00 + Over 3 to 6 months: 5,629,608,336.00 + Over 6 months to 1 year: 126,672,549,343.59 = INR 167,563,799,549.59 (INR 16,756.38 Crores). Reconciles exactly with Current Total Borrowings in Note 5.1 (PDF p. 130) and Total Borrowings (212,679,756,027.59) minus >1y buckets (45,115,956,478.00)."
+  },
+  "alm_assets_lt1y": {
+   "value": 281737456559.23,
+   "unit": "INR",
+   "page": 173,
+   "snippet": "Assets | Advances* 55,053,033,979.30 42,228,663,227.23 34,867,536,350.72 71,019,162,910.98 78,558,678,591.00 ... Total 291,384,140,415.41 | Investments (other than investment in foreign subsidiary) - - - 10,381,500.00 - ... Total 3,445,503,969.80 | Foreign Currency assets (Investment in foreign subsidiary) - - - - - ... Total 392,851,226.84",
+   "note": "Standalone Note 42, item 9.e (PDF p. 173 / report p. 164), table unit INR (exact Rupees). Sum of the five <=1 year maturity buckets across all Assets rows (Advances + Investments + Foreign Currency assets [0 in <=1y]): 1 to 30/31 days: 55,053,033,979.30 (Advances) + Over 1 to 2 months: 42,228,663,227.23 (Advances) + Over 2 to 3 months: 34,867,536,350.72 (Advances) + Over 3 to 6 months: 71,029,544,410.98 (Advances 71,019,162,910.98 + Investments 10,381,500.00) + Over 6 months to 1 year: 78,558,678,591.00 (Advances) = INR 281,737,456,559.23 (INR 28,173.75 Crores; comprising Advances <=1y of INR 281,727,075,059.23 and Investments <=1y of INR 10,381,500.00)."
+  },
+  "cp_share_pct": {
+   "value": 13.25,
+   "unit": "%",
+   "page": 130,
+   "snippet": "Commercial Paper - - 28,180,869,250.00 31,548,450,500.00 ... Total 45,115,956,478.00 42,311,912,309.00 167,563,799,549.59 168,647,711,664.78",
+   "note": "Computed from audited standalone principal amounts as at March 31, 2018: Printed Commercial Paper = INR 28,180,869,250.00 (Note 5.1 Borrowings, PDF p. 130 / report p. 121); Printed Total Borrowings = INR 212,679,756,027.59 (Note 42.9.e ALM table Total Borrowings, PDF p. 173 / report p. 164; also MGT-9 Section V Principal Amount Total Indebtedness, PDF p. 73 / report p. 64; and Note 5.1 Non-Current 45,115,956,478.00 + Current 167,563,799,549.59 on PDF p. 130). Ratio: 28,180,869,250.00 / 212,679,756,027.59 = 13.25%. Separately, Corporate Overview 'DIVERSIFIED FUNDING PROFILE (%)' pie chart (PDF p. 21 / report p. 12) prints a rounded integer share of 13% ('Commercial Paper - \u20b92,818 Crores'). On an inclusive-of-accrued-interest basis, Note 42.1 (PDF p. 168) prints Commercial Paper as INR 28,340,109,367.31 out of Total Indebtedness inclusive of accrued interest of INR 225,119,138,517.06 (MGT-9, PDF p. 73; equal to sum of Note 42.1 lines), i.e., 12.59%."
+  },
+  "top20_conc_pct": {
+   "value": 0.94,
+   "unit": "%",
+   "page": 175,
+   "snippet": "9. k) Concentration of Advances ... 1 Total Advances to twenty largest borrowers 2,724,715,217.00 467,489,412.00 | 2 Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC 0.94% 0.17%",
+   "note": "Top-20 borrowers' share of total advances (and identically 0.94% in Note 42, item 9.l Concentration of Exposures on the same PDF p. 175 / report p. 166: 'Percentage of Exposures to twenty largest borrowers/Customers to Total Exposure of the NBFC on borrowers/Customers: 0.94%', INR 2,724,715,217.00). Muthoot Finance Limited is a Systemically Important Non-Deposit taking NBFC (NBFC-ND-SI) and holds no public deposits, so Concentration of Deposits is not applicable."
+  }
+ },
+ "notes": "All values are extracted on a standalone basis as at March 31, 2018 from docs/533398_MUTHOOTFINANCE_AR_FY2018.txt. Page numbers in the 'page' field correspond to the '=== PAGE n ===' markers (PDF page numbers); corresponding printed report page numbers are noted in each field's 'note'. None of the extracted figures come from [OCR]-tagged pages."
+}

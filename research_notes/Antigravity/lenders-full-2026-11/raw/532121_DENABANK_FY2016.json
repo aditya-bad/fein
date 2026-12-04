@@ -1,0 +1,63 @@
+{
+ "lender": "532121_DENABANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 9.98,
+   "unit": "%",
+   "page": 228,
+   "snippet": "18.31 Sector wise Advances & NPA ... Total (A+B)   85,810.67   8,560.49   9.98%",
+   "note": "Standalone as at 31 March 2016 (Schedule 18, Note 18.31, PDF p. 228 / printed p. 223: Gross NPAs INR 8,560.49 cr on Gross Advances INR 85,810.67 cr = 9.98%). Also printed identically as 9.98% in Basel III Table DF-3(h) ('Gross NPAs to Gross Advances - 9.98%', PDF p. 165 / printed p. 160), MD&A (PDF p. 137 / printed p. 132), Directors' Report (PDF p. 130 / printed p. 125), and Year Wise Comparative Performance (PDF p. 8 / printed p. 3)."
+  },
+  "nnpa_pct": {
+   "value": 6.35,
+   "unit": "%",
+   "page": 216,
+   "snippet": "18.8 Asset Quality: a. Non Performing Assets: ... i.   Net NPA to Net Advances (%)   6.35%   3.82%",
+   "note": "Standalone as at 31 March 2016 (Schedule 18, Note 18.8(a), PDF p. 216 / printed p. 211; Net NPA INR 5,230.47 cr). Also printed identically as 6.35% in Basel III Table DF-3(h) (PDF p. 165 / printed p. 160), MD&A (PDF p. 137 / printed p. 132), Directors' Report (PDF p. 130 / printed p. 125), and Year Wise Comparative Performance (PDF p. 8 / printed p. 3)."
+  },
+  "crar_pct": {
+   "value": 11.0,
+   "unit": "%",
+   "page": 213,
+   "snippet": "iv   Total Capital Adequacy ratio (CRAR) (%)   11.00   11.27   10.93   11.21",
+   "note": "Standalone Basel III Total CRAR as at 31 March 2016 (Schedule 18, Note 18.5(a), PDF p. 213 / printed p. 208). Also printed as 11.00% under Basel III on PDF p. 7 (printed p. 2), CMD Statement (PDF p. 128 / printed p. 123), Basel III Table DF-2 (PDF p. 163 / printed p. 158), and Basel III Capital Composition row 63 (PDF p. 171 / printed p. 166). Note: Basel II CRAR is also printed as 11.27% in the same table on PDF p. 213."
+  },
+  "tier1_pct": {
+   "value": 8.59,
+   "unit": "%",
+   "page": 213,
+   "snippet": "ii   Tier 1 Capital Adequacy ratio (%)   8.59   7.56   7.67   7.32",
+   "note": "Tier-1 Capital Adequacy ratio (%) under Basel III as at 31 March 2016 (Schedule 18, Note 18.5(a), PDF p. 213 / printed p. 208). Also printed as 8.59% on PDF p. 128 (CMD Statement), PDF p. 163 (Basel III Table DF-2: Tier I CRAR 8.59, CET 1 CRAR 7.14, AT 1 CRAR 1.45), and PDF p. 171 (row 62: Tier 1 8.59%). CET1 ratio is also printed as 7.14% (Basel III, row i on PDF p. 213) and Basel II Tier-1 ratio is printed as 7.56% (PDF p. 213)."
+  },
+  "alm_liab_lt1y": {
+   "value": 69488.47,
+   "unit": "INR crore",
+   "page": 219,
+   "snippet": "18.11 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: (` in cr) ... Deposits 160.92 2550.53 1492.90 3644.69 18682.18 12292.29 28920.63 ... Borrowings 0.00 1744.33 0.00 0.00 0.00 0.00 0.00",
+   "note": "Sum of Deposits + Borrowings maturing within 1 year (7 buckets, PDF p. 219 / printed p. 214, in INR crore): Day 1 = 160.92 (160.92 + 0.00); 2-7 days = 4,294.86 (2,550.53 + 1,744.33); 8-14 days = 1,492.90 (1,492.90 + 0.00); 15-28 days = 3,644.69 (3,644.69 + 0.00); 29 days-3 months = 18,682.18 (18,682.18 + 0.00); Over 3m-6m = 12,292.29 (12,292.29 + 0.00); Over 6m-1y = 28,920.63 (28,920.63 + 0.00). Row subtotals <=1y: Deposits = 67,744.14 cr + Borrowings = 1,744.33 cr = 69,488.47 cr. Foreign Currency Liabilities (memo row <=1y: 179.46 + 26.15 + 38.75 + 96.17 + 367.11 + 196.37 + 600.97 = 1,504.98 cr; total 1,509.94 cr) is excluded to avoid double-counting foreign currency deposits already inside Deposits (total 117,430.96 cr = 100% of Schedule 3 Deposits), though note ALM Borrowings total (5,930.33 cr) equals Schedule 4 Borrowings in India and excludes Borrowings outside India (341.00 cr); including Foreign Currency Liabilities would give 70,993.45 cr."
+  },
+  "alm_assets_lt1y": {
+   "value": 13351.83,
+   "unit": "INR crore",
+   "page": 219,
+   "snippet": "Advances 232.22 880.07 1014.74 291.71 3469.33 1634.46 4367.34 ... Investments 10.73 68.05 24.91 0.00 168.60 109.63 1080.04",
+   "note": "Sum of Advances + Investments maturing within 1 year (7 buckets, PDF p. 219 / printed p. 214, in INR crore): Day 1 = 242.95 (232.22 + 10.73); 2-7 days = 948.12 (880.07 + 68.05); 8-14 days = 1,039.65 (1,014.74 + 24.91); 15-28 days = 291.71 (291.71 + 0.00); 29 days-3 months = 3,637.93 (3,469.33 + 168.60); Over 3m-6m = 1,744.09 (1,634.46 + 109.63); Over 6m-1y = 5,447.38 (4,367.34 + 1,080.04). Row subtotals <=1y: Advances = 11,889.87 cr + Investments = 1,461.96 cr = 13,351.83 cr. Foreign Currency Assets (memo row <=1y: 62.91 + 3.81 + 2.98 + 8.86 + 422.69 + 87.96 + 231.21 = 820.42 cr; total 1,595.65 cr) is excluded to avoid double-counting foreign currency advances/investments already inside Advances (total 82,328.33 cr = 100% of Schedule 9) and Investments (total 35,157.96 cr); including Foreign Currency Assets would give 14,172.25 cr."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 207,
+   "snippet": "SCHEDULE-4 BORROWINGS ... TOTAL   62,713,255   34,360,000",
+   "note": "Commercial paper (CP) borrowings amount is not in document (Schedule 4 Borrowings on PDF p. 207 / printed p. 202 contains no Commercial Paper line item; as a Scheduled Commercial Bank, Dena Bank reports borrowings from RBI, Other Banks, Other Institutions & Agencies, Bonds [IPDI, Basel III AT-1, Upper Tier II, Subordinated Debts, Basel III Tier II], and Borrowings Outside India). Total Borrowings as at 31 March 2016 is printed as INR 62,713,255 thousand (INR 6,271.33 crore) on Balance Sheet (PDF p. 204 / printed p. 199) and Schedule 4 Borrowings (PDF p. 207 / printed p. 202), and INR 6,271.33 crore in Basel III Table DF-12 (PDF pp. 172-173 / printed pp. 167-168). Note: 'c. COMMERCIAL PAPER 0' on PDF p. 208 (printed p. 203) appears under Schedule 8 Investments (assets), not borrowings."
+  },
+  "top20_conc_pct": {
+   "value": 13.11,
+   "unit": "%",
+   "page": 227,
+   "snippet": "18.28 Concentration of Advances ... Total Advances of Twenty Largest Borrowers 13,079.09 15,500.87 ... Percentage of Advances of Twenty Largest Borrowers to total Advance of the Bank 13.11% 15.31%",
+   "note": "Top-20 borrowers' share of total advances as at 31 March 2016 (Schedule 18, Note 18.28, PDF p. 227 / printed p. 222: INR 13,079.09 cr, 13.11%). Also printed on the same page (PDF p. 227 / printed p. 222): top-20 borrowers'/customers' share of total exposures (Note 18.29: INR 17,258.39 cr, 15.21% of total exposure) and top-20 depositors' share of total deposits (Note 18.27: INR 19,237.97 cr, 16.38% of total deposits)."
+  }
+ },
+ "notes": "All values are standalone as at 31 March 2016 (Dena Bank did not prepare Consolidated Financial Statements for FY2015-16 per Note 18.18(j)/(l) on PDF p. 225 / printed p. 220). Page numbers in 'page' fields correspond to '=== PAGE n ===' markers in docs/532121_DENABANK_AR_FY2016.txt (with printed annual report page numbers noted alongside in each field's 'note'). No pages in this text extraction were tagged [OCR]."
+}

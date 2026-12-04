@@ -1,0 +1,63 @@
+{
+ "lender": "540709_RELIANCEHOMEFINANC",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 0.8,
+   "unit": "% of total AUM",
+   "page": 34,
+   "snippet": "The gross Non-Performing Assets stood at 0.8 per cent of the total AUM.",
+   "note": "Printed in Management Discussion and Analysis (PDF page 34 / printed page 33) as % of total AUM (INR 16,379 crore, including securitised portfolio). Gross NPA % of gross advances (on-book loan book) is not separately printed in the report; Note 32(3)(e) Movement of NPAs on PDF page 97 (printed page 96) prints Gross NPA closing balance of INR 127.88 crore (excluding bonds & debentures), Note 32(2) on PDF page 96 (printed page 95) prints total loans & advances of INR 14,688.57 crore (Housing INR 8,395.10 crore + Non-Housing INR 6,293.47 crore), and MD&A on PDF page 34 prints outstanding loan book of INR 14,655 crore."
+  },
+  "nnpa_pct": {
+   "value": 0.68,
+   "unit": "%",
+   "page": 97,
+   "snippet": "Net NPAs to Net Advances (%)   0.68",
+   "note": "Printed in Note 32(3)(e) Movement of NPAs (PDF page 97 / printed page 96) as at March 31, 2018 (FY2017: 0.58%). Footnote states Gross Non-Performing Assets and Net Non-Performing Assets exclude bonds & debentures. Net NPA closing balance as at March 31, 2018 is INR 98.36 crore."
+  },
+  "crar_pct": {
+   "value": 19.83,
+   "unit": "%",
+   "page": 88,
+   "snippet": "i)   CRAR (%)   19.83",
+   "note": "Printed in Note 31(1) Capital to Risk Assets Ratio (CRAR) (PDF page 88 / printed page 87) as at March 31, 2018 (FY2017: 19.24%). Also stated in Directors' Report on PDF page 15 (printed page 14): 'Your Company's Capital to Risk Assets Ratio (CRAR) calculated in line with the NHB Directions stood at 19.83 per cent'."
+  },
+  "tier1_pct": {
+   "value": 12.76,
+   "unit": "%",
+   "page": 88,
+   "snippet": "ii)   CRAR - Tier I capital (%)   12.76",
+   "note": "Tier-1 capital % (printed as 'CRAR - Tier I capital (%)'; CET1 % is not printed). Note 31(1) on PDF page 88 (printed page 87), as at March 31, 2018 (FY2017: 9.62%). Tier II capital is 7.07% (12.76% + 7.07% = 19.83%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 2664.72,
+   "unit": "INR crore",
+   "page": 93,
+   "snippet": "Upto 30 / 31 days: 567.62 / 10.00; Over 1 month to 2 months: 355.04 / 339.97; Over 2 months to 3 months: - / 143.78; Over 3 months to 6 months: 221.62 / 136.95; Over 6 months to 1 Year: 883.49 / 6.25",
+   "note": "Sum of Liabilities (Borrowings from Bank + Market Borrowings) maturing within 1 year as at March 31, 2018 from Note 31(9) Assets Liabilities Management Maturity pattern of certain items of asset and liabilities (At Book Value), PDF page 93 (printed page 92), unit INR crore. Bucket totals added: Upto 30/31 days = 577.62 (567.62 + 10.00); Over 1 month to 2 months = 695.01 (355.04 + 339.97); Over 2 months to 3 months = 143.78 (0 + 143.78); Over 3 months to 6 months = 358.57 (221.62 + 136.95); Over 6 months to 1 Year = 889.74 (883.49 + 6.25). Column subtotals <= 1 year: Borrowings from Bank = 2,027.77 + Market Borrowings = 636.95 = 2,664.72 INR crore (printed table totals: Borrowings from Bank 5,645.19 + Market Borrowings 7,512.17 = 13,157.36 INR crore)."
+  },
+  "alm_assets_lt1y": {
+   "value": 2594.76,
+   "unit": "INR crore",
+   "page": 93,
+   "snippet": "Upto 30 / 31 days: 385.05 / 0.01; Over 1 month to 2 months: 263.50 / 0.01; Over 2 months to 3 months: 100.71 / 0.01; Over 3 months to 6 months: 503.51 / 0.02; Over 6 months to 1 Year: 1 341.90 / 0.04",
+   "note": "Sum of Assets (Loans & Advances + Investments) maturing within 1 year as at March 31, 2018 from Note 31(9) Assets Liabilities Management Maturity pattern of certain items of asset and liabilities (At Book Value), PDF page 93 (printed page 92), unit INR crore. Bucket totals added: Upto 30/31 days = 385.06 (385.05 + 0.01); Over 1 month to 2 months = 263.51 (263.50 + 0.01); Over 2 months to 3 months = 100.72 (100.71 + 0.01); Over 3 months to 6 months = 503.53 (503.51 + 0.02); Over 6 months to 1 Year = 1,341.94 (1,341.90 + 0.04). Column subtotals <= 1 year: Loans & Advances = 2,594.67 + Investments = 0.09 = 2,594.76 INR crore (printed table totals: Loans & Advances 14,595.29 + Investments 97.07 = 14,692.36 INR crore)."
+  },
+  "cp_share_pct": {
+   "value": 3.98,
+   "unit": "%",
+   "page": 76,
+   "snippet": "Commercial papers - Unsecured (Refer Note 2 below)   522.30 | Indebtedness at the end of the financial year - i. Principal Amount: Total Indebtedness   13 120.16",
+   "note": "Computed from printed figures as 522.30 / 13,120.16 * 100 = 3.9809% (3.98%). Printed Commercial Paper (Unsecured): INR 522.30 crore as at March 31, 2018 (Note 9 Short-term borrowings, PDF page 76 / printed page 75; maximum face value outstanding during FY18 was INR 2,200 crore). Printed Total Borrowings (principal): INR 13,120.16 crore, printed verbatim in MGT-9 Section V Indebtedness (PDF page 25 / printed page 24: Secured Loans 11,824.15 + Unsecured Loans 1,296.01 = Total Indebtedness Principal Amount 13,120.16) and reconciling exactly to Balance Sheet / Notes: Long-term borrowings INR 10,454.00 crore (Balance Sheet PDF page 65 & Note 6 PDF page 75) + Short-term borrowings INR 1,089.92 crore (Balance Sheet PDF page 65 & Note 9 PDF page 76) + Current maturities of long-term debts INR 1,576.24 crore [NCDs INR 114.65 crore + Term loans INR 1,461.59 crore] (Note 11(a) Other current liabilities, PDF page 77 / printed page 76) = INR 13,120.16 crore. For reference: using ALM table total borrowings (INR 13,157.36 crore, PDF page 93) gives 3.97%; using Total Indebtedness including interest accrued but not due (INR 13,363.28 crore, PDF page 25) gives 3.91%."
+  },
+  "top20_conc_pct": {
+   "value": 14.04,
+   "unit": "%",
+   "page": 96,
+   "snippet": "Total Advances to twenty largest borrowers   2 062.50 | Percentage of Advances to twenty largest borrowers to Total Advances of the Company   14.04%",
+   "note": "Top-20 borrowers' share of Total Advances (Note 32(3)(a) Concentration of Loans & Advances, PDF page 96 / printed page 95: INR 2,062.50 crore, 14.04% as at March 31, 2018; FY2017: 8.62%). Note 32(3)(b) Concentration of all Exposures (PDF page 97 / printed page 96) also prints top-20 borrowers' share of Total Exposure on borrowers: INR 2,062.50 crore, 12.91% as at March 31, 2018 (FY2017: 8.64%). Top-20 depositors' share is not applicable as the Company does not accept public deposits (Directors' Report PDF page 16 & Note 1 PDF page 68)."
+  }
+ },
+ "notes": "All figures are standalone as at March 31, 2018 (Reliance Home Finance Limited has no subsidiaries or associate companies per Directors' Report, PDF page 16). Page numbers correspond to '=== PAGE n ===' markers in docs/540709_RELIANCEHOMEFINANC_AR_FY2018.txt (which are offset by +1 relative to printed report page numbers due to the cover letter on PAGE 1). None of the extracted pages were tagged [OCR] (only PAGE 2 cover page had [OCR])."
+}

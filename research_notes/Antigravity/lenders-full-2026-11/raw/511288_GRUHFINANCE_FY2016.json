@@ -1,0 +1,63 @@
+{
+ "lender": "511288_GRUHFINANCE",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 0.32,
+   "unit": "%",
+   "page": 11,
+   "snippet": "As per the prudential norms of NHB, GRUH\u2019s gross non-performing loans stood at ` 35.55 crores as at March 31, 2016, constituting 0.32% of the total outstanding loans of ` 11,114.55 crores.",
+   "note": "Standalone, as at March 31, 2016 (Directors' Report, PDF page 11 / report p. 8). Also printed as 'Gross NPAs to Loan Assets (%): 0.32' for 2015-16 in Financial Highlights on PDF page 4 (report p. 1), and consistent with Note 14.5 on PDF page 76 (report p. 73: Sub-Standard 18.39 cr / 0.17% + Bad & Doubtful 17.16 cr / 0.15% = 35.55 cr / 0.32% of 11,114.55 cr)."
+  },
+  "nnpa_pct": {
+   "value": 0.09,
+   "unit": "%",
+   "page": 34,
+   "snippet": "GRUH\u2019s net NPAs are 0.09% (previous year Nil) on the outstanding loans of ` 11,114.55 crores as at March 31, 2016.",
+   "note": "Standalone, as at March 31, 2016 (MD&A, PDF page 34 / report p. 31). Also printed as 'Net NPAs to Loan Assets (%): 0.09' for 2015-16 on PDF page 4 (report p. 1) and 'Net Non Performing Loans were 0.09% on outstanding loans of ` 11,114.55 crores' on PDF page 11 (report p. 8)."
+  },
+  "crar_pct": {
+   "value": 17.82,
+   "unit": "%",
+   "page": 80,
+   "snippet": "25.1 Capital to Risk Assets Ratio (CRAR) : Items | Current Year | Previous Year | (a) CRAR (%) 17.82 15.36",
+   "note": "Standalone, as at March 31, 2016 (Audited Note 25.1, PDF page 80 / report p. 77). Also printed on PDF page 4 (report p. 1), PDF page 12 (report p. 9), and PDF page 36 (report p. 33)."
+  },
+  "tier1_pct": {
+   "value": 16.13,
+   "unit": "%",
+   "page": 80,
+   "snippet": "(b) CRAR \u2013 Tier I Capital (%) 16.13 13.89",
+   "note": "Tier-1 Capital % (printed as 'CRAR \u2013 Tier I Capital (%)'; CET1 % is not printed). Standalone, as at March 31, 2016 (Audited Note 25.1, PDF page 80 / report p. 77). Tier II Capital (%) is 1.69%. Also printed on PDF page 12 (report p. 9) and PDF page 36 (report p. 33)."
+  },
+  "alm_liab_lt1y": {
+   "value": 1616.24,
+   "unit": "INR crores",
+   "page": 81,
+   "snippet": "25.3 Asset Liability Management ... Maturity pattern of certain items of Assets and Liabilities As At March 31, 2016 : (` in crores) | 1 day to 30 days (one month): Borrowings from Banks 0.00, Market Borrowings 21.84 | Over one month to 2 months: 0.00, 371.01 | Over 2 months to 3 months: 170.78, 51.17 | Over 3 months to 6 months: 170.78, 50.86 | Over 6 months to 1 year: 377.81, 401.99",
+   "note": "Sum of the 5 <=1-year maturity buckets in Note 25.3 (PDF page 81 / report p. 78) in INR crores (Borrowings from Banks + Market Borrowings = bucket total): 1d-30d: 0.00 + 21.84 = 21.84; >1m-2m: 0.00 + 371.01 = 371.01; >2m-3m: 170.78 + 51.17 = 221.95; >3m-6m: 170.78 + 50.86 = 221.64; >6m-1y: 377.81 + 401.99 = 779.80. Column <=1y subtotals: Borrowings from Banks = 719.37, Market Borrowings = 896.87. Total <=1y liabilities = 719.37 + 896.87 = 1,616.24 INR crores (cross-checks to 1,616.24 / 10,244.40 = 15.78% printed in MD&A on PDF page 35)."
+  },
+  "alm_assets_lt1y": {
+   "value": 727.19,
+   "unit": "INR crores",
+   "page": 81,
+   "snippet": "25.3 Asset Liability Management ... Maturity pattern of certain items of Assets and Liabilities As At March 31, 2016 : (` in crores) | 1 day to 30 days (one month): Advances 51.92, Investments 11.81 | Over one month to 2 months: 52.19, 0.00 | Over 2 months to 3 months: 52.41, 0.00 | Over 3 months to 6 months: 158.65, 93.11 | Over 6 months to 1 year: 302.05, 5.05",
+   "note": "Sum of the 5 <=1-year maturity buckets in Note 25.3 (PDF page 81 / report p. 78) in INR crores (Advances + Investments = bucket total): 1d-30d: 51.92 + 11.81 = 63.73; >1m-2m: 52.19 + 0.00 = 52.19; >2m-3m: 52.41 + 0.00 = 52.41; >3m-6m: 158.65 + 93.11 = 251.76; >6m-1y: 302.05 + 5.05 = 307.10. Column <=1y subtotals: Advances = 617.22, Investments = 109.97. Total <=1y assets = 617.22 + 109.97 = 727.19 INR crores (cross-checks with Balance Sheet on PDF page 59: Other Current Assets - Loans 617.22 + Current Investments 109.97)."
+  },
+  "cp_share_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 84,
+   "snippet": "31.1 Borrowings (` in crores) As At March 31, 2016 ... Commercial Papers 0.00 (March 31, 2015: 750.00) ... Total 10,244.40 (March 31, 2015: 8,215.59)",
+   "note": "Printed Commercial Paper outstanding as at March 31, 2016: INR 0.00 crores (Note 31.1, PDF page 84 / report p. 81; Note 7 Short-Term Borrowings, PDF page 72 / report p. 69; also stated as 'Nil' on PDF page 11 / report p. 8 and PDF page 35 / report p. 32). Printed Total Borrowings as at March 31, 2016: INR 10,244.40 crores (Note 31.1, PDF page 84 / report p. 81; also MD&A on PDF pages 35 and 36). Share = 0.00 / 10,244.40 = 0.00%. (Note: INR 233.81 crores in Note 19 on PDF page 79 is interest cost on Commercial Papers during the year, not year-end outstanding balance.)"
+  },
+  "top20_conc_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Not printed in the FY2016 Annual Report. Note 25 (PDF pages 80-81 / report pp. 77-78) provides NHB disclosures under Circular No. NHB/ND/DRS/Pol-No.35/2010-11 (25.1 CRAR, 25.2 Real Estate Exposure, 25.3 ALM) and does not include concentration of top-20 borrowers/advances/exposures or top-20 depositors."
+  }
+ },
+ "notes": "Extracted from standalone audited financial statements and accompanying reports in docs/511288_GRUHFINANCE_AR_FY2016.txt (GRUH Finance Limited 30th Annual Report 2015-16; standalone only, no subsidiaries). Page numbers refer to the '=== PAGE n ===' markers in the text file; none of the extracted pages were tagged [OCR]. All balance-sheet and ALM figures are as at 31 March 2016."
+}

@@ -1,0 +1,63 @@
+{
+ "lender": "532505_UCOBANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 24.64,
+   "unit": "%",
+   "page": 164,
+   "snippet": "g) NPA Ratios : \u2022 Gross NPAs to gross advances : 24.64%",
+   "note": "Standalone as at 31 March 2018 (Basel III Pillar 3 Table DF-3, PDF page 164 / printed p. 163). Also printed as 24.64% in Schedule 18 Note 10.11 Sector wise Advances (PDF page 136 / printed p. 135: Gross NPAs INR 30,549.92 crore / Total Advances INR 1,23,989.53 crore = 24.64%), Directors' Report Section 12.1 (PDF page 29 / printed p. 28), and 7-Year Financial Highlights (PDF page 43 / printed p. 42)."
+  },
+  "nnpa_pct": {
+   "value": 13.1,
+   "unit": "%",
+   "page": 114,
+   "snippet": "Net NPAs to Net Advances(%)   13.10%   8.94 %",
+   "note": "Standalone as at 31 March 2018 (Schedule 18 Note 4.1 Non-Performing Asset, 2017-18 column vs 8.94% for 2016-17, PDF page 114 / printed p. 113; closing Net NPAs INR 14,082.07 crore). Also printed as 13.10% in Basel III Table DF-3 (PDF page 164 / printed p. 163), Directors' Report Section 12.1 (PDF page 29 / printed p. 28), and 7-Year Financial Highlights (PDF page 43 / printed p. 42)."
+  },
+  "crar_pct": {
+   "value": 10.94,
+   "unit": "%",
+   "page": 108,
+   "snippet": "Total capital ratio (CRAR) (%)   10.94   10.93",
+   "note": "Standalone Basel-III Total Capital Ratio (CRAR) as at 31 March 2018 (Schedule 18 Note 1.1 Capital Adequacy Ratio, As on 31.03.18 vs 10.93% on 31.03.17, PDF page 108 / printed p. 107). Also printed as 10.94% in Basel III Table DF-2 (PDF page 155 / printed p. 154) and 7-Year Financial Highlights (PDF page 43 / printed p. 42)."
+  },
+  "tier1_pct": {
+   "value": 8.94,
+   "unit": "%",
+   "page": 108,
+   "snippet": "Tier 1 capital ratio (%)   8.94   8.27",
+   "note": "Tier 1 capital ratio (Basel-III, standalone) as at 31 March 2018 (Schedule 18 Note 1.1 Capital Adequacy Ratio, As on 31.03.18 vs 8.27% on 31.03.17, PDF page 108 / printed p. 107). Common Equity Tier 1 (CET1) capital ratio is separately printed as 8.23% (31.03.2017: 7.64%) on the same page. Both Tier I (8.94%) and Common Equity Tier I (8.23%) are also printed in Basel III Table DF-2 (PDF page 155 / printed p. 154)."
+  },
+  "alm_liab_lt1y": {
+   "value": 96992.44,
+   "unit": "INR Crore",
+   "page": 122,
+   "snippet": "6.0 Asset Liability Management - Maturity-pattern of certain items of asset and liabilities as on 31.03.2018 (Amount in ` Crore) | Deposits: 422.73, 3,459.47, 3,020.12, 6,259.39, 9,421.53, 9,504.33, 22,236.80, 37,092.63 | Borrowings: 18.63, 3,706.00, 737.00, 850.00, -, 32.86, 164.21, 66.74",
+   "note": "Sum of Deposits + Borrowings across the 8 buckets maturing up to 1 year (Schedule 18 Note 6.0, PDF page 122 / printed p. 121; identical bucket values also in Basel III Table DF-3(d), PDF page 164 / printed p. 163). Bucket totals (Deposits + Borrowings, INR Crore): 1 Day = 441.36 (422.73 + 18.63); 2 to 7 days = 7,165.47 (3,459.47 + 3,706.00); 8 to 14 days = 3,757.12 (3,020.12 + 737.00); 15 to 30 days = 7,109.39 (6,259.39 + 850.00); 31 days to 2 months = 9,421.53 (9,421.53 + 0.00); Over 2 months upto 3 months = 9,537.19 (9,504.33 + 32.86); Over 3 months upto 6 months = 22,401.01 (22,236.80 + 164.21); Over 6 months upto 1 year = 37,159.37 (37,092.63 + 66.74). Row subtotals <=1y: Deposits = 91,417.00 crore; Borrowings = 5,575.44 crore; Total = 96,992.44 crore. Foreign Currency Liabilities (<=1y subtotal = 15,297.73 crore across buckets: 229.80, 974.16, 680.96, 2,460.15, 2,807.19, 724.92, 3,059.02, 4,361.53) is excluded as a currency memo line to avoid double-counting because Deposits (1,81,849.28 crore) and Borrowings (12,449.26 crore) already match Schedule 3 and Schedule 4 global totals including overseas/foreign currency liabilities."
+  },
+  "alm_assets_lt1y": {
+   "value": 43935.47,
+   "unit": "INR Crore",
+   "page": 122,
+   "snippet": "6.0 Asset Liability Management - Maturity-pattern of certain items of asset and liabilities as on 31.03.2018 (Amount in ` Crore) | Advances Gross: 1,263.24, 1,676.13, 4,753.29, 3,357.18, 4,954.96, 5,667.15, 6,757.66, 11,168.93 | Investments Gross: 11.20, 3.03, 482.08, 529.87, 347.03, 267.35, 390.26, 2,306.11",
+   "note": "Sum of Advances Gross + Investments Gross across the 8 buckets maturing up to 1 year (Schedule 18 Note 6.0, PDF page 122 / printed p. 121; identical bucket values also in Basel III Table DF-3(d), PDF page 164 / printed p. 163). Bucket totals (Advances Gross + Investments Gross, INR Crore): 1 Day = 1,274.44 (1,263.24 + 11.20); 2 to 7 days = 1,679.16 (1,676.13 + 3.03); 8 to 14 days = 5,235.37 (4,753.29 + 482.08); 15 to 30 days = 3,887.05 (3,357.18 + 529.87); 31 days to 2 months = 5,301.99 (4,954.96 + 347.03); Over 2 months upto 3 months = 5,934.50 (5,667.15 + 267.35); Over 3 months upto 6 months = 7,147.92 (6,757.66 + 390.26); Over 6 months upto 1 year = 13,475.04 (11,168.93 + 2,306.11). Row subtotals <=1y: Advances Gross = 39,598.54 crore; Investments Gross = 4,336.93 crore; Total = 43,935.47 crore. Foreign Currency Assets (<=1y subtotal = 22,049.57 crore across buckets: 1,170.83, 1,340.55, 964.64, 2,566.51, 3,711.32, 1,728.07, 6,242.10, 4,325.55) is excluded as a currency memo line to avoid double-counting because Advances Gross (1,23,989.54 crore) and Investments Gross (72,589.98 crore) already include overseas/foreign currency assets."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "Schedule 4 \u2014 BORROWINGS (000\u2019s omitted) ... TOTAL (I & II) 12449 26 19",
+   "note": "Commercial paper borrowing amount: not in document. Total Borrowings as at 31 March 2018 is printed as INR 124,492,619 thousand (INR 12,449.26 crore) on PDF page 90 (Schedule 4 \u2014 BORROWINGS, printed p. 89) and PDF page 83 (Balance Sheet, printed p. 82), and as INR 12,449.26 crore in Schedule 18 Note 6.0 (PDF page 122). Schedule 4 breaks down Total Borrowings into Reserve Bank of India (44,430,000 thousand), Other Banks (31,285,773 thousand), Other Institutions & Agencies (48,592,274 thousand \u2014 fully itemized as NABARD Refinance 71,974, NHB Refinance 4,270,300, Subordinated Debt 21,750,000, Upper Tier II Bond 5,000,000, AT-1 Bonds 7,500,000, and Basel-III Compliant Tier-II Bonds 10,000,000 thousand), and Borrowings outside India (184,572 thousand). No Commercial Paper borrowing amount is printed anywhere in the report; Commercial Paper appears only as an investment/asset category (Schedule 8 PDF page 93, Accounting Policy PDF page 100, LCR Note 10.18 PDF page 139, Table DF-12 PDF pages 189-190) and in macroeconomic commentary (PDF page 18)."
+  },
+  "top20_conc_pct": {
+   "value": 14.89,
+   "unit": "%",
+   "page": 135,
+   "snippet": "b) Concentration of Advances ... Total advances to twenty largest borrowers 18460.61 ... Percentage of advances to twenty largest borrowers to total advances of the Bank 14.89% 13.18%",
+   "note": "Top-20 borrowers' share of total advances as at 31 March 2018 (Schedule 18 Note 10.9(b), Current Year column vs 13.18% Previous Year, PDF page 135 / printed p. 134; INR 18,460.61 crore). Also printed in Note 10.9: top-20 borrowers/customers' share of total exposure = 11.69% (INR 22,148.15 crore, Note 10.9(c), PDF page 136 / printed p. 135) and top-20 depositors' share of total deposits = 8.57% (INR 15,580.27 crore of INR 1,81,849.28 crore, Note 10.9(a), PDF page 135 / printed p. 134)."
+  }
+ },
+ "notes": "All extracted figures are standalone as at 31 March 2018 (UCO Bank has no subsidiaries/consolidated group entities; see Schedule 18 Note 10.18 PDF page 139 and Basel III Table DF-2 PDF page 155). Page numbers in the 'page' field correspond to '=== PAGE n ===' markers in docs/532505_UCOBANK_AR_FY2018.txt; printed report page numbers (typically offset by -1) are noted for cross-reference. None of the financial statement or disclosure pages cited are tagged [OCR] (only cover pages 1 and 222 have [OCR])."
+}

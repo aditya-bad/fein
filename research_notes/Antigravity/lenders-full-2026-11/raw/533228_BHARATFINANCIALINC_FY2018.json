@@ -1,0 +1,63 @@
+{
+ "lender": "533228_BHARATFINANCIALINC",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "",
+   "note": "Overall Gross NPA % of gross advances as at March 31, 2018 is not printed anywhere in the report. Note 44(s) on page 179 (report page 174) prints Net NPAs to Net Advances (0.09%) and Gross NPA closing balance (INR 211.11 crore), Note 44(r) on page 179 prints only sector-wise NPA % (Agriculture and allied activities: 2.29%; Services: 2.55%), and Note 33 on page 168 (report page 163) prints Gross Portfolio Loans of INR 88,590,344,686 (Standard: 86,479,242,977; Sub-standard: 160,444,890; Loss assets: 1,950,656,819) without printing an aggregate GNPA %."
+  },
+  "nnpa_pct": {
+   "value": 0.09,
+   "unit": "%",
+   "page": 179,
+   "snippet": "(i)   Net NPAs to Net Advances (%)   0.09%   2.70%",
+   "note": "Standalone Note 44(s) 'Movement of NPAs', PDF page 179 (report page 174). Also reported rounded as 'Net NPA reduced to 0.1%' in Key Highlights on PDF page 10 (report page 5)."
+  },
+  "crar_pct": {
+   "value": 33.17,
+   "unit": "%",
+   "page": 173,
+   "snippet": "i)   CRAR (%)   33.17%   33.51%",
+   "note": "Standalone Note 44(a) 'Capital to Risk Assets Ratio (CRAR)', PDF page 173 (report page 168). Also reported rounded as 33.2% in highlights, MD&A, and Directors' Report (pages 9, 10, 17, 20, 39, 57)."
+  },
+  "tier1_pct": {
+   "value": 32.64,
+   "unit": "%",
+   "page": 173,
+   "snippet": "ii)   CRAR \u2013 Tier I Capital (%)   32.64%   33.04%",
+   "note": "Printed as 'CRAR \u2013 Tier I Capital (%)' (Tier-1 capital ratio, not CET1) in Standalone Note 44(a), PDF page 173 (report page 168)."
+  },
+  "alm_liab_lt1y": {
+   "value": 5230.83,
+   "unit": "INR crore",
+   "page": 176,
+   "snippet": "Maturity pattern of certain Assets and Liabilities as on March 31, 2018: (` in crore) | Borrowings   444.90   496.33   567.71   1,342.47   2,379.42   2,385.82   -   -   7,616.66",
+   "note": "Sum of <=1 year liability buckets from Note 44(h) 'Asset Liability Management', PDF page 176 (report page 171). Deposits and Foreign currency liabilities are Nil ('-') across all buckets. Borrowings buckets added (INR crore): Upto 30/31 days 444.90 + Over 1 month upto 2 months 496.33 + Over 2 months upto 3 months 567.71 + Over 3 months upto 6 months 1,342.47 + Over 6 months upto 1 year 2,379.42 = 5,230.83 INR crore (reconciles to Current maturities of long-term borrowings INR 46,244,801,569 in Notes 6 & 7 + Short-term borrowings INR 6,063,516,169 in Note 9 = INR 52,308,317,738)."
+  },
+  "alm_assets_lt1y": {
+   "value": 7742.72,
+   "unit": "INR crore",
+   "page": 176,
+   "snippet": "Maturity pattern of certain Assets and Liabilities as on March 31, 2018: (` in crore) | Advances *   1,015.77   1,054.44   884.97   2,283.64   2,503.90   1,262.34   8.49   14.11   9,027.67 | * net of provisions on NPA",
+   "note": "Sum of <=1 year asset buckets from Note 44(h) 'Asset Liability Management', PDF page 176 (report page 171). Investments (0.20 INR crore in Over 5 years) and Foreign currency assets ('-') are Nil within 1 year. Advances (net of provisions on NPA) buckets added (INR crore): Upto 30/31 days 1,015.77 + Over 1 month upto 2 months 1,054.44 + Over 2 months upto 3 months 884.97 + Over 3 months upto 6 months 2,283.64 + Over 6 months upto 1 year 2,503.90 = 7,742.72 INR crore."
+  },
+  "cp_share_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 148,
+   "snippet": "9.   Short-term borrowings   31-Mar-18   31-Mar-17 | Commercial paper (unsecured)   -   7,073,393,328",
+   "note": "Commercial paper (unsecured) outstanding as at March 31, 2018 is Nil ('-', INR 0) per Note 9 'Short-term borrowings' on PDF page 148 (report page 143) (vs. INR 7,073,393,328 as at March 31, 2017). Total borrowings as at March 31, 2018 are printed as INR 7,616.66 crore in Note 44(h) 'Asset Liability Management' on PDF page 176 (report page 171) (and rounded to INR 7,616.7 crore in MD&A on PDF page 39 / report page 34), which equals Long-term borrowings non-current INR 23,858,242,748 (Balance Sheet page 125 & Note 6 page 139) + Current maturities of long-term borrowings INR 46,244,801,569 (Note 6 page 139 & Note 7 page 147) + Short-term borrowings INR 6,063,516,169 (Balance Sheet page 125 & Note 9 page 148) = INR 76,166,560,486. Therefore CP share = 0 / 7,616.66 crore = 0.0%."
+  },
+  "top20_conc_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 178,
+   "snippet": "Concentration of Advances | Total advances to twenty largest borrowers   0.57   0.12 | (%) of advances to twenty largest borrowers to total advances   0.00%   0.00%",
+   "note": "Top-20 borrowers' share of total advances (printed as 0.00%; total advances to twenty largest borrowers INR 0.57 crore) in Note 44(q) 'Concentration of Advances, Exposures and NPAs', PDF page 178 (report page 173). Immediately following on PDF page 179 (report page 174), Note 44(q) also prints Concentration of Exposures: 'Total exposure to twenty largest borrowers/ customers' = INR 0.57 crore and '(%) of exposure to twenty largest borrowers/ customers to total exposure' = 0.01%. Top-20 depositors is not applicable because Bharat Financial Inclusion Limited is a non-deposit-accepting NBFC-MFI (Note 1, PDF page 129; Deposits Nil in Note 44(h), PDF page 176)."
+  }
+ },
+ "notes": "All figures are standalone as at March 31, 2018 from the Bharat Financial Inclusion Limited FY2017-18 Annual Report (Indian GAAP); the Company had no subsidiary, associate, or joint venture (Directors' Report, page 59 / report page 54), so only standalone financial statements exist. Page numbers refer to the '=== PAGE n ===' markers in docs/533228_BHARATFINANCIALINC_AR_FY2018.txt (which are offset by +5 from the printed report page numbers in the Financial Statements). None of the pages containing extracted figures were tagged [OCR]."
+}

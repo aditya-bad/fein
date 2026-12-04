@@ -1,0 +1,63 @@
+{
+ "lender": "590071_SUNDARAMFINANCE",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 2.08,
+   "unit": "%",
+   "page": 11,
+   "snippet": "the Gross and Net NPAs as at 31st March, 2016, based on the revised three month NPA classification norm adopted by your Company, stood at 2.08% and 0.92%, respectively",
+   "note": "Standalone, as at 31 March 2016 (Board's Report / Operating & Financial Performance, printed report page 9), under the revised 3-month NPA recognition norm. Audited Note 27.16 (page 109) and Schedule 9BB item (8)(i) (page 112) report closing Gross NPAs of Rs 29,320.69 lakhs (printed as 293,20.69 lakhs) without separately printing the Gross NPA %. (Note: 2.82% on page 14 is for subsidiary Sundaram BNP Paribas Home Finance Ltd.)"
+  },
+  "nnpa_pct": {
+   "value": 0.92,
+   "unit": "%",
+   "page": 109,
+   "snippet": "27.16 Movement of NPAs# (` in lakhs) | 31.03.2016 | Net NPAs to Net Advances (%) 0.92%",
+   "note": "Standalone audited Note 27.16 (printed report page 107), under the revised 3-month NPA recognition norm; closing Net NPAs = Rs 12,770.93 lakhs (printed as 127,70.93 lakhs). Also printed as 0.92% in Board's Report on page 11 (printed report page 9)."
+  },
+  "crar_pct": {
+   "value": 18.43,
+   "unit": "%",
+   "page": 104,
+   "snippet": "27.01 Capital to Risk (weighted) Assets Ratio | Particulars | 31.03.2016 | CRAR (%) 18.43 | CRAR - Tier I Capital (%) 14.84 | CRAR - Tier II Capital (%) 3.59",
+   "note": "Standalone audited Note 27.01 (printed report page 102), where Tier I (14.84%) + Tier II (3.59%) = 18.43%. Discrepancy noted: Board's Report on page 11 (printed report page 9) prints 'Capital Adequacy (CRAR) at 18.51% was comfortably higher than the statutory requirement of 15%.'"
+  },
+  "tier1_pct": {
+   "value": 14.84,
+   "unit": "%",
+   "page": 104,
+   "snippet": "27.01 Capital to Risk (weighted) Assets Ratio | 31.03.2016 | CRAR - Tier I Capital (%) 14.84",
+   "note": "Printed as 'CRAR - Tier I Capital (%)' (Tier-1, not CET1) in standalone audited Note 27.01 (printed report page 102)."
+  },
+  "alm_liab_lt1y": {
+   "value": 775498.29,
+   "unit": "INR lakhs",
+   "page": 106,
+   "snippet": "27.05 Maturity Pattern of certain items of Assets and Liabilities As at March 31, 2016: (` in lakhs) | Deposits: 110,38.64; 106,29.10; 100,88.22; 337,86.95; 539,58.55 | Borrowings: 739,00.02; 925,58.67; 125,00.00; 1420,89.49; 3126,16.29 | Foreign Currency Liabilities: \u2013; \u2013; \u2013; \u2013; 223,32.36",
+   "note": "Standalone Note 27.05 (printed report page 104). Note: report prints lakhs with crore-style comma grouping (e.g. 110,38.64 = 11,038.64 lakhs = Rs 110.39 crore). Bucket totals (Deposits + Borrowings + Foreign Currency Liabilities, all mutually exclusive and reconciling to total borrowings of Rs 1,262,015.43 lakhs): Upto 30/31 days = 84,938.66; Over 1m upto 2m = 103,187.77; Over 2m upto 3m = 22,588.22; Over 3m & upto 6m = 175,876.44; Over 6m & upto 1y = 388,907.20. Sum = 775,498.29 INR lakhs (Rs 7,754.98 crore). By row (<=1y): Deposits 119,501.46 + Borrowings 633,664.47 + Foreign Currency Liabilities 22,332.36 = 775,498.29 INR lakhs."
+  },
+  "alm_assets_lt1y": {
+   "value": 798817.29,
+   "unit": "INR lakhs",
+   "page": 106,
+   "snippet": "27.05 Maturity Pattern of certain items of Assets and Liabilities As at March 31, 2016: (` in lakhs) | Advances: 863,67.31; 761,06.26; 797,28.66; 1849,78.90; 3251,20.61 | Investments: 289,93.69; 12,29.50; 11,68.22; 62,79.38; 88,43.77 | Foreign Currency Assets: 0.99; \u2013; \u2013; \u2013; \u2013",
+   "note": "Standalone Note 27.05 (printed report page 104). Bucket totals (Advances + Investments + Foreign Currency Assets, mutually exclusive): Upto 30/31 days = 115,361.99; Over 1m upto 2m = 77,335.76; Over 2m upto 3m = 80,896.88; Over 3m & upto 6m = 191,258.28; Over 6m & upto 1y = 333,964.38. Sum = 798,817.29 INR lakhs (Rs 7,988.17 crore). By row (<=1y): Advances 752,301.74 + Investments 46,514.56 + Foreign Currency Assets 0.99 = 798,817.29 INR lakhs."
+  },
+  "cp_share_pct": {
+   "value": 8.2,
+   "unit": "%",
+   "page": 111,
+   "snippet": "Schedule (Paragraph 9BB) [p.111]: e Commercial paper 1034,53.01 (` in lakhs) | V. INDEBTEDNESS [p.63]: Indebtedness at the end of the financial year (i) Principal Amount: Total Indebtedness 12620,15.44 (` in lakhs) | Financial Highlights [p.65]: 2015-16 Borrowings 12620.15 (` in Cr.)",
+   "note": "Computed from printed standalone figures on the same carrying-cost accounting basis (Note 1.03, p.76: CP accounted at carrying cost): Commercial Paper carrying value = Rs 103,453.01 lakhs (printed as 1034,53.01 lakhs in Schedule 9BB item (1)(e), page 111; equals Note 7 Short-term Borrowings CP 66,505.45 lakhs on page 82 + Note 9 Other Current Liabilities CP 36,947.55 lakhs on page 83 = 103,453.00 lakhs) divided by Total Borrowings (principal, including deposits) = Rs 1,262,015.44 lakhs (printed as 12620,15.44 lakhs in MGT-9 Section V Indebtedness on page 63; also printed as Rs 12,620.15 crore in Financial Highlights on page 65; reconciles to Schedule 9BB sum 1,262,015.43 lakhs on page 111 and Note 27.05 sum 1,262,015.43 lakhs on page 106) = 8.1974% (8.20%). Note: CP face value outstanding as on 31.03.2016 is printed as Rs 105,000.00 lakhs (1050,00.00 lakhs) in Note 7 on page 82 and Rs 1,050 crore in Board's Report on page 11 (8.32% of Rs 1,262,015.44 lakhs). Excluding deposits (Rs 224,627.49 lakhs), borrowings are Rs 1,037,387.94 lakhs (CP carrying value share = 9.97%)."
+  },
+  "top20_conc_pct": {
+   "value": 3.21,
+   "unit": "%",
+   "page": 108,
+   "snippet": "27.13 Concentration of Exposures (` in lakhs) | 31.03.2016 | Total Exposure to twenty largest borrowers 454,11.26 | % of Twenty largest borrowers 3.21%",
+   "note": "Top-20 borrowers' share of total exposures as at 31.03.2016 (standalone Note 27.13, printed report page 106). Note 27.12 on the same page prints 'Concentration of Advances' for 2015-16 (disbursements basis): Total Advances to twenty largest borrowers = Rs 19,619.90 lakhs (1.71%). Note 27.11 on the same page prints 'Concentration of Deposits' as at 31.03.2016: Total Deposits of twenty largest depositors = Rs 8,606.89 lakhs (3.83%)."
+  }
+ },
+ "notes": "All figures extracted for Sundaram Finance Limited (Standalone) as at 31 March 2016 from docs/590071_SUNDARAMFINANCE_AR_FY2016.txt. Page numbers correspond to '=== PAGE n ===' markers in the text file (printed footer page numbers are n-2). No pages in the document are tagged [OCR]. Note two reporting nuances: (1) CRAR is 18.43% in audited Note 27.01 (page 104, matching Tier I 14.84% + Tier II 3.59%) vs 18.51% in Board's Report (page 11); (2) Sundaram Finance prints amounts in 'Rs in lakhs' using crore-style comma separators (e.g. '293,20.69' lakhs = 29,320.69 lakhs = Rs 293.2069 crore)."
+}

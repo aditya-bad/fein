@@ -1,0 +1,63 @@
+{
+ "lender": "540611_AUSMALLFINANCEBANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 2.01,
+   "unit": "%",
+   "page": 204,
+   "snippet": "17 Sector wise advances (Contd.) ... Total (A+B)   13,412.52   269.74   2.01%",
+   "note": "Standalone as at 31 March 2018 (Schedule 18A, Note 17, printed p. 195): Gross NPAs of INR 269.74 crore as % of Outstanding Total (Gross) Advances of INR 13,412.52 crore (Note 4.1 on p. 196 prints closing Gross NPAs as INR 269.73 crore due to rounding). Also printed rounded to 1 decimal place as 2.0% in Key Highlights (p. 8), Asset quality metrics (p. 21), MD&A (p. 82, 88), and Directors' Report (p. 93)."
+  },
+  "nnpa_pct": {
+   "value": 1.27,
+   "unit": "%",
+   "page": 196,
+   "snippet": "4.1 Movement in NPAs (On fund based portfolio) ... (i) Net NPAs to Net Advances (%)   1.27%   1.22%",
+   "note": "Standalone as at 31 March 2018 (Schedule 18A, Note 4.1, printed p. 187; closing Net NPAs INR 169.33 crore vs Schedule 9 Net Advances INR 13,312.13 crore on p. 180). Also printed rounded to 1 decimal place as 1.3% in Key Highlights (p. 8), Asset quality metrics (p. 21), MD&A (p. 82, 88), and Directors' Report (p. 93)."
+  },
+  "crar_pct": {
+   "value": 19.31,
+   "unit": "%",
+   "page": 193,
+   "snippet": "(iv) Total Capital Ratio (CRAR) (%)   19.31%",
+   "note": "Standalone as at 31 March 2018 under Basel II NCAF (Standardized approach for Credit Risk; no separate capital charge for market and operational risk per RBI SFB guidelines; Schedule 18A, Note 1, printed p. 184). Also printed rounded to 1 decimal place as 19.3% in MD&A (p. 82) and Capital Adequacy chart (p. 21)."
+  },
+  "tier1_pct": {
+   "value": 18.42,
+   "unit": "%",
+   "page": 193,
+   "snippet": "(i) Common Equity Tier 1 capital ratio (%)   18.42% | (ii) Tier 1 capital ratio (%)   18.42%",
+   "note": "Standalone as at 31 March 2018 (Schedule 18A, Note 1, printed p. 184). Both Tier 1 capital ratio (%) and Common Equity Tier 1 (CET1) capital ratio (%) are explicitly printed as 18.42% (Additional Tier 1 capital is Nil). Also printed rounded to 1 decimal place as 18.4% in MD&A (p. 82) and Capital Adequacy chart (p. 21)."
+  },
+  "alm_liab_lt1y": {
+   "value": 6782.4,
+   "unit": "INR crore",
+   "page": 199,
+   "snippet": "Maturity pattern of certain items of assets and liabilities As at March 31, 2018 (` in Crore) | Deposits: 18.49, 302.95, 411.74, 95.71, 508.24, 717.43, 820.10, 1,456.39 (Total 7,923.32) | Borrowings: 326.27, 10.15, 14.00, 90.73, 24.07, 145.89, 901.01, 939.23 (Total 7,638.86) | Foreign Currency liabilities: -",
+   "note": "Standalone as at 31 March 2018 (Schedule 18A, Note 6, printed p. 190). Sum of Deposits (INR 4,331.05 crore) + Borrowings (INR 2,451.35 crore) + Foreign Currency liabilities (Nil) maturing within 1 year = INR 6,782.40 crore. Bucket totals (INR crore): Day 1: 344.76 (18.49+326.27); 2-7 days: 313.10 (302.95+10.15); 8-14 days: 425.74 (411.74+14.00); 15-30 days: 186.44 (95.71+90.73); 31 days-2 months: 532.31 (508.24+24.07); >2-3 months: 863.32 (717.43+145.89); >3-6 months: 1,721.11 (820.10+901.01); >6 months-1 year: 2,395.62 (1,456.39+939.23)."
+  },
+  "alm_assets_lt1y": {
+   "value": 5180.76,
+   "unit": "INR crore",
+   "page": 199,
+   "snippet": "Maturity pattern of certain items of assets and liabilities As at March 31, 2018 (` in Crore) | Advances: 10.82, 168.81, 211.29, 173.13, 255.29, 325.37, 681.36, 1,469.13 (Total 13,312.13) | Investments: 353.85, 168.93, 140.94, 169.62, 218.46, 277.47, 209.35, 346.94 (Total 3,050.61) | Foreign Currency assets: -",
+   "note": "Standalone as at 31 March 2018 (Schedule 18A, Note 6, printed p. 190). Sum of Advances (INR 3,295.20 crore) + Investments (INR 1,885.56 crore) + Foreign Currency assets (Nil) maturing within 1 year = INR 5,180.76 crore. Bucket totals (INR crore): Day 1: 364.67 (10.82+353.85); 2-7 days: 337.74 (168.81+168.93); 8-14 days: 352.23 (211.29+140.94); 15-30 days: 342.75 (173.13+169.62); 31 days-2 months: 473.75 (255.29+218.46); >2-3 months: 602.84 (325.37+277.47); >3-6 months: 890.71 (681.36+209.35); >6 months-1 year: 1,816.07 (1,469.13+346.94)."
+  },
+  "cp_share_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 87,
+   "snippet": "Increasing proportion of Deposits further diversifying the funding profile (%) ... `15,562 crore ... Mar 31, 2018 ... 0.0 [CPs] (p. 87); Schedule 4 : Borrowings ... Total 7,63,88,647 (Amount in '000) (p. 178)",
+   "note": "In the MD&A funding profile stacked bar chart as at 31 March 2018 (p. 87, printed p. 78; total funding INR 15,562 crore = Deposits INR 7,923.32 crore + Borrowings INR 7,638.86 crore), Commercial Papers (CPs) are printed as 0.0% of total funding (nil; down from 6.8% as at 31 March 2017 when operating as an NBFC), corresponding to 0.0% of total borrowings. Total Borrowings as at 31 March 2018 are printed as INR 7,63,88,647 thousand (INR 7,638.86 crore) on Balance Sheet (p. 173, printed p. 164) and Schedule 4: Borrowings (p. 178, printed p. 169). No separate rupee CP borrowing line item is printed in Schedule 4 (consistent with RBI banking norms for Small Finance Banks). Note: Commercial Papers of INR 371.58 crore printed in Schedule 18A Note 2.4 (p. 195, printed p. 186) are Investments (assets), not borrowings."
+  },
+  "top20_conc_pct": {
+   "value": 8.34,
+   "unit": "%",
+   "page": 203,
+   "snippet": "(ii) Concentration of Advances ... Total Advances to twenty largest borrowers 1,108.90 | Percentage of Advances to twenty largest borrowers to Total Advances of the bank 8.34%",
+   "note": "Standalone as at 31 March 2018: top-20 borrowers' share of total advances (funded and non-funded credit limits; Schedule 18A, Note 16(ii), p. 203 / printed p. 194; INR 1,108.90 crore). Also printed in Note 16: (1) top-20 borrowers/customers' share of total exposures including investment exposure = 9.68% (INR 1,365.57 crore; Note 16(iii), p. 203 / printed p. 194); (2) top-20 depositors' share of total deposits (including CDs) = 40.92% (INR 3,242.08 crore; Note 16(i), p. 202 / printed p. 193)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2018 for AU Small Finance Bank Limited (the Bank had no subsidiaries or consolidated financial statements in FY2018; it transitioned from NBFC to Small Finance Bank on 19 April 2017). Page numbers refer to '=== PAGE n ===' markers in docs/540611_AUSMALLFINANCEBANK_AR_FY2018.txt (printed report page numbers are noted in each field's note). None of the cited pages are tagged [OCR]."
+}

@@ -544,3 +544,13 @@ Stalled JV still capitalising finance cost (₹61.75 cr; auditor EoM), ROIIC 2.5
 director (net of promoter votes). Antigravity: 25/25 numbers exact, ~9 points we'd have missed, missed everything filed after the AR.
 **Rules:** worksheet needs a per-year EPS/cash path (3rd dive in a row) and a warning when normalised margin ≠ base EPS basis; agy
 prompt "flag, don't judge" for contradictions; consensus tool needs a fallback to Yahoo. 11/11 live cards size 0.
+
+## L69 (2026-12-04) — Annual-report lender signals did not beat the base rate either; only thin capital holds
+Pre-registered test (`research_notes/Backtests/lender_ar_signals_test.md`; prereg 29-Nov, results 04-Dec): five printed AR signals
+(GNPA, low Tier-1/CRAR, ALM gap, CP share, top-20 concentration) + L58 controls, read by agy from 105/107 annual reports. The model
+lost to the 27.1% class rate in BOTH held-out cohorts (Brier 0.242 vs 0.232; 0.193 vs 0.165), mean AUC 0.59 < 0.65 → not adopted;
+complete-case and permanent-blow-up runs agree (L58's post-hoc "permanent" hope did not replicate). Only low capital kept its sign
+(45% vs 20% blew up). High GNPA didn't predict (recognised NPAs → recap/merger, while DHFL/RCap/LVB printed low GNPA until late);
+ALM gap pointed the wrong way (it separates banks from NBFCs). **Rules:** lender card floor stays at the class rate; in lender dives
+treat thin capital as the red flag and read NPA *flows*, not GNPA levels; the next lender idea is changes over 2 years, not levels.
+Plumbing worked: blind agy extraction of 107 ARs on Google's quota, ~90% of printed values verbatim in their own snippets.

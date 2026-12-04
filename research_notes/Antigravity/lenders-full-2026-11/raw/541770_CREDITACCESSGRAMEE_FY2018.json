@@ -1,0 +1,63 @@
+{
+ "lender": "541770_CREDITACCESSGRAMEE",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "not in document",
+   "note": "Overall Gross NPA % of gross advances is not printed anywhere in the report. Note 29 (page 135) prints Gross Non-performing portfolio loans of Rs 98.09 crore and Total Portfolio loans outstanding (Gross) of Rs 4,974.66 crore as at March 31, 2018; Note 35(r) (page 144) prints Gross NPA closing balance of Rs 98.09 crore and only prints Net NPAs to Net Advances (%); Note 35(q) (page 144) prints sector-wise NPA percentages only (Agriculture and allied activities 2.46%, Services 1.77%, Unsecured personal loans 0.43%)."
+  },
+  "nnpa_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 144,
+   "snippet": "(i) | Net NPAs to Net Advances (%) - -",
+   "note": "Printed as '-' (Nil / 0.00%) as at March 31, 2018 (March 31, 2017: '-') in Note 35(r) 'Movement of NPAs' (page 144). Corroborated by Note 29 (page 135) and Note 35(r)(iii)-(iv) (page 144), showing Gross NPAs of Rs 98.09 crore fully provided (provision of Rs 98.09 crore), resulting in Net NPAs of '-' (Nil)."
+  },
+  "crar_pct": {
+   "value": 28.94,
+   "unit": "%",
+   "page": 140,
+   "snippet": "CRAR (%) 28.94% 29.71%",
+   "note": "Standalone CRAR as at March 31, 2018 (March 31, 2017: 29.71%) in Note 35(a) (page 140). Also corroborated on page 6 (Chairman's Message): 'capital adequacy ratio of the Company reaching 28.94% as on 31.3.2018.' Verified: Tier I (28.07%) + Tier II (0.87%) = 28.94%."
+  },
+  "tier1_pct": {
+   "value": 28.07,
+   "unit": "%",
+   "page": 140,
+   "snippet": "CRAR-Tier | Capital (%) 28.07% 20.21%",
+   "note": "Tier-1 capital ratio (CRAR-Tier I Capital %) is printed (not CET1) as at March 31, 2018 (March 31, 2017: 20.21%) in Note 35(a) (page 140). OCR rendered Roman numeral 'I' as '|'; confirmed by CRAR-Tier II Capital (%) of 0.87% (28.07% + 0.87% = 28.94% total CRAR)."
+  },
+  "alm_liab_lt1y": {
+   "value": 2122.85,
+   "unit": "Rs crore",
+   "page": 142,
+   "snippet": "Borrowings 96.32} 138.70) 235.98] 542.87|1,108.98| 1300.05] 179.95 - | 3,602.85",
+   "note": "Sum of liabilities maturing within 1 year from Note 35(h) 'Maturity pattern of assets and liabilities as on March 31, 2018' (page 142, Rupees in crore). Buckets added for Borrowings: Upto 30/31 days (96.32) + 1 to 2 months (138.70) + 2 to 3 months (235.98) + 3 to 6 months (542.87) + 6 months to 1 year (1,108.98) = 2,122.85 Rs crore. Foreign currency liabilities are '-' across all buckets. Row total check: 2,122.85 + 1,300.05 + 179.95 = 3,602.85 Rs crore (exact match to printed Total; matches Note 5/7 current maturities of long-term borrowings Rs 21,228,593,476 = Rs 2,122.86 crore on pages 121 and 124)."
+  },
+  "alm_assets_lt1y": {
+   "value": 3409.69,
+   "unit": "Rs crore",
+   "page": 142,
+   "snippet": "Advances* 327.95 | 362.59] 319.90) 895.42)1,503.83|1,486.34 0.75 4.84 | 4,901.62",
+   "note": "Sum of assets maturing within 1 year from Note 35(h) 'Maturity pattern of assets and liabilities as on March 31, 2018' (page 142, Rupees in crore). Buckets added for Advances* (net of provision for NPAs): Upto 30/31 days (327.95) + 1 to 2 months (362.59) + 2 to 3 months (319.90) + 3 to 6 months (895.42) + 6 months to 1 year (1,503.83) = 3,409.69 Rs crore. Investments ('-' for all buckets <= 1 year; 0.20 in Over 5 years) and Foreign currency assets ('-' across all buckets) contribute 0. Row total check: 3,409.69 + 1,486.34 + 0.75 + 4.84 = 4,901.62 Rs crore (exact match to printed Total; matches Balance Sheet / Note 12 current Loans and advances Rs 34,096,941,954 = Rs 3,409.69 crore on pages 105 and 127)."
+  },
+  "cp_share_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 121,
+   "snippet": "Secured borrowings* 14,036,024,489 | 10,879,818,397 | 21,113,593,476| 12,771,029,314; Unsecured borrowings** 764,000,000 879,000,000 115,000,000 2,152,500,000",
+   "note": "Commercial paper outstanding as at March 31, 2018 is Rs 0 (Nil; no separate CP outstanding line is printed). Total borrowings as at March 31, 2018 = Rs 36,028,617,965 (Note 5 page 121: Long-term borrowings non-current portion Rs 14,800,024,489 [also Balance Sheet page 105] + Current maturities of long-term borrowings Rs 21,228,593,476 [also Note 7 page 124]; also printed as Rs 3,602.85 crore in Note 35(h) ALM table page 142, Rs 36,028.62 million principal indebtedness in MGT-9 page 69, and Rs 36,029 million in MD&A Funding Trends page 75). Balance Sheet (page 105) has no Short-term borrowings line item, Cash Flow Statement (page 107) reports Short-term borrowings (net) of '-' for FY2018, and Note 5 (pages 118-121) exhaustively itemizes 100% of total borrowings (Rs 36,028,617,965) as NCDs (Rs 7,886,500,000) and Term Loans (Rs 28,142,117,965), matching MD&A Funding Trends (page 75). Note 35(m) (page 143) prints Rs 200 crore for Commercial paper solely as the ICRA-rated borrowing limit (valid up to 31-Mar-18), not an outstanding balance."
+  },
+  "top20_conc_pct": {
+   "value": 0.007,
+   "unit": "%",
+   "page": 143,
+   "snippet": "(%) of advances to twenty largest borrowers to total advances 0.007% 0.006%",
+   "note": "Top-20 borrowers' share of total advances as at March 31, 2018 (March 31, 2017: 0.006%; Total advances to twenty largest borrowers: Rs 0.33 crore) in Note 35(p) (page 143). Identically, top-20 borrowers/customers' share of total exposure is also printed as 0.007% (Rs 0.33 crore) on page 143. Company is a non-deposit accepting NBFC-MFI and has accepted no deposits (CARO page 101, Note 1 page 109)."
+  }
+ },
+ "notes": "CreditAccess Grameen Limited (formerly Grameen Koota Financial Services Private Limited) had no subsidiaries, joint ventures, or associates as at March 31, 2018 (Directors' Report Item 6, page 45); all financial statements are standalone under Indian GAAP. All OCR-extracted figures in Note 5, Note 29, and Note 35 were cross-checked against row/column totals and Balance Sheet notes."
+}

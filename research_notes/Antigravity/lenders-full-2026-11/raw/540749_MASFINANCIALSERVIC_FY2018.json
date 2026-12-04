@@ -1,0 +1,63 @@
+{
+ "lender": "540749_MASFINANCIALSERVIC",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "25. Movement of NPAs ... (i) Net NPAs to Net Advances (%) 1.28% 1.29% (ii) Movement of NPAs (Gross) ... (d) Closing balance 4,200.98 2,957.20 [Page 100]; 41. Details of Non-Performing Assets (NPA) and % of Assets Under Management (AUM) ... Gross NPA as % of AUM 1.15% 1.09% [Page 96]",
+   "note": "Gross NPA as % of gross advances (on-book) is not printed in the standalone or consolidated financial statements. Page 100 (printed page 97, Annexure A Item 25) prints only on-book Gross NPA closing balance of Rs 4,200.98 lakhs (and Net NPAs to Net Advances of 1.28%), without a Gross NPA % of gross advances ratio. Separately, Note 41 on Page 96 (printed page 93) and Other Key Achievements on Page 11 (printed page 08) print 'Gross NPA as % of AUM' = 1.15% (Gross NPA on AUM Rs 4,721.15 lakhs / AUM Rs 4,114.45 crores, which includes ~39% off-book assigned portfolio). Not computed/estimated per instructions."
+  },
+  "nnpa_pct": {
+   "value": 1.28,
+   "unit": "%",
+   "page": 100,
+   "snippet": "25. Movement of NPAs (` in Lakhs) Particulars Current Year Previous Year (i) Net NPAs to Net Advances (%) 1.28% 1.29%",
+   "note": "Standalone statutory Net NPAs to Net Advances (%) as at 31 March 2018 from Annexure A Item 25(i), PDF page 100 (printed page 97). Note: the Company also prints 'Net NPA as % of AUM' = 0.91% (including off-book assigned portfolio) in Note 41 on PDF page 96 (printed page 93) and on PDF pages 11, 26, and 49."
+  },
+  "crar_pct": {
+   "value": 31.29,
+   "unit": "%",
+   "page": 97,
+   "snippet": "1. Capital (` in Lakhs) Particulars Current Year Previous Year i) CRAR (%) 31.29 22.94",
+   "note": "Standalone Capital Adequacy Ratio (CRAR %) as at 31 March 2018 (Current Year) from Annexure A Item 1 (Capital), PDF page 97 (printed page 94)."
+  },
+  "tier1_pct": {
+   "value": 29.06,
+   "unit": "%",
+   "page": 97,
+   "snippet": "ii) CRAR - Tier I Capital (%) 29.06 16.88",
+   "note": "Printed as 'CRAR - Tier I Capital (%)' (Tier-1 capital ratio, not CET1) as at 31 March 2018 (Current Year) from Annexure A Item 1 (Capital), PDF page 97 (printed page 94). Tier II Capital (%) is 2.23% (29.06% + 2.23% = 31.29%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 108209.26,
+   "unit": "INR Lakhs",
+   "page": 98,
+   "snippet": "8. Asset Liability Management Maturity pattern of certain items of Assets and Liabilities. (` in Lakhs) ... Borrowings 1,860.05 662.57 3,047.61 4,011.57 98,627.46 12,400.71 8,113.68 - 1,28,723.65; Foreign Currency liabilities - - - - - - - - -",
+   "note": "Sum of liability buckets maturing up to 1 year (Borrowings + Foreign Currency liabilities) from Annexure A Item 8 on PDF page 98 (printed page 95), in INR Lakhs: 1 day to 30/31 days = 1,860.05; Over 1 month to 2 months = 662.57; Over 2 months up to 3 months = 3,047.61; Over 3 months to 6 months = 4,011.57; Over 6 months to 1 year = 98,627.46; Foreign Currency liabilities = 0 across all buckets. Sum = 1,08,209.26 INR Lakhs (reconciles within 0.01 rounding to Short-term borrowings 93,198.22 + Current maturities of long-term debt 15,011.05 = 1,08,209.27 lakhs). Note: 'Bank Fixed Deposits' in this table is an asset, not a liability (MAS is a non-deposit-taking NBFC per Item 20, PDF page 100)."
+  },
+  "alm_assets_lt1y": {
+   "value": 130175.46,
+   "unit": "INR Lakhs",
+   "page": 98,
+   "snippet": "8. Asset Liability Management Maturity pattern of certain items of Assets and Liabilities. (` in Lakhs) ... Bank Fixed Deposits 5.35 3.43 5.72 651.28 53.23 216.38 - 25.00 960.39; Advances (Net of Security Deposits) 23,757.54 9,905.84 9,792.33 28,548.02 57,452.72 83,308.31 12,807.39 5,977.28 2,31,549.42; Investments -; Foreign Currency assets -",
+   "note": "Sum of asset buckets maturing up to 1 year (Bank Fixed Deposits + Advances (Net of Security Deposits) + Investments + Foreign Currency assets) from Annexure A Item 8 on PDF page 98 (printed page 95), in INR Lakhs. Combined bucket totals: 1 day to 30/31 days = 23,762.89 (5.35 + 23,757.54); Over 1 month to 2 months = 9,909.27 (3.43 + 9,905.84); Over 2 months up to 3 months = 9,798.05 (5.72 + 9,792.33); Over 3 months to 6 months = 29,199.30 (651.28 + 28,548.02); Over 6 months to 1 year = 57,505.95 (53.23 + 57,452.72). By line item (<=1y): Bank Fixed Deposits = 719.01 lakhs (confirmed as an asset matching Note 16 Current Fixed Deposits of 719.01 lakhs and Note 15 Non-current Fixed Deposits of 241.38 lakhs, total 960.39 lakhs on PDF page 85); Advances (Net of Security Deposits) = 1,29,456.45 lakhs; Investments = 0; Foreign Currency assets = 0. Total = 1,30,175.46 INR Lakhs."
+  },
+  "cp_share_pct": {
+   "value": 0.0,
+   "unit": "%",
+   "page": 102,
+   "snippet": "1. Loans and advances availed by the NBFCs Inclusive of interest accrued thereon but not paid ... (e) Commercial Paper Nil Nil [Page 102]; Borrowings ... Total 1,28,723.65 [Page 98]",
+   "note": "Commercial Paper outstanding as at 31 March 2018 is printed as 'Nil' (0) in Annexure B Item 1(e) on PDF page 102 (printed page 99), corroborated by Note 8 Short-term borrowings on PDF page 81 (printed page 78) and Cash Flow Statement on PDF page 71 (zero proceeds/redemptions in FY18). Total standalone borrowings as at 31 March 2018 = INR 1,28,723.65 lakhs in Annexure A Item 8 (ALM table, PDF page 98, printed page 95), matching Balance Sheet Long-term borrowings (20,514.39 lakhs, PDF page 69/Note 5 page 78) + Short-term borrowings (93,198.22 lakhs, PDF page 69/Note 8 page 81) + Current maturities of long-term debt (15,011.05 lakhs, Note 5 page 78 & Note 9 page 81) = 1,28,723.66 lakhs (also printed as Principal Indebtedness 1,28,723.66 lakhs in MGT-9 on PDF page 36). CP share = 0 / 1,28,723.65 = 0.0%. Note: PDF page 99 (Annexure A Item 17) lists a CRISIL A1+(SO) rated CP programme limit of Rs 9,500.00 lakh, not an outstanding balance."
+  },
+  "top20_conc_pct": {
+   "value": 26.45,
+   "unit": "%",
+   "page": 100,
+   "snippet": "21. Concentration of Advances (` in Lakhs) Particulars Current Year Previous Year Total Advances to twenty largest borrowers 66,233.34 44,355.56 Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC 26.45% 23.01%",
+   "note": "Top-20 borrowers' share of Total Advances (26.45%, Rs 66,233.34 lakhs) as at 31 March 2018 from Annexure A Item 21 on PDF page 100 (printed page 97). Separately, Annexure A Item 22 on the same page prints top-20 borrowers'/customers' share of Total Exposure = 26.87% (Rs 62,224.42 lakhs). Item 20 (Concentration of Deposits) is printed as 'Not Applicable' as MAS Financial Services is a non-deposit-taking NBFC."
+  }
+ },
+ "notes": "All extracted figures are standalone as at 31 March 2018 for MAS Financial Services Limited (540749), from docs/540749_MASFINANCIALSERVIC_AR_FY2018.txt. Page numbers reported in 'page' refer to '=== PAGE n ===' markers (PDF pages); printed report page numbers (offset by -3) are noted in each field's note. Only Page 2 (cover graphic) of the document is [OCR]-tagged; all financial statement and RBI disclosure pages used here are clean text."
+}

@@ -1,0 +1,63 @@
+{
+ "lender": "532659_IDFC",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Gross NPA % of gross advances is not printed anywhere in the report (neither standalone nor consolidated). On a standalone basis as at March 31, 2016, both Gross Loans (Note 17, PDF pp. 98-99 / printed pp. 96-97) and Gross NPAs (Note 41(H), PDF p. 118 / printed p. 116; Note 42(d)(iii), PDF p. 121 / printed p. 119) are printed as '-' (Nil) following the demerger of the Financing Undertaking into IDFC Bank Limited effective October 1, 2015 (Gross NPAs of INR 1,467.30 crore were transferred on demerger); even for FY2015 only rupee Gross NPAs (INR 357.57 crore) and Net NPAs to Net Advances (%) (0.22%) are printed. On a consolidated basis (Note 23(c)-(d), PDF p. 156 / printed p. 154), only rupee amounts are printed (non-performing loans INR 3,058.30 crore out of gross loans INR 50,869.17 crore), with no Gross NPA % printed."
+  },
+  "nnpa_pct": {
+   "value": 0,
+   "unit": "%",
+   "page": 121,
+   "snippet": "1 Net NPAs to Net Advances (%) - 0.22%",
+   "note": "Standalone Note 42(d)(iii) (PDF p. 121 / printed p. 119) prints '-' (Nil) for 'Net NPAs to Net Advances (%)' as at March 31, 2016 (FY2015: 0.22%), because the entire Financing Undertaking (all loans and NPAs, including INR 453.46 crore of Net NPAs) was demerged into IDFC Bank Limited effective October 1, 2015, leaving both standalone Net NPAs and standalone Net Advances at Nil ('-'). On a consolidated basis (Note 23(c), PDF p. 156 / printed p. 154), non-performing loans are INR 3,058.30 crore and provisions against non-performing loans are INR 1,919.26 crore, but no consolidated Net NPA % is printed in the report."
+  },
+  "crar_pct": {
+   "value": 92.15,
+   "unit": "%",
+   "page": 115,
+   "snippet": "(A) CAPITAL TO RISK ASSETS RATIO (CRAR): CRAR (%) 92.15 24.28",
+   "note": "Standalone NBFC CRAR (%) as at March 31, 2016 from Note 41(A) (PDF p. 115 / printed p. 113; FY2015: 24.28%). Elevated post-demerger of the Financing Undertaking into IDFC Bank Limited effective October 1, 2015, after which IDFC Limited operates as an NBFC-Investment Company."
+  },
+  "tier1_pct": {
+   "value": 92.15,
+   "unit": "%",
+   "page": 115,
+   "snippet": "CRAR - Tier I Capital (%) 92.15 23.03",
+   "note": "Printed as Tier-1 Capital (%) ('CRAR - Tier I Capital (%)'), not CET1 %. Standalone as at March 31, 2016 from Note 41(A) (PDF p. 115 / printed p. 113; FY2015: 23.03%). Tier II Capital (%) is printed as '-' (Nil) as at March 31, 2016 (FY2015: 1.25%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 0,
+   "unit": "INR crore",
+   "page": 118,
+   "snippet": "(I) MATURITY PATTERN OF CERTAIN ITEMS OF ASSETS AND LIABILITIES (` IN CRORE) ... Liabilities: Borrowing from Banks - - - - - - - - - ; Market Borrowing - - - - - - - - -",
+   "note": "Standalone Note 41(I) (PDF p. 118 / printed p. 116). Buckets maturing within 1 year (all INR crore): Borrowing from Banks: 1 day to 30/31 days = 0 ('-'), Over 1 to 2 months = 0 ('-'), Over 2 to 3 months = 0 ('-'), Over 3 to 6 months = 0 ('-'), Over 6 months to 1 year = 0 ('-') -> subtotal 0; Market Borrowing: 1 day to 30/31 days = 0 ('-'), Over 1 to 2 months = 0 ('-'), Over 2 to 3 months = 0 ('-'), Over 3 to 6 months = 0 ('-'), Over 6 months to 1 year = 0 ('-') -> subtotal 0. Total liabilities maturing within 1 year = 0 INR crore (all borrowings were demerged to IDFC Bank Limited on October 1, 2015). No consolidated ALM/maturity-pattern table is printed in the report."
+  },
+  "alm_assets_lt1y": {
+   "value": 269.38,
+   "unit": "INR crore",
+   "page": 118,
+   "snippet": "Assets: Advances (net) - - - - - - - - - ; Investments 269.38 - - - - - - 8,959.80 9,229.18",
+   "note": "Standalone Note 41(I) (PDF p. 118 / printed p. 116). Buckets maturing within 1 year (all INR crore): Advances (net): 1 day to 30/31 days = 0 ('-'), Over 1 to 2 months = 0 ('-'), Over 2 to 3 months = 0 ('-'), Over 3 to 6 months = 0 ('-'), Over 6 months to 1 year = 0 ('-') -> subtotal 0; Investments: 1 day to 30/31 days = 269.38, Over 1 to 2 months = 0 ('-'), Over 2 to 3 months = 0 ('-'), Over 3 to 6 months = 0 ('-'), Over 6 months to 1 year = 0 ('-') -> subtotal 269.38. Total assets maturing within 1 year = 0 + 269.38 = 269.38 INR crore (matches Current Investments of INR 269.38 crore on Standalone Balance Sheet, PDF p. 78)."
+  },
+  "cp_share_pct": {
+   "value": 0,
+   "unit": "%",
+   "page": 92,
+   "snippet": "Commercial papers (unsecured) Face value - 500.00 Less: Unexpired discount [see note (d)] - 4.60 - 495.40 TOTAL SHORT-TERM BORROWINGS - 12,085.77",
+   "note": "Standalone as at March 31, 2016: Printed Commercial Papers (unsecured) = INR 0 ('-') (Note 10, PDF p. 92 / printed p. 90; FY2015: INR 495.40 crore net of unexpired discount, face value INR 500.00 crore). Printed Total Standalone Borrowings = INR 0 ('-'), comprising Long-term borrowings INR 0 ('-') (Balance Sheet PDF p. 78 / printed p. 76 & Note 7 PDF p. 90 / printed p. 88), Short-term borrowings INR 0 ('-') (Balance Sheet PDF p. 78 & Note 10 PDF p. 92), and Current maturities of long-term borrowings INR 0 ('-') (Note 12, PDF p. 93 / printed p. 91), as all borrowings were transferred to IDFC Bank Limited on October 1, 2015 (0/0, Nil). For reference, on a consolidated basis as at March 31, 2016, Commercial Papers (unsecured) are also INR 0 ('-') (Consolidated Note 15, PDF p. 152 / printed p. 150) out of Total Consolidated Borrowings of INR 56,502.69 crore (Long-term borrowings INR 43,184.88 crore [PDF pp. 130, 150] + Short-term borrowings INR 7,464.42 crore [PDF pp. 130, 152] + Current maturities of long-term borrowings INR 5,853.39 crore [PDF p. 153]; also printed rounded as INR 56,503 crore in MD&A Table 02, PDF p. 43), giving 0% CP share on both standalone and consolidated bases."
+  },
+  "top20_conc_pct": {
+   "value": 0,
+   "unit": "%",
+   "page": 121,
+   "snippet": "Percentage of advances to twenty largest borrowers to total advances of the Company - 46%",
+   "note": "Refers to top-20 borrowers' share of total advances (Note 42(c)(i), PDF p. 121 / printed p. 119) and top-20 borrowers'/customers' share of total exposure (Note 42(c)(ii), PDF p. 121 / printed p. 119: 'Percentage of Exposures to twenty largest borrowers / customers to Total Exposure of the NBFC on borrowers / customers - 46%'), NOT top-20 depositors (IDFC Limited is a non-deposit-taking NBFC; Board's Report, PDF p. 15). Both ratios are printed as '-' (Nil) as at March 31, 2016 (FY2015: 46% for both; advances INR 25,506.85 crore, exposure INR 34,739.13 crore) because the entire lending business was demerged into IDFC Bank Limited effective October 1, 2015. No consolidated top-20 borrower or depositor concentration table is printed in the report."
+  }
+ },
+ "notes": "Effective October 1, 2015, pursuant to the Madras High Court-approved Scheme of Arrangement, IDFC Limited demerged its entire Financing Undertaking (assets INR 66,237.46 crore, liabilities INR 60,002.90 crore, including all loans, borrowings, deposits, and NPAs) into IDFC Bank Limited (Standalone Note 1(C), PDF p. 82 / printed p. 80). Post-demerger, standalone IDFC Limited operates as an NBFC-Investment Company (holding company for IDFC FHCL and subsidiaries) with Nil loans, Nil borrowings, and Nil NPAs as at March 31, 2016. All page numbers in the 'page' field refer to the '=== PAGE n ===' PDF page markers (printed report page numbers are noted in each field's 'note' and are 2 lower than PDF page numbers in the financial statements). None of the extracted financial tables were on [OCR]-tagged pages."
+}

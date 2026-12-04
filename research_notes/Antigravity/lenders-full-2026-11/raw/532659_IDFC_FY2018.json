@@ -1,0 +1,63 @@
+{
+ "lender": "532659_IDFC",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "Note 38 (page 89): \"38 Considering the nature of the business of the entity and transactions entered during the year ended March 31, 2018 and March 31, 2017 following disclosures required as per NBFC circular DNBR (PD) CC.No.008/03.10.119/2016-17 are not applicable to the Company and hence are not disclosed: ... (vii) Concentration of Deposits, Advances, Exposures and NPAs. (viii) Sector-wise NPAs.\"",
+   "note": "No Gross NPA % is printed anywhere in the report (standalone or consolidated). Effective October 1, 2015, IDFC Limited operates on a standalone basis as an NBFC - Investment Company with no direct lending operations (Board's Report, page 10; MD&A, page 40); Note 38 (page 89, printed p. 87) states NPA disclosures are not applicable. On a consolidated basis, Note 20(b)-(c) (page 116, printed p. 114) prints rupee amounts of non-performing loans (Rs 1,779.05 crore: sub-standard Rs 477.25 crore + doubtful Rs 1,301.80 crore, against provisions of Rs 887.89 crore) and total loans of Rs 56,651.29 crore (before Rs 1,584.47 crore specific provision against identified advances), but does not print any GNPA %."
+  },
+  "nnpa_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "Note 38 (page 89): \"38 Considering the nature of the business of the entity and transactions entered during the year ended March 31, 2018 and March 31, 2017 following disclosures required as per NBFC circular DNBR (PD) CC.No.008/03.10.119/2016-17 are not applicable to the Company and hence are not disclosed: ... (vii) Concentration of Deposits, Advances, Exposures and NPAs. (viii) Sector-wise NPAs.\"",
+   "note": "No Net NPA % is printed anywhere in the report (standalone or consolidated). Standalone IDFC Limited has no direct lending operations (MD&A, page 40; Note 38, page 89). Consolidated Note 20(b)-(c) (page 116, printed p. 114) prints non-performing loans of Rs 1,779.05 crore and provisions of Rs 887.89 crore, but prints no Net NPA %."
+  },
+  "crar_pct": {
+   "value": 86.67,
+   "unit": "%",
+   "page": 86,
+   "snippet": "(A) CAPITAL TO RISK ASSETS RATIO (CRAR): CRAR (%) 86.67 67.07",
+   "note": "Standalone IDFC Limited as at March 31, 2018 (Standalone Note 35(A), page 86 / printed p. 84; previous year March 31, 2017 was 67.07%). For context, MD&A also mentions subsidiary capital adequacy ratios: IDFC Bank at 18% (page 37 / printed p. 35) and IDFC Infrastructure Finance Limited at 22.1% (page 38 / printed p. 36)."
+  },
+  "tier1_pct": {
+   "value": 86.67,
+   "unit": "%",
+   "page": 86,
+   "snippet": "CRAR - Tier I Capital (%) 86.67 67.07 | CRAR - Tier II Capital (%) - -",
+   "note": "Tier I Capital % (printed as 'CRAR - Tier I Capital (%)'; CET1 % is not separately printed). Standalone IDFC Limited as at March 31, 2018 (Standalone Note 35(A), page 86 / printed p. 84; Tier II Capital is '-' / Nil; previous year March 31, 2017 Tier I was 67.07%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 0,
+   "unit": "INR crore",
+   "page": 87,
+   "snippet": "(D) ASSET LIABILITY MANAGEMENT MATURITY PATTERN OF CERTAIN ITEMS OF ASSETS AND LIABILITIES (` IN CRORE) ... Deposits - - - - - - - - - ... Borrowing - - - - - - - - - ... Foreign currency liabilities - - - - - - - - -",
+   "note": "Standalone Note 35(D) (page 87 / printed p. 85), as at March 31, 2018. Liability rows in the ALM table are Deposits, Borrowing, and Foreign currency liabilities. Bucket totals maturing within 1 year (INR crore): Upto 30/31 days = 0 (-), Over 1 month upto 2 months = 0 (-), Over 2 months upto 3 months = 0 (-), Over 3 months & upto 6 months = 0 (-), Over 6 months & upto 1 year = 0 (-); sum = 0 INR crore (compared to Rs 199.70 crore Borrowing in Upto 30/31 days in Previous Year)."
+  },
+  "alm_assets_lt1y": {
+   "value": 507.0,
+   "unit": "INR crore",
+   "page": 87,
+   "snippet": "(D) ASSET LIABILITY MANAGEMENT MATURITY PATTERN OF CERTAIN ITEMS OF ASSETS AND LIABILITIES (` IN CRORE) ... Advances - - - - - - - 18.62 18.62 | Investments - - - 49.50 457.50 - - 9,187.43 9,694.43 | Foreign currency assets - - - - - - - - -",
+   "note": "Standalone Note 35(D) (page 87 / printed p. 85), as at March 31, 2018. Asset rows in the ALM table are Advances, Investments, and Foreign currency assets. Bucket totals maturing within 1 year (INR crore): Upto 30/31 days = 0 (-), Over 1 month upto 2 months = 0 (-), Over 2 months upto 3 months = 0 (-), Over 3 months & upto 6 months = 49.50 (Investments), Over 6 months & upto 1 year = 457.50 (Investments); sum = 0 + 0 + 0 + 49.50 + 457.50 = 507.00 INR crore (matches Current Investments of Rs 507.00 crore in Note 15, page 77; Advances of Rs 18.62 crore and Non-current Investments of Rs 9,187.43 crore fall in Over 5 years)."
+  },
+  "cp_share_pct": {
+   "value": 0,
+   "unit": "%",
+   "page": 74,
+   "snippet": "08 SHORT-TERM BORROWINGS (` IN CRORE) AS AT MARCH 31, 2018 | Commercial papers (unsecured) Face value - (Prev Yr 200.00) Less: Unexpired discount - (Prev Yr 0.30) TOTAL - (Prev Yr 199.70)",
+   "note": "Standalone IDFC Limited as at March 31, 2018: printed Commercial Papers (unsecured) = Rs 0 crore (printed as '-', Note 8, page 74 / printed p. 72); printed Total Borrowings = Rs 0 crore (Short-term borrowings '-' on Standalone Balance Sheet, page 64 / printed p. 62 and Note 8, page 74; no long-term borrowings on page 64; no current maturities of long-term borrowings in Note 10, page 75; Borrowing '-' in ALM table Note 35(D), page 87). Strictly 0/0 is mathematically undefined; recorded as 0% reflecting zero CP outstanding and zero borrowings as at March 31, 2018 (all Rs 199.70 crore of prior-year CP was repaid during FY2018, Cash Flow Statement page 67). For reference only, on a consolidated basis: Commercial papers (unsecured) = Rs 222.78 crore net of Rs 2.22 crore unexpired discount (face value Rs 225.00 crore, Note 12, page 112) out of consolidated total borrowings of Rs 108,686.42 crore [long-term borrowings Rs 34,913.12 crore (Note 9, page 110) + current maturities of long-term borrowings Rs 3,444.48 crore (Note 9 p. 110 / Note 14 p. 113) + short-term borrowings Rs 70,328.82 crore (Note 12, page 112), which includes Rs 47,855.07 crore of term/demand deposits], i.e. 0.20% (or 0.37% excluding deposits)."
+  },
+  "top20_conc_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "Note 38 (page 89): \"38 Considering the nature of the business of the entity and transactions entered during the year ended March 31, 2018 and March 31, 2017 following disclosures required as per NBFC circular DNBR (PD) CC.No.008/03.10.119/2016-17 are not applicable to the Company and hence are not disclosed: ... (vii) Concentration of Deposits, Advances, Exposures and NPAs.\"",
+   "note": "Neither top-20 borrowers' share of advances/exposure nor top-20 depositors' share of deposits is printed anywhere in the report (standalone or consolidated). Standalone Note 38 (page 89 / printed p. 87) explicitly states that 'Concentration of Deposits, Advances, Exposures and NPAs' is not applicable to IDFC Limited and hence not disclosed."
+  }
+ },
+ "notes": "Entity is IDFC Limited (BSE: 532659) for FY2017-18 (as at March 31, 2018). Post demerger of its Financing Undertaking into IDFC Bank Limited effective October 1, 2015, standalone IDFC Limited operates as an NBFC - Investment Company holding investments in IDFC Financial Holding Company Limited (which holds IDFC Bank Limited, IDFC Infrastructure Finance Limited, IDFC AMC, IDFC Securities, IDFC Alternatives, etc.) with no direct lending operations (Board's Report, page 10; MD&A, page 40). All extracted figures are standalone per instructions, using PDF page numbers marked '=== PAGE n ===' (printed report page numbers are 2 lower in the financial statements). None of the extracted pages were OCR-tagged (only AGM voting result pages 149-151 were tagged [OCR])."
+}

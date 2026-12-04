@@ -1,0 +1,63 @@
+{
+ "lender": "540530_HOUSINGURBANDEVELO",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 6.28,
+   "unit": "%",
+   "page": 25,
+   "snippet": "As at the end of the financial year ended 31st March, 2018, HUDCO reported Gross NPA and Net NPA of ` 3127.47 crore and ` 674.63 crore, which constituted 6.28% to total loan portfolio and 1.42% to net loan outstanding respectively.",
+   "note": "Standalone, as at 31 March 2018 (Directors' Report, Section (iii) Non-Performing Assets, PDF page 25 / printed page 23; also identically printed in Chairman's Message on PDF page 9 / printed page 7). Per page 25, M/s RKM Powergen Private Limited (outstanding Rs. 482.57 crore) was not considered as NPA pursuant to Madras High Court orders, though Rs. 193.03 crore provisioning was earmarked for it."
+  },
+  "nnpa_pct": {
+   "value": 1.42,
+   "unit": "%",
+   "page": 150,
+   "snippet": "(I) Net NPAs to Net Advances (%) 1.42% 1.15%",
+   "note": "Standalone, as at 31 March 2018 (Note 26, S.No. 43(m) Movement of NPAs, columns 2017-18 vs 2016-17, PDF page 150 / printed page 148). Also identically printed on PDF pages 9, 25, and 38 (and Consolidated Note 26, 43(m) on PDF page 219)."
+  },
+  "crar_pct": {
+   "value": 52.38,
+   "unit": "%",
+   "page": 140,
+   "snippet": "i) CRAR (%) 52.38 58.55 ... *Based on the provisional Capital adequacy return submitted to NHB",
+   "note": "Standalone, as at 31 March 2018 (Note 26, S.No. 43(a) Capital to Risk Assets Ratio (CRAR), columns 31.3.2018 vs 31.3.2017, PDF page 140 / printed page 138; identical in Consolidated Note 26 on PDF page 209). Based on provisional Capital adequacy return submitted to NHB."
+  },
+  "tier1_pct": {
+   "value": 51.13,
+   "unit": "%",
+   "page": 140,
+   "snippet": "ii) CRAR - Tier I capital (%) 51.13 58.55",
+   "note": "Tier I capital (%) (not CET1 %), standalone as at 31 March 2018 (Note 26, S.No. 43(a), columns 31.3.2018 vs 31.3.2017, PDF page 140 / printed page 138). Tier II Capital (%) is printed as 1.25% as at 31.03.2018. Based on provisional Capital adequacy return submitted to NHB."
+  },
+  "alm_liab_lt1y": {
+   "value": 8770.05,
+   "unit": "INR crore",
+   "page": 144,
+   "snippet": "f) Assets Liability Management (Maturity pattern of certain items of Assets and Liabilities) (` in crore) | Liabilities: Deposits 25.98 / 30.41 / 39.47 / 123.01 / 212.86; Borrowings from Bank 2,514.77 / - / 5.02 / 150.26 / 293.24; Market Borrowing 700.00 / 2,500.00 / 3.30 / - / -; Foreign Currency Liabilities - / - / 518.14 / 1,017.36 / 636.23",
+   "note": "Standalone ALM table (Note 26, S.No. 43(f), PDF page 144 / printed page 142). Sum of the 5 <=1 year maturity buckets across all 4 liability rows (Deposits, Borrowings from Bank, Market Borrowing, Foreign Currency Liabilities), in INR crore: Up to 30/31 days = 3,240.75; Over 1 month & up to 2 months = 2,530.41; Over 2 months & up to 3 months = 565.93; Over 3 months & up to 6 months = 1,290.63; Over 6 month & up to 1 year = 1,142.33. Total = 3,240.75 + 2,530.41 + 565.93 + 1,290.63 + 1,142.33 = 8,770.05 INR crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 4456.31,
+   "unit": "INR crore",
+   "page": 144,
+   "snippet": "Assets: Advances 66.96 / 924.69 / 134.05 / 1,076.29 / 2,243.44; Investments - / - / - / - / -; Foreign Currency Assets - / - / 10.88 / - / -",
+   "note": "Standalone ALM table (Note 26, S.No. 43(f), PDF page 144 / printed page 142). Sum of the 5 <=1 year maturity buckets across all 3 asset rows (Advances, Investments, Foreign Currency Assets), in INR crore: Up to 30/31 days = 66.96; Over 1 month & up to 2 months = 924.69; Over 2 months & up to 3 months = 144.93 (134.05 + 10.88); Over 3 months & up to 6 months = 1,076.29; Over 6 month & up to 1 year = 2,243.44. Total = 66.96 + 924.69 + 144.93 + 1,076.29 + 2,243.44 = 4,456.31 INR crore. Note: In the printed Foreign Currency Assets row, the individual bucket values sum to 99.84 crore (10.88 + 48.48 + 40.48) versus the printed row Total of 111.06 crore (a 11.22 crore table discrepancy also present in the Consolidated table on page 213); only printed bucket values are summed here without estimation."
+  },
+  "cp_share_pct": {
+   "value": 6.68,
+   "unit": "%",
+   "page": 26,
+   "snippet": "Page 26: \"As on 31st March, 2018, an amount of ` 2500 crore and ` 1,500 crore was outstanding against Commercial Paper(s) and Foreign currency loans, respectively\"; Page 6: \"Total Borrowings ... 37408.02\" (` in crore, 2017-18); Page 27: \"Loans from Financial Institutions, Commercial Banks, Multilateral Institutions and Market Borrowings through Bonds and Commercial paper accounted for ` 37408.02 crore\"",
+   "note": "Ratio is not directly printed; computed from printed standalone figures as at 31 March 2018: Commercial Paper outstanding = Rs. 2,500.00 crore (printed as Rs. 2500 crore on PDF page 26 / printed page 24, and as three CP series of 800.00 + 1,000.00 + 700.00 = 2,500.00 crore in Standalone Note 8 Short Term Borrowings on PDF page 108 / printed page 106) divided by printed Total Borrowings = Rs. 37,408.02 crore (PDF page 6 Financial Highlights and PDF page 27 Directors' Report Section (xi); reconciles exactly to Standalone Balance Sheet Long-term Borrowings 28,637.98 [page 95] + Short-term Borrowings 5,418.25 [pages 95, 108] + Current maturities of Long Term Debt 2,135.54 [page 109] + Bank book overdraft in current account 1,216.25 [page 110] = 37,408.02 crore, and ALM liabilities total 37,408.01 crore [page 144]). 2,500.00 / 37,408.02 * 100 = 6.6831% (6.68%). (If bank book overdraft of 1,216.25 crore were excluded from borrowings, i.e., denominator 36,191.77 crore, CP share would be 6.91%.)"
+  },
+  "top20_conc_pct": {
+   "value": 62.97,
+   "unit": "%",
+   "page": 149,
+   "snippet": "Total Loans & Advances to twenty largest borrowers (` in crore) 31,187.21 22,014.96 | Percentage of Loans & Advances to twenty largest borrowers to Total Advances of the HFC 62.97% 55.51%",
+   "note": "Top-20 borrowers' share of Total Advances (standalone, as at 31 March 2018; Note 26, S.No. 43(l)(ii) Concentration of Loans & Advances, PDF page 149 / printed page 147). Also printed in Note 26, S.No. 43(l) on the same page (PDF page 149): (iii) Top-20 borrowers'/customers' share of Total Exposure (including off-balance sheet exposure) = 58.30% (Rs. 42,816.51 crore), and (i) Top-20 depositors' share of Total Deposits = 76.16% (Rs. 477.23 crore)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2018 for Housing and Urban Development Corporation Limited (HUDCO, BSE 540530) from docs/540530_HOUSINGURBANDEVELO_AR_FY2018.txt. Page numbers correspond to the '=== PAGE n ===' markers in the text file (printed report page numbers are 2 lower in the body and financial statements). None of the referenced pages were tagged [OCR]. Note that the text file encodes the Indian Rupee symbol as a backtick (`) in verbatim snippets."
+}

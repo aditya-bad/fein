@@ -1,0 +1,63 @@
+{
+ "lender": "533171_UNITEDBANKOFINDIA",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 24.1,
+   "unit": "%",
+   "page": 227,
+   "snippet": "(s) Gross NPAS io GrcssAdvances   24 10",
+   "note": "Standalone Basel-III Pillar-3 Table DF-3(h) as on 31.03.2018 (page 227; Hindi equivalent on page 100: '24.t0'). Also printed in Directors' Report on page 147 ('Gross NPA Ratio of the Bank stood at 24.10% as on 31.03.2018 as against 15.53% at the end of the previous year'; absolute Gross NPA Rs. 16,552.11 crore on pages 213 & 227 divided by Gross Advances Rs. 68,691.77 crore on page 226 = 24.10%)."
+  },
+  "nnpa_pct": {
+   "value": 16.49,
+   "unit": "%",
+   "page": 227,
+   "snippet": "(b) Net NPAS lo NetAdvances   16 49",
+   "note": "Standalone Basel-III Pillar-3 Table DF-3(h) as on 31.03.2018 (page 227; Hindi equivalent on page 100: 'I6 49'). Also printed in Directors' Report on page 147 ('The Net NPA ratio of the Bank stood at 16.49% as on 31.03.2018 against 10.02% as on 31.03.2017'; absolute Net NPA Rs. 10,316.30 crore on page 227)."
+  },
+  "crar_pct": {
+   "value": 12.62,
+   "unit": "%",
+   "page": 236,
+   "snippet": "6l   Tol.I qp'tal (s a pcrcentage ofrisk v.ighcd a$eh)   12.62",
+   "note": "Standalone Basel-III Total Capital Ratio (CRAR) as on 31.03.2018 from Pillar-3 Table DF-11 row 63 (page 236). Corroborated on page 138 (Performance Highlights: 'CRAR maintained al 12.62y.'), page 139 ('t2_62'), page 148 ('12.62'), page 193 (Schedule 18 Note 2.1, OCR '1162'), page 222 (Table DF-2: 'computed at 12.62% as on 31.03.2018'), and page 223 ('Total Capital Ratio (%): 12-62'). Verified by DF-11 arithmetic: Total Capital Rs. 8,018.99 cr / Total RWA Rs. 63,547.57 cr = 12.62%."
+  },
+  "tier1_pct": {
+   "value": 9.87,
+   "unit": "%",
+   "page": 138,
+   "snippet": "CRAR maintained al 12.62y. with Tierl at 9.87% and CET I ratio at 8.39o/\" as on 3 I \" March 201 8.",
+   "note": "Tier-1 Capital Ratio (%) under Basel-III norms as on 31.03.2018 (CET1 % is also separately printed as 8.39%). Corroborated on page 148 ('Tier-I Ratio at 9.87% and CET1 ratio at 8.39%'), page 193 (Schedule 18 Note 2.1, OCR 's87' and '819'), page 222 (Table DF-2: 'CET1 ratio of 8.39%, Tier-1 ratio of 9.87%'), and page 236 (Table DF-11 rows 61-62: CET1 '8_39', Tier-1 '9_8?'). Verified by DF-11 arithmetic (pages 235-236): Tier-1 Capital Rs. 6,270.98 cr (CET1 Rs. 5,330.98 cr + AT1 Rs. 940.00 cr) / RWA Rs. 63,547.57 cr = 9.87% (CET1 = 8.39%). OCR misreads '9.81' on page 139 and '9.47' on page 223 are rejected by cross-verification."
+  },
+  "alm_liab_lt1y": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Schedule 18 Note 2.6 ('Asset Liability Management - Maturity pattern of certain items of Assets and Liabilities') on page 201 (English) and page 74 (Hindi) is severely truncated/omitted by OCR: almost all maturity-bucket cells for Deposits (total Rs. 1,29,326.38 cr), Borrowings (total Rs. 3,306.06 cr), and Foreign Currency Liabilities are missing from the extracted text. Pillar-3 Table DF-3(e) (page 226 English / page 100 Hindi) discloses only asset maturities, not liabilities."
+  },
+  "alm_assets_lt1y": {
+   "value": 26583,
+   "unit": "Rs. crore",
+   "page": 226,
+   "snippet": "(c) Residurl conrtuc(ua I n,rturir y brcr k do$n ol assd\\ ... r85   336   392   63'1   1t8l   t577   3829   t 2103   8250   34000   62490 ... 9087   1022   9t9   866   3028   1530   2842   2826   26287   50401",
+   "note": "Sum of Advances + Investments maturing within 1 year from Pillar-3 Table DF-3(e) ('Residual contractual maturity breakdown of assets') on page 226 (English), cross-verified with page 100 (Hindi) which preserves the 'Over 3 months & up to 6 months' Investments cell ('199:l' = 1,994) dropped on page 226. Bucket totals added (Advances + Investments, Rs. crore): Day 1: 185 + 9,087 = 9,272; 2 to 7 days: 336 + 1,022 = 1,358; 8 to 14 days: 392 + 919 = 1,311; 15 to 28 days: 637 + 866 = 1,503; 29 days to 3 months: 1,181 + 3,028 = 4,209; Over 3 months & up to 6 months: 1,577 + 1,994 = 3,571; Over 6 months & up to 1 year: 3,829 + 1,530 = 5,359. Total <=1 year = 8,137 (Advances) + 18,446 (Investments) = 26,583 Rs. crore (both rows reconcile exactly to their printed Totals of 62,490 and 50,401 Rs. crore). Table DF-3(e) also prints a third row for Foreign Currency Assets (Total 2,147 Rs. crore; >1 year buckets: 0.00 + 18.38 + 0.33 = 18.71 Rs. crore, implying <=1 year = 2,128.29 Rs. crore, though its '29 days to 3 months' bucket is omitted on page 226 and OCR-garbled as '111' on page 100; including FC Assets would give 28,711.29 Rs. crore, noting FC loans overlap with total Advances of 62,490 Rs. crore). Cash/RBI balances and Balances with Banks are not included in Table DF-3(e), and Schedule 18 Note 2.6 (pages 201 & 74) is OCR-truncated."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "No Commercial Paper (CP) borrowing amount is printed in the report. Total Borrowings as on 31.03.2018 are printed as Rs. 3,306.06 crore (Rs. 3306,05,75 thousand in Schedule 4 on page 181 [OCR '1306,05,75'] and Hindi page 52 ['3-106.05.?5'], and Rs. 3,306.06 crore in Pillar-3 Table DF-12 on pages 239 and 241), comprising Rs. 1.59 crore from Other Banks and Rs. 3,304.47 crore from Other Institutions & Agencies (including Tier-II Subordinated Debts of Rs. 1,940.00 crore, Tier-I IPDI of Rs. 1,240.00 crore, and other borrowings of Rs. 124.47 crore; Borrowings outside India = 0). References to 'Commercial Paper' / 'CP' in the report (pages 183, 190, 195, 240, 242) are strictly under Schedule 8 Investments (assets held by the Bank), not borrowings."
+  },
+  "top20_conc_pct": {
+   "value": 17.99,
+   "unit": "%",
+   "page": 85,
+   "snippet": "12359.12   I1647.67 ... 17 -99%   t6-52%",
+   "note": "Top-20 borrowers' share of total advances (Schedule 18 Note 4.7.2 'Concentration of Advances') as on 31.03.2018: Total Advances to 20 largest borrowers = Rs. 12,359.12 crore, representing 17.99% of Total Advances (FY2017: Rs. 11,647.67 crore / 16.52%). Printed cleanly on page 85 (Hindi); in the English version on page 211, OCR retained the FY2018 amount ('r2t59.12') and FY2017 ratio ('16.52%') but omitted the FY2018 ratio cell (verified by arithmetic: 12,359.12 / 68,691.77 = 17.99%). The other two Note 4.7 disclosures as on 31.03.2018 are: Note 4.7.3 Concentration of Exposures (top-20 borrowers'/customers' share of total exposure) = 10.09% (Rs. 10,724.76 crore; page 85 & page 211 OCR '10.oqi'), and Note 4.7.1 Concentration of Deposits (top-20 depositors' share of total deposits) = 4.28% (Rs. 5,543.45 crore; page 211 OCR '428%', page 85 OCR '4.24%')."
+  }
+ },
+ "notes": "United Bank of India has no subsidiaries (Schedule 18 Note 3.10, page 208; Pillar-3 Table DF-1, page 221), so all figures are standalone as at 31 March 2018. Pages 1-134 of the text file contain the Hindi annual report and pages 135-263 contain the English annual report (followed by the Business Responsibility Report on pages 264-278). Because the entire main report is OCR-extracted with frequent character misreads and dropped table cells, all figures were cross-verified across English sections, Hindi equivalents, and internal arithmetic totals."
+}

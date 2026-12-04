@@ -1,0 +1,63 @@
+{
+ "lender": "532477_UNIONBANKOFINDIA",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 15.73,
+   "unit": "%",
+   "page": 62,
+   "snippet": "Exhibit 6: Gross NPA amount ( `Crore) & GNPA (%) | GNPA Amt GNPA % | 49370 | 15.73",
+   "note": "Standalone Gross NPA % as on 31 March 2018 from Directors' Report Exhibit 6 (PDF page 62 / printed page 53; also stated in Hindi Directors' Report section 7.1 and Chart 6 on PDF page 57 / printed page 48 as 15.73%, consistent with Gross NPA Rs 49,370 crore / Gross Advances Rs 3,13,860 crore). Note: Schedule 18 Note 24 (Sector-wise Advances, PDF page 215 English & PDF page 172 Hindi) separately prints 'Total (A+B) 3,14,108.08 | 49,369.93 | 15.72' (15.72% on that table's Rs 3,14,108.08 crore total advances base)."
+  },
+  "nnpa_pct": {
+   "value": 8.42,
+   "unit": "%",
+   "page": 62,
+   "snippet": "Exhibit 7: Net NPA amount ( `Crore) & NPA (%) | Net NPA Amt NNPA% | 24326 | 8.42",
+   "note": "Standalone Net NPA % (Net NPAs to Net Advances) as on 31 March 2018. Printed as 8.42% in Directors' Report Exhibit 7 (PDF page 62 / printed page 53) and confirmed in audited Standalone Schedule 18 Note 4.1 (Non Performing Assets, Hindi section PDF page 158 / printed page 149: 'i) ... (%) 8.42 6.57'; corresponding English table on PDF page 201 has numeric digits dropped by PDF font encoding)."
+  },
+  "crar_pct": {
+   "value": 11.5,
+   "unit": "%",
+   "page": 18,
+   "snippet": "Capital Adequacy Ratio (CRAR) under Basel III stood at 11.50% as on March 31, 2018 against the minimum regulatory requirement of 10.875%.",
+   "note": "Standalone CRAR (Basel III) as on 31 March 2018 = 11.50% (PDF page 18 / printed page 15). Also printed as 11.50% in Key Financial Indicators (PDF page 28 / printed page 19), Directors' Report Table 4 (Hindi, PDF page 58 / printed page 49), and audited Standalone Schedule 18 Note 1.1 Capital (Hindi, PDF page 154 / printed page 145; English table on PDF page 197 has digits dropped by PDF font encoding). (Consolidated CRAR on PDF page 266 is 11.56%.)"
+  },
+  "tier1_pct": {
+   "value": 9.07,
+   "unit": "%",
+   "page": 28,
+   "snippet": "16 Capital Adequacy Ratio (Basel III) ... 11.50 | Tier I 7.54 7.50 8.14 9.02 9.07 | Tier II 3.26 2.72 2.42 2.77 2.43",
+   "note": "Tier-1 Capital Ratio (Basel III, standalone) as on 31 March 2018 = 9.07%, printed in Key Financial Indicators (PDF page 28 / printed page 19), Directors' Report Table 4 (Hindi, PDF page 58 / printed page 49), and audited Standalone Schedule 18 Note 1.1 Capital (Hindi, PDF page 154 / printed page 145). Common Equity Tier 1 (CET1) ratio is also separately printed as 7.60% as on 31 March 2018 (PDF page 18: 'Common equity tier 1 ratio stood at 7.60%', PDF page 58, and PDF page 154)."
+  },
+  "alm_liab_lt1y": {
+   "value": 172376.09,
+   "unit": "Rs crore",
+   "page": 162,
+   "snippet": "(` \u02c6\u00c5\u00a3\u00b8\u00bd\u00e8\u00f5 \u0178\u00b8\u00bd\u00bf) | \u201a\u0160\u00b8\u00a5\u00b8\u00bd \u00b9\u2122\u203a\u00b8 1,655.34 ... 1,318.80 | 2-7 \u00b9\u2122\u203a\u00b8 7,106.84 ... 4,004.44 | 8-14 \u00b9\u2122\u203a\u00b8 7,506.84 ... 3,924.32 | 15-30 \u00b9\u2122\u203a\u00b8 7,528.30 ... 624.30 | 31 \u00b9\u2122\u203a\u00b8 \u00e7\u00b8\u00bd 2 \u0178\u00b8\u00b8\u00aa 13,094.38 ... 2,232.12 | 2-3m 22,165.66 ... 4,563.19 | 3-6m 38,347.26 ... 3,556.26 | 6m-1y 52,060.68 ... 2,687.36",
+   "note": "Standalone Schedule 18 Note 6 (Asset Liability Management / Maturity Pattern as on 31 March 2018), Hindi section PDF page 162 (printed page 153); English table labels appear on PDF page 205 (printed page 196) where all numeric cells were dropped by PDF font encoding. Sum of Deposits + Borrowings maturing within 1 year (in Rs crore): Next day = 1,655.34 + 1,318.80 = 2,974.14; 2-7 days = 7,106.84 + 4,004.44 = 11,111.28; 8-14 days = 7,506.84 + 3,924.32 = 11,431.16; 15-30 days = 7,528.30 + 624.30 = 8,152.60; 31 days to 2 months = 13,094.38 + 2,232.12 = 15,326.50; Over 2m up to 3m = 22,165.66 + 4,563.19 = 26,728.85; Over 3m up to 6m = 38,347.26 + 3,556.26 = 41,903.52; Over 6m up to 1y = 52,060.68 + 2,687.36 = 54,748.04. Column subtotals (<=1y): Deposits = 149,465.30 Rs crore (full-column total 408,501.64); Borrowings = 22,910.79 Rs crore (full-column total 46,055.77); Total <=1y Liabilities = 172,376.09 Rs crore. Foreign Currency Liabilities memo column (<=1y sum = 32,455.70 Rs crore; full-column total 49,199.13) is excluded to avoid double-counting foreign currency deposits/borrowings already included in Deposits and Borrowings."
+  },
+  "alm_assets_lt1y": {
+   "value": 108254.59,
+   "unit": "Rs crore",
+   "page": 162,
+   "snippet": "(` \u02c6\u00c5\u00a3\u00b8\u00bd\u00e8\u00f5 \u0178\u00b8\u00bd\u00bf) | \u201a\u0160\u00b8\u00a5\u00b8\u00bd \u00b9\u2122\u203a\u00b8 ... 5,034.12 350.00 | 2-7 \u00b9\u2122\u203a\u00b8 ... 8,952.01 1,138.85 | 8-14 \u00b9\u2122\u203a\u00b8 ... 4,190.71 612.74 | 15-30 \u00b9\u2122\u203a\u00b8 ... 13,058.12 2,471.64 | 31 \u00b9\u2122\u203a\u00b8 \u00e7\u00b8\u00bd 2 \u0178\u00b8\u00b8\u00aa ... 5,435.22 721.42 | 2-3m ... 11,379.00 194.87 | 3-6m ... 14,444.54 1,465.15 | 6m-1y ... 26,790.59 12,015.61",
+   "note": "Standalone Schedule 18 Note 6 (Asset Liability Management / Maturity Pattern as on 31 March 2018), Hindi section PDF page 162 (printed page 153); English table labels appear on PDF page 205 (printed page 196) where numeric cells were dropped by PDF font encoding. Sum of Advances + Investments/Securities maturing within 1 year (in Rs crore): Next day = 5,034.12 + 350.00 = 5,384.12; 2-7 days = 8,952.01 + 1,138.85 = 10,090.86; 8-14 days = 4,190.71 + 612.74 = 4,803.45; 15-30 days = 13,058.12 + 2,471.64 = 15,529.76; 31 days to 2 months = 5,435.22 + 721.42 = 6,156.64; Over 2m up to 3m = 11,379.00 + 194.87 = 11,573.87; Over 3m up to 6m = 14,444.54 + 1,465.15 = 15,909.69; Over 6m up to 1y = 26,790.59 + 12,015.61 = 38,806.20. Column subtotals (<=1y): Advances = 89,284.31 Rs crore (full-column total 288,760.58); Investments/Securities = 18,970.28 Rs crore (full-column total 123,780.62); Total <=1y Assets = 108,254.59 Rs crore. Foreign Currency Assets memo column (<=1y sum = 38,150.04 Rs crore; full-column total 56,600.85) is excluded to avoid double-counting foreign currency advances/investments already included in Advances and Investments."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 144,
+   "snippet": "\u201a\u203a\u00b8\u00ba\u00e7\u00b8\u00de\u00ea\u00b8\u00fa 4 - \u201e\u0161\u00b8\u00b8\u00a3 : ... \u02c6\u00ba\u00c5\u00a5\u00b8   4,56,80,76,81   4,12,25,87,30",
+   "note": "No Commercial Paper (CP) borrowing amount is printed in Schedule 4 (Borrowings) or elsewhere in the annual report (CP is only mentioned on the asset side under Schedule 8 Investments on PDF pages 145 & 188, Schedule 17 investment valuation policies on PDF pages 151 & 193, and Note 35 LCR HQLA asset definitions on PDF pages 173 & 217). Printed standalone Total Borrowings as on 31 March 2018 = Rs 4,56,80,76,81 thousand (Rs 45,680.77 crore) on Standalone Balance Sheet (PDF page 141 / printed page 132) and Schedule 4 Borrowings (PDF page 144 / printed page 135; English Schedule 4 on PDF page 187 has digits dropped by PDF font encoding)."
+  },
+  "top20_conc_pct": {
+   "value": 6.83,
+   "unit": "%",
+   "page": 171,
+   "snippet": "23.2 \u201a\u00b9\u0160\u00cf\u0178\u00b8\u00b8\u00bd\u00bf \u02c6\u00c5\u00b8 \u02c6\u00bd\u00c5\u203a\u00cd\u00fa\u02c6\u00c5\u00a3\u03bc\u00b8: (` \u02c6\u00c5\u00a3\u00b8\u00bd\u00e8\u00f5 \u0178\u00b8\u00bd\u00bf) ... 20,243.03 23,530.68 ... 6.83% 7.80%",
+   "note": "Top-20 borrowers' share of total advances = 6.83% as on 31 March 2018 (Total Advances of twenty largest borrowers/customers = Rs 20,243.03 crore) from audited Standalone Schedule 18 Note 23.2 (Concentration of Advances, Hindi section PDF page 171 / printed page 162; corresponding English table on PDF page 214 has digits dropped by PDF font encoding). On the same PDF page 171, the Bank also prints: (1) Note 23.3 Concentration of Exposures: Top-20 borrowers' share of total exposures = 12.69% (Rs 61,360.94 crore out of Total Exposure Rs 4,83,483.38 crore); and (2) Note 23.1 Concentration of Deposits: Top-20 depositors' share of total deposits = 9.46% (Rs 38,499.84 crore)."
+  }
+ },
+ "notes": "All extracted figures are standalone as on 31 March 2018. In this bilingual (Hindi & English) PDF text extraction, the English Standalone Financial Statements & Schedule 18 (PDF pages 184-220) suffer from a custom font encoding issue that Caesar-shifts letters by +3 and drops numeric digits as spaces; however, the parallel audited Hindi Standalone Financial Statements & Schedule 18 (PDF pages 141-177) preserve every printed digit intact, allowing exact verification of every standalone schedule and note against the English headings/labels."
+}

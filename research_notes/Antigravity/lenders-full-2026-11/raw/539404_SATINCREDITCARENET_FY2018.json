@@ -1,0 +1,63 @@
+{
+ "lender": "539404_SATINCREDITCARENET",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "",
+   "note": "Gross NPA % of gross advances is not printed anywhere in the report. Standalone Note 41(A)(xviii)(e) (page 171 / report p. 167) prints only 'Net NPAs to net advance (%)' (2.89%) and closing Gross NPA amount of Rs. 216.12 crores (also in Note 41(C)(8), page 174 / report p. 170). Note 35 (page 158 / report p. 154) prints Gross loan portfolio of Rs. 50,847,973,169 (of which Non-performing assets = Rs. 2,256,776,492 and Securitised/assigned portfolio = Rs. 7,820,101,052), and Note 41(A)(xviii)(d) (page 170 / report p. 166) prints only sector-wise NPA percentages (Agriculture and allied activities 2.88%, MSME 0.05%, Services 2.09%, Other personal loans 0.00%). Not estimated per instructions."
+  },
+  "nnpa_pct": {
+   "value": 2.89,
+   "unit": "%",
+   "page": 171,
+   "snippet": "As at March 31, 2018 | i) Net NPAs to net advance (%) 2.89 0.25",
+   "note": "Standalone as at March 31, 2018 (FY2017: 0.25%), from Note 41(A)(xviii)(e) 'Movement of NPAs:-', report p. 167 (PDF/text PAGE 171). Closing Net NPAs = Rs. 121.58 crores."
+  },
+  "crar_pct": {
+   "value": 23.65,
+   "unit": "%",
+   "page": 163,
+   "snippet": "(i) Capital to Risk Assets Ratio (\"CRAR\"):- As at March 31, 2018 | CRAR (%) 23.65 24.14",
+   "note": "Standalone as at March 31, 2018 (FY2017: 24.14%), from Note 41(A)(i), report p. 159 (PAGE 163). Also confirmed on PAGE 57 (report p. 53): 'Capital Adequacy Ratio of 23.65% as on March 31, 2018.'"
+  },
+  "tier1_pct": {
+   "value": 20.3,
+   "unit": "%",
+   "page": 163,
+   "snippet": "CRAR \u2013 Tier I capital (%) 20.30 16.58",
+   "note": "Printed as 'CRAR \u2013 Tier I capital (%)' (Tier-1 %, not CET1 %). Standalone as at March 31, 2018 (FY2017: 16.58%; Tier II capital is 3.35%), from Note 41(A)(i), report p. 159 (PAGE 163)."
+  },
+  "alm_liab_lt1y": {
+   "value": "not in document",
+   "unit": "INR crore",
+   "page": 165,
+   "snippet": "(viii) Asset Liability Management Maturity pattern of certain items of assets and liabilities:- As at March 31, 2018 (` in crores) 2,470.71",
+   "note": "The ALM maturity-pattern table in Note 41(A)(viii) on PAGE 165 (report p. 161, for March 31, 2018) and PAGE 166 (report p. 162, for March 31, 2017) is blank/unextracted in the text file\u2014only the section heading and a single unlabelled figure '2,470.71' appear, with no maturity bucket columns or liability/asset row labels anywhere in the document. Not estimated."
+  },
+  "alm_assets_lt1y": {
+   "value": "not in document",
+   "unit": "INR crore",
+   "page": 165,
+   "snippet": "(viii) Asset Liability Management Maturity pattern of certain items of assets and liabilities:- As at March 31, 2018 (` in crores) 2,470.71",
+   "note": "The ALM maturity-pattern table in Note 41(A)(viii) on PAGE 165 (report p. 161, for March 31, 2018) is blank/unextracted in the text file\u2014only the section heading and a single unlabelled figure '2,470.71' appear, with no maturity bucket columns or asset/liability row labels anywhere in the document. Not estimated."
+  },
+  "cp_share_pct": {
+   "value": 2.24,
+   "unit": "%",
+   "page": 143,
+   "snippet": "PAGE 143: Short term borrowings from others - unsecured (commercial paper) 987,840,857 | Total (A) 43,958,037,568; PAGE 144: Total (B) 53,043,912 | Total (A+B) 44,011,081,480",
+   "note": "Computed from printed standalone figures as at March 31, 2018: Commercial Paper (carrying value net of unamortised discount of Rs. 12,159,143; face value Rs. 1,000,000,000) = Rs. 987,840,857 (Note 8, PAGE 142 / report p. 138; Note 10 borrowings summary, PAGE 143 / report p. 139) divided by Total Borrowings Total (A+B) = Rs. 44,011,081,480 (Note 10 borrowings summary, PAGE 144 / report p. 140; reconciles to Balance Sheet Long-term borrowings Rs. 21,571,105,950 [PAGE 123/136] + Short-term borrowings Rs. 1,411,360,943 [PAGE 123/142] + Current maturities of long-term borrowings Rs. 21,028,614,586 [PAGE 136/143] = Rs. 44,011,081,479, Rs. 1 rounding difference). 987,840,857 / 44,011,081,480 = 2.2445% -> 2.24%. Note: Under RBI Para 18 disclosure Note 41(C)(1) (PAGE 172 / report p. 168), which includes interest accrued but not paid, Commercial Paper is Rs. 98.78 crores out of summed borrowings of Rs. 4,441.52 crores (2.22%; no total row printed). Commercial paper held as current investments on the asset side (Rs. 495,964,527 / Rs. 49.60 crores, PAGE 148 / PAGE 173) is excluded."
+  },
+  "top20_conc_pct": {
+   "value": 0.52,
+   "unit": "%",
+   "page": 170,
+   "snippet": "Concentration of advances: % of advance to twenty largest borrowers to total advances 0.52 0.63 | Concentration of exposures: % of exposure to twenty largest borrowers/customers to total exposure 0.52 0.63",
+   "note": "Top-20 borrowers' share of total advances (and identically top-20 borrowers/customers' share of total exposure) = 0.52% (Rs. 22.55 crores) as at March 31, 2018 (standalone; FY2017: 0.63%, Rs. 20.19 crores), from Note 41(A)(xviii)(c), report p. 166 (PAGE 170). Company is a non-deposit-taking NBFC-MFI and holds no public deposits (PAGE 57, PAGE 172)."
+  }
+ },
+ "notes": "All extracted figures are standalone as at March 31, 2018 from Satin Creditcare Network Limited's FY2017-18 Annual Report (docs/539404_SATINCREDITCARENET_AR_FY2018.txt). Page numbers in 'page' refer to the '=== PAGE n ===' markers in the text file (corresponding printed report page numbers are noted in each field's note). Gross NPA % is not printed in the report (only Gross NPA amount and Net NPA % are printed). The ALM maturity-pattern table in Note 41(A)(viii) (PAGE 165-166) is blank/unextracted in the source text file (only the header and an unlabelled figure '2,470.71' appear), so alm_liab_lt1y and alm_assets_lt1y are marked 'not in document'."
+}

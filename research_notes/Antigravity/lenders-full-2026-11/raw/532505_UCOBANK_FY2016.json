@@ -1,0 +1,63 @@
+{
+ "lender": "532505_UCOBANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 15.43,
+   "unit": "%",
+   "page": 139,
+   "snippet": "g) NPA Ratios : \u2022 Gross NPAs to gross advances : 15.43%",
+   "note": "Standalone as at 31 March 2016 (Basel-III Disclosures, Table DF-3(g), PDF page 139 / printed p. 138). Also printed as 'Gross NPA Ratio (%) 15.43' in Financial Highlights on PDF page 39 (printed p. 38) and 'Gross NPA level of our bank has inflated from 6.76% in March 2015 to 15.43% in March 2016' in Directors' Report \u00a710 on PDF page 24 (printed p. 23). Gross NPAs = INR 20,907.73 Crore (PDF pages 94, 139); Gross Advances = INR 1,35,508.13 Crore (PDF pages 100, 131)."
+  },
+  "nnpa_pct": {
+   "value": 9.09,
+   "unit": "%",
+   "page": 94,
+   "snippet": "(i) Net NPAs to Net Advances(%) 9.09 % 4.30%",
+   "note": "Standalone as at 31 March 2016 (Schedule 18 Notes on Accounts, Note 4.1 Asset Quality, PDF page 94 / printed p. 93; 2015-16 = 9.09%, 2014-15 = 4.30%). Also printed on PDF page 39 (printed p. 38, Financial Highlights: 'Net NPA Ratio (%) 9.09'), PDF page 25 (printed p. 24, Directors' Report), and PDF page 139 (printed p. 138, Table DF-3(g): 'Net NPAs to net advances : 9.09 %')."
+  },
+  "crar_pct": {
+   "value": 9.63,
+   "unit": "%",
+   "page": 88,
+   "snippet": "(iv) Total capital ratio (CRAR) (%) 9.63 12.17",
+   "note": "Standalone Basel-III Total Capital Ratio (CRAR) as at 31 March 2016 (Schedule 18, Note 1.1 Capital Adequacy Ratio, PDF page 88 / printed p. 87; 31.03.2016 = 9.63%, 31.03.2015 = 12.17%). Also printed on PDF page 19 (printed p. 18, Directors' Report \u00a75), PDF page 39 (printed p. 38, Financial Highlights, where Basel-II CRAR is also shown as 10.49%), PDF page 130 (printed p. 129, Table DF-2), and PDF page 161 (printed p. 160, Table DF-11)."
+  },
+  "tier1_pct": {
+   "value": 7.63,
+   "unit": "%",
+   "page": 88,
+   "snippet": "(ii) Tier 1 capital ratio (%) 7.63 9.05",
+   "note": "Tier-1 capital ratio (Basel-III, standalone) as at 31 March 2016 from Schedule 18, Note 1.1 Capital Adequacy Ratio (PDF page 88 / printed p. 87; 31.03.2015 = 9.05%). Common Equity Tier 1 (CET1) capital ratio is separately printed as 7.52% in the same table on PDF page 88 (printed p. 87), as well as in Basel-III Tables DF-2 (PDF page 130) and DF-11 (PDF page 161)."
+  },
+  "alm_liab_lt1y": {
+   "value": 125931.44,
+   "unit": "INR Crore",
+   "page": 100,
+   "snippet": "6.0 Asset Liability Management - Maturity-pattern of certain items of asset and liabilities as on 31.03.2016 (Amount in \u20b9 Crore) ... Deposits 429.27 3,551.27 3,492.21 5,230.18 27,216.06 33,019.39 40,078.58 ... Borrowings 91.81 7,163.28 2,762.64 331.28 861.04 902.54 801.89",
+   "note": "Sum of Deposits + Borrowings across the seven buckets maturing up to 1 year (Day 1 through Over 6 months and up to 1 year) in Schedule 18, Note 6.0 (PDF page 100 / printed p. 99; identical table in Basel-III Table DF-3(d) on PDF page 139 / printed p. 138). Deposits <=1y = 429.27 + 3,551.27 + 3,492.21 + 5,230.18 + 27,216.06 + 33,019.39 + 40,078.58 = 113,016.96 INR Crore. Borrowings <=1y = 91.81 + 7,163.28 + 2,762.64 + 331.28 + 861.04 + 902.54 + 801.89 = 12,914.48 INR Crore. Combined bucket totals (Deposits + Borrowings, INR Crore): Day 1 = 521.08; 2-7d = 10,714.55; 8-14d = 6,254.85; 15-28d = 5,561.46; 29d-3m = 28,077.10; >3m-6m = 33,921.93; >6m-1y = 40,880.47; Sum = 125,931.44 INR Crore. Foreign Currency Liabilities (memo row totaling 31,425.67 INR Crore, which overlaps with global Deposits 2,07,118.24 Cr and Borrowings 17,240.44 Cr) is excluded to avoid double-counting; its <=1y bucket sum is 901.11 + 925.18 + 466.62 + 1,631.23 + 6,346.36 + 3,537.08 + 6,696.73 = 20,504.31 INR Crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 50017.86,
+   "unit": "INR Crore",
+   "page": 100,
+   "snippet": "Advances Gross 2,080.06 1,525.48 3,621.32 2,909.26 13,280.00 9,841.82 10,046.97 ... Investments Gross 4.79 175.91 283.68 469.30 1,374.66 2,273.06 2,131.55",
+   "note": "Sum of Advances Gross + Investments Gross across the seven buckets maturing up to 1 year (Day 1 through Over 6 months and up to 1 year) in Schedule 18, Note 6.0 (PDF page 100 / printed p. 99; identical table in Basel-III Table DF-3(d) on PDF page 139 / printed p. 138). Advances Gross <=1y = 2,080.06 + 1,525.48 + 3,621.32 + 2,909.26 + 13,280.00 + 9,841.82 + 10,046.97 = 43,304.91 INR Crore. Investments Gross <=1y = 4.79 + 175.91 + 283.68 + 469.30 + 1,374.66 + 2,273.06 + 2,131.55 = 6,712.95 INR Crore. Combined bucket totals (Advances Gross + Investments Gross, INR Crore): Day 1 = 2,084.85; 2-7d = 1,701.39; 8-14d = 3,905.00; 15-28d = 3,378.56; 29d-3m = 14,654.66; >3m-6m = 12,114.88; >6m-1y = 12,178.52; Sum = 50,017.86 INR Crore. Foreign Currency Assets (memo row totaling 27,366.21 INR Crore, which overlaps with global Advances Gross 1,35,508.13 Cr and Investments Gross 84,512.22 Cr) is excluded to avoid double-counting; its <=1y bucket sum is 2,457.01 + 826.60 + 338.39 + 733.43 + 5,433.61 + 6,318.19 + 5,603.85 = 21,711.08 INR Crore."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 72,
+   "snippet": "Schedule 4 \u2014 BORROWINGS (000\u2019s omitted) ... TOTAL (I & II) 17240 43 58",
+   "note": "Commercial Paper (CP) borrowings are not printed in the document (Indian commercial banks do not issue CPs as borrowings; Commercial Papers appear only on the asset side under Investments on PDF pages 82, 166, and 167). Total Borrowings as at 31 March 2016 are printed as INR 17240 43 58 thousand (INR 17,240.44 Crore) on the Balance Sheet (PDF page 65 / printed p. 64) and Schedule 4 \u2014 Borrowings (PDF page 72 / printed p. 71; comprising Reserve Bank of India INR 9,179.00 Cr, Other Banks INR 2,153.49 Cr, Other Institutions & Agencies INR 5,872.06 Cr, and Borrowings outside India INR 35.88 Cr), and as INR 17,240.44 Crore in Note 6.0 (PDF page 100 / printed p. 99)."
+  },
+  "top20_conc_pct": {
+   "value": 8.52,
+   "unit": "%",
+   "page": 115,
+   "snippet": "b) Concentration of Advances ... Total advances to twenty largest borrowers 13179.34 ... Percentage of advances to twenty largest borrowers to total advances of the Bank 8.52%",
+   "note": "Top-20 borrowers' share of total advances as at 31 March 2016 (Schedule 18, Note 10.9(b), PDF page 115 / printed p. 114; amount = INR 13,179.34 Crore; previous year = 11.06%). Note 10.9 also prints: (c) Top-20 borrowers/customers' share of total exposure = 13.51% (INR 22,632.70 Crore, PDF page 116 / printed p. 115); (a) Top-20 depositors' share of total deposits = 17.12% (INR 35,463.76 Crore, PDF page 115 / printed p. 114)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2016 (UCO Bank has no subsidiaries/consolidated financial statements; Basel-III Table DF-2 on PDF page 130 notes consolidated group disclosures as 'Not Applicable'). Page numbers in 'page' correspond to the '=== PAGE n ===' markers in docs/532505_UCOBANK_AR_FY2016.txt (which are offset by +1 relative to the printed page numbers shown at the bottom of each page). No pages in the text file were tagged [OCR]."
+}

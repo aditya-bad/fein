@@ -1,0 +1,63 @@
+{
+ "lender": "531213_MANAPPURAMFINANCE",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 0.5,
+   "unit": "%",
+   "page": 19,
+   "snippet": "ASSET QUALITY METRICS | Gross NPA (%) | 2017-18   0.5",
+   "note": "Standalone Gross NPA % printed on PDF page 19 (report page 16) and repeated on PDF page 28 (report page 25: '0.5% Gross NPA'). Note 40(v) (PDF page 176) and Note 32(A) (PDF page 171) do not print Gross NPA % directly, but report standalone closing Gross NPAs of Rs. 694.58 million and Gross Loan Portfolio of Rs. 129,233.84 million (Secured 129,181.08 + Unsecured 52.76), which equals 0.54% (0.5% rounded to one decimal place), confirming the printed 0.5% is standalone."
+  },
+  "nnpa_pct": {
+   "value": 0.33,
+   "unit": "%",
+   "page": 176,
+   "snippet": "v) Movement of NPAs | I)   Net NPAs to Net Advances (%)   0.33%   1.77%",
+   "note": "Standalone Net NPAs to Net Advances (%) as at March 31, 2018 from Note 40(v) of Standalone Financial Statements (PDF page 176, report page 173). Also printed rounded to one decimal place as 0.3% on PDF page 19 (report page 16) and PDF page 28 (report page 25)."
+  },
+  "crar_pct": {
+   "value": 26.98,
+   "unit": "%",
+   "page": 169,
+   "snippet": "NOTE: 29 ... a) Capital to Risk Assets Ratio | CRAR (%)   26.98   26.12",
+   "note": "Standalone CRAR (%) as at March 31, 2018 from Note 29(a) of Standalone Financial Statements (PDF page 169, report page 166; Tier I 26.59% + Tier II 0.39% = 26.98%). Also printed as 26.98% on PDF pages 19, 24, 45, and 46. Discrepancy noted: Board's Report Section 26 (PDF page 68, report page 65) prints '26.60%'."
+  },
+  "tier1_pct": {
+   "value": 26.59,
+   "unit": "%",
+   "page": 169,
+   "snippet": "CRAR - Tier I Capital (%)   26.59   25.73",
+   "note": "Tier-1 capital ratio (printed as 'CRAR - Tier I Capital (%)'; CET1 is not printed/applicable for NBFCs), standalone as at March 31, 2018 from Note 29(a) of Standalone Financial Statements (PDF page 169, report page 166). Tier II Capital (%) is 0.39%."
+  },
+  "alm_liab_lt1y": {
+   "value": 90136.12,
+   "unit": "INR million",
+   "page": 169,
+   "snippet": "Maturity pattern of certain items of assets and liabilities as at March 31, 2018 | Borrowings from banks: 3,006.36 | 22,810.41 | 18,522.90 | 5,374.20 | 62.50 ... Market borrowings #: 904.45 | 10,227.20 | 18,941.80 | 1,769.60 | 8,516.70 ... Foreign Currency liabilities: - | - | - | - | -",
+   "note": "Sum of all Liability lines (Borrowings from banks + Foreign Currency liabilities + Market borrowings) across the 5 buckets maturing within 1 year in Note 29(b) (PDF page 169, report page 166, amounts in INR million): 1 day to 30/31 days = 3,910.81 (3,006.36 + 0 + 904.45); Over 1 month upto 2 months = 33,037.61 (22,810.41 + 0 + 10,227.20); Over 2 months upto 3 months = 37,464.70 (18,522.90 + 0 + 18,941.80); Over 3 months to 6 months = 7,143.80 (5,374.20 + 0 + 1,769.60); Over 6 months to 1 year = 8,579.20 (62.50 + 0 + 8,516.70). Total <= 1 year = 3,910.81 + 33,037.61 + 37,464.70 + 7,143.80 + 8,579.20 = 90,136.12 INR million (row check: Borrowings from banks 49,776.37 + Foreign Currency liabilities 0.00 + Market borrowings 40,359.75 = 90,136.12; grand total of table liabilities = 102,406.42)."
+  },
+  "alm_assets_lt1y": {
+   "value": 120135.34,
+   "unit": "INR million",
+   "page": 169,
+   "snippet": "Maturity pattern of certain items of assets and liabilities as at March 31, 2018 | Advances (net): 33,504.54 | 31,661.20 | 46,211.20 | 6,131.60 | 2,576.80 ... Investments: 50.00 | - | - | - | -",
+   "note": "Sum of all Asset lines (Advances (net) + Investments) across the 5 buckets maturing within 1 year in Note 29(b) (PDF page 169, report page 166, amounts in INR million): 1 day to 30/31 days = 33,554.54 (33,504.54 + 50.00); Over 1 month upto 2 months = 31,661.20 (31,661.20 + 0); Over 2 months upto 3 months = 46,211.20 (46,211.20 + 0); Over 3 months to 6 months = 6,131.60 (6,131.60 + 0); Over 6 months to 1 year = 2,576.80 (2,576.80 + 0). Total <= 1 year = 33,554.54 + 31,661.20 + 46,211.20 + 6,131.60 + 2,576.80 = 120,135.34 INR million (row check: Advances (net) 120,085.34 + Investments 50.00 = 120,135.34; grand total of table assets = 132,983.62)."
+  },
+  "cp_share_pct": {
+   "value": 28.27,
+   "unit": "%",
+   "page": 152,
+   "snippet": "NOTE: 7 SHORT-TERM BORROWINGS | Commercial Papers (unsecured)   28,952.90   23,095.86",
+   "note": "Computed from audited Standalone Financial Statements as at March 31, 2018: Commercial Papers (unsecured) = Rs. 28,952.90 million (Note 7, PDF page 152 / report page 149) divided by Total Borrowings = Rs. 102,406.42 million, comprising Long-term borrowings Rs. 13,785.91 million (Balance Sheet PDF page 135 & Note 5 PDF page 146) + Short-term borrowings Rs. 77,975.10 million (Balance Sheet PDF page 135 & Note 7 PDF page 152) + Current maturities of long-term borrowings Rs. 10,645.41 million (Note 5 PDF page 146 & Note 9 PDF page 153); this total (Rs. 102,406.42 million) also equals the sum of all borrowing lines in Note 29(b) ALM table (PDF page 169: 52,476.36 + 1,446.21 + 48,483.85). 28,952.90 / 102,406.42 = 28.27%. Consistently, PDF page 8 (report page 5, 'Business mix in 2017-18 - Liability side (%)') prints 'Commercial Paper 28' (%). Note: NBFC Schedule (PDF page 179, report page 176) reports Commercial Paper inclusive of interest accrued thereon at Rs. 29,097.50 million out of Rs. 104,726.16 million total loans availed (27.78%)."
+  },
+  "top20_conc_pct": {
+   "value": 3.31,
+   "unit": "%",
+   "page": 175,
+   "snippet": "NOTES: 40 CONCENTRATION OF ADVANCES, EXPOSURES AND NPAS | i) Concentration of Advances: Total advances to twenty largest borrowers 4,845.00; Percentage of advances to twenty largest borrowers to total advances of the Company 0.77% | ii) Concentration of Exposures: Total exposure to twenty largest borrowers/customers 4282.66; Percentage of exposures to twenty largest borrowers/customers to total exposure of the Company on borrowers/customers 3.31%",
+   "note": "Top-20 borrowers/customers' share of total exposure (Note 40(ii) Concentration of Exposures, PDF page 175 / report page 172): 3.31% (Rs. 4,282.66 million, which reconciles to standalone closing loan portfolio of Rs. 129,233.84 million: 4,282.66 / 129,233.84 = 3.31%). Also printed in Note 40(i) Concentration of Advances on the same page: 'Percentage of advances to twenty largest borrowers to total advances of the Company: 0.77%' (Rs. 4,845.00 million; appears computed on cumulative advances disbursed during FY18 rather than year-end outstanding book). Top-20 depositors is not applicable as the Company is a non-deposit-taking NBFC (PDF page 68)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2018 for Manappuram Finance Limited (BSE: 531213), sourced from native text pages (none of the cited pages are [OCR]-tagged). Page numbers in JSON 'page' fields correspond to the '=== PAGE n ===' markers in docs/531213_MANAPPURAMFINANCE_AR_FY2018.txt (which are offset by +3 from the printed annual report page numbers, e.g., PDF page 169 = printed report page 166). All standalone financial statement monetary amounts are in INR million."
+}

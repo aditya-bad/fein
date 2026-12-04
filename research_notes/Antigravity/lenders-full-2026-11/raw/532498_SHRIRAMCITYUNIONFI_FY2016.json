@@ -1,0 +1,63 @@
+{
+ "lender": "532498_SHRIRAMCITYUNIONFI",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 5.15,
+   "unit": "%",
+   "page": 12,
+   "snippet": "From 3.01% in FY 2014-15, gross NPAs\u2019 have touched 5.15% in FY 2015-16 on a 150 day cut off (3.6% under 180 days).",
+   "note": "Printed in Managing Director's message (PDF page 12, report p. 9) on RBI's 150-day overdue recognition norm (3.6% under prior 180-day norm). Reconciles with Standalone Note 45 (page 133) closing Gross NPAs of Rs. 98,008.30 lacs divided by standalone on-book loan book / Total Assets under Management of Rs. 1,902,356.72 lacs (Note 12, page 116; RBI Schedule items (3)+(4), page 137) = 5.15%."
+  },
+  "nnpa_pct": {
+   "value": 1.56,
+   "unit": "%",
+   "page": 133,
+   "snippet": "45. MOVEMENT OF NPAs ... i) Net NPAs to Net Advances (%) 1.56% 0.68%",
+   "note": "Standalone Note 45 'Movement of NPAs' (PDF page 133, report p. 130) for year ended March 31, 2016 (March 31, 2015: 0.68%). Closing Net NPAs Rs. 29,699.03 lacs."
+  },
+  "crar_pct": {
+   "value": 26.14,
+   "unit": "%",
+   "page": 131,
+   "snippet": "35. Capital ... i) CRAR (%) 26.14% 29.03%",
+   "note": "Standalone Note 35 'Capital' (PDF page 131, report p. 128) as at March 31, 2016 (March 31, 2015: 29.03%). Also printed as 26.14% on pages 5, 8, 31, and 59."
+  },
+  "tier1_pct": {
+   "value": 23.36,
+   "unit": "%",
+   "page": 131,
+   "snippet": "35. Capital ... ii) CRAR - Tier I Capital (%) 23.36% 24.80%",
+   "note": "Tier-1 capital adequacy ratio (printed as 'CRAR - Tier I Capital (%)', not CET1 %) in Standalone Note 35 'Capital' (PDF page 131, report p. 128) as at March 31, 2016 (March 31, 2015: 24.80%). Also printed on pages 5 and 8."
+  },
+  "alm_liab_lt1y": {
+   "value": 541424.96,
+   "unit": "Rs. in lacs",
+   "page": 134,
+   "snippet": "49. ASSET LIABILITY MANAGEMENT MATURITY PATTERN OF CERTAIN ITEMS OF ASSETS AND LIABILITIES (` in lacs) | Deposits: 7,073.63 | 3,586.80 | 3,904.00 | 20,288.05 | 50,031.45 ... Borrowings: 31,455.20 | 14,290.05 | 15,744.09 | 40,767.66 | 354,284.03 ... Foreign Currency liabilities: -",
+   "note": "Sum of Deposits + Borrowings + Foreign Currency liabilities across the 5 buckets maturing within 1 year from Standalone Note 49 (PDF page 134, report p. 131), in Rs. lacs: Upto 30/31 Days = 38,528.83 (7,073.63 + 31,455.20); Over 1 month upto 2 Months = 17,876.85 (3,586.80 + 14,290.05); Over 2 months upto 3 months = 19,648.09 (3,904.00 + 15,744.09); Over 3 months & up to 6 months = 61,055.71 (20,288.05 + 40,767.66); Over 6 Months & up to 1 year = 404,315.48 (50,031.45 + 354,284.03). Row <=1y subtotals: Deposits 84,883.93 + Borrowings 456,541.03 + Foreign Currency liabilities 0 = 541,424.96 Rs. lacs (Rs. 5,414.25 crores)."
+  },
+  "alm_assets_lt1y": {
+   "value": 1185346.59,
+   "unit": "Rs. in lacs",
+   "page": 134,
+   "snippet": "49. ASSET LIABILITY MANAGEMENT MATURITY PATTERN OF CERTAIN ITEMS OF ASSETS AND LIABILITIES (` in lacs) | Advances: 46,578.41 | 99,690.41 | 99,173.94 | 295,383.41 | 583,438.87 ... Investments: 36,905.80 | 71.08 | 11,012.22 | 12,596.55 | 495.90 ... Foreign Currency assets: -",
+   "note": "Sum of Advances + Investments + Foreign Currency assets across the 5 buckets maturing within 1 year from Standalone Note 49 (PDF page 134, report p. 131), in Rs. lacs: Upto 30/31 Days = 83,484.21 (46,578.41 + 36,905.80); Over 1 month upto 2 Months = 99,761.49 (99,690.41 + 71.08); Over 2 months upto 3 months = 110,186.16 (99,173.94 + 11,012.22); Over 3 months & up to 6 months = 307,979.96 (295,383.41 + 12,596.55); Over 6 Months & up to 1 year = 583,934.77 (583,438.87 + 495.90). Row <=1y subtotals: Advances 1,124,265.04 + Investments 61,081.55 + Foreign Currency assets 0 = 1,185,346.59 Rs. lacs (Rs. 11,853.47 crores)."
+  },
+  "cp_share_pct": {
+   "value": 0.56,
+   "unit": "%",
+   "page": 112,
+   "snippet": "8. SHORT TERM BORROWINGS (` in lacs) ... Unsecured: Commercial papers 8,000.00 | Balance Sheet (p. 91) / Notes 5, 6, 8: Long-term borrowings 926,754.33 + Current maturities of long-term borrowings 414,056.17 + Short-term borrowings 100,027.58",
+   "note": "Computed from standalone Balance Sheet & Notes (principal basis, consistent with the company's 3.20x Debt-Equity ratio on page 8): Commercial papers Rs. 8,000.00 lacs (Note 8, page 112, report p. 109) divided by Total Borrowings Rs. 1,440,838.08 lacs = Long-term borrowings Rs. 926,754.33 lacs (Balance Sheet page 91 & Note 5 page 103) + Current maturities of long-term borrowings Rs. 414,056.17 lacs (Note 5 page 103 & Note 6 page 111) + Short-term borrowings Rs. 100,027.58 lacs (Balance Sheet page 91 & Note 8 page 112) = 0.5552% (0.56%). Alternative directly printed basis in RBI Paragraph 13 Schedule (page 137, report p. 134, inclusive of interest accrued thereon but not paid): (e) Commercial Paper Rs. 7,993.25 lacs (net of Rs. 6.75 lacs interest paid in advance in Note 12, page 115) / Total (1) Loans and advances availed Rs. 1,514,935.57 lacs = 0.5276% (0.53%)."
+  },
+  "top20_conc_pct": {
+   "value": 3.88,
+   "unit": "%",
+   "page": 132,
+   "snippet": "44. CONCENTRATION OF DEPOSITS, ADVANCES, EXPOSURES AND NPAs ... b. Concentration of Advances: Total Advances to twenty largest borrowers 73,763.67; Percentage of Advances to twenty largest borrowers to Total Advances of the NBFC 3.88% | c. Concentration of Exposures: Percentage of Exposures to twenty largest borrowers / customers to Total Exposure of the NBFC on borrowers / customers 3.88%",
+   "note": "Top-20 borrowers' share of Total Advances (Note 44b) and Total Exposures (Note 44c), both printed as 3.88% (Rs. 73,763.67 lacs) in Standalone Notes (PDF page 132, report p. 129). On the same page, Note 44a also prints top-20 depositors' share of Total Deposits as 1.31% (Rs. 3,193.48 lacs in standalone Note 44a p. 132; Rs. 3,913.48 lacs in consolidated Note 44a p. 229)."
+  }
+ },
+ "notes": "All figures extracted are Standalone as at 31 March 2016 for Shriram City Union Finance Limited from docs/532498_SHRIRAMCITYUNIONFI_AR_FY2016.txt. Page numbers refer to the '=== PAGE n ===' markers in the text file (PDF pages are 3 higher than printed report page numbers; none of the extracted pages are OCR-tagged)."
+}

@@ -1,0 +1,63 @@
+{
+ "lender": "544597_DHFL",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 0.93,
+   "unit": "%",
+   "page": 64,
+   "snippet": "Gross Non-Performing Assets: 573.07 (` in crore) | % of Gross NPA to Total Loan Portfolio: 0.93%",
+   "note": "Standalone, as at March 31, 2016 (Board's Report, PDF page 64 / printed page 61). Also printed on PDF page 11 (printed p. 8), PDF page 39 (printed p. 36), and PDF page 58 (printed p. 55: 'As at March 31, 2016 and March 31, 2015, the Gross NPAs as a percentage of the outstanding loans were 0.93% and 0.95%, respectively.'). Reconciles to Standalone Note 9.2 (PDF page 162 / printed p. 159): Sub Standard 12,895 lakh + Doubtful 44,412 lakh = 57,307 lakh (INR 573.07 crore) / Total Loan Portfolio 61,77,502 lakh = 0.9277% (0.93%)."
+  },
+  "nnpa_pct": {
+   "value": 0.58,
+   "unit": "%",
+   "page": 64,
+   "snippet": "Net Non-Performing Assets: 361.02 (` in crore) | % of Net NPA to Total Loan Portfolio: 0.58%",
+   "note": "Standalone, as at March 31, 2016 (Board's Report, PDF page 64 / printed page 61). Also printed on PDF page 11 (printed p. 8), PDF page 39 (printed p. 36), and PDF page 58 (printed p. 55: 'The net NPAs as a percentage of the outstanding loans were 0.58% and 0.68%, respectively'). Reconciles to Standalone Note 9 & 9.2 (PDF pages 161-162): Gross NPA 57,307 lakh minus NPA provision 21,205 lakh = Net NPA 36,102 lakh (INR 361.02 crore); 36,102 / 61,77,502 = 0.5844% (0.58%)."
+  },
+  "crar_pct": {
+   "value": 16.74,
+   "unit": "%",
+   "page": 185,
+   "snippet": "I Capital to Risk Assets Ratio (CRAR): Items | March 31, 2016 | March 31, 2015 | i) CRAR (%) 16.74% 16.56%",
+   "note": "Standalone, as at March 31, 2016 (Note 44 I to Standalone Financial Statements, PDF page 185 / printed page 182). Also printed as 16.74% on PDF page 7 (printed p. 4), PDF page 11 (printed p. 8), PDF page 39 (printed p. 36), and PDF page 64 (printed p. 61, Board's Report)."
+  },
+  "tier1_pct": {
+   "value": 12.97,
+   "unit": "%",
+   "page": 185,
+   "snippet": "ii) CRAR \u2013 Tier I Capital 12.97% 12.53%",
+   "note": "Standalone, as at March 31, 2016 (Note 44 I to Standalone Financial Statements, PDF page 185 / printed page 182). Printed as Tier I Capital ('CRAR \u2013 Tier I Capital'), not CET1. Tier II Capital is printed as 3.77% (12.97% + 3.77% = 16.74%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 1598417,
+   "unit": "INR lakh",
+   "page": 186,
+   "snippet": "Maturity pattern of certain items of assets and liabilities | For the year ended March 31, 2016 (` in lakh) | Liabilities (Borrowings from Banks / Market Borrowings): 1 day to 14 days: 6,998 / 22,000; 14 days to 30-31 days (one month): 1,90,800 / 31,423; Over one month to 2 months: 24,675 / 2,85,376; Over 2 months upto 3 months: 76,848 / 2,78,663; Over 3 months to 6 months: 1,34,299 / 96,790; Over 6 months to 1 year: 2,52,002 / 1,98,543",
+   "note": "Standalone, as at March 31, 2016 (Note 44 III to Standalone Financial Statements, PDF page 186 / printed page 183). Sum of 6 maturity buckets up to 1 year across both liability columns (Borrowings from Banks + Market Borrowings), in INR lakh: 1 day to 14 days = 28,998 (6,998 + 22,000); 14 days to 30-31 days (one month) = 2,22,223 (1,90,800 + 31,423); Over one month to 2 months = 3,10,051 (24,675 + 2,85,376); Over 2 months upto 3 months = 3,55,511 (76,848 + 2,78,663); Over 3 months to 6 months = 2,31,089 (1,34,299 + 96,790); Over 6 months to 1 year = 4,50,545 (2,52,002 + 1,98,543). Column subtotals <=1 year: Borrowings from Banks = 6,85,622 lakh; Market Borrowings = 9,12,795 lakh. Total liabilities maturing within 1 year = 15,98,417 INR lakh (INR 15,984.17 crore)."
+  },
+  "alm_assets_lt1y": {
+   "value": 696325,
+   "unit": "INR lakh",
+   "page": 186,
+   "snippet": "Maturity pattern of certain items of assets and liabilities | For the year ended March 31, 2016 (` in lakh) | Assets (Housing & Property Loan * / Investments / Liquid Current Assets): 1 day to 14 days: - / 16,914 / 2,95,132; 14 days to 30-31 days (one month): 26,446 / - / 1,500; Over one month to 2 months: 27,472 / - / 1,198; Over 2 months upto 3 months: 26,991 / - / 4,145; Over 3 months to 6 months: 81,442 / - / 9,587; Over 6 months to 1 year: 1,72,524 / 3,703 / 29,271",
+   "note": "Standalone, as at March 31, 2016 (Note 44 III to Standalone Financial Statements, PDF page 186 / printed page 183). Sum of 6 maturity buckets up to 1 year across all three asset columns (Housing & Property Loan * + Investments + Liquid Current Assets), in INR lakh: 1 day to 14 days = 3,12,046 (0 + 16,914 + 2,95,132); 14 days to 30-31 days (one month) = 27,946 (26,446 + 0 + 1,500); Over one month to 2 months = 28,670 (27,472 + 0 + 1,198); Over 2 months upto 3 months = 31,136 (26,991 + 0 + 4,145); Over 3 months to 6 months = 91,029 (81,442 + 0 + 9,587); Over 6 months to 1 year = 2,05,498 (1,72,524 + 3,703 + 29,271). Column subtotals <=1 year: Housing & Property Loan * = 3,34,875 lakh; Investments = 20,617 lakh; Liquid Current Assets = 3,40,833 lakh. Total assets maturing within 1 year = 6,96,325 INR lakh (INR 6,963.25 crore). Table footnote: '* without considering prepayment of Loans given'."
+  },
+  "cp_share_pct": {
+   "value": 7.61,
+   "unit": "%",
+   "page": 61,
+   "snippet": "As at March 31, 2016, your Company\u2019s sources of funding were primarily from banks and financial institutions (52.65%), followed by non-convertible debentures (23.15%), public (fixed) deposits (8.25%), commercial papers (7.61%)... Your Company\u2019s total borrowings amounted to ` 61,103.67 crore as at March 31, 2016",
+   "note": "Standalone, as at March 31, 2016. Commercial paper share of 7.61% is explicitly printed on PDF page 61 (printed page 58, Board's Report). Printed CP outstanding: INR 4,649.00 crore on PDF page 62 (printed page 59, Board's Report: 'As at March 31, 2016, Commercial Papers outstanding amount stood at ` 4,649.00 crore.') and PDF page 49 (printed page 46, MD&A), matching INR 4,64,900 lakh in Standalone Note 10 on PDF page 163 (printed page 160). Printed total borrowings: INR 61,103.67 crore on PDF page 61 (printed page 58, Board's Report), reconciling exactly to ALM total borrowings of INR 61,10,367 lakh (35,88,984 bank + 25,21,383 market) on PDF page 186 (printed page 183) and to Standalone Balance Sheet borrowings (Long-Term 45,11,947 + Short-Term 6,43,660 + Current Maturities of Long-Term Borrowing 9,49,349 + Unclaimed Matured Deposits 5,410 = 61,10,366 lakh across PDF pages 145, 158, 163, 164). Check: 4,649.00 / 61,103.67 = 7.6084% (7.61%)."
+  },
+  "top20_conc_pct": {
+   "value": "not in document",
+   "unit": null,
+   "page": null,
+   "snippet": "",
+   "note": "Neither top-20 borrowers' share of advances/exposure nor top-20 depositors' share of deposits is printed in the FY2016 annual report. Standalone Note 44 (PDF pages 185-187, printed pages 182-184) provides disclosures under the NHB revised guidelines dated October 11, 2010 (CRAR, Exposure to Real Estate Sector, and ALM maturity pattern only)."
+  }
+ },
+ "notes": "All extracted values are standalone as at March 31, 2016 from Dewan Housing Finance Corporation Limited (DHFL) Annual Report 2015-16 (docs/544597_DHFL_AR_FY2016.txt). Page numbers in 'page' refer to the '=== PAGE n ===' markers in the text file; printed report page numbers (offset by -3) are noted in each field's note. None of the cited pages were tagged [OCR]."
+}

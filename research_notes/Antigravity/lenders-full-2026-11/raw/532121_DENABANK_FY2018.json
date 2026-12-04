@@ -1,0 +1,63 @@
+{
+ "lender": "532121_DENABANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 22.04,
+   "unit": "%",
+   "page": 224,
+   "snippet": "18.29 Sector wise Advances & NPA ... Total (A+B)   74,238.57   16,361.44   22.04",
+   "note": "Standalone as at 31 March 2018 (Annual Report printed page 219, Schedule 18 Note 18.29: Gross NPAs Rs. 16,361.44 cr on Total Advances Rs. 74,238.57 cr = 22.04%). Also explicitly printed as 'Gross NPAs to Gross Advances - 22.04 %' on page 174 (Basel III Table DF-3, printed p. 169), 'Gross NPA to Gross Advances 22.04%' on page 142 (MD&A, printed p. 137), page 136 (Directors' Report, printed p. 131), page 134 (Executive Director's Message, printed p. 129), and page 8 (Year Wise Comparative Performance, printed p. 3)."
+  },
+  "nnpa_pct": {
+   "value": 11.95,
+   "unit": "%",
+   "page": 214,
+   "snippet": "18.7 Asset Quality: a. Non Performing Assets: i. Net NPA to Net Advances (%)   11.95   10.66",
+   "note": "Standalone as at 31 March 2018 (Annual Report printed page 209, Schedule 18 Note 18.7(a): Net NPA Rs. 7,838.78 cr). Also printed as 'Net NPAs to Net Advances - 11.95 %' on page 174 (Basel III Table DF-3, printed p. 169), page 142 (MD&A, printed p. 137), page 136 (Directors' Report, printed p. 131), page 134 (Executive Director's Message, printed p. 129), and page 8 (Year Wise Comparative Performance, printed p. 3)."
+  },
+  "crar_pct": {
+   "value": 11.09,
+   "unit": "%",
+   "page": 210,
+   "snippet": "iv   Total Capital Adequacy ratio (CRAR) (%)   11.09   11.70   11.39   12.07",
+   "note": "Basel III Total CRAR as on 31.03.2018 (standalone, Annual Report printed page 205, Schedule 18 Note 18.5(a); columns are As on 31.03.2018 Basel III / Basel II and As on 31.03.2017 Basel III / Basel II). Basel II Total CRAR printed alongside is 11.70%. Also confirmed on page 172 (Basel III Table DF-2: 'CRAR 11.09'), page 180 (Table DF-11: 'Total capital (as a percentage of risk weighted assets) 11.09%'), page 134 (Executive Director's Message), and page 7 (Year Wise Comparative Performance)."
+  },
+  "tier1_pct": {
+   "value": 8.81,
+   "unit": "%",
+   "page": 210,
+   "snippet": "i   Common Equity Tier 1 capital ratio (%)   8.81   -   7.24   - | ii   Tier 1 Capital Adequacy ratio (%)   8.81   7.39   9.05   7.97",
+   "note": "Both Tier 1 Capital Adequacy ratio (8.81%) and Common Equity Tier 1 (CET1) capital ratio (8.81%) are printed under Basel III as on 31.03.2018 (standalone, Annual Report printed page 205, Schedule 18 Note 18.5(a)). Tier 1 and CET1 are identical because Additional Tier 1 capital was nil after redemption of Rs. 1,400 cr AT1 bonds during FY2017-18. Basel II Tier 1 Capital Adequacy ratio printed alongside is 7.39%. Also confirmed on page 172 (Table DF-2: 'CET 1 CRAR 8.81', 'Tier I CRAR 8.81') and page 180 (Table DF-11: CET1 8.81%, Tier 1 8.81%)."
+  },
+  "alm_liab_lt1y": {
+   "value": 48940.95,
+   "unit": "INR crore",
+   "page": 216,
+   "snippet": "18.10 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: (` in cr) Deposits 174.13 1,662.97 1,478.06 2,398.51 3,394.91 6,433.19 11,375.74 20,917.44 25,246.03 14,010.19 19,038.96 10,6130.14 | Borrowings 0.00 400.00 0.00 400.00 0.00 106.00 0.00 200.00 300.00 0.00 2,155.00 3561.00",
+   "note": "Sum of Deposits + Borrowings across the 8 buckets maturing within 1 year (Annual Report printed page 211, Schedule 18 Note 18.10, INR crore). Deposits <=1y = 47,834.95 cr (Day 1: 174.13 + 2 to 7 days: 1,662.97 + 8 to 14 days: 1,478.06 + 15 to 30 Days: 2,398.51 + 31 Days to 2 Months: 3,394.91 + >2 to 3 Months: 6,433.19 + >3 to 6 months: 11,375.74 + >6 months to 1 year: 20,917.44). Borrowings <=1y = 1,106.00 cr (Day 1: 0.00 + 2 to 7 days: 400.00 + 8 to 14 days: 0.00 + 15 to 30 Days: 400.00 + 31 Days to 2 Months: 0.00 + >2 to 3 Months: 106.00 + >3 to 6 months: 0.00 + >6 months to 1 year: 200.00). Combined bucket totals (Deposits + Borrowings, INR crore): Day 1 = 174.13; 2 to 7 days = 2,062.97; 8 to 14 days = 1,478.06; 15 to 30 Days = 2,798.51; 31 Days to 2 Months = 3,394.91; >2 to 3 Months = 6,539.19; >3 to 6 months = 11,375.74; >6 months to 1 year = 21,117.44; Sum = 48,940.95 INR crore. The memo row 'Foreign Currency Liabilities' (<=1y sum = 613.91 cr: 79.88 + 5.53 + 5.77 + 9.34 + 32.58 + 24.04 + 116.77 + 340.00; total 986.08 cr) is excluded to avoid double-counting against total Balance Sheet Deposits (106,130.14 cr) and Borrowings (3,561.00 cr); if added, the sum would be 49,554.86 INR crore."
+  },
+  "alm_assets_lt1y": {
+   "value": 17109.16,
+   "unit": "INR crore",
+   "page": 216,
+   "snippet": "Advances 198.84 1,310.16 1,435.90 727.23 1,951.87 1,369.51 4,102.88 3,295.83 24,134.49 6,442.51 20,612.29 6,5581.51 | Investments 0.00 200.47 126.54 82.28 81.98 83.78 109.11 2,032.78 2,415.11 5,126.99 27,350.51 37,609.55",
+   "note": "Sum of Advances + Investments across the 8 buckets maturing within 1 year from Note 18.10 (Annual Report printed page 211, INR crore). Advances <=1y = 14,392.22 cr (Day 1: 198.84 + 2 to 7 days: 1,310.16 + 8 to 14 days: 1,435.90 + 15 to 30 Days: 727.23 + 31 Days to 2 Months: 1,951.87 + >2 to 3 Months: 1,369.51 + >3 to 6 months: 4,102.88 + >6 months to 1 year: 3,295.83). Investments <=1y = 2,716.94 cr (Day 1: 0.00 + 2 to 7 days: 200.47 + 8 to 14 days: 126.54 + 15 to 30 Days: 82.28 + 31 Days to 2 Months: 81.98 + >2 to 3 Months: 83.78 + >3 to 6 months: 109.11 + >6 months to 1 year: 2,032.78). Combined bucket totals (Advances + Investments, INR crore): Day 1 = 198.84; 2 to 7 days = 1,510.63; 8 to 14 days = 1,562.44; 15 to 30 Days = 809.51; 31 Days to 2 Months = 2,033.85; >2 to 3 Months = 1,453.29; >3 to 6 months = 4,211.99; >6 months to 1 year = 5,328.61; Sum = 17,109.16 INR crore. The memo row 'Foreign Currency Assets' (<=1y sum = 1,233.35 cr: 62.72 + 74.44 + 31.29 + 75.01 + 184.48 + 516.26 + 280.47 + 8.68; printed row total 1,233.34 cr, matching Basel III Table DF-3(f) on p. 174 where >6m-1y is 8.67) is excluded to avoid double-counting against total Balance Sheet Advances (65,581.51 cr) and Investments (37,609.55 cr); if added, the sum would be 18,342.51 INR crore."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 203,
+   "snippet": "SCHEDULE - 4 BORROWINGS I BORROWINGS IN INDIA i. RESERVE BANK OF INDIA 8,000,000 ii. OTHER BANKS 0 iii. OTHER INSTITUTIONS AND AGENCIES 0 iv. BONDS a) INNOVATIVE PERPETUAL DEBT INSTRUMENT (IPDI) 1,250,000 b) BASEL III COMPLIANT AT-1 BONDS 0 c) UPPER TIER II BONDS 0 d) SUBORDINATED DEBTS UNSECURED 14,560,000 e) BASEL III COMPLIANCE TIER II BONDS 11,800,000 II BORROWINGS OUTSIDE INDIA 0 TOTAL 35,610,000",
+   "note": "Commercial paper borrowing is not printed as a line item under Borrowings. Total Borrowings as at 31.03.2018 is printed as Rs. 35,610,000 thousand (Rs. 3,561.00 crore) on the Balance Sheet (page 200, printed p. 195), Schedule 4 - Borrowings (page 203, printed p. 198), and Basel III Table DF-11 (pages 181-182, Rs. 3,561.00 crore). Schedule 4 accounts for 100% of total borrowings via RBI borrowings (Rs. 800.00 crore) and Bonds (IPDI Rs. 125.00 crore, Subordinated Debts Unsecured Rs. 1,456.00 crore, Basel III Tier II Bonds Rs. 1,180.00 crore), with no Commercial Paper issued. Note: Commercial Paper of Rs. 975,543 thousand (Rs. 97.55 crore) on page 204 (printed p. 199) appears under Schedule 8 - Investments (an asset held by the Bank, not a borrowing)."
+  },
+  "top20_conc_pct": {
+   "value": 11.22,
+   "unit": "%",
+   "page": 224,
+   "snippet": "18.26 Concentration of Advances (` in cr) Total Advances of Twenty Largest Borrowers 9,487.37 | Percentage of Advances of Twenty Largest Borrowers to total Advance of the Bank 11.22%",
+   "note": "Top-20 borrowers' share of total advances as at 31 March 2018 (standalone, Annual Report printed page 219, Schedule 18 Note 18.26: Rs. 9,487.37 cr, 11.22%). On the same page 224, the Bank also prints: Note 18.27 Concentration of Exposures (top-20 borrowers/customers exposure Rs. 16,357.54 cr = 14.40% of total exposure) and Note 18.25 Concentration of Deposits (top-20 depositors Rs. 6,090.67 cr = 5.74% of total deposits)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2018; Dena Bank has no subsidiaries and does not prepare Consolidated Financial Statements (Schedule 18 Note AS-21/AS-23, pages 221-222, printed pp. 216-217). Page numbers refer to the PDF '=== PAGE n ===' markers in docs/532121_DENABANK_AR_FY2018.txt (corresponding printed Annual Report page numbers are included in each field's note). None of the cited pages are OCR-tagged; all cited figures were extracted from native PDF text and cross-checked against the Hindi financial statements section."
+}

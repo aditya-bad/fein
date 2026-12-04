@@ -1,0 +1,63 @@
+{
+ "lender": "532498_SHRIRAMCITYUNIONFI",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "not in document",
+   "note": "Gross NPA % of gross advances is not printed anywhere in the report. Standalone Note 45 'MOVEMENT OF NPAs' (p. 120; repeated in Consolidated Note 45A, p. 175) prints only Net NPAs to Net Advances (%) of 3.43% and the absolute closing Gross NPA amount of Rs. 246,365.58 lacs (also reported as Doubtful loans of Rs. 246,365.58 lacs in Note 12, p. 103). Standalone Note 44(e) (p. 119) prints only sector-wise NPA percentages, not an overall Gross NPA %."
+  },
+  "nnpa_pct": {
+   "value": 3.43,
+   "unit": "%",
+   "page": 120,
+   "snippet": "i) Net NPAs to Net Advances (%) 3.43% ' 1.79%",
+   "note": "Standalone as at March 31, 2018 from Note 45 'MOVEMENT OF NPAs' (p. 120; March 31, 2017: 1.79%). Identical figure cleanly printed as '3.43%' for Shriram City Union Finance Limited in Consolidated Note 45A (p. 175). Closing Net NPAs printed as Rs. 93,793.94 lacs."
+  },
+  "crar_pct": {
+   "value": 21.37,
+   "unit": "%",
+   "page": 118,
+   "snippet": "i) CRAR (%) 2L37Vo 23.88%",
+   "note": "Standalone as at March 31, 2018 from Note 35 'CAPITAL' (p. 118; OCR renders '21.37%' as '2L37Vo'). Cleanly verified as '21.37%' in Board's Report Section 9 (p. 30: 'CRAR ... as at March 31, 2018 were respectively at 21.37% ( 2016-17 : 23.88%)'), Corporate Overview (p. 8: '21.37% Capital Adequacy Ratio'), and Consolidated Note 35A for Shriram City Union Finance Limited (p. 172: 'i) CRAR (%) 21.37% 23.88%')."
+  },
+  "tier1_pct": {
+   "value": 20.57,
+   "unit": "%",
+   "page": 118,
+   "snippet": "iii CRAR- Tier I Capital(%) 20.57%' 22.22%",
+   "note": "Tier-1 Capital % (printed as 'CRAR- Tier I Capital(%)', not CET1). Standalone as at March 31, 2018 from Note 35 'CAPITAL' (p. 118; March 31, 2017: 22.22%). Also cleanly printed in Consolidated Note 35A for Shriram City Union Finance Limited (p. 172: 'CRAR- Tier I Capital (%) 20.57%'), Corporate Overview (p. 8: '20.57% Tier-1 Capital Adequacy Ratio'), and Key Financial Parameters chart (p. 10: '20.57')."
+  },
+  "alm_liab_lt1y": {
+   "value": 972357.95,
+   "unit": "INR lacs",
+   "page": 178,
+   "snippet": "oeposits 25,909.97 10.179.75 \u00b711.ss8A3' 31.424.35 62.161.76 ... Total 299,526.63 | Borrowings 21,779.52; 90,584.93' 96.443.71 74,736.83 i 547,548.70 i ... Total 1,936,398.95",
+   "note": "Consolidated ALM maturity-pattern table (Note 49, p. 178) used because Standalone Note 49 (p. 121) has no table numbers in the extracted text (only the heading and empty Foreign Currency rows appear on p. 121). Unit is Rs. in lacs. Bucket totals added (Deposits + Borrowings; Foreign Currency liabilities = nil): Upto 30/31 Days = 25,909.97 + 21,779.52 = 47,689.49; Over 1 month upto 2 Months = 10,179.75 + 90,584.93 = 100,764.68; Over 2 months upto 3 months = 11,588.43 + 96,443.71 = 108,032.14; Over 3 months & upto 6 months = 31,424.35 + 74,736.83 = 106,161.18; Over 6 Months & upto 1 year = 62,161.76 + 547,548.70 = 609,710.46. Subtotals <=1y: Deposits 141,264.26 + Borrowings 831,093.69 = 972,357.95 Rs. in lacs. OCR note: Deposits 'Over 2 months upto 3 months' reads '\u00b711.ss8A3'', verified as 11,588.43 by exact row sum (299,526.63 - 25,909.97 - 10,179.75 - 31,424.35 - 62,161.76 - 127,347.94 - 30,914.43 = 11,588.43); Borrowings row sum matches 1,936,398.95 exactly."
+  },
+  "alm_assets_lt1y": {
+   "value": 1443916.74,
+   "unit": "INR lacs",
+   "page": 178,
+   "snippet": "Advances 160,132.90' lll,984.17: 108,020.86, 347,542.81, 687,576.071 ... Total 2,762.423.51 | Investments 382.52 200.18' 205.16' 636.79' 27,235.28 i ... Total 82,733.03",
+   "note": "Consolidated ALM maturity-pattern table (Note 49, p. 178) used because Standalone Note 49 (p. 121) has no table numbers in the extracted text. Unit is Rs. in lacs. Bucket totals added (Advances + Investments; Foreign Currency assets = nil): Upto 30/31 Days = 160,132.90 + 382.52 = 160,515.42; Over 1 month upto 2 Months = 111,984.17 + 200.18 = 112,184.35; Over 2 months upto 3 months = 108,020.86 + 205.16 = 108,226.02; Over 3 months & upto 6 months = 347,542.81 + 636.79 = 348,179.60; Over 6 Months & upto 1 year = 687,576.07 + 27,235.28 = 714,811.35. Subtotals <=1y: Advances 1,415,256.81 + Investments 28,659.93 = 1,443,916.74 Rs. in lacs. OCR note: Advances 'Over 1 month upto 2 Months' reads 'lll,984.17' (= 111,984.17); both Advances (2,762,423.51) and Investments (82,733.03) row sums match their printed totals exactly."
+  },
+  "cp_share_pct": {
+   "value": 10.33,
+   "unit": "%",
+   "page": 124,
+   "snippet": "(e) Commercial Paper 218,831.02 . ... Total (I) 2,il'J,019.4')",
+   "note": "Standalone as at March 31, 2018 from the RBI NBFC Schedule to the Balance Sheet (p. 124, Section (1) 'Loans and advances availed by the NBFCs inclusive of interest accrued thereon but not paid', Rs. in lacs): Commercial Paper = Rs. 218,831.02 lacs (p. 124) and Total Borrowings Total (I) = Rs. 2,119,019.45 lacs (p. 124), giving 218,831.02 / 2,119,019.45 = 10.3270% (10.33%). OCR note: on p. 124, Total (I) is OCR'd as '2,il'J,019.4')' (= 2,119,019.45) and line (c) Term Loans as '1.(1~9.942.31' (= 1,029,942.31). All other lines are cleanly printed (Secured Debentures 231,893.66 + CP 218,831.02 + Public Deposits 322,722.79 + Subordinated Debts 120,477.49 + Cash Credit/WCDL 195,152.18 = 1,089,077.14; plus Term Loans 1,029,942.31 = 2,119,019.45), verified against Standalone Balance Sheet (p. 91: LT borrowings 1,159,060.68 + ST borrowings 463,921.17 less CP unexpired discount / Interest paid in Advance 6,168.98 on p. 103 + Other LT/ST borrowing liabilities and accrued interest) and Consolidated Note 5 Term Loans (pp. 145-147) less subsidiary SHFL borrowings (p. 30). Standalone Note 8.5 (p. 100) has no numbers in the extracted text and Standalone Notes 5-6 are absent between pp. 98-99; Consolidated Note 8.5 (p. 151) prints consolidated gross CP of Rs. 234,860.43 lacs."
+  },
+  "top20_conc_pct": {
+   "value": 2.64,
+   "unit": "%",
+   "page": 119,
+   "snippet": "b. Concentration of Advances ... Total Advances to twenty largest borrowers 72,216.09 | Percentage of Advances to twenty largest borrowers to Total Advances of the Company 2.64% | c. Concentration of Exposures ... Percentage of Exposures to twenty largest borrowers / customers to Total Exposure 2.64%",
+   "note": "Top-20 borrowers' share of total advances (and identically of total exposures) = 2.64% (Rs. 72,216.09 lacs), Standalone as at March 31, 2018 from Note 44(b) and 44(c) (p. 119; also cleanly printed in Consolidated Note 44A for Shriram City Union Finance Limited, p. 174). Note 44(a) on p. 119 (repeated p. 174) also prints top-20 depositors' share of total deposits as 2.58% (Rs. 7,382.11 lacs)."
+  }
+ },
+ "notes": "Extracted from Shriram City Union Finance Limited Annual Report FY2017-18 (as at 31 March 2018). The underlying BSE PDF had a pre-existing OCR text layer with several OCR artifacts and omitted tables/pages (Standalone Notes 3-7 are absent between pp. 98-99; Standalone Note 8.5 on p. 100 and Standalone Note 49 ALM table on p. 121 have no extracted table numbers). All standalone figures are used wherever present (nnpa_pct, crar_pct, tier1_pct, cp_share_pct, top20_conc_pct), cross-checked against duplicate standalone disclosures in Consolidated Notes (pp. 172-175) and Board's Report (p. 30). Consolidated Note 49 (p. 178) is used for ALM maturity buckets since only consolidated ALM numbers are present in the document. Gross NPA % is not printed in the document."
+}

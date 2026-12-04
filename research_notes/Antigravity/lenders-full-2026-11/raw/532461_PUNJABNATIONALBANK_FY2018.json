@@ -1,0 +1,63 @@
+{
+ "lender": "532461_PUNJABNATIONALBANK",
+ "fy": "FY2018",
+ "fields": {
+  "gnpa_pct": {
+   "value": 18.38,
+   "unit": "%",
+   "page": 165,
+   "snippet": "Total (A+B)   471296.60 86620.05   18.38   441751.36 55370.45   12.53",
+   "note": "Standalone Gross NPA as % of Gross Advances as on 31.03.2018 from Schedule 18 (Solo) Note 30.II Sector-wise advances (printed page 151; Gross NPAs INR 86,620.05 crore / Outstanding Total Advances INR 471,296.60 crore = 18.38%). Also printed on page 24 (Directors' Report, printed page 10: 'Gross NPA ratio stood at 18.38% in Mar\u201918') and page 18 (Progress at a Glance, printed page 4: 'Gross NPAs (%): 18.38')."
+  },
+  "nnpa_pct": {
+   "value": 11.24,
+   "unit": "%",
+   "page": 140,
+   "snippet": "i)   Net NPAs to Net Advances (%)   11.24 %   7.81 %",
+   "note": "Standalone Net NPAs to Net Advances (%) as on 31.03.2018 from Schedule 18 (Solo) Note 6a Non-Performing Assets (printed page 126; Net NPAs INR 48,684.29 crore). Also printed on page 24 (Directors' Report, printed page 10: 'Net NPA ratio stood at 11.24% in Mar\u201918') and page 18 (Progress at a Glance, printed page 4: 'Net NPAs (%): 11.24')."
+  },
+  "crar_pct": {
+   "value": 9.2,
+   "unit": "%",
+   "page": 136,
+   "snippet": "iv.   Total Capital ratio (CRAR) (%)*   9.20   11.66",
+   "note": "Standalone Basel III Total Capital Ratio (CRAR) as on 31.03.2018 from Schedule 18 (Solo) Note 1 Capital (printed page 122; footnote '* Information given in 1 (i to iv) has been given as per Basel III Capital Regulations.'). Also printed on page 18 (printed page 4). Consolidated CRAR is 9.82% (Schedule 18 Consolidated, line 14063)."
+  },
+  "tier1_pct": {
+   "value": 7.12,
+   "unit": "%",
+   "page": 136,
+   "snippet": "ii.  Tier 1 Capital ratio (%)*   7.12   8.91",
+   "note": "Standalone Basel III Tier 1 Capital ratio as on 31.03.2018 from Schedule 18 (Solo) Note 1 Capital (printed page 122). Common Equity Tier 1 (CET1) Capital ratio is separately printed as 5.95% on the same page ('i. Common equity Tier 1 Capital ratio (%)* 5.95 7.87')."
+  },
+  "alm_liab_lt1y": {
+   "value": 316189.4,
+   "unit": "INR crore",
+   "page": 146,
+   "snippet": "8. Asset Liability Management / Maturity Pattern of certain item of Assets and Liabilities (` in Crore) ... Day 1 14207.46 9619.30 0.00 2316.81 ... Over 6 Months to 1 year 53347.30 24390.51 6595.63 642.86 ... Total 642226.19 433734.72 203410.09 60850.75",
+   "note": "Sum of Deposits + Borrowings maturing within 1 year (8 buckets, INR crore) from Schedule 18 (Solo) Note 8 (printed page 132). Deposits <=1y: 14207.46 (Day 1) + 19163.92 (2-7d) + 17149.67 (8-14d) + 35559.87 (15-30d) + 57258.55 (31d-2m) + 33803.33 (2-3m) + 48177.58 (3-6m) + 53347.30 (6m-1y) = 278667.68 INR crore. Borrowings <=1y: 2316.81 (Day 1) + 10362.70 (2-7d) + 6930.39 (8-14d) + 1304.66 (15-30d) + 5486.21 (31d-2m) + 4406.70 (2-3m) + 6071.39 (3-6m) + 642.86 (6m-1y) = 37521.72 INR crore. Combined bucket totals (Deposits+Borrowings): Day 1 16524.27 + 2-7d 29526.62 + 8-14d 24080.06 + 15-30d 36864.53 + 31d-2m 62744.76 + 2-3m 38210.03 + 3-6m 54248.97 + 6m-1y 53990.16 = 316189.40 INR crore. Memo column 'Foreign Currency Liabilities' (<=1y sum = 68869.50 INR crore; total = 78457.07 INR crore) is excluded to avoid double counting because total Deposits (642226.19) and Borrowings (60850.75) already include overseas/FC balances per Schedules 3 and 4."
+  },
+  "alm_assets_lt1y": {
+   "value": 128219.83,
+   "unit": "INR crore",
+   "page": 146,
+   "snippet": "8. Asset Liability Management / Maturity Pattern of certain item of Assets and Liabilities (` in Crore) ... Day 1 14207.46 9619.30 0.00 2316.81 ... Over 6 Months to 1 year 53347.30 24390.51 6595.63 642.86 ... Total 642226.19 433734.72 203410.09 60850.75",
+   "note": "Sum of Advances + Investments (gross) maturing within 1 year (8 buckets, INR crore) from Schedule 18 (Solo) Note 8 (printed page 132). Advances <=1y: 9619.30 (Day 1) + 10154.16 (2-7d) + 4275.03 (8-14d) + 20234.87 (15-30d) + 9050.87 (31d-2m) + 20676.52 (2-3m) + 12592.39 (3-6m) + 24390.51 (6m-1y) = 110993.65 INR crore. Investments (gross) <=1y: 0.00 (Day 1) + 231.65 (2-7d) + 670.79 (8-14d) + 1906.76 (15-30d) + 1323.04 (31d-2m) + 2682.28 (2-3m) + 3816.03 (3-6m) + 6595.63 (6m-1y) = 17226.18 INR crore. Combined bucket totals (Advances+Investments): Day 1 9619.30 + 2-7d 10385.81 + 8-14d 4945.82 + 15-30d 22141.63 + 31d-2m 10373.91 + 2-3m 23358.80 + 3-6m 16408.42 + 6m-1y 30986.14 = 128219.83 INR crore. Memo column 'Foreign Currency Assets' (<=1y sum = 64506.30 INR crore; total = 78457.07 INR crore) is excluded to avoid double counting because total Advances (433734.72) and Gross Investments (203410.09) already include overseas/FC balances per Schedule 9 and Note 2."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 116,
+   "snippet": "SCHEDULE 4 - BORROWINGS (`000 omitted) ... I] II dk tksM+/Total of I, II   608507480   407633354",
+   "note": "Commercial Paper borrowing amount is not in document (Schedule 4 - Borrowings on page 116, printed page 102, breaks down borrowings into RBI, Other Banks, Other Institutions and Agencies, Unsecured Redeemable Bonds [Tier-I, Upper Tier-II, Subordinate Tier-II, Long term infrastructure bonds], and Borrowings outside India; no Commercial Paper borrowings are reported). Printed standalone Total Borrowings as on 31.03.2018 is INR 608,507,480 thousand (INR 60,850.75 crore) on page 116 (Schedule 4) and page 109 (Balance Sheet, printed page 95), and INR 60,850.75 crore on page 146 (Note 8 ALM). Commercial Paper is only referenced as an investment asset held by the Bank under Schedule 8 - Investments on page 118 ('Various Mutual Funds & Commercial Papers etc.') and accounting policy Note 4 on page 127 ('h) Commercial Paper: At carrying cost')."
+  },
+  "top20_conc_pct": {
+   "value": 19.73,
+   "unit": "%",
+   "page": 164,
+   "snippet": "(b)   Concentration of Advances: ... Total Advances of twenty largest borrowers   93019.87   73798.66 / Percentage of Advances of twenty largest borrowers to Total Advances of the bank   19.73%   16.71 %",
+   "note": "Top-20 borrowers' share of total advances (19.73%, INR 93,019.87 crore) as on 31.03.2018 from Schedule 18 (Solo) Note 30.I(b) (printed page 150). Also printed in the same Note 30.I on page 164: top-20 borrowers/customers' share of total exposures is 17.56% (INR 103,992.52 crore, Note 30.I(c)), and top-20 depositors' share of total deposits is 4.91% (INR 31,503.88 crore, Note 30.I(a)). Page 170 (printed page 156, LCR Concentration of Funding Sources) additionally states top-20 depositors constitute 4.48% of total liabilities as at 31.03.2018."
+  }
+ },
+ "notes": "All extracted figures are standalone (Solo) as at 31 March 2018 from Punjab National Bank's FY2018 Annual Report (docs/532461_PUNJABNATIONALBANK_AR_FY2018.txt). Page numbers in JSON refer to the '=== PAGE n ===' markers in the text file; printed annual report page numbers are included in each field's note. None of the cited pages were tagged [OCR]. All ALM column bucket totals were cross-checked against the printed Total row on page 146 with zero rounding discrepancy."
+}

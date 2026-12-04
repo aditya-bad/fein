@@ -1,0 +1,63 @@
+{
+ "lender": "590003_KARURVYSYABANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 1.3,
+   "unit": "%",
+   "page": 116,
+   "snippet": "(h) NPA Ratios | i. Gross NPAs to gross advances (%) 1.30",
+   "note": "Standalone as on 31.03.2016 (Bank has no subsidiaries, page 109). Printed as 1.30% in Basel III Pillar III Disclosures (page 116, printed p. 113), Schedule 18 Note 5.9 Sector-wise Advances ('Total (A+B) 39475.70 511.18 1.30%', page 99, printed p. 96), Directors' Report (page 16, printed p. 13), and MD & CEO's Letter (page 7, printed p. 4). Gross NPA = Rs. 511.18 crore."
+  },
+  "nnpa_pct": {
+   "value": 0.55,
+   "unit": "%",
+   "page": 84,
+   "snippet": "3.4.1 Non-Performing Asset: (i) Net NPAs to Net Advances (%) 0.55% 0.78%",
+   "note": "Standalone as on 31.03.2016. Printed as 0.55% in Schedule 18 Note 3.4.1 (page 84, printed p. 81; closing Net NPA Rs. 216.17 crore), also printed as 0.55% in Directors' Report (page 16, printed p. 13), MD & CEO's Letter (page 7, printed p. 4), and Basel III Pillar III Disclosures ('ii. NPAs to Net Advances (%) 0.55', page 116, printed p. 113)."
+  },
+  "crar_pct": {
+   "value": 12.17,
+   "unit": "%",
+   "page": 79,
+   "snippet": "3.1 Capital | iv) Total Capital ratio (CRAR) (%) | 2015-16 Basel III: 12.17, Basel II: 12.26",
+   "note": "Standalone Basel III Total Capital ratio (CRAR) as on 31.03.2016 (printed p. 76). Also printed as 12.17% under Basel III in Directors' Report (page 16, printed p. 13) and Pillar III Disclosures (pages 111 and 125, printed pp. 108 and 122). Parallel-run Basel II CRAR is printed as 12.26%."
+  },
+  "tier1_pct": {
+   "value": 11.26,
+   "unit": "%",
+   "page": 79,
+   "snippet": "3.1 Capital | i) Common Equity Tier 1 capital ratio (%) 11.26 | ii) Tier 1 capital ratio (%) 11.26 (Basel III) 11.22 (Basel II)",
+   "note": "Tier 1 capital ratio under Basel III as on 31.03.2016 (Schedule 18 Note 3.1, page 79, printed p. 76). Common Equity Tier 1 (CET1) capital ratio is also printed as 11.26% because Additional Tier 1 capital is Nil. Also printed as 11.26% in Pillar III Disclosures (pages 111 and 125, printed pp. 108 and 122). Parallel-run Basel II Tier 1 capital ratio is 11.22%."
+  },
+  "alm_liab_lt1y": {
+   "value": 19300.83,
+   "unit": "INR crore",
+   "page": 88,
+   "snippet": "3.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: (` in crore) | Deposits + Borrowings buckets up to 1 year",
+   "note": "Sum of Deposits and Borrowings maturing within 1 year (7 buckets: 1 day to Over 6 months to 1 year) from Schedule 18 Note 3.6 (page 88, printed p. 85). Bucket totals (Deposits + Borrowings, in INR crore): 1 day = 78.44 + 0.00 = 78.44; 2 to 7 days = 502.70 + 891.35 = 1394.05; 8 to 14 days = 533.57 + 0.00 = 533.57; 15 to 28 days = 695.02 + 0.00 = 695.02; 29 days to 3 months = 4560.14 + 33.21 = 4593.35; Over 3 months to 6 months = 3369.60 + 100.59 = 3470.19; Over 6 months to 1 year = 8536.21 + 0.00 = 8536.21. Component subtotals <= 1y: Deposits = 18275.68 INR crore (total 50078.90), Borrowings = 1025.15 INR crore (total 1573.24); Combined = 19300.83 INR crore. Foreign Currency Liabilities column (<= 1y: 317.38 + 33.36 + 0.69 + 0.12 + 37.35 + 108.79 + 24.63 = 522.32 INR crore; total 882.72) is a subset/memo disclosure already captured in total Balance Sheet Deposits (50078.90) and Borrowings (1573.24) and is excluded to avoid double-counting."
+  },
+  "alm_assets_lt1y": {
+   "value": 21269.28,
+   "unit": "INR crore",
+   "page": 88,
+   "snippet": "3.6 Asset Liability Management: Maturity pattern of certain items of assets and liabilities: (` in crore) | Gross Advances + Gross Investments buckets up to 1 year",
+   "note": "Sum of Gross Advances and Gross Investments maturing within 1 year (7 buckets: 1 day to Over 6 months to 1 year) from the same Schedule 18 Note 3.6 table (page 88, printed p. 85). Bucket totals (Gross Advances + Gross Investments, in INR crore): 1 day = 3123.02 + 1683.12 = 4806.14; 2 to 7 days = 193.55 + 216.39 = 409.94; 8 to 14 days = 290.10 + 274.72 = 564.82; 15 to 28 days = 613.53 + 195.22 = 808.75; 29 days to 3 months = 2697.08 + 796.58 = 3493.66; Over 3 months to 6 months = 2964.43 + 687.59 = 3652.02; Over 6 months to 1 year = 5737.03 + 1796.92 = 7533.95. Component subtotals <= 1y: Gross Advances = 15618.74 INR crore (total 39475.70), Gross Investments = 5650.54 INR crore (total 13281.40); Combined = 21269.28 INR crore. Foreign Currency Assets column (<= 1y: 359.02 + 22.37 + 46.72 + 187.87 + 359.62 + 202.04 + 2.58 = 1180.22 INR crore; total 1187.70) is excluded as an overlapping memo column. Separately, Pillar III Table 4(e) (page 116, printed p. 113) gives an asset-only maturity breakdown including Cash, RBI/bank balances, and Other Assets totaling 23325.59 INR crore <= 1y (6065.19 + 476.62 + 666.86 + 845.17 + 3631.11 + 3779.10 + 7861.54 out of 57850.25 total)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 71,
+   "snippet": "SCHEDULE 4 - BORROWINGS | TOTAL 1573,23,97 (000's omitted)",
+   "note": "Commercial paper amount: not in document (commercial paper is not mentioned anywhere in the annual report). Printed Total Borrowings as on 31.03.2016: Rs. 1573,23,97 thousand (Rs. 1,573.24 crore) on Balance Sheet (page 67, printed p. 64) and Schedule 4 - Borrowings (page 71, printed p. 68: Borrowings in India from Other Institutions and Agencies Rs. 1224,47,47 thousand, Subordinated debts for Tier II Capital Rs. 150,00,00 thousand, Borrowings outside India Rs. 198,76,50 thousand); also printed as Rs. 1,573.24 crore in Note 3.6 (page 88, printed p. 85)."
+  },
+  "top20_conc_pct": {
+   "value": 9.81,
+   "unit": "%",
+   "page": 98,
+   "snippet": "5.8.2 Concentration of Advances | Percentage of Advances to Twenty Largest Borrowers to Total Advances of the bank 9.81% 11.19%",
+   "note": "Top-20 borrowers' share of total advances as on 31.03.2016 (Rs. 5,682.60 crore, Schedule 18 Note 5.8.2, page 98, printed p. 95). Also printed on the same page (page 98, printed p. 95): Note 5.8.3 Concentration of Exposures = 9.78% (top-20 borrowers/customers' exposure Rs. 5,769.62 crore) and Note 5.8.1 Concentration of Deposits = 9.40% (top-20 depositors Rs. 4,706.57 crore)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2016 from Karur Vysya Bank Limited Annual Report 2015-16 (the Bank has no subsidiaries per Pillar III Note 1, page 109). Page numbers in 'page' fields refer to the '=== PAGE n ===' markers in docs/590003_KARURVYSYABANK_AR_FY2016.txt; none of the extracted pages are OCR-tagged."
+}

@@ -1,0 +1,63 @@
+{
+ "lender": "532652_KARNATAKABANK",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 3.44,
+   "unit": "%",
+   "page": 85,
+   "snippet": "1.4.1 Non-Performing Assets ... 1   Gross NPA to Gross Advances (%)   3.44   2.95",
+   "note": "Standalone as at 31 March 2016 (Schedule 18, Note 1.4.1, PDF page 85 / printed report page 82; Gross NPA \u20b91,180.40 crore). Also printed on page 37 (Pillar III, printed page 34) and page 9 (Directors' Report, printed page 6)."
+  },
+  "nnpa_pct": {
+   "value": 2.35,
+   "unit": "%",
+   "page": 85,
+   "snippet": "1.4.1 Non-Performing Assets ... 2   Net NPA to Net Advances (%)   2.35   1.98",
+   "note": "Standalone as at 31 March 2016 (Schedule 18, Note 1.4.1, PDF page 85 / printed report page 82; Net NPA \u20b9795.47 crore). Also printed on page 37 (Pillar III, printed page 34) and page 9 (Directors' Report, printed page 6)."
+  },
+  "crar_pct": {
+   "value": 12.03,
+   "unit": "%",
+   "page": 82,
+   "snippet": "1.1 Capital ... d   Total Capital ratio (CRAR) (%)   12.03   12.41",
+   "note": "Standalone as at 31 March 2016 under Basel III (Schedule 18, Note 1.1, PDF page 82 / printed report page 79). Also printed on page 33 (Pillar III, 'J Total CRAR (%) 12.03%', printed page 30) and page 8 (Directors' Report, printed page 5)."
+  },
+  "tier1_pct": {
+   "value": 10.56,
+   "unit": "%",
+   "page": 82,
+   "snippet": "a   Common Equity Tier 1 capital ratio (%)   10.56   10.52 | b   Tier 1 capital ratio (%)   10.56   10.52",
+   "note": "Tier 1 capital ratio (10.56%) under Basel III; Common Equity Tier 1 (CET1) capital ratio is also printed separately on the same table and equals 10.56% (Additional Tier 1 capital raised is Nil). Schedule 18, Note 1.1 (PDF page 82 / printed report page 79); also printed on page 33 (Pillar III, printed page 30)."
+  },
+  "alm_liab_lt1y": {
+   "value": 15564.52,
+   "unit": "INR crore",
+   "page": 87,
+   "snippet": "Maturity Pattern of certain items of assets and liabilities:   (` in crore) | 1 day   617.45   803.99   13.36   47.90 ... Over 6 months and up to 12 months   5215.87 3621.97   517.38   35.81",
+   "note": "Sum of Deposits and Borrowings maturing within 1 year (7 buckets from '1 day' through 'Over 6 months and up to 12 months') on PDF page 87 / printed report page 84 (INR crore). Deposits <=1y = 617.45 + 768.81 + 528.18 + 636.15 + 3374.76 + 4222.31 + 5215.87 = 15363.53; Borrowings <=1y = 47.90 + 0.00 + 0.00 + 53.00 + 46.38 + 17.90 + 35.81 = 200.99. Bucket totals (Deposits + Borrowings): 1 day = 665.35, 2-7 days = 768.81, 8-14 days = 528.18, 15-28 days = 689.15, 29d-3m = 3421.14, 3m-6m = 4240.21, 6m-12m = 5251.68; Sum = 15564.52 INR crore. Foreign Currency Liabilities (<=1y sum = 42.54 + 501.32 + 20.62 + 71.19 + 697.76 + 213.82 + 355.77 = 1903.02; total 2182.29) is excluded to avoid double-counting since Deposits (50488.21) and Borrowings (1051.48) already equal full Balance Sheet totals (including foreign currency deposits and borrowings); RBI maturity table excludes Other Liabilities & Provisions."
+  },
+  "alm_assets_lt1y": {
+   "value": 13400.27,
+   "unit": "INR crore",
+   "page": 87,
+   "snippet": "Maturity Pattern of certain items of assets and liabilities:   (` in crore) | 1 day   617.45   803.99   13.36   47.90 ... Over 6 months and up to 12 months   5215.87 3621.97   517.38   35.81",
+   "note": "Sum of Advances and Investments maturing within 1 year (7 buckets from '1 day' through 'Over 6 months and up to 12 months') on PDF page 87 / printed report page 84 (INR crore). Advances <=1y = 803.99 + 237.24 + 387.80 + 270.60 + 2512.19 + 2364.13 + 3621.97 = 10197.92; Investments <=1y = 13.36 + 365.41 + 469.86 + 74.60 + 1405.82 + 355.92 + 517.38 = 3202.35. Bucket totals (Advances + Investments): 1 day = 817.35, 2-7 days = 602.65, 8-14 days = 857.66, 15-28 days = 345.20, 29d-3m = 3918.01, 3m-6m = 2720.05, 6m-12m = 4139.35; Sum = 13400.27 INR crore. Identical Advances and Investments buckets are also printed on page 37 (Pillar III, printed page 34). Foreign Currency Assets (<=1y sum = 164.63 + 503.35 + 57.30 + 86.90 + 738.73 + 330.33 + 299.44 = 2180.68; total 2184.66) is excluded to avoid double-counting since Advances (33902.45) and Investments (16256.65) already equal full Balance Sheet totals; RBI maturity table excludes Cash/RBI balances, Balances with Banks, Fixed Assets, and Other Assets."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": null,
+   "snippet": "SCHEDULE - 4 BORROWINGS ... Total : (I and II)   1051,47,95   1037,75,78",
+   "note": "Commercial Paper (CP) amount is not printed or disclosed anywhere in the annual report. Printed Total Borrowings as on 31.03.2016 is \u20b91051,47,95 thousand (\u20b91,051.48 crore), printed on page 71 (Balance Sheet, printed page 68), page 75 (Schedule 4 Borrowings, printed page 72: RBI \u20b930,00,00; Other Banks \u20b90; Other Institutions and Agencies \u20b9322,09,70; Subordinated Debts for Tier II Capital \u20b9600,00,00; Borrowings outside India \u20b999,38,25; all in \u20b9 '000s), and page 87 (Note 1.6 ALM table: \u20b91,051.48 crore, printed page 84)."
+  },
+  "top20_conc_pct": {
+   "value": 9.4,
+   "unit": "%",
+   "page": 94,
+   "snippet": "3.8.2 Concentration of Advances: ... 2   Percentage of advances of 20 largest borrowers to total advances (credit exposures including derivatives)   9.40   9.92",
+   "note": "Top-20 borrowers' share of total advances (credit exposures including derivatives) = 9.40% (\u20b93,950.66 crore), from Schedule 18, Note 3.8.2 on PDF page 94 / printed report page 91. Also printed on the same page: Note 3.8.3 Concentration of Exposures (20 largest borrowers/customers to total exposure) = 10.04% (\u20b94,744.80 crore); Note 3.8.1 Concentration of Deposits (20 largest depositors to total deposits) = 4.61% (\u20b92,325.38 crore)."
+  }
+ },
+ "notes": "All figures are standalone as at 31 March 2016 from The Karnataka Bank Limited 92nd Annual Report 2015-16 (the Bank has no subsidiaries or associates; its 15% JV in Universal Sompo General Insurance Co. Ltd. is not consolidated, page 32). No pages in the text file are tagged [OCR]. Page numbers in JSON fields correspond to the '=== PAGE n ===' markers (with printed report page numbers also noted)."
+}

@@ -1,0 +1,63 @@
+{
+ "lender": "532885_CENTRALBANKOFINDIA",
+ "fy": "FY2016",
+ "fields": {
+  "gnpa_pct": {
+   "value": 11.95,
+   "unit": "%",
+   "page": 201,
+   "snippet": "Gross NPA of the Bank increased by ` 10848 crore to ` 22721 crore from ` 11873 crore in previous year. In percentage term, Gross NPA stood at 11.95%.",
+   "note": "Standalone as at 31 March 2016 (Directors' Report, Section 1 Performance Highlights, PDF p. 201 / printed p. 198). Also printed verbatim as 'Gross NPAs to gross advances 11.95%' in Basel III Pillar 3 Table DF-3 (p. 319) and Basel II Pillar 3 (p. 307), as well as CMD Message (p. 190) and MD&A (p. 216). Audited Gross NPA closing balance is INR 22,721 crore in Schedule 18 Note 6.d(a) (p. 275)."
+  },
+  "nnpa_pct": {
+   "value": 7.36,
+   "unit": "%",
+   "page": 275,
+   "snippet": "i) Net NPAs to Net Advances (%) 7.36 3.61",
+   "note": "Standalone as at 31 March 2016 from audited Schedule 18 Note 6.d(a) Non Performing Assets (PDF p. 275 / printed p. 272; prior year 31.3.2015: 3.61%). Audited Net NPA closing balance is INR 13,242 crore (p. 275). Also printed on pp. 190, 201, 216, 307, and 319."
+  },
+  "crar_pct": {
+   "value": 10.41,
+   "unit": "%",
+   "page": 270,
+   "snippet": "4 Total Capital Ratio (CRAR) (%) 10.41% 10.90%",
+   "note": "Standalone Basel III Total Capital Ratio (CRAR) as at 31 March 2016 from audited Schedule 18 Note 6.a Capital (PDF p. 270 / printed p. 267; 31.03.2015: 10.90%). Also printed on pp. 201, 203, and 314 (Table DF-2). Basel II CRAR is additionally printed as 11.07% on pp. 201, 203, and 301."
+  },
+  "tier1_pct": {
+   "value": 8.2,
+   "unit": "%",
+   "page": 270,
+   "snippet": "2 Tier 1 capital ratio (%) 8.20% 8.05%",
+   "note": "Tier 1 capital ratio (Basel III, standalone) as at 31 March 2016 from audited Schedule 18 Note 6.a Capital (PDF p. 270 / printed p. 267; 31.03.2015: 8.05%; also printed on pp. 201, 203, and 314). Common Equity Tier 1 (CET1) capital ratio is separately printed as 8.03% on pp. 270 and 314. Basel II Tier 1 capital ratio is printed as 7.44% on pp. 201, 203, and 301."
+  },
+  "alm_liab_lt1y": {
+   "value": 132780.02,
+   "unit": "INR crore",
+   "page": 278,
+   "snippet": "Maturity pattern of Total Deposits, Borrowings, Advances & Total Investments under various maturity buckets prescribed by Reserve Bank of India as of March 31, 2016 (` in crore) ... Total 266,184.17 180,009.59 88,867.55 2,380.80 2,180.23 1,556.48",
+   "note": "Sum of <=1 year buckets (Day 1 through Above 6 months to 12 months) for Total Deposit + Total Domestic Borrowings* from audited Schedule 18 Note 6(g) (PDF p. 278 / printed p. 275, INR crore): Total Deposit buckets = 1,006.00 (Day 1) + 2,809.32 (2-7d) + 2,962.22 (8-14d) + 6,528.67 (15-30d) + 9,016.54 (31d-2m) + 12,678.63 (>2m-3m) + 36,484.76 (>3m-6m) + 59,598.87 (>6m-12m) = 131,085.01; Total Domestic Borrowings* (*excluding those considered under Tier II Capital) buckets = 825.86 (Day 1) + 31.24 (2-7d) + 0 (8-14d) + 0 (15-30d) + 0 (31d-2m) + 0 (>2m-3m) + 528.39 (>3m-6m) + 309.52 (>6m-12m) = 1,695.01; Combined = 132,780.02 INR crore. Foreign Currency Liabilities (memo column) <=1y buckets = 201.73 + 9.86 + 8.54 + 4.82 + 20.14 + 25.65 + 109.71 + 324.03 = 704.48 INR crore (excluded from primary sum to avoid double-counting because Total Deposit of 266,184.17 crore already equals 100% of Balance Sheet Schedule 3 Deposits; if FC Liabilities were added, total would be 133,484.50 INR crore)."
+  },
+  "alm_assets_lt1y": {
+   "value": 37399.0,
+   "unit": "INR crore",
+   "page": 278,
+   "snippet": "Maturity pattern of Total Deposits, Borrowings, Advances & Total Investments under various maturity buckets prescribed by Reserve Bank of India as of March 31, 2016 (` in crore) ... Total 266,184.17 180,009.59 88,867.55 2,380.80 2,180.23 1,556.48",
+   "note": "Sum of <=1 year buckets (Day 1 through Above 6 months to 12 months) for Total Advances + Total Investment from audited Schedule 18 Note 6(g) (PDF p. 278 / printed p. 275, INR crore): Total Advances buckets = 5,787.65 (Day 1) + 2,192.80 (2-7d) + 1,626.94 (8-14d) + 4,221.10 (15-30d) + 1,697.41 (31d-2m) + 2,620.79 (>2m-3m) + 5,625.22 (>3m-6m) + 10,935.98 (>6m-12m) = 34,707.89; Total Investment buckets = 0 (Day 1) + 254.20 (2-7d) + 4.20 (8-14d) + 64.76 (15-30d) + 128.10 (31d-2m) + 457.30 (>2m-3m) + 259.02 (>3m-6m) + 1,523.53 (>6m-12m) = 2,691.11; Combined = 37,399.00 INR crore. Foreign Currency Assets (memo column) <=1y buckets = 303.70 + 52.54 + 16.96 + 399.98 + 31.43 + 334.06 + 286.07 + 505.06 = 1,929.80 INR crore (excluded from primary sum to avoid double-counting because Total Advances of 180,009.59 crore and Total Investment of 88,867.55 crore already match 100% of Balance Sheet Schedules 9 and 8; note that Pillar 3 Table DF-3(d) 'Residual maturity breakdown of Assets' on pp. 306 and 318-319 adds all three columns, yielding 39,328.80 INR crore / INR 393,287 million for <=1y)."
+  },
+  "cp_share_pct": {
+   "value": "not in document",
+   "unit": "%",
+   "page": 259,
+   "snippet": "SCHEDULE 4 : BORROWINGS ... TOTAL 92,078,934 259,741,335",
+   "note": "Commercial paper borrowings amount: not in document (all mentions of commercial paper in the report\u2014Schedule 8 Investments p. 260, accounting policies pp. 264-265, LCR HQLA p. 285\u2014refer to CP held as investments/HQLA, not borrowings; Schedule 4 Borrowings has no CP line item). Printed standalone Total Borrowings as at 31.03.2016: 92,078,934 (in INR thousand = INR 9,207.89 crore) on p. 254 (Balance Sheet) and p. 259 (Schedule 4; note that '(Amount in lac)' printed in the header on pp. 254 and 259 is a typesetting misprint for INR thousand, confirmed by Basel III Table DF-12 on p. 329 showing Borrowings = INR 92,079 million, Cash Flow Statement p. 295, and Consolidated Schedule 4 p. 345 labeled '(000's Omitted)')."
+  },
+  "top20_conc_pct": {
+   "value": 15.0,
+   "unit": "%",
+   "page": 281,
+   "snippet": "8.2 Concentration of Advances (` in Crore) ... (a) Total Advances to twenty largest borrowers 37488.76 41427.39 (b) Percentage of Advances of twenty largest borrowers to Total Advances of the bank 15.00% 21.17%",
+   "note": "Top-20 borrowers' share of Total Advances (credit exposure as per RBI norms) as at 31 March 2016 from audited Schedule 18 Note 8.2 (PDF p. 281 / printed p. 278; 31.03.2015: 21.17%). Also printed on the same page (p. 281): Note 8.3 Concentration of Exposures (top-20 borrowers/customers' share of Total Exposure) = 11.58% (INR 39,347.29 crore) and Note 8.1 Concentration of Deposits (top-20 depositors' share of Total Deposits) = 9.41% (INR 25,036.84 crore)."
+  }
+ },
+ "notes": "All extracted figures are standalone as at 31 March 2016 from docs/532885_CENTRALBANKOFINDIA_AR_FY2016.txt. Page numbers refer to '=== PAGE n ===' PDF page markers (note that printed page numbers in the English section are offset by -3 from PDF page numbers). None of the cited financial statement or disclosure pages were tagged [OCR]. Note a typesetting error in the standalone Balance Sheet and Schedules (pp. 254-263), which print '(Amount in lac)' in the table header when the figures are actually in INR thousands (000's omitted), verified against Basel III Table DF-12 (p. 329, INR millions), Notes to Accounts (INR crore), and Consolidated Schedules (p. 345, '000's Omitted')."
+}
