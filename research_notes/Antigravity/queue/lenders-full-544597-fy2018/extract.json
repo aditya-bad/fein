@@ -1,0 +1,63 @@
+{
+  "lender": "544597_DHFL",
+  "fy": "FY2018",
+  "fields": {
+    "gnpa_pct": {
+      "value": 0.96,
+      "unit": "%",
+      "page": 58,
+      "snippet": "Gross Non-Performing Assets 880.94 ... % of Gross NPA to Total Loan Portfolio 0.96%",
+      "note": "Standalone as at 31 March 2018 (Board's Report, Non-Performing Assets and Provisions for Contingency, p. 58; also printed on p. 40, p. 41, and p. 54). Reconciles to Standalone Financial Statements Note 7.8 (p. 177) Gross NPAs closing balance INR 88,094 Lakh divided by Note 7.3 (p. 175) Total Loan Portfolio INR 9,193,232 Lakh = 0.9582% (~0.96%)."
+    },
+    "nnpa_pct": {
+      "value": 0.56,
+      "unit": "%",
+      "page": 177,
+      "snippet": "7.8 Movement of NPAs: I). Net NPAs to Net Advances (%) 0.56% (March 31, 2018)",
+      "note": "Standalone as at 31 March 2018 (Audited Standalone Financial Statements, Note 7.8, p. 177; Closing Net NPAs INR 51,032 Lakh). Also printed as 0.56% of loan portfolio in MD&A (p. 40, p. 41) and Board's Report (p. 54, p. 58, where Net NPA amount is shown as INR 514.65 crore)."
+    },
+    "crar_pct": {
+      "value": 15.29,
+      "unit": "%",
+      "page": 214,
+      "snippet": "38.13 Capital to Risk Assets Ratio (CRAR): i) CRAR (%) 15.29% (As at March 31, 2018)",
+      "note": "Standalone as at 31 March 2018 (Audited Standalone Financial Statements, Note 38.13, p. 214; vs 19.12% as at 31 March 2017). Also printed in MD&A (p. 41, p. 42) and Board's Report (p. 58)."
+    },
+    "tier1_pct": {
+      "value": 11.52,
+      "unit": "%",
+      "page": 214,
+      "snippet": "38.13 Capital to Risk Assets Ratio (CRAR): ii) CRAR – Tier I Capital 11.52% (As at March 31, 2018)",
+      "note": "Tier-1 capital ratio (CRAR – Tier I Capital), standalone as at 31 March 2018 (Audited Standalone Financial Statements, Note 38.13, p. 214; Tier II Capital is 3.77%, total CRAR 15.29%). Also printed in MD&A (p. 42). CET1 % is not separately printed in the document."
+    },
+    "alm_liab_lt1y": {
+      "value": 2230968,
+      "unit": "INR Lakh",
+      "page": 214,
+      "snippet": "38.14 Assets Liability Management (Maturity pattern of certain items of Assets Liabilities) (` in Lakh): Liabilities — Deposits (10,735; 29,915; 66,060; 137,736; 223,841), Borrowings from Bank (249,912; 36,284; 79,234; 154,522; 310,595), Market Borrowing (19,655; 414,227; 205,383; 125,436; 137,845), Foreign Currency Liabilities (-; -; -; 14,794; 14,794)",
+      "note": "Standalone as at 31 March 2018 from Note 38.14 (p. 214), sum of all 5 buckets maturing within 1 year (INR 2,230,968 Lakh = INR 22,309.68 crore). Bucket totals added (in INR Lakh): Upto 30/31 days = 280,302 (10,735 + 249,912 + 19,655 + 0); Over 1-2 months = 480,426 (29,915 + 36,284 + 414,227 + 0); Over 2-3 months = 350,677 (66,060 + 79,234 + 205,383 + 0); Over 3-6 months = 432,488 (137,736 + 154,522 + 125,436 + 14,794); Over 6-12 months = 687,075 (223,841 + 310,595 + 137,845 + 14,794). Row subtotals <=1y: Deposits 468,287 + Borrowings from Bank 830,547 + Market Borrowing 902,546 + Foreign Currency Liabilities 29,588 = 2,230,968 Lakh. Column placement for Foreign Currency Liabilities (14,794 in 3-6m, 14,794 in 6-12m, 131,357 in 1-3y, 135,531 in 3-5y; total 296,476) is confirmed by Note 5 (p. 169: ECB current 29,588, non-current 266,888) and Note 5.1 (p. 170: ECB 1-3y 131,357, 3-5y 135,531, >5y nil)."
+    },
+    "alm_assets_lt1y": {
+      "value": 1400215,
+      "unit": "INR Lakh",
+      "page": 214,
+      "snippet": "38.14 Assets Liability Management (Maturity pattern of certain items of Assets Liabilities) (` in Lakh): Assets — Advance (170,086; 45,856; 46,240; 141,019; 291,821), Investments (687,908; -; -; -; 17,285), Foreign Currency Assets (-; -; -; -; -)",
+      "note": "Standalone as at 31 March 2018 from Note 38.14 (p. 214), sum of all 5 buckets maturing within 1 year (INR 1,400,215 Lakh = INR 14,002.15 crore). Bucket totals added (in INR Lakh): Upto 30/31 days = 857,994 (170,086 + 687,908 + 0); Over 1-2 months = 45,856 (45,856 + 0 + 0); Over 2-3 months = 46,240 (46,240 + 0 + 0); Over 3-6 months = 141,019 (141,019 + 0 + 0); Over 6-12 months = 309,106 (291,821 + 17,285 + 0). Row subtotals <=1y: Advance 695,022 + Investments 705,193 + Foreign Currency Assets 0 = 1,400,215 Lakh."
+    },
+    "cp_share_pct": {
+      "value": 6.53,
+      "unit": "%",
+      "page": 178,
+      "snippet": "Note 8 (p. 178): Commercial Papers 605,000 (` in Lakh) | Board's Report (p. 56): Your Company’s total borrowings amounted to ` 92,715.45 crore as at March 31, 2018",
+      "note": "Percentage is not directly printed; calculated from printed standalone figures as at 31 March 2018: Commercial Papers = INR 605,000 Lakh (Note 8, p. 178; also printed as INR 6,050.00 crore in MD&A p. 43 and INR 6,050 crore in Board's Report p. 57) divided by printed Total Borrowings = INR 92,715.45 crore = INR 9,271,545 Lakh (Board's Report, Resource Mobilisation, p. 56; equals the exact sum of ALM total liabilities on p. 214: 1,033,949 + 4,204,894 + 3,736,226 + 296,476 = 9,271,545 Lakh, and Balance Sheet Long-Term Borrowings 7,021,431 [p. 156/169] + Short-Term Borrowings 881,243 [p. 156/178] + Current maturities of long-term borrowings 1,358,530 [p. 169/179] + Unclaimed matured deposits & accrued interest 10,341 [p. 179] = 9,271,545 Lakh). Ratio = 605,000 / 9,271,545 = 6.5253% (~6.53%). (Excluding unclaimed matured deposits of 10,341 Lakh gives 605,000 / 9,261,204 = 6.5326%, also 6.53%.)"
+    },
+    "top20_conc_pct": {
+      "value": 13.42,
+      "unit": "%",
+      "page": 189,
+      "snippet": "13.13 Concentration of Loans & Advances: Total exposure to twenty largest borrowers/customers 1,233,282 (` in Lakh); Percentage of exposures to twenty largest borrowers/customers to total exposure on borrowers/customers 13.42%",
+      "note": "Top-20 borrowers' share of Loans & Advances (Note 13.13, p. 189: INR 1,233,282 Lakh, 13.42% as at 31 March 2018 vs 14.58% in FY17). The report also prints two other standalone top-20 concentration ratios as at 31 March 2018: (1) Note 13.14 Concentration of all Exposure (Including off-balance sheet exposure) on p. 189 = 13.83% (INR 1,334,980 Lakh; vs 14.47% in FY17); (2) Note 5.9 Concentration of Public Deposits on p. 172 = 37.70% (INR 386,171 Lakh across twenty largest depositors; vs 10.61% in FY17)."
+    }
+  },
+  "notes": "All extracted figures are standalone as at 31 March 2018 from Dewan Housing Finance Corporation Limited (DHFL) Annual Report FY2017-18 (docs/544597_DHFL_AR_FY2018.txt). Only Page 1 (cover) is tagged [OCR]; all cited pages (pp. 40, 41, 42, 43, 54, 56, 57, 58, 156, 169, 170, 172, 175, 177, 178, 179, 189, 214) are native text without [OCR] tags. Standalone Financial Statements span pages 150-215 (Consolidated begins on page 216). Values in the Standalone Financial Statements are reported in INR Lakh (1 crore = 100 Lakh)."
+}

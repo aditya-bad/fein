@@ -1,0 +1,14 @@
+Extracted the requested FY2018 standalone metrics (as at 31 March 2018) from [544597_DHFL_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j6b2c89e197/docs/544597_DHFL_AR_FY2018.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j6b2c89e197/extract.json). None of the cited pages are tagged `[OCR]` (only page 1 is OCR-tagged).
+
+| Field | Value | Unit | Page | Source / Details |
+| :--- | ---: | :--- | ---: | :--- |
+| `gnpa_pct` | `0.96` | `%` | 58 | Board's Report NPA table (`% of Gross NPA to Total Loan Portfolio: 0.96%`, ₹880.94 cr; also pp. 40, 41, 54; reconciles to Note 7.8 p. 177 ₹88,094 Lakh / Note 7.3 p. 175 ₹9,193,232 Lakh). |
+| `nnpa_pct` | `0.56` | `%` | 177 | Note 7.8 (`Net NPAs to Net Advances (%): 0.56%`; closing Net NPAs ₹51,032 Lakh; also pp. 40, 41, 54, 58). |
+| `crar_pct` | `15.29` | `%` | 214 | Note 38.13 (`CRAR (%): 15.29%`; also pp. 41, 42, 58). |
+| `tier1_pct` | `11.52` | `%` | 214 | Note 38.13 (`CRAR – Tier I Capital: 11.52%`; Tier II is `3.77%`; also p. 42). CET1 % is not separately printed. |
+| `alm_liab_lt1y` | `2,230,968` | `INR Lakh` | 214 | Note 38.14 ALM table (₹22,309.68 cr). Buckets added (INR Lakh): ≤1m `280,302` + 1–2m `480,426` + 2–3m `350,677` + 3–6m `432,488` + 6–12m `687,075`. Foreign Currency Liabilities alignment (`14,794` in 3–6m and `14,794` in 6–12m, total current `29,588`) confirmed via Notes 5 & 5.1 (pp. 169–170). |
+| `alm_assets_lt1y` | `1,400,215` | `INR Lakh` | 214 | Note 38.14 ALM table (₹14,002.15 cr). Buckets added (INR Lakh): ≤1m `857,994` + 1–2m `45,856` + 2–3m `46,240` + 3–6m `141,019` + 6–12m `309,106`. |
+| `cp_share_pct` | `6.53` | `%` | 178 / 56 | Computed from printed Commercial Papers `605,000` INR Lakh (Note 8, p. 178; also ₹6,050.00 cr p. 43 & ₹6,050 cr p. 57) ÷ printed Total Borrowings `₹92,715.45 cr` = `9,271,545` INR Lakh (Board's Report, p. 56; exact sum of ALM total liabilities on p. 214) = `6.5253%` (`6.53%`). |
+| `top20_conc_pct` | `13.42` | `%` | 189 | Note 13.13: top-20 borrowers' share of Loans & Advances (`13.42%`, ₹1,233,282 Lakh). Also printed: Note 13.14 (p. 189) top-20 borrowers' share of all exposures incl. off-balance sheet (`13.83%`, ₹1,334,980 Lakh), and Note 5.9 (p. 172) top-20 depositors' share of public deposits (`37.70%`, ₹386,171 Lakh). |
+
+--stderr--
