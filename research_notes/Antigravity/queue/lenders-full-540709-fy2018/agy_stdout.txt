@@ -1,0 +1,14 @@
+Extracted the standalone FY2018 (as at 31 March 2018) figures from [540709_RELIANCEHOMEFINANC_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j0d0d877542/docs/540709_RELIANCEHOMEFINANC_AR_FY2018.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j0d0d877542/extract.json). (Reliance Home Finance Limited had no subsidiaries or associates in FY2018, per Directors' Report, Page 16.)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `0.8` | % of total AUM | 34 (printed p. 33) | MD&A, *Financials*: `"The gross Non-Performing Assets stood at 0.8 per cent of the total AUM."` Gross NPA % of gross advances (on-book loan book) is not separately printed; Note 32(3)(e) (Page 97) prints Gross NPA closing balance of ₹127.88 crore (excluding bonds & debentures) and Note 32(2) (Page 96) prints total loans & advances of ₹14,688.57 crore. |
+| `nnpa_pct` | `0.68` | % | 97 (printed p. 96) | Note 32(3)(e), *Movement of NPAs*: `"Net NPAs to Net Advances (%) 0.68"` (Net NPA closing balance ₹98.36 crore; excludes bonds & debentures). |
+| `crar_pct` | `19.83` | % | 88 (printed p. 87) | Note 31(1), *CRAR*: `"i) CRAR (%) 19.83"` (also Directors' Report, Page 15). |
+| `tier1_pct` | `12.76` | % | 88 (printed p. 87) | Note 31(1), *CRAR*: `"ii) CRAR - Tier I capital (%) 12.76"` (**Tier-1 capital %**, not CET1 %). |
+| `alm_liab_lt1y` | `2,664.72` | INR crore | 93 (printed p. 92) | Note 31(9), *ALM Maturity pattern*: Borrowings from Bank + Market Borrowings within 1 year = `577.62` (≤30/31d: 567.62+10.00) + `695.01` (1–2m: 355.04+339.97) + `143.78` (2–3m: 0+143.78) + `358.57` (3–6m: 221.62+136.95) + `889.74` (6m–1y: 883.49+6.25) = **2,664.72** (`2,027.77` Bank + `636.95` Market). |
+| `alm_assets_lt1y` | `2,594.76` | INR crore | 93 (printed p. 92) | Note 31(9), *ALM Maturity pattern*: Loans & Advances + Investments within 1 year = `385.06` (≤30/31d: 385.05+0.01) + `263.51` (1–2m: 263.50+0.01) + `100.72` (2–3m: 100.71+0.01) + `503.53` (3–6m: 503.51+0.02) + `1,341.94` (6m–1y: 1,341.90+0.04) = **2,594.76** (`2,594.67` Loans & Advances + `0.09` Investments). |
+| `cp_share_pct` | `3.98` | % | 76 (CP) / 25, 65, 75–77 (Total Borrowings) | Printed Commercial Paper = ₹522.30 crore (Note 9, Page 76). Printed Total Borrowings (principal) = ₹13,120.16 crore (MGT-9 Section V *Indebtedness*, Page 25; reconciles exactly to Balance Sheet LT borrowings ₹10,454.00 crore [p. 65/75] + ST borrowings ₹1,089.92 crore [p. 65/76] + Current maturities of LT debts ₹1,576.24 crore [Note 11(a), p. 77]). `522.30 / 13,120.16 = 3.98%`. |
+| `top20_conc_pct` | `14.04` | % | 96 (printed p. 95) | **Top-20 borrowers' share of Total Advances** (Note 32(3)(a), Page 96: ₹2,062.50 crore, `14.04%`). Note 32(3)(b) (Page 97) also prints top-20 borrowers' share of **Total Exposure** as `12.91%` (₹2,062.50 crore). The Company does not accept public deposits (Pages 16, 68). |
+
+--stderr--
