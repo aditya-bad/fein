@@ -53,7 +53,7 @@ Source: S2 checklist in research_notes/Deep dives/JKPAPER_live.md section 1 (FY2
 ### 4.2 Stage 3: signals
 - **Earnings-surprise (PEAD):** SUE quintile 3 (event 2026-11-02). Avoid flag not active. Rule L19: bottom two quintiles = avoid/exit for ≥63 trading days.
 - **Survival cap (v1.3):** clear: pledge 0% of promoter holding and interest cover 3.10x are inside the limits (> 25% / < 1.5x).
-- **Promise credibility:** not scored. Coordinator change of plan (04-Dec-2026): step 5 is built by a second agent in research_notes/Deep dives/JKPAPER_promises/ (not ready when this card was run). A provisional hand ledger in JKPAPER_live.md section 8 (6/9 = 0.67, n=9 under-powered) is NOT used here; replace with that folder's score when it lands.
+- **Promise credibility:** 43% absolute (full promise ledger (research_notes/Deep dives/JKPAPER_promises/, 76 rows / 62 unique from 11 management Q&A docs May-2018..May-2024; every quote page-matched, every score hand-set), n=69). **No peer base rate → not usable as a signal (L18).** Resolved 69: delivered 30, partly 14, missed 25 -> 30/69 = 0.43 (partly as half: 0.54). On-time 46%. Pattern: existing-mill volume/utilisation/debt promises kept; project dates 2/17 met; packaging/box targets all missed; restraint promises (no major capex, Rs 1,500 cr war chest) broken. No calls since May-2024. Card use: add 2-4 quarters to dates, 20-40% to project costs. Supersedes the provisional 6/9 hand count in JKPAPER_live.md section 8.
 
 | Detector alert | Date | Detail | Severity |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Override log (a management explanation alone never clears a flag; L10, L12):
 | 2026-12-04 | L44 core EPS | done | Labour-code charge 17.36 added back, other income 52 removed: core P/E 20.2x vs trailing 18.7x; normalised P/E 11.8x is the binding read (cycle low). |
 | 2026-12-04 | L68 basis check | both normalised | nopat_margin_basis and base.eps_basis both 'normalised' (EPS 30 = 18% EBITDA margin); TTM EPS 19.08 kept in pe_trailing; no basis warning. |
 | 2026-12-04 | L61 order | broken (deviation) | Pi down 04/05-Dec; agy did not read first; cloud-only dive. agy jobs stay queued and will be scored afterwards as a non-blind second opinion. |
-| 2026-12-04 | Credibility | pending | promise ledger: pending (JKPAPER_promises/) - built by a second agent; provisional hand count in the dive section 8 not used. |
+| 2026-12-04 | Credibility | scored 0.43 (n=69), absolute only | Full ledger landed 04-Dec (JKPAPER_promises/credibility.md, score 2/5). No peer median, so per card rules it is not a sector-adjusted signal. |
 
 ## 5. Probabilities (5 years), with base rates alongside
 | Event | Model (worksheet) | Base rate | Model ÷ base | Anchored (w=0.50 on base) |

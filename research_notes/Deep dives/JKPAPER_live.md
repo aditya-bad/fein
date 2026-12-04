@@ -77,7 +77,7 @@ S3 fired on FY26: current borrowings doubled (475.41 → 1,003.81) "for BCTMP" `
 Debt: 2,436 Mar-2026 (screener shows 2,578 incl. leases/other) vs 1,885 FY25 and 3,137 FY22 `[SCR]`. With repo now 6.00% (+50 bp), each 100 bp on ~Rs 2,400 cr
 of mostly floating debt ≈ Rs 24 cr ≈ Rs 1/share [EST].
 
-**Stage-3 signals.** PEAD: SUE +0.23 → **quintile 3** (02-Nov-2026), not in the avoid window. Credibility: promise ledger: pending (JKPAPER_promises/) — §8.
+**Stage-3 signals.** PEAD: SUE +0.23 → **quintile 3** (02-Nov-2026), not in the avoid window. Credibility: **0.43 (30/69 resolved; 2/5)** from the full ledger in JKPAPER_promises/ — §8.
 
 ---
 
@@ -251,7 +251,17 @@ Text diff of original (06-Aug, 293 pp) vs revised (12-Aug, 305 pp): **4,898 nume
 | 04-Dec-2026 | L68 basis | both normalised | no basis warning |
 | 04-Dec-2026 | Anchoring warning on P(≤0.5x) | raw tail kept as honest number | raw 15% vs class 11.3%: the bear case is a trough that persists with rising debt (company-specific: S3, ICR 2.6x, continuing acquisitions) — size is 0 either way |
 
-## 8. Promise credibility — **promise ledger: pending (JKPAPER_promises/)**
+## 8. Promise credibility — **0.43 (n=69), credibility 2/5** (full ledger: `JKPAPER_promises/credibility.md`, landed 04-Dec)
+
+**Full ledger (second agent, 04-Dec-2026):** 76 rows / 62 unique promises from 11 management Q&A documents (May-2018..May-2024), every quote
+page-matched. Resolved 69: delivered 30, partly 14, missed 25 → **43%** (54% with partly as half); on-time 46%; 2018–21 statements 29%, 2022–24 54%.
+Project dates 2 of 17 met (Songadh, Sirpur ~20 months late and ~2x the refurbishment budget, BCTMP 3 quarters late after four restatements);
+every corrugated-box target missed (FY24 Rs 1,000–1,100 cr / EBITDA Rs 100–120 cr vs ~815 / ~80; margin floor 20% broken); restraint promises
+broken (Rs 650 cr BCTMP approved two months after the "Rs 1,500 cr war chest before we do anything" remark). Existing-mill volume, utilisation and
+debt promises kept. **Card use:** add 2–4 quarters to dates and 20–40% to project costs; treat new-business targets as ceilings. The card now
+carries 0.43 (absolute only: no peer median → not a signal, L18); rerun 04-Dec: unchanged, size 0, EV 1.10x vs 1.76x.
+
+The provisional hand count below is kept as a cross-check only (superseded).
 Change of plan (coordinator, 04-Dec-2026): step 5 is built by a second agent in `research_notes/Deep dives/JKPAPER_promises/` (promises.csv +
 credibility.md); its score replaces this section and the card's credibility input when it lands. The table below was drafted before that message
 arrived; it is a **provisional cross-check only** and is not used in the card.
@@ -269,7 +279,7 @@ arrived; it is a **provisional cross-check only** and is not used in the card.
 | — | acquisitions ≥14–15% ROI; BCTMP ~15% ROI (May-2024) | not separately disclosed | unresolved |
 | — | FY27 EBITDA 1,497.12 (scheme projection) | H1 621.76 → needs H2 875 | pending (call D) |
 
-**Provisional count 6/9 = 0.67 (under-powered, n = 9 < 10, L49) — not used; official score pending (JKPAPER_promises/).** Pattern: direction and financial policy met; **dates and projected margins missed** (the scheme's FY26
+**Provisional count 6/9 = 0.67 (under-powered, n = 9 < 10, L49) — superseded by the full ledger above (0.43, n=69).** Pattern: direction and financial policy met; **dates and projected margins missed** (the scheme's FY26
 EBITDA projection, made in Dec-2024 with 9 months of FY25 known, was 18% too high — and it is the projection the swap valuation rested on).
 
 ## 9. agy comparison (L61 scoring) — NOT DONE (deviation)
@@ -289,7 +299,7 @@ median P/E (8.8) 0.83x.
 EPS ~66 at a 5.4x P/E. agy's number: pending (non-blind).
 
 **Card** (`tools/decision/live/JKPAPER_card.md`, **card v1.5**, code unchanged): **size 0** — EV **1.10x anchored (raw 1.10x)** vs hurdle **1.76x**. Gates: S2 7/7
-pass; PEAD Q3 clear; survival clear (FY 2.62x / TTM 3.1x); 8 soft flags (6 open); credibility pending (JKPAPER_promises/). P(≥3x) 1.8% vs 21.3%; P(≤0.5x) 15% vs 11.3%
+pass; PEAD Q3 clear; survival clear (FY 2.62x / TTM 3.1x); 8 soft flags (6 open); credibility 0.43 (n=69, 2/5). P(≥3x) 1.8% vs 21.3%; P(≤0.5x) 15% vs 11.3%
 (anchored 13.2%, the "anchoring lowered documented tails" warning fired — raw kept as the honest number, §7); P(blow-up) 6% vs 15.4% (anchored 10.7%).
 **12 of 12 live cards are size 0.** This one fails because even a normalised recovery earns ~10% on capital at a 1.14x P/B — the cheapness is only on trough EPS
 in reverse (trailing 18.7x looks expensive; normalised 11.8x looks fair; neither clears a 12% hurdle).

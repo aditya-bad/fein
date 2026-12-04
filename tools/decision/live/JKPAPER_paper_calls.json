@@ -265,8 +265,8 @@
     {
      "date": "2026-12-04",
      "flag": "Credibility",
-     "decision": "pending",
-     "why": "promise ledger: pending (JKPAPER_promises/) - built by a second agent; provisional hand count in the dive section 8 not used."
+     "decision": "scored 0.43 (n=69), absolute only",
+     "why": "Full ledger landed 04-Dec (JKPAPER_promises/credibility.md, score 2/5). No peer median, so per card rules it is not a sector-adjusted signal."
     }
    ],
    "paper_calls": [
