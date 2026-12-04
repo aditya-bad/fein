@@ -1,0 +1,8 @@
+docs/DIXON_TR_2025-01-24.txt
+docs/DIXON_TR_2025-05-24.txt
+docs/DIXON_TR_2025-07-28.txt
+docs/DIXON_TR_2025-10-24.txt
+docs/DIXON_TR_2026-02-03.txt
+docs/DIXON_TR_2026-05-15.txt
+docs/DIXON_TR_2026-08-05.txt
+docs/DIXON_TR_2026-11-05.txt

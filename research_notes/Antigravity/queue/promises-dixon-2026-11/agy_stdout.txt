@@ -1,0 +1,20 @@
+Extracted **279 forward-looking, measurable management promises** across all 8 Dixon Technologies earnings call transcripts (Q3 FY25 through Q2 FY27), including reaffirmed/referred-back guidance, `"won't guide, but..."` statements, and comparisons against measurable bases.
+
+### Output Files
+- **[promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/promises.jsonl)** — 279 JSON objects (one per line) with exact schema: `call_date`, `speaker`, `quote` (verbatim), `category`, `metric`, `target`, `deadline`, `page_or_line` (`=== PAGE n ===` and file line range), `number_source` (`management` | `analyst`), and `publicly_reported` (`yes` | `no`).
+- **[summary.md](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/summary.md)** — Per-call promise counts, the 3 most important promises for each call, methodology/disclosure notes, and dedicated tables indexing every reaffirmed/referred-back guidance item and every comparison against a measurable base.
+
+### Per-Call Counts
+| Call Date | Transcript | Quarter | Total | Management / Analyst | Publicly Reported (`yes` / `no`) |
+|-----------|------------|---------|------:|---------------------:|---------------------------------:|
+| 2025-01-20 | [DIXON_TR_2025-01-24.txt](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/docs/DIXON_TR_2025-01-24.txt) | Q3 FY25 | 40 | 35 / 5 | 13 / 27 |
+| 2025-05-20 | [DIXON_TR_2025-05-24.txt](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/docs/DIXON_TR_2025-05-24.txt) | Q4 & FY25 | 30 | 26 / 4 | 7 / 23 |
+| 2025-07-22 | [DIXON_TR_2025-07-28.txt](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/docs/DIXON_TR_2025-07-28.txt) | Q1 FY26 | 41 | 35 / 6 | 12 / 29 |
+| 2025-10-17 | [DIXON_TR_2025-10-24.txt](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/docs/DIXON_TR_2025-10-24.txt) | Q2 FY26 | 32 | 29 / 3 | 12 / 20 |
+| 2026-01-29 | [DIXON_TR_2026-02-03.txt](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/docs/DIXON_TR_2026-02-03.txt) | Q3 FY26 | 35 | 33 / 2 | 8 / 27 |
+| 2026-05-12 | [DIXON_TR_2026-05-15.txt](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/docs/DIXON_TR_2026-05-15.txt) | Q4 & FY26 | 34 | 28 / 6 | 10 / 24 |
+| 2026-07-31 | [DIXON_TR_2026-08-05.txt](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/docs/DIXON_TR_2026-08-05.txt) | Q1 FY27 | 27 | 22 / 5 | 4 / 23 |
+| 2026-10-30 | [DIXON_TR_2026-11-05.txt](file:///home/aditya/Desktop/money/agy-work/q/jc377c7f138/docs/DIXON_TR_2026-11-05.txt) | Q2 FY27 | 40 | 37 / 3 | 7 / 33 |
+| **Total** | **8 transcripts** | | **279** | **245 / 34** | **73 / 206** |
+
+--stderr--
