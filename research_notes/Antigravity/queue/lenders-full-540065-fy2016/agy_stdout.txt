@@ -1,0 +1,16 @@
+Extracted the FY2016 (as at 31 March 2016, standalone; RBL Bank has no subsidiaries per Page 71) values from [540065_RBLBANK_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jdb49e8294b/docs/540065_RBLBANK_AR_FY2016.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jdb49e8294b/extract.json). None of the cited financial statement or Basel III pages are tagged `[OCR]`.
+
+### Summary of Extracted Values
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Details |
+|---|---|---|---|---|
+| `gnpa_pct` | `0.98` | `%` | 76 | Basel III Disclosures §III(c) Asset Quality (`Gross NPAs to gross advances 0.98%`); also confirmed on Pages 26, 30, and 67 (Note 25(v)). |
+| `nnpa_pct` | `0.59` | `%` | 62 | Schedule 18 Note 11(i) (`Net NPAs to Net Advances (%) 0.59%`); also confirmed on Pages 26, 30, and 76. |
+| `crar_pct` | `12.94` | `%` | 59 | Schedule 18 Note 7(a) Basel III (`Total capital ratio (CRAR) (%) 12.94%`); also on Pages 27, 30, 71, 72, 83. |
+| `tier1_pct` | `11.10` | `%` | 59 | Schedule 18 Note 7(a) Basel III: both **Tier I** and **CET1** capital ratios are printed as `11.10%` (AT1 is NIL). |
+| `alm_liab_lt1y` | `24,998.23` | `INR crore` | 64 | Schedule 18 Note 14 Maturity Pattern (Deposits INR `16,980.02` + Borrowings INR `6,787.03` + FC Liabilities `1,231.18` across the 7 buckets ≤ 1 year: `155.34 + 4,250.92 + 2,694.36 + 1,318.25 + 7,903.51 + 4,064.43 + 4,611.42`). |
+| `alm_assets_lt1y` | `23,041.40` | `INR crore` | 64 | Same Schedule 18 Note 14 table (Loans & Advances INR `10,758.32` + Investments INR `11,035.63` + FC Assets `1,247.45` across the 7 buckets ≤ 1 year: `4,866.19 + 682.24 + 944.22 + 1,074.24 + 5,405.33 + 2,700.08 + 7,369.10`). |
+| `cp_share_pct` | `"not in document"` | `%` | 49 | Total Borrowings are printed as `INR 105,362,239` thousand (`INR 10,536.22` crore) on Balance Sheet Page 47 and Schedule 4 Page 49, with no Commercial Paper borrowing line item. (Schedule 8 on Page 50 lists `Commercial paper & Certificates of deposit` of `INR 9,833,729` thousand as an **investment asset**, not a borrowing.) |
+| `top20_conc_pct` | `14.00` | `%` | 66 | Schedule 18 Note 25(ii): **Top-20 borrowers' share of Total Advances** (`14.00%`; `INR 4,635.29` crore). Note 25 on the same Page 66 also prints Top-20 borrowers' share of Total Exposure (`13.42%`) and Top-20 depositors' share of Total Deposits (`22.88%`). |
+
+--stderr--
