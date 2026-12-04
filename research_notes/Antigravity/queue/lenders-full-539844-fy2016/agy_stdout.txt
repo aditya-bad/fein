@@ -1,0 +1,18 @@
+Extracted the printed FY2016 (as at 31 March 2016) values from [539844_EQUITASHOLDINGS_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jda92746922/docs/539844_EQUITASHOLDINGS_AR_FY2016.txt) and wrote the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jda92746922/extract.json).
+
+### Summary of Extracted Values
+
+As at 31 March 2016, standalone Equitas Holdings Limited was a non-systemically important Core Investment Company (CIC-non-SI) exempt from registration under Section 45-IA of the RBI Act, 1934 (pages 9, 78, 113), with **Nil** borrowings (pages 65, 73, 74) and **Nil** external or subsidiary loans outstanding (pages 16, 94, 101). Accordingly, consolidated figures are extracted where printed:
+
+| Field | Value | Page (`=== PAGE n ===`) | Basis / Notes |
+|---|---|---|---|
+| `gnpa_pct` | `1.34%` | 18 (printed p. 14) | Consolidated MD&A: `"GNPA moved from 1.08% as of FY15 to 1.34% as of FY16..."` (corroborated by Consolidated Note 36, page 151: Gross NPA Rs. 6,814.10 lakhs / Gross Receivables Rs. 5,07,020.83 lakhs). |
+| `nnpa_pct` | `not in document` | — | Not printed as a percentage (page 18 chart omits data labels; Consolidated Note 36 on page 151 prints only absolute amounts: Net NPA Rs. 4,780.45 lakhs, Total Gross Receivables Rs. 5,07,020.83 lakhs, Total Net Receivables Rs. 5,01,028.47 lakhs). |
+| `crar_pct` | `not in document` | — | No standalone or consolidated EHL CRAR is printed. Subsidiary-only CRARs printed in MD&A: EMFL `21.70%` (page 20), EFL `29.63%` (page 25), EHFL `31.17%` (page 27). |
+| `tier1_pct` | `not in document` | — | Neither Tier-1 % nor CET1 % is printed anywhere in the report. |
+| `alm_liab_lt1y` | `not in document` | — | No maturity-pattern / ALM bucket table is printed in Standalone or Consolidated financial statements. |
+| `alm_assets_lt1y` | `not in document` | — | No maturity-pattern / ALM bucket table is printed in Standalone or Consolidated financial statements. |
+| `cp_share_pct` | `0.0%` | 131 (printed p. 120) | Consolidated basis: Commercial Papers outstanding = Rs. 0 lakhs (`-`, Nil; Consolidated Note 9, page 131; corroborated by Nil unamortised CP discount in Note 24, page 140) out of Consolidated Total Borrowings = Rs. 468,328.30 lakhs (Long-Term Rs. 260,875.24 lakhs + Short-Term Rs. 23,517.72 lakhs + Current Maturities of Long-Term Rs. 183,935.34 lakhs; Consolidated Balance Sheet page 109 and Notes 6, 9, 10 on pages 130–132). |
+| `top20_conc_pct` | `not in document` | — | Neither top-20 borrowers' share nor top-20 depositors' share is printed (non-deposit-taking entity; page 9). |
+
+--stderr--
