@@ -1,0 +1,18 @@
+Extracted the FY2016 (as at 31 March 2016, standalone) metrics from [539874_UJJIVANFINANCIALSE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j665cefa93b/docs/539874_UJJIVANFINANCIALSE_AR_FY2016.txt) and saved the output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j665cefa93b/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2016)
+
+| Field | Value | Unit | PDF Page (`=== PAGE n ===`) | Section / Basis |
+|---|---|---|---|---|
+| `gnpa_pct` | `0.15` | `%` | 12 (printed p. 9) | Letter from MD (also MD&A Credit, p. 88 / printed p. 85). Cross-checks to Note 25.5 & 25.9.5 (₹77,871,138 / ₹50,643,879,629 = 0.15%). |
+| `nnpa_pct` | `0.04` | `%` | 179 (printed p. 176) | Note 25.9.5 Movement of NPAs (`Net NPAs to Net Advances (%)`). Cross-checks to ₹20,359,625 / ₹50,586,368,116 = 0.04%. |
+| `crar_pct` | `24.14` | `%` | 175 (printed p. 172) | Note 25.6(i) Capital to Risk asset ratio (`Total Capital (%)`; also Board's Report §5, p. 93). |
+| `tier1_pct` | `22.37` | `%` | 175 (printed p. 172) | Note 25.6(i) — **Tier-1 Capital %** (`Tier I Capital as a percentage of Total Risk Weighted Assets (%)`; Tier-II is `1.77%`). |
+| `alm_liab_lt1y` | `26,225,451,040` | `INR` | 176 (printed p. 173) | Note 25.6(iv) Maturity Pattern — sum of 5 buckets ≤1y (`1,980,620,579 + 1,668,844,678 + 1,882,716,148 + 7,879,751,912 + 12,813,517,723`; Market Borrowings = `-`). |
+| `alm_assets_lt1y` | `37,793,436,164` | `INR` | 176 (printed p. 173) | Note 25.6(iv) Maturity Pattern — sum of 5 buckets ≤1y (`3,928,648,874 + 4,052,451,811 + 3,912,544,355 + 10,700,465,760 + 15,199,325,364`; Investments ≤1y = `-`). |
+| `cp_share_pct` | `0.0` | `%` | 189 (printed p. 186) | Schedule to Balance Sheet item (1)(e): Commercial Paper = **Nil** (confirmed by Note 7, p. 164). Total Borrowings = **₹4,338.00 crore** (MD&A, p. 86; Schedule sum ₹433,800 lakh, p. 189; BS Notes 5, 7, 9 sum ₹43,379,958,439, pp. 145, 156–157, 164–166). *(Note: ₹100 crore CP was raised during FY16 per p. 86, but Nil remained outstanding at 31 March 2016.)* |
+| `top20_conc_pct` | `0.03` | `%` | 178 (printed p. 175) | Note 25.9.1 Concentration of Advances — **top-20 borrowers' share of total advances** (`₹19,084,909`). *(Note 25.9.2 on the same page separately prints top-20 customers' share of total exposure as `0.04%`, `₹18,839,843`.)* |
+
+> **Encoding note:** Body-font text in [539874_UJJIVANFINANCIALSE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/j665cefa93b/docs/539874_UJJIVANFINANCIALSE_AR_FY2016.txt) contains a deterministic PDF glyph shift (`Ǖ`–`Ǟ` → `0`–`9`, `Ǿ` → `,`, `ǽ` → `.`, `ʢ` → `%`, `Ȓ` → `-`). Every decoded figure above was arithmetically reconciled to the exact rupee against the plain-ASCII bold totals printed in the same tables.
+
+--stderr--
