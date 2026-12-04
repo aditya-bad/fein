@@ -1,0 +1,18 @@
+Extracted the FY2018 (as at 31 March 2018) disclosures for **Equitas Holdings Limited (`539844_EQUITASHOLDINGS`)** from [539844_EQUITASHOLDINGS_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jd1c7a2da32/docs/539844_EQUITASHOLDINGS_AR_FY2018.txt) and wrote the structured output to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jd1c7a2da32/extract.json).
+
+### Summary of Extracted Values (as at 31 March 2018)
+
+| Field | Value | Page (`=== PAGE n ===`) | Basis & Verification |
+| :--- | :--- | :--- | :--- |
+| `gnpa_pct` | `2.72%` | Page 42 (also pp. 5, 9) | Consolidated / ESFBL ([lines 1823–1824](file:///home/aditya/Desktop/money/agy-work/q/jd1c7a2da32/docs/539844_EQUITASHOLDINGS_AR_FY2018.txt#L1823-L1824), MD&A; [line 125](file:///home/aditya/Desktop/money/agy-work/q/jd1c7a2da32/docs/539844_EQUITASHOLDINGS_AR_FY2018.txt#L125), Consolidated Financial Highlights). Standalone Note 31.1 (Page 107) prints absolute `Gross Non-Performing Assets: Nil` with no standalone percentage. |
+| `nnpa_pct` | `1.44%` | Page 42 (also pp. 5, 9) | Consolidated / ESFBL ([lines 1823–1824](file:///home/aditya/Desktop/money/agy-work/q/jd1c7a2da32/docs/539844_EQUITASHOLDINGS_AR_FY2018.txt#L1823-L1824), MD&A; [line 126](file:///home/aditya/Desktop/money/agy-work/q/jd1c7a2da32/docs/539844_EQUITASHOLDINGS_AR_FY2018.txt#L126), Consolidated Financial Highlights). Standalone Note 31.1 (Page 107) prints absolute `Net Non-Performing Assets: Nil` with no standalone percentage. |
+| `crar_pct` | `89.71%` | Page 15 | Standalone EHL (CIC-ND-SI) Capital Adequacy Ratio vs. 30% RBI minimum ([lines 433–435](file:///home/aditya/Desktop/money/agy-work/q/jd1c7a2da32/docs/539844_EQUITASHOLDINGS_AR_FY2018.txt#L433-L435), Directors' Report). ESFBL's bank CRAR is not printed in this report. |
+| `tier1_pct` | `not in document` | — | Neither Tier-1 % nor CET1 % is printed (standalone or consolidated). |
+| `alm_liab_lt1y` | `not in document` | — | No ALM / maturity-pattern bucket table is printed (standalone or consolidated). |
+| `alm_assets_lt1y` | `not in document` | — | No ALM / maturity-pattern bucket table is printed (standalone or consolidated). |
+| `cp_share_pct` | `0.0%` | Page 132 (borrowings pp. 5, 115, 131–133) | Consolidated basis (standalone EHL has `Nil` total borrowings and `Nil` CP on Pages 33, 76, 79, 106). Consolidated Note 8 ([line 6546](file:///home/aditya/Desktop/money/agy-work/q/jd1c7a2da32/docs/539844_EQUITASHOLDINGS_AR_FY2018.txt#L6546), Page 132) prints Commercial Paper borrowings = `-` (Nil) as at 31 March 2018 (vs. ₹ 41,500.00 lakh in FY2017), against Consolidated Borrowings (excl. customer deposits) of ₹ 5,887 crore (Page 5, [line 120](file:///home/aditya/Desktop/money/agy-work/q/jd1c7a2da32/docs/539844_EQUITASHOLDINGS_AR_FY2018.txt#L120)) / total consolidated borrowings including deposits & current maturities of ₹ 1,060,670.11 lakh (Pages 115, 131–133). |
+| `top20_conc_pct` | `not in document` | — | Neither top-20 borrowers' nor top-20 depositors' concentration is printed (standalone or consolidated). |
+
+*(Note: Equitas Holdings Limited standalone is a non-deposit taking CIC-ND-SI with zero borrowings; its banking subsidiary Equitas Small Finance Bank Limited's separate RBI Schedule 18 disclosures—Tier-1/CET1, ALM buckets, and Top-20 concentration—are not reproduced in this holding-company annual report.)*
+
+--stderr--
