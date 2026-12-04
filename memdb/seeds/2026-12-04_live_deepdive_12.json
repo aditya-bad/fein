@@ -3,7 +3,7 @@
   "type": "analysis",
   "id": "analysis:jkpaper-live-deepdive-2026-12",
   "title": "JK Paper (JKPAPER) - LIVE deep dive #12, first Forest Materials / paper draw, cloud-only (L61 order broken): method test, no verdict; card v1.5 size 0 (12/12); 5 live calls + 3 card calls",
-  "body": "LIVE method test (L9, L21): random draw (seed 20261209) from Forest Materials names in the Rs 1,000-20,000 cr band; walk #3 after 2 skips. DEVIATION: Pi down 04/05-Dec; agy did not read first; L61 order broken for dd12; agy jobs stay queued and will be scored afterwards as a non-blind second opinion. Documents from BSE + company site only (NSE 403, no workaround). Price Rs 357.00 (latest close 04-Dec-2026, Yahoo + screener), mcap 6,473. Trough-cycle paper maker: TTM consolidated PAT 353 / EPS 19.08 -> 18.7x; core EPS 17.65 -> 20.2x; normalised EPS ~30 at 18% EBITDA (1 pp = Rs 3.1/sh) -> 11.8x; 10-yr avg EPS 28.0 (restated) -> 12.8x; P/B 1.14x; through-cycle ROIC ~10% pre-tax < CoE. Mar-2026 composite scheme: 1,19,16,427 new shares (+7%) went to promoter entities (J.K. Credit & Finance 1,00,49,991; Accurate Finman ~18.66 lakh) for ETVL CCPS (Rs 63 cr face, ~69% of ETVL diluted economics); BDO value ETVL 813.37 cr, swap at Rs 470.1 -> Rs 560 cr (Rs 425 cr at 357); promoter 49.63% -> 52.94% without open offer; owners' book/share ~-7%; non-promoter 1.05% against. Scheme projection FY26 EBITDA 1,204.76 vs actual 984.11 (-18%). BCTMP Rs 650 cr started 30-Jun-2026 (~3 qtrs late); RE 83 MW Rs 500 cr Q3 FY28; packaging/vet acquisitions ~Rs 1,000+ cr; Others segment ROCE 4.4%. Solvency: S3 fired FY26; ICR FY26 2.62x, TTM 3.1x; debt 1,885 -> 2,436 -> 2,371 (Sep-26). Governance: audit-committee chair ID resigned 27-Jul-2026 (personal); CS exits Nov-2024 and Jun-2026; secretarial auditor resigned May-2026 (health), replaced by a 2025 firm; revised AR = layout fix (2 of 4,898 numbers changed); CMD pay may exceed 5% of profits, 48.2% dissent net of promoter; KMP pay 18.6% of standalone PAT; no earnings call since May-2024; Rs 133 cr body-corporate loan unidentified. Worksheet v1.4 (eps_path, capex_step, both bases normalised) base IRR 9.4%, EV 1.10x; card size 0 vs hurdle 1.76x; P(>=3x) 1.8% card / 2% ours vs 21.3% base. Credibility 6/9 under-powered (dates/margins missed). Full write-up: research_notes/Deep dives/JKPAPER_live.md",
+  "body": "LIVE method test (L9, L21): random draw (seed 20261209) from Forest Materials names in the Rs 1,000-20,000 cr band; walk #3 after 2 skips. DEVIATION: Pi down 04/05-Dec; agy did not read first; L61 order broken for dd12; agy jobs stay queued and will be scored afterwards as a non-blind second opinion. Documents from BSE + company site only (NSE 403, no workaround). Price Rs 357.00 (latest close 04-Dec-2026, Yahoo + screener), mcap 6,473. Trough-cycle paper maker: TTM consolidated PAT 353 / EPS 19.08 -> 18.7x; core EPS 17.65 -> 20.2x; normalised EPS ~30 at 18% EBITDA (1 pp = Rs 3.1/sh) -> 11.8x; 10-yr avg EPS 28.0 (restated) -> 12.8x; P/B 1.14x; through-cycle ROIC ~10% pre-tax < CoE. Mar-2026 composite scheme: 1,19,16,427 new shares (+7%) went to promoter entities (J.K. Credit & Finance 1,00,49,991; Accurate Finman ~18.66 lakh) for ETVL CCPS (Rs 63 cr face, ~69% of ETVL diluted economics); BDO value ETVL 813.37 cr, swap at Rs 470.1 -> Rs 560 cr (Rs 425 cr at 357); promoter 49.63% -> 52.94% without open offer; owners' book/share ~-7%; non-promoter 1.05% against. Scheme projection FY26 EBITDA 1,204.76 vs actual 984.11 (-18%). BCTMP Rs 650 cr started 30-Jun-2026 (~3 qtrs late); RE 83 MW Rs 500 cr Q3 FY28; packaging/vet acquisitions ~Rs 1,000+ cr; Others segment ROCE 4.4%. Solvency: S3 fired FY26; ICR FY26 2.62x, TTM 3.1x; debt 1,885 -> 2,436 -> 2,371 (Sep-26). Governance: audit-committee chair ID resigned 27-Jul-2026 (personal); CS exits Nov-2024 and Jun-2026; secretarial auditor resigned May-2026 (health), replaced by a 2025 firm; revised AR = layout fix (2 of 4,898 numbers changed); CMD pay may exceed 5% of profits, 48.2% dissent net of promoter; KMP pay 18.6% of standalone PAT; no earnings call since May-2024; Rs 133 cr body-corporate loan unidentified. Worksheet v1.4 (eps_path, capex_step, both bases normalised) base IRR 9.4%, EV 1.10x; card size 0 vs hurdle 1.76x; P(>=3x) 1.8% card / 2% ours vs 21.3% base. Credibility: promise ledger pending (JKPAPER_promises/, second agent); provisional hand count 6/9 not used. Full write-up: research_notes/Deep dives/JKPAPER_live.md",
   "tickers": [
    "JKPAPER"
   ],
@@ -43,14 +43,15 @@
    "eps_normalised_est": 30,
    "icr_fy26": 2.62,
    "icr_ttm": 3.1,
-   "credibility": 0.67,
-   "credibility_n": 9,
+   "credibility": null,
+   "credibility_n": null,
    "seed": 20261209,
    "walk_position": 3,
    "skips": 2,
    "scheme_new_shares": 11916427,
    "consensus": "unavailable (consensus.py ERROR)",
-   "l61": "broken - Pi down"
+   "l61": "broken - Pi down",
+   "credibility_status": "pending (JKPAPER_promises/)"
   },
   "sources": [
    "research_notes/Deep dives/JKPAPER_live.md",

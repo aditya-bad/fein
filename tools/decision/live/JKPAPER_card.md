@@ -53,7 +53,7 @@ Source: S2 checklist in research_notes/Deep dives/JKPAPER_live.md section 1 (FY2
 ### 4.2 Stage 3: signals
 - **Earnings-surprise (PEAD):** SUE quintile 3 (event 2026-11-02). Avoid flag not active. Rule L19: bottom two quintiles = avoid/exit for ≥63 trading days.
 - **Survival cap (v1.3):** clear: pledge 0% of promoter holding and interest cover 3.10x are inside the limits (> 25% / < 1.5x).
-- **Promise credibility:** 67% absolute (concall (5 calls 2017-2024; none since May-2024) + Reg-30 dates + scheme projections; hand-built ledger (agy ledger not available); UNDER-POWERED (n=9 < 10, L49), n=9). **No peer base rate → not usable as a signal (L18).** Met 6: no paper-volume capex for 2-3 yrs (Aug-2022; narrow - BCTMP Rs 650 cr approved Jul-2023 is pulp, not volume); net-debt reduction (Aug-2022: 3,137 -> 1,885 by FY25); 'can't expect 35-40% margin' (May-2023: FY24 24%, FY25 14%); 'coming year tougher' (May-2024: FY25 PAT 410 vs 1,133); BCTMP by Q1 FY27 (Mar-2026 date: 30-Jun-2026); FY26 revenue projection 7,291 vs 7,076 (-2.9%, within 5%). Missed 3: BCTMP by Q2 FY26 (Jul-2023) and by Q4 FY26 (Sep-2025); FY26 EBITDA projection 1,204.76 vs 984.11 (-18%, Dec-2024 BDO/management projection). Pattern: direction and financial policy met; dates and projected margins missed. Under-powered: moves the card at most +/-0.10.
+- **Promise credibility:** not scored. Coordinator change of plan (04-Dec-2026): step 5 is built by a second agent in research_notes/Deep dives/JKPAPER_promises/ (not ready when this card was run). A provisional hand ledger in JKPAPER_live.md section 8 (6/9 = 0.67, n=9 under-powered) is NOT used here; replace with that folder's score when it lands.
 
 | Detector alert | Date | Detail | Severity |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Override log (a management explanation alone never clears a flag; L10, L12):
 | 2026-12-04 | L44 core EPS | done | Labour-code charge 17.36 added back, other income 52 removed: core P/E 20.2x vs trailing 18.7x; normalised P/E 11.8x is the binding read (cycle low). |
 | 2026-12-04 | L68 basis check | both normalised | nopat_margin_basis and base.eps_basis both 'normalised' (EPS 30 = 18% EBITDA margin); TTM EPS 19.08 kept in pe_trailing; no basis warning. |
 | 2026-12-04 | L61 order | broken (deviation) | Pi down 04/05-Dec; agy did not read first; cloud-only dive. agy jobs stay queued and will be scored afterwards as a non-blind second opinion. |
-| 2026-12-04 | Credibility | under-powered, recorded | n=9 resolved promises (< 10, L49); calls stopped after May-2024. |
+| 2026-12-04 | Credibility | pending | promise ledger: pending (JKPAPER_promises/) - built by a second agent; provisional hand count in the dive section 8 not used. |
 
 ## 5. Probabilities (5 years), with base rates alongside
 | Event | Model (worksheet) | Base rate | Model ÷ base | Anchored (w=0.50 on base) |

@@ -265,8 +265,8 @@
     {
      "date": "2026-12-04",
      "flag": "Credibility",
-     "decision": "under-powered, recorded",
-     "why": "n=9 resolved promises (< 10, L49); calls stopped after May-2024."
+     "decision": "pending",
+     "why": "promise ledger: pending (JKPAPER_promises/) - built by a second agent; provisional hand count in the dive section 8 not used."
     }
    ],
    "paper_calls": [
