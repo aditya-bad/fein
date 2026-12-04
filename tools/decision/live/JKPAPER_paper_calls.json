@@ -1,0 +1,303 @@
+[
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:JKPAPER:card-2026-12-04-5y-ge3x",
+  "title": "Paper call: JK Paper Ltd (JK Organisation / Hari Shankar Singhania group, promoter 52.94%; ~7.6 lakh tpa paper & board at Rayagada (Odisha), Songadh (Gujarat) and Sirpur (Telangana, WOS since 15-Mar-2026) + corrugated packaging + Quadragen Vethealth) 5-year outcome ≥3.0x from 2026-12-04 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.02 (base rate 0.213, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-04 (entry INR 357.00) to the last close on or before 2031-12-04 is ≥ 3.0. Model: worksheet scenarios bear 30%→0.61x, base 50%→1.27x, bull 14%→1.87x with σ=0.36; reverse DCF base-case IRR 9.4%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.10x anchored (raw 1.10x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "JKPAPER"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "status": "open",
+  "data": {
+   "probability": 0.0176,
+   "base_rate_probability": 0.2129,
+   "anchored_probability": null,
+   "anchor_weight": null,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-04",
+   "resolve_by": "2031-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 357.0,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-04 (entry INR 357.00) to the last close on or before 2031-12-04 is ≥ 3.0.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/JKPAPER_live.md",
+   "BSE 532162 annual report FY2025-26 (revised, filed 12-Aug-2026) and original (06-Aug-2026)",
+   "BSE 532162 Q2 FY27 results + press release (02-Nov-2026); Q1 FY27 press release (Jul/Aug-2026)",
+   "BSE 532162 composite scheme notice (Sep-2025, incl. BDO valuation report Dec-2024) and allotment (20-Mar-2026)",
+   "https://www.screener.in/company/JKPAPER/consolidated/ (04-Dec-2026)",
+   "Yahoo v8 chart JKPAPER.NS and ^CRSLDX (04-Dec-2026)"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:JKPAPER:card-2026-12-04-5y-le0p5x",
+  "title": "Paper call: JK Paper Ltd (JK Organisation / Hari Shankar Singhania group, promoter 52.94%; ~7.6 lakh tpa paper & board at Rayagada (Odisha), Songadh (Gujarat) and Sirpur (Telangana, WOS since 15-Mar-2026) + corrugated packaging + Quadragen Vethealth) 5-year outcome ≤0.5x from 2026-12-04 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.15 (base rate 0.113, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple from 2026-12-04 (entry INR 357.00) to the last close on or before 2031-12-04 is ≤ 0.5, or the stock is delisted/suspended below that level. Model: worksheet scenarios bear 30%→0.61x, base 50%→1.27x, bull 14%→1.87x with σ=0.36; reverse DCF base-case IRR 9.4%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.10x anchored (raw 1.10x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "JKPAPER"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "status": "open",
+  "data": {
+   "probability": 0.1517,
+   "base_rate_probability": 0.1127,
+   "anchored_probability": 0.1322,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-04",
+   "resolve_by": "2031-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 357.0,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple from 2026-12-04 (entry INR 357.00) to the last close on or before 2031-12-04 is ≤ 0.5, or the stock is delisted/suspended below that level.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/JKPAPER_live.md",
+   "BSE 532162 annual report FY2025-26 (revised, filed 12-Aug-2026) and original (06-Aug-2026)",
+   "BSE 532162 Q2 FY27 results + press release (02-Nov-2026); Q1 FY27 press release (Jul/Aug-2026)",
+   "BSE 532162 composite scheme notice (Sep-2025, incl. BDO valuation report Dec-2024) and allotment (20-Mar-2026)",
+   "https://www.screener.in/company/JKPAPER/consolidated/ (04-Dec-2026)",
+   "Yahoo v8 chart JKPAPER.NS and ^CRSLDX (04-Dec-2026)"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:JKPAPER:card-2026-12-04-5y-blowup",
+  "title": "Paper call: JK Paper Ltd (JK Organisation / Hari Shankar Singhania group, promoter 52.94%; ~7.6 lakh tpa paper & board at Rayagada (Odisha), Songadh (Gujarat) and Sirpur (Telangana, WOS since 15-Mar-2026) + corrugated packaging + Quadragen Vethealth) 5-year outcome blow-up from 2026-12-04 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.06 (base rate 0.154, class india_nonfin_1000_20000cr_5y) that: YES if between 2026-12-04 and 2031-12-04: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples). Model: worksheet scenarios bear 30%→0.61x, base 50%→1.27x, bull 14%→1.87x with σ=0.36; reverse DCF base-case IRR 9.4%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.10x anchored (raw 1.10x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "JKPAPER"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "status": "open",
+  "data": {
+   "probability": 0.06,
+   "base_rate_probability": 0.1537,
+   "anchored_probability": 0.1069,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-04",
+   "resolve_by": "2031-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 357.0,
+   "currency": "INR",
+   "resolution_rule": "YES if between 2026-12-04 and 2031-12-04: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples).",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/JKPAPER_live.md",
+   "BSE 532162 annual report FY2025-26 (revised, filed 12-Aug-2026) and original (06-Aug-2026)",
+   "BSE 532162 Q2 FY27 results + press release (02-Nov-2026); Q1 FY27 press release (Jul/Aug-2026)",
+   "BSE 532162 composite scheme notice (Sep-2025, incl. BDO valuation report Dec-2024) and allotment (20-Mar-2026)",
+   "https://www.screener.in/company/JKPAPER/consolidated/ (04-Dec-2026)",
+   "Yahoo v8 chart JKPAPER.NS and ^CRSLDX (04-Dec-2026)"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "decision",
+  "id": "decision:card:JKPAPER:2026-12-04",
+  "title": "Decision card JKPAPER 2026-12-04 (paper)",
+  "body": "Decision card v1 for JK Paper Ltd (JK Organisation / Hari Shankar Singhania group, promoter 52.94%; ~7.6 lakh tpa paper & board at Rayagada (Odisha), Songadh (Gujarat) and Sirpur (Telangana, WOS since 15-Mar-2026) + corrugated packaging + Quadragen Vethealth). Rule output: size 0: blocked by Expected value vs hurdle (EV 1.10x anchored (raw 1.10x) vs hurdle 1.76x → below hurdle → size 0). Thesis: Method-test thesis: JK Paper Ltd (JKPAPER) is India's largest branded uncoated writing & printing paper maker plus packaging board (Rayagada, Songadh, and Sirpur - a wholly owned subsidiary since the Mar-2026 composite scheme), with corrugated-box subsidiaries (Horizon, Securipax, Manipal merged; Borkar 87%, Radhesham 100%) and a 65-72% stake in Quadragen Vethealth. FY26 consolidated revenue Rs 7,076 cr, EBITDA 984 (13.9%), PAT 273.5, EPS 14.66 on 18.13 cr shares (AR26 rev p.247-248). Profit is a price cycle: OPM 20/22/27/28/20/25/31/24/14/13% FY17-FY26 (screener); FY26 sales volume 8.19 lakh t (AR26 p.100). A Rs ~650 cr BCTMP pulp plant (125k ADMT) started 30-Jun-2026, ~3 quarters late; an 83 MW hybrid RE project (Rs ~500 cr) is due Q3 FY28. Through-cycle group ROIC ~10% pre-tax on today's capital (FY26 segment PBIT 547 / net CE 5,786, AR26 p.284) - below a 12.5% CoE. Variant view: Market: at Rs 357.00 (mcap Rs 6,473 cr, latest close 04-Dec-2026) the stock trades at 18.7x TTM EPS 19.08, 20.2x core EPS (ex other income, + labour-code charge), 1.14x book, but ~11.8x our normalised EPS (~30 at an 18% EBITDA margin) and 12.8x the 10-yr average EPS (28.0 restated). The market is already looking through the trough: price is 44% below the Jul-2024 peak (633.75) and 17% above the Mar-2026 low (306.40) [YH]. Our read: no claimable mispricing. (1) Normalised P/E ~12 is not cheap for a business whose through-cycle ROIC (~10% pre-tax on today's capital) sits below its cost of equity - the FY23-24 boom that made the 10-yr average was a pulp/Russia shock management itself called an outlier (May-2023 call); (2) capital keeps going in - BCTMP Rs 650 cr, RE Rs 500 cr, ~Rs 1,000+ cr of packaging/vet-health acquisitions since FY23 - while returns are not yet visible (FY26 ROCE 7%, standalone ROE 4.9%) and debt rose 39% in FY26 (S3 fired); (3) governance takes a measurable slice from minorities: the Mar-2026 scheme issued 1.19 cr shares (7%, ~Rs 425 cr at today's price) to promoter entities for ETVL CCPS that cost them Rs 63 cr, cutting owners' book per share ~7%; CMD pay can exceed 5% of net profits and drew 48.2% dissent net of promoter votes (02-Sep-2026); KMP short-term pay Rs 44.95 cr = 18.6% of standalone PAT. Evidence for the other side: CRISIL AA/Stable, 0% pledge, branded copier leadership, BCTMP should cut pulp cost $100-150/t (~Rs 115-170 cr/yr), a minimum import price on W&P paper since mid-FY26 halved imports (AR26 p.93/98), and H1 FY27 EBITDA 621.76 (+ vs H2 FY26). Departure from the outside view: raw P(blow-up) 6% < class 15% (AA rating, no pledge, history of profitable troughs); raw P(>=3x) ~2% far below the class 21% because a 3x needs a FY23-type boom AND a re-rating, and booms get low multiples. Default w=0.5. Checked by paper calls thesis:paper-call:JKPAPER:*. Open soft flags: 6. P(≥3x) 2% vs base 21%; P(≤0.5x) 15% vs base 11.3%; EV 5-yr multiple 1.10x vs hurdle 1.76x. Review 2027-05-31.",
+  "tickers": [
+   "JKPAPER"
+  ],
+  "tags": [
+   "decision-card",
+   "stage-6",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "data": {
+   "gates": [
+    {
+     "gate": "Stage 2 hard filters",
+     "result": "passed (7 rules)",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 PEAD avoid flag",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 survival cap",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 4 soft flags",
+     "result": "6 open, variant view written",
+     "blocks": false
+    },
+    {
+     "gate": "Tail anchoring (v1.4 warning)",
+     "result": "anchoring lowered documented tails — check evidence note: P(≤0.5x)",
+     "blocks": false
+    },
+    {
+     "gate": "Expected value vs hurdle",
+     "result": "EV 1.10x anchored (raw 1.10x) vs hurdle 1.76x → below hurdle → size 0",
+     "blocks": true
+    }
+   ],
+   "size_after_gates": 0.0,
+   "survival_cap": {
+    "status": "clear",
+    "triggered": false,
+    "blocks": false,
+    "mode": null,
+    "cap_size": null,
+    "reasons": [],
+    "already_owned": false
+   },
+   "anchor_weight": 0.5,
+   "ev_mult5_raw": 1.1016772514881246,
+   "ev_mult5_anchored": 1.103891446194304,
+   "p_blowup_anchored": 0.10685,
+   "p_le_half_anchored": 0.13219991269958653,
+   "anchor_lowered_tails": [
+    "P(≤0.5x)"
+   ],
+   "rule_size": 0.0,
+   "kelly_f_star": 0.0,
+   "open_soft_flags": 6,
+   "review_date": "2027-05-31",
+   "kill_criteria": [
+    {
+     "if": "Consolidated borrowings above Rs 3,000 cr at any half-year, or TTM ICR below 2x",
+     "measure": "results balance sheet / quarterly P&L",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "Another related-party scheme or preferential issue to promoter entities",
+     "measure": "BSE Reg-30 / scheme filings",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "MIP on W&P paper imports withdrawn and two quarters of EBITDA margin below 12%",
+     "measure": "DGFT notifications; quarterly press releases",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "Statutory auditor resigns or a modified opinion",
+     "measure": "BSE Reg-30; AR",
+     "by": "2028-03-31"
+    }
+   ],
+   "override_log": [
+    {
+     "date": "2026-12-04",
+     "flag": "Survival cap core-asset threat (v1.4)",
+     "decision": "not set",
+     "why": "L40 government inputs: forest/plantation and bamboo supply (state forest corporations), MIP on imports (DGTR/DGFT), Telangana/Odisha incentives for Sirpur/Rayagada - none expired or withdrawn as of 04-Dec-2026. Weighed in soft flags."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "Both-flags balance-sheet question (L39 addendum)",
+     "decision": "not triggered",
+     "why": "Pledge 0%. ICR FY26 2.62x (solvency_screen, FY) and TTM 3.1x - both above 1.5x; period stated (L64). S3 fired on FY26 and is noted as a soft flag; CRISIL AA/Stable."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "L44 core EPS",
+     "decision": "done",
+     "why": "Labour-code charge 17.36 added back, other income 52 removed: core P/E 20.2x vs trailing 18.7x; normalised P/E 11.8x is the binding read (cycle low)."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "L68 basis check",
+     "decision": "both normalised",
+     "why": "nopat_margin_basis and base.eps_basis both 'normalised' (EPS 30 = 18% EBITDA margin); TTM EPS 19.08 kept in pe_trailing; no basis warning."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "L61 order",
+     "decision": "broken (deviation)",
+     "why": "Pi down 04/05-Dec; agy did not read first; cloud-only dive. agy jobs stay queued and will be scored afterwards as a non-blind second opinion."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "Credibility",
+     "decision": "under-powered, recorded",
+     "why": "n=9 resolved promises (< 10, L49); calls stopped after May-2024."
+    }
+   ],
+   "paper_calls": [
+    "thesis:paper-call:JKPAPER:card-2026-12-04-5y-ge3x",
+    "thesis:paper-call:JKPAPER:card-2026-12-04-5y-le0p5x",
+    "thesis:paper-call:JKPAPER:card-2026-12-04-5y-blowup"
+   ],
+   "practice": false
+  },
+  "sources": [
+   "research_notes/Deep dives/JKPAPER_live.md",
+   "BSE 532162 annual report FY2025-26 (revised, filed 12-Aug-2026) and original (06-Aug-2026)",
+   "BSE 532162 Q2 FY27 results + press release (02-Nov-2026); Q1 FY27 press release (Jul/Aug-2026)",
+   "BSE 532162 composite scheme notice (Sep-2025, incl. BDO valuation report Dec-2024) and allotment (20-Mar-2026)",
+   "https://www.screener.in/company/JKPAPER/consolidated/ (04-Dec-2026)",
+   "Yahoo v8 chart JKPAPER.NS and ^CRSLDX (04-Dec-2026)"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "thesis:paper-call:JKPAPER:card-2026-12-04-5y-ge3x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:JKPAPER:card-2026-12-04-5y-le0p5x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:JKPAPER:card-2026-12-04-5y-blowup",
+    "rel": "about"
+   }
+  ]
+ }
+]
