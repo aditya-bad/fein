@@ -1,0 +1,34 @@
+## SESHAPAPER transcripts
+transcripts: 3 rows
+25-Jul-2022 20:46:57 | SESHAPAPER | Annual General Meeting | Transcript of 62nd Annual General Meeting of Seshasayee Paper and Boards Limited | https://nsearchives.nseindia.in/corporate/SESHAPAPER_25072022204657_NSE2.pdf
+25-Jul-2021 15:18:00 | SESHAPAPER | Shareholders meeting | Seshasayee Paper and Boards Limited has informed the Exchange regarding Proceedings of  An | https://nsearchives.nseindia.in/corporate/SESHAPAPER_25072021151759_AGM.pdf
+09-Aug-2020 18:43:26 | SESHAPAPER | Shareholders meeting | Seshasayee Paper and Boards Limited has informed the Exchange regarding Proceedings of  An | https://nsearchives.nseindia.in/corporate/SESHAPAPER_09082020184326_NSE.pdf
+
+## SESHAPAPER annual_reports
+annual_reports: 17 rows
+2025 - 2026 | 2026-05-26 17:33:43 | New | 5.23 MB | https://nsearchives.nseindia.in/annual_reports/AR_29277_SESHAPAPER_2025_2026_A_5488331_26052026173343.pdf
+2024 - 2025 | 2025-05-21 18:56:36 | New | None | https://nsearchives.nseindia.in/annual_reports/AR_26444_SESHAPAPER_2024_2025_A_21052025185636.pdf
+2023 - 2024 | 2024-05-25 15:26:33 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_24012_SESHAPAPER_2023_2024_09052024151529_05252024152633.zip
+2022 - 2023 | 2023-05-24 16:00:01 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_21920_SESHAPAPER_2022_2023_24052023155740_05242023160001.zip
+2021 - 2022 | 2022-06-29 17:00:05 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_20137_SESHAPAPER_2021_2022_29062022161139_06292022170005.zip
+2020 - 2021 | 2021-07-01 10:31:16 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_18238_SESHAPAPER_2020_2021_01072021103116_01072021110007.zip
+2019 - 2020 | 2020-07-17 18:00:03 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_16474_SESHAPAPER_2019_2020_17072020174951_17072020180003.zip
+2018 - 2019 | 2019-06-28 16:00:09 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_14624_SESHAPAPER_2018_2019_28062019152428_28062019160009.zip
+2017 - 2018 | 2018-07-23 10:19:03 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_12565_SESHAPAPER_2017_2018_23072018101903.zip
+2016 - 2017 | 2017-08-16 13:12:33 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_11104_SESHAPAPER_2016_2017_16082017131233.zip
+2015 - 2016 | 2016-08-20 10:45:35 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_9424_SESHAPAPER_2015_2016_23112016163210.zip
+2014 - 2015 | 2015-07-07 16:37:18 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_6371_SESHAPAPER_2014_2015_07072015183600.zip
+2013 - 2014 | 2014-06-24 13:19:23 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_3468_SESHAPAPER_2013_2014_24062014144616.zip
+2012 - 2013 | 2013-07-08 09:56:18 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_390_SESHAPAPER_2012_2013_08072013113313.zip
+2011 - 2012 | 2012-07-10 10:09:14 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_SESHAPAPER_2011_2012_10072012100914.zip
+2010 - 2011 | 2011-07-18 11:55:52 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_SESHAPAPER_2010_2011_18072011115552.zip
+2009 - 2010 | 2010-08-18 12:15:00 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_SESHAPAPER_2009_2010_18082010121500.zip
+
+## SESHAPAPER announcements 03-12-2024..03-12-2026 (rows in SESHAPAPER_ann.json)
+20-Dec-2024 12:54:31 | SESHAPAPER | Loss of Share Certificates | Seshasayee Paper and Boards Limited has informed the Exchange about Loss of Share Certific | https://nsearchives.nseindia.in/corporate/SESHAPAPER_20122024125431_LOSS.pdf
+06-Dec-2024 15:13:37 | SESHAPAPER | Loss of Share Certificates | Seshasayee Paper and Boards Limited has informed the Exchange about Loss of Share Certific | https://nsearchives.nseindia.in/corporate/SESHAPAPER_06122024151337_Loss.pdf
+05-Dec-2024 12:03:09 | SESHAPAPER | Loss of Share Certificates | Seshasayee Paper and Boards Limited has informed the Exchange about Loss of Share Certific | https://nsearchives.nseindia.in/corporate/SESHAPAPER_05122024120310_Loss.pdf
+
+## SESHAPAPER pledge
+pledge: 1 rows
+{"broadcastDt": "03-Dec-2026 16:30:06", "comName": "Seshasayee Paper and Boards Limited", "compBroadcastDate": null, "disclosureFromDate": null, "disclosureToDate": null, "nbfcNonPromoShare": "0", "nbfcPromoShare": "0", 

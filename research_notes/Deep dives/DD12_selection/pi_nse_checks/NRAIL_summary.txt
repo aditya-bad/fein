@@ -1,0 +1,24 @@
+## NRAIL transcripts
+transcripts: 0 rows
+
+## NRAIL annual_reports
+annual_reports: 10 rows
+2025 - 2026 | 2026-08-04 17:36:37 | New | 9.08 MB | https://nsearchives.nseindia.in/annual_reports/AR_30185_NRAIL_2025_2026_A_9521313_04082026173637.pdf
+2024 - 2025 | 2025-08-30 12:11:59 | New | 3.55 MB | https://nsearchives.nseindia.in/annual_reports/AR_27934_NRAIL_2024_2025_A_3726997_30082025121159.pdf
+2023 - 2024 | 2024-07-15 00:00:00 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_24488_NRAIL_2023_2024_1507202415239.pdf
+2022 - 2023 | 2023-09-01 15:00:01 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_23180_NRAIL_2022_2023_01092023142448_09012023150001.zip
+2021 - 2022 | 2022-09-05 18:15:15 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_21388_NRAIL_2021_2022_05092022181515.zip
+2020 - 2021 | 2021-09-03 17:00:25 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_19269_NRAIL_2020_2021_03092021165952_09032021170025.zip
+2019 - 2020 | 2020-11-09 19:00:02 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_17690_NRAIL_2019_2020_11092020190000_11092020190002.zip
+2018 - 2019 | 2019-08-22 17:00:02 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_15294_NRAIL_2018_2019_22082019163043_22082019170002.zip
+2017 - 2018 | 2018-09-28 18:39:37 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_13752_NRAIL_2017_2018_28092018183937.zip
+2016 - 2017 | 2017-09-22 12:38:53 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_11501_NRAIL_2016_2017_22092017123853.zip
+
+## NRAIL announcements 03-12-2024..03-12-2026 (rows in NRAIL_ann.json)
+10-Dec-2024 12:47:22 | NRAIL | Appointment | N R Agarwal Industries Limited has informed the Exchange regarding Appointment of Mr Amit  | https://nsearchives.nseindia.in/corporate/NRAIL_10122024124722_IntimationReg30AppointmentVicePresidentPurchase10122024.pdf
+05-Dec-2024 12:58:18 | NRAIL | Loss of Share Certificates | N R Agarwal Industries Limited has informed the Exchange about the details for loss of sha | https://nsearchives.nseindia.in/corporate/NRAIL_05122024125818_LossofShareCertificateShashikantBhakare05122024.pdf
+03-Dec-2024 18:08:36 | NRAIL | Issue of Duplicate Share Certificate | N R Agarwal Industries Limited has informed the Exchange about the details for issue of du | https://nsearchives.nseindia.in/corporate/NRAIL_03122024180836_IssueofShareCertificateVinodbhaiHMistry02122024.pdf
+
+## NRAIL pledge
+pledge: 1 rows
+{"broadcastDt": "03-Dec-2026 16:31:26", "comName": "N R Agarwal Industries Limited", "compBroadcastDate": "23-12-2025", "disclosureFromDate": null, "disclosureToDate": null, "nbfcNonPromoShare": "0", "nbfcPromoShare": "0

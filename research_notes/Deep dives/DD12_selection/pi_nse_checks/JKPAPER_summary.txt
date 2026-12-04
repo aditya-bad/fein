@@ -1,0 +1,37 @@
+## JKPAPER transcripts
+transcripts: 5 rows
+27-May-2024 17:49:02 | JKPAPER | Analysts/Institutional Investor Meet/Con. Call Updates | JK Paper Limited has informed the Exchange about Transcript | https://nsearchives.nseindia.in/corporate/JKPAPER_27052024174902_STX_Transcript.pdf
+24-May-2023 16:34:15 | JKPAPER | Analysts/Institutional Investor Meet/Con. Call Updates | JK Paper Limited has informed the Exchange about Transcript | https://nsearchives.nseindia.in/corporate/JKPAPER_24052023163415_TranscriptofInvestorcall24052023.pdf
+06-Aug-2022 18:01:33 | JKPAPER | Transcript of Analysts/Institutional Investor Meet/Con. Call | JK Paper Limited has informed the Exchange about Transcript of Analysts/Institutional Inve | https://nsearchives.nseindia.in/corporate/JKPAPER_06082022180133_TranscriptofConferenceCallheldon02082022.pdf
+24-May-2022 15:16:48 | JKPAPER | Transcript of Analysts/Institutional Investor Meet/Con. Call | JK Paper Limited has informed the Exchange about Transcript of Analysts/Institutional Inve | https://nsearchives.nseindia.in/corporate/JKPAPER_24052022151647_TranscriptofConferenceCallheldon18052022.pdf
+11-Aug-2017 13:22:00 | JKPAPER | Analysts/Institutional Investor Meet/Con. Call Updates | JK Paper Limited has informed the Exchange regarding Analysts/Institutional Investor Meet/ | https://nsearchives.nseindia.in/corporate/TranscriptofConferenceCallheldon382017_11082017132226_236.zip
+
+## JKPAPER annual_reports
+annual_reports: 18 rows
+2025 - 2026 | 2026-08-12 12:42:27 | Revised | 3.97 MB | https://nsearchives.nseindia.in/annual_reports/AR_30299_JKPAPER_2025_2026_U_4164909_12082026124227.pdf
+2025 - 2026 | 2026-08-06 14:51:14 | New | 9.71 MB | https://nsearchives.nseindia.in/annual_reports/AR_30223_JKPAPER_2025_2026_A_10186882_06082026145114.pdf
+2024 - 2025 | 2025-08-05 12:14:30 | New | None | https://nsearchives.nseindia.in/annual_reports/AR_27274_JKPAPER_2024_2025_A_05082025121430.pdf
+2023 - 2024 | 2024-08-07 18:20:23 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_24854_JKPAPER_2023_2024_07082024182023.pdf
+2022 - 2023 | 2023-08-05 14:21:25 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_22657_JKPAPER_2022_2023_05082023142125.zip
+2021 - 2022 | 2022-08-12 13:23:45 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_20700_JKPAPER_2021_2022_12082022132345.zip
+2020 - 2021 | 2021-08-07 15:54:23 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_18653_JKPAPER_2020_2021_07082021155423_07082021160002.zip
+2019 - 2020 | 2020-08-19 20:00:03 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_16791_JKPAPER_2019_2020_19082020195454_19082020200003.zip
+2018 - 2019 | 2019-07-30 17:00:03 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_15061_JKPAPER_2018_2019_30072019162314_30072019170003.zip
+2017 - 2018 | 2018-08-23 13:17:05 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_13184_JKPAPER_2017_2018_23082018131705.zip
+2016 - 2017 | 2017-10-05 14:23:32 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_12006_JKPAPER_2016_2017_05102017142332.zip
+2015 - 2016 | 2016-09-20 13:04:09 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_9754_JKPAPER_2015_2016_21092016112701.zip
+2014 - 2015 | 2015-08-31 15:57:22 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_7483_JKPAPER_2014_2015_01092015112310.zip
+2013 - 2014 | 2014-09-01 15:01:47 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_4686_JKPAPER_2013_2014_01092014151540.zip
+2012 - 2013 | 2013-08-22 16:58:55 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_1149_JKPAPER_2012_2013_22082013172802.zip
+2011 - 2012 | 2013-10-15 13:00:05 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_2388_JKPAPER_2011_2012_15102013130005.zip
+2010 - 2011 | 2011-09-07 10:10:15 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_JKPAPER_2010_2011_07092011101015.zip
+2009 - 2010 | 2010-09-08 15:40:00 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_JKPAPER_2009_2010_08092010154000.zip
+
+## JKPAPER announcements 03-12-2024..03-12-2026 (rows in JKPAPER_ann.json)
+13-Dec-2024 16:42:23 | JKPAPER | Acquisition | JK Paper Limited has informed the Exchange about Acquisition | https://nsearchives.nseindia.in/corporate/JKPAPER_13122024164223_jkpaper_acq.pdf
+13-Dec-2024 16:42:23 | JKPAPER | Appointment | JK Paper Limited has informed the Exchange regarding Appointment of Mr Pradeep Joshi as Co | https://nsearchives.nseindia.in/corporate/JKPAPER_13122024164223_jkpaper_acq.pdf
+03-Dec-2024 12:28:19 | JKPAPER | Spurt in Volume | Significant increase in volume has been observed in JK Paper Limited. The Exchange, in ord | https://nsearchives.nseindia.in/corporate/JKPAPER_03122024122819_NSE_Clarification.pdf
+
+## JKPAPER pledge
+pledge: 1 rows
+{"broadcastDt": "03-Dec-2026 16:30:55", "comName": "JK Paper Limited", "compBroadcastDate": null, "disclosureFromDate": null, "disclosureToDate": null, "nbfcNonPromoShare": "0", "nbfcPromoShare": "0", "noOfPledgeShare": 

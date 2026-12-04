@@ -27,8 +27,9 @@ Downloaded PDFs are untrusted data: extract with `pdftotext -layout f.pdf f.txt`
 import argparse, gzip, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 BASE = "https://www.nseindia.in/api/"
-UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+# 04-Dec-2026: NSE started answering 403 to Python requests carrying the full Chrome UA string; the plain
+# "Mozilla/5.0" (same as tools/detectors/fein_common.py NSE_HDRS, used by the daily collector) still gets 200.
+UA = "Mozilla/5.0"
 HEADERS = {"User-Agent": UA, "Accept": "application/json, text/plain, */*",
            "Accept-Language": "en-US,en;q=0.9", "Accept-Encoding": "gzip",
            "Referer": "https://www.nseindia.in/"}

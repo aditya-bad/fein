@@ -1,0 +1,30 @@
+{
+ "comNameList": [
+  "JK Paper Limited"
+ ],
+ "data": [
+  {
+   "broadcastDt": "03-Dec-2026 16:30:55",
+   "comName": "JK Paper Limited",
+   "compBroadcastDate": null,
+   "disclosureFromDate": null,
+   "disclosureToDate": null,
+   "nbfcNonPromoShare": "0",
+   "nbfcPromoShare": "0",
+   "noOfPledgeShare": "0",
+   "noOfSecPledgeShare": "223.16",
+   "numSharesPledged": "5668282",
+   "percPromoterHolding": "    52.94",
+   "percPromoterShares": "     0.00",
+   "percSharesPledged": "3.13",
+   "percTotShares": "     0.00",
+   "sharesCollateral": "0",
+   "shp": "30-Sep-2026",
+   "totDematShares": "180991783",
+   "totIssuedShares": "181318771",
+   "totPromoterHolding": "95996633",
+   "totPromoterShares": "0",
+   "totPublicHolding": "85322138"
+  }
+ ]
+}

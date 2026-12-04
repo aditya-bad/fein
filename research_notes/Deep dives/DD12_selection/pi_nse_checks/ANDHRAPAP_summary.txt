@@ -1,0 +1,31 @@
+## ANDHRAPAP transcripts
+transcripts: 0 rows
+
+## ANDHRAPAP annual_reports
+annual_reports: 17 rows
+2025 - 2026 | 2026-07-20 16:49:27 | New | 12.24 MB | https://nsearchives.nseindia.in/annual_reports/AR_29901_ANDHRAPAP_2025_2026_A_12830670_20072026164927.pdf
+2024 - 2025 | 2025-07-15 18:53:47 | New | None | https://nsearchives.nseindia.in/annual_reports/AR_26944_ANDHRAPAP_2024_2025_A_15072025185347.pdf
+2023 - 2024 | 2024-07-19 18:10:54 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_24592_ANDHRAPAP_2023_2024_19072024181054.pdf
+2022 - 2023 | 2023-07-18 12:00:01 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_22417_ANDHRAPAP_2022_2023_18072023113103_07182023120001.zip
+2021 - 2022 | 2022-09-03 11:00:19 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_21163_ANDHRAPAP_2021_2022_03092022101151_09032022110019.zip
+2020 - 2021 | 2021-12-07 13:00:03 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_18359_ANDHRAPAP_2020_2021_12072021121609_12072021130003.zip
+2019 - 2020 | 2020-08-25 18:00:02 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_16875_ANDHRAPAP_2019_2020_25082020170146_25082020180002.zip
+2018 - 2019 | 2019-07-03 15:19:42 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_14681_IPAPPM_2018_2019_03072019151942_03072019160007.zip
+2017 - 2018 | 2018-08-07 16:01:38 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_12865_IPAPPM_2017_2018_07082018160138.zip
+2016 - 2017 | 2017-08-03 10:23:21 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_10941_IPAPPM_2016_2017_03082017102321.zip
+2015 - 2016 | 2016-07-29 14:51:28 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_9160_IPAPPM_2015_2016_29072016150313.zip
+2014 - 2015 | 2015-08-03 10:54:07 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_6863_IPAPPM_2014_2015_03082015112357.zip
+2013 - 2014 | 2014-07-31 12:38:45 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_4106_IPAPPM_2013_2014_04082014123520.zip
+2012 - 2013 | 2013-07-17 17:15:52 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_617_APPAPER_2012_2013_17072013171851.zip
+2010 - 2011 | 2011-09-09 12:19:19 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_APPAPER_2010_2011_09092011121919.zip
+2011 - 2011 | 2012-02-28 10:22:20 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_APPAPER_2011_2011_28022012102220.zip
+2009 - 2010 | 2010-08-18 12:15:00 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_APPAPER_2009_2010_18082010121500.zip
+
+## ANDHRAPAP announcements 03-12-2024..03-12-2026 (rows in ANDHRAPAP_ann.json)
+29-Dec-2024 16:14:34 | ANDHRAPAP | Resignation | ANDHRA PAPER LIMITED has informed the Exchange regarding Resignation of Mr Shyam Srivastav | https://nsearchives.nseindia.in/corporate/ANDHRAPAP_29122024161354_IntimationunderReg30resignationofShyamSrivastav.pdf
+26-Dec-2024 14:32:11 | ANDHRAPAP | Trading Window | ANDHRA PAPER LIMITED has informed the Exchange regarding the Trading Window closure pursua | https://nsearchives.nseindia.in/corporate/ANDHRAPAP_26122024143129_Tradingwindowintimation.pdf
+03-Dec-2024 15:08:05 | ANDHRAPAP | Copy of Newspaper Publication | ANDHRA PAPER LIMITED has informed the Exchange about Copy of Newspaper Publication in rela | https://nsearchives.nseindia.in/corporate/ANDHRAPAP_03122024150805_IntimationtoSENewspaperpublications.pdf
+
+## ANDHRAPAP pledge
+pledge: 1 rows
+{"broadcastDt": "03-Dec-2026 16:30:34", "comName": "ANDHRA PAPER LIMITED", "compBroadcastDate": "30-10-2020", "disclosureFromDate": null, "disclosureToDate": null, "nbfcNonPromoShare": "0", "nbfcPromoShare": "0", "noOfPl
