@@ -20,4 +20,5 @@ work** (comparisons with our dives, scoring, tests, decisions, memory). If agy i
 | 14 | Live deep dive #11 CHENNPETRO | cloud + agy | 4–7 | [done: 03-Dec → CHENNPETRO_live.md, L68] |
 | 15 | Worksheet: per-year EPS/cash path + capex step-change + normalised-basis warning (L53, L64, L68) | cloud Claude | 5 | [done: 03-Dec → worksheet v1.4] |
 | 16 | Lender AR-signals test (prereg done) | cloud Claude | 2/6 | when lenders-full data completes |
+| 17 | Live deep dive #12 JKPAPER | cloud + agy | 4–7 | step 1 done; waiting on agy |
 | 13 | Gold crowding-checklist backtest | cloud Claude | 5 | [done: 29-Nov → research_notes/Gold/crowding_checklist_test.md — FAILED (L63)] |

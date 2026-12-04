@@ -62,3 +62,43 @@ prereg. No mcaps, ratios, PEAD values or filings of any name in a candidate sect
    stop and report (no hand pick).
 
 ## Frame and walk log
+(appended 2026-12-04 ~06:00 UTC, after the frame, the draw and the Pi's NSE checks; folder renamed DD12_selection -> JKPAPER_selection)
+Prereg text above, up to and including the "## Frame and walk log" heading: sha256 a232b7ba053e785bb09c5b6ad12c289d9d67f885a80f4f2566863a9d1b2a3585
+(written 2026-12-02 ~22:07 UTC, before the frame; the hash was checked again before this append). Draw script: session scratchpad (same logic as dd11 draw.py; full output in selection_order.json).
+**Sector set (rule 1):** 14 map sectors after removing the 8 covered ones: Construction, Consumer Durables, Consumer Services, Diversified, Forest Materials, Information Technology,
+"Media, Entertainment & Publication", Metals & Mining, Power, Realty, Services, Telecommunication, Textiles, Utilities. random.Random(20261209).choice -> **Forest Materials**.
+5 eligible (= 5, so no second sector added).
+**Bhavcopy (rule 2):** 03-Dec file HTTP 404; `sec_bhavdata_full_02122026.csv` HTTP 200 (3,564 rows), every row DATE1 = 02-Dec-2026 -> **frame close = 02-Dec-2026**.
+Frame: 1,547 universe symbols, 1 unpriced; **813** in Rs 1,000-20,000 cr; 0 in-band names missing from the map; no Financial Services rows; no excluded name present.
+Fresh random.Random(20261209).shuffle -> order: ANDHRAPAP, SESHAPAPER, JKPAPER, WSTCSTPAPR, NRAIL (rule-7 queue for the other 13 sectors precomputed in selection_order.json, unused).
+
+**Deviation (disclosed, no effect on the rule):** on 03-Dec the NSE corporate API answered HTTP 403 to the cloud's tools/nse_fetch.py, so the rule-6a/6c NSE checks
+(transcripts, annual reports, announcements 03-12-2024..03-12-2026, pledge) were run on the Pi (mailbox task cloud-20261204-0340-1, reply pi-20261204-0959-2; raw output in
+pi_nse_checks/). The Pi found NSE now refuses the full Chrome user-agent string but accepts plain "Mozilla/5.0" and changed nse_fetch.py's UA (pushed). A cloud BSE
+announcements pass (bse_fetch.py) was run first for ANDHRAPAP/SESHAPAPER/JKPAPER; it missed JKPAPER's call transcripts entirely, so BSE counts were NOT used for any skip.
+Pledge = the NSE pledge API's promoter fields (percPromoterShares / percTotShares); the separate "percSharesPledged" field (depository-wide) was not used.
+SUE = live_tracker.sue_for on eps_history.csv (split list empty), latest quarter Q2 FY27 (qe 2026-09-30); cutpoints sue_cutpoints.json. Solvency = solvency_screen.py run
+03-Dec-2026 22:10 UTC (FY26, consolidated).
+
+| # | Symbol | Mcap Rs cr | Result | Reason |
+|---|---|---|---|---|
+| 1 | ANDHRAPAP | 1,254 | skip (a, documents) | **0 earnings-call transcripts on NSE** (17 ARs). d: SUE +0.13 Q3 (pass); e: not red; c: promoter pledge 0%. |
+| 2 | SESHAPAPER | 1,260 | skip (a, documents) | NSE's transcript list has 3 rows, but all 3 are **AGM proceedings/transcripts** (Jul-2020, Jul-2021, Jul-2022), not earnings calls -> 0 earnings-call transcripts. Rule 6a counts earnings-call transcripts (same reading as DOLPHIN's skip in dd11). d: SUE +0.83 Q4 (pass); e: not red; c: 0%. |
+| 3 | **JKPAPER** (JK Paper Ltd; JK Organisation / Singhania group; map: Forest Materials / Paper, Forest & Jute Products / Paper & Paper Products; BSE 532162) | 6,422 (close Rs 354.20, 02-Dec-2026) | **SUBJECT** | see below |
+
+JKPAPER checks: **a** pass - 127 NSE announcements (03-Dec-2024 -> 04-Nov-2026). The only scheme is a Composite Scheme (board 13-Dec-2024, NCLT Ahmedabad sanction 03-Feb-2026,
+effective 15-Mar-2026) in which **JK Paper is the transferee**: 3 wholly owned packaging subsidiaries (JKPL Utility Packaging, Securipax, Horizon Packs) and subsidiary Enviro Tech
+Ventures (ETVL) merged into it (ETVL's undertaking partly demerged into PSV Agro); **1,19,16,427 new shares allotted to ETVL's shareholders on 20-Mar-2026** (16.94 -> 18.13 cr shares,
++7.0%). No delisting, open offer or NCLT/IBC admission. Q2 FY27 in eps_history (event 02-Nov-2026). FY26 AR on NSE (06-Aug-2026, 9.7 MB; **a "Revised" FY26 AR filed 12-Aug-2026**) +
+**5 earnings-call transcripts** (Aug-2017, May-2022, Aug-2022, May-2023, May-2024) -> meets >= 2, but **no call transcript filed after May-2024** (none in the 24-month announcements).
+**b** pass - announcements: no forensic audit, SEBI/ED/SFIO, search, default or INC item; CRISIL AA/Stable + A1+ reaffirmed 15-Sep-2026; the three "Change in Auditors" items
+(19-May-2025, 18-May-2026, 02-Sep-2026) are all **secretarial** auditors, not statutory. Statutory audit opinions FY25/FY26 not read in the cloud -> agy/dive to confirm (soft).
+Soft flags for the dive (not hard-rule items): secretarial auditor appointed May-2025 for 5 years resigned May-2026; independent director Anoop Seth (re-appointed for a 2nd
+term May-2025) resigned 27-Jul-2026; company secretary resigned 26-Jun-2026; the revised AR; who held ETVL (promoter group?) and the swap ratio.
+**c** pass - NSE pledge API (shp 30-Sep-2026): promoter holding 52.94%, promoter shares pledged 0.00%.
+**d** pass - Q2 FY27 SUE +0.23 (consolidated, 7 prior changes) -> quintile 3 (event 02-Nov-2026).
+**e** pass - not red, FY26 consolidated: S1 0, S2 0 (ICR 2.62x), **S3 fired** (short-term borrowings > cash + 0.5 x CFO), S4 0, S5 0; net worth Rs 5,520 cr, CFO 773, FCF 282.
+**Skips: 2** - both "no earnings-call transcripts on NSE" (ANDHRAPAP; SESHAPAPER, whose 3 rows are AGM transcripts).
+Comparability note (L53): the scheme merged already-consolidated subsidiaries (H1 FY25 turnover of the transferors ~Rs 500 cr vs JK Paper standalone Rs 2,963 cr; they were in the
+consolidated numbers before) -> consolidated history and PEAD comparable; standalone history NOT comparable across Mar-2026; the 7% share issue is a real dilution and belongs in
+per-share history. Paper is a price cycle (the cyclicals rule applies). Pi to confirm (not blocking): nothing required.

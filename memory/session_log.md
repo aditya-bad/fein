@@ -179,3 +179,4 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 
 
 - 03-Dec-2026: worksheet v1.4 (backlog #15 done): optional eps_path / excess_cash_path / capex_step per case + basis-mismatch warning (L68); 19 old inputs regression-tested vs v1.3.1 fixtures (numbers identical; warning now shows on AUTOAXLES, HARSHA, INDIACEM, SHK); illustrative example examples/CHENNPETRO_v14_path.json.
+- 04-Dec-2026: live dive #12 step 1 (backlog #17): seeded draw (20261209) -> Forest Materials -> **JKPAPER** (close Rs 354.20 02-Dec, mcap ~Rs 6,422 cr; skips ANDHRAPAP, SESHAPAPER = no earnings-call transcripts; NSE 403 to cloud -> NSE checks on Pi); agy jobs second-opinion-jkpaper-2026-12 + promises-jkpaper-2026-12 queued (priority 40); plan in research_notes/Deep dives/JKPAPER_plan.md.
