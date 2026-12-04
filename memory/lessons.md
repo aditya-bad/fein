@@ -564,3 +564,14 @@ The scheme's own FY26 EBITDA projection missed by 18% within 15 months. **Rules:
 instrument holder (what paid, when, what received at today's price) and read the valuation annexure (scanned → page images); add
 scheme projections to the promise ledger. Also: a trough draw failed the card like the peak one (12/12 size 0) — through-cycle ROIC
 ≤ CoE sinks both; and "no earnings call for 2.5 years while Reg-30 is busy" is a cheap disclosure flag.
+
+## L71 (2026-12-04) — Past promise-keeping did NOT predict the next promises (9 cos, split in time); the period moved delivery more than the company
+Pre-registered split-half test (`research_notes/Backtests/promise_credibility_test.md`; prereg 6a747e1, results same day): 9 companies, 402
+resolved promises (memdb pilots, cohort 2, JKPAPER hand ledger; speaker-bug INTELLECT/RATEGAIN/SFL excluded; the 18 agy ledgers have no
+outcomes yet). Early-half delivery vs later-half delivery: Spearman **−0.27 [−0.93, +0.56]**, top − bottom tercile −0.18 [−0.56, +0.20] →
+**NOT ADOPTED**; partly=½ +0.12, mix-adjusted +0.05, revenue/margin-only −0.23 — nothing near +0.30. US-AOS 0.90 → 0.13 (2026 guides cut,
+China sold), SKIPPER 0.45 → 0.16, KEC 0.31 → 0.14, UNIPARTS 0.33 → 0.78: sector/macro shocks in the test window swamped company history.
+Returns test could not run (2 cos had ≥ 8 promises due by the cutoff); exploratory only: same-window delivery tracks same-window excess
+return (ρ +0.55, n 8) — coincident, not predictive. Hand-check 7/10 agree, 3 debatable (vague promises, one 5–15% case), 0 wrong.
+**Rules:** absolute credibility on 10–40 promises gets no weight beyond the sector base rate (keep L18 sector-adjust + −15 pt flag only);
+to separate trait from period, compare companies over the SAME window (resolve the agy ledgers, FY25–26, ~15 cos); drop vague promises.

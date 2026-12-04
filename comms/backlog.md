@@ -22,3 +22,4 @@ work** (comparisons with our dives, scoring, tests, decisions, memory). If agy i
 | 16 | Lender AR-signals test (prereg done) | cloud Claude | 2/6 | [done: 04-Dec → NOT ADOPTED; research_notes/Backtests/lender_ar_signals_test.md, L69] |
 | 17 | Live deep dive #12 JKPAPER | cloud + agy | 4–7 | ~~step 1 done; waiting on agy~~ [done: 04-Dec → JKPAPER_live.md, L70] (cloud-only: Pi down, agy to be scored later as non-blind) |
 | 13 | Gold crowding-checklist backtest | cloud Claude | 5 | [done: 29-Nov → research_notes/Gold/crowding_checklist_test.md — FAILED (L63)] |
+| 18 | Promise-credibility split-half test (prereg first; does past delivery predict next delivery / returns?) | cloud Claude | 3/6 | [done: 04-Dec → NOT ADOPTED; research_notes/Backtests/promise_credibility_test.md, L71]. Follow-up: agy resolution of the 18 agy ledgers (same FY25–26 window) |

@@ -1,0 +1,147 @@
+{
+ "primary_a_strict": {
+  "label": "(a) next-period delivery, strict",
+  "n": 9,
+  "rho": -0.26666666666666666,
+  "rho_ci": [
+   -0.9294373401534527,
+   0.5614035087719298
+  ],
+  "boot_skipped": 0,
+  "top": [
+   "US-AOS",
+   "KPIL",
+   "SKIPPER"
+  ],
+  "bottom": [
+   "UNIPARTS",
+   "KEC",
+   "LANDMARK"
+  ],
+  "tercile_diff": -0.1806855859995699,
+  "tercile_ci": [
+   -0.562244806389375,
+   0.20087363439023526
+  ]
+ },
+ "a_partly_half": {
+  "label": "(a) partly=0.5",
+  "n": 9,
+  "rho": 0.11666666666666665,
+  "rho_ci": [
+   -0.8214285714285713,
+   0.8608695652173914
+  ],
+  "boot_skipped": 0,
+  "top": [
+   "US-AOS",
+   "KPIL",
+   "SKIPPER"
+  ],
+  "bottom": [
+   "SUPRAJIT",
+   "GREENLAM",
+   "KEC"
+  ],
+  "tercile_diff": -0.024841197822141614,
+  "tercile_ci": [
+   -0.358187134502924,
+   0.3085047388586409
+  ]
+ },
+ "a1_financial": {
+  "label": "(a') revenue+margin test promises",
+  "n": 9,
+  "rho": -0.2333333333333333,
+  "rho_ci": [
+   -0.9464520676691729,
+   0.5929203539823008
+  ],
+  "boot_skipped": 0,
+  "top": [
+   "US-AOS",
+   "KPIL",
+   "SKIPPER"
+  ],
+  "bottom": [
+   "UNIPARTS",
+   "KEC",
+   "LANDMARK"
+  ],
+  "tercile_diff": -0.15170940170940167,
+  "tercile_ci": [
+   -0.5470085470085471,
+   0.24358974358974364
+  ]
+ },
+ "a2_mix_adjusted": {
+  "label": "(a'') mix-adjusted",
+  "n": 9,
+  "rho": 0.049999999999999996,
+  "rho_ci": [
+   -0.8596491228070176,
+   0.8277681113571628
+  ],
+  "boot_skipped": 0,
+  "top": [
+   "US-AOS",
+   "KPIL",
+   "SKIPPER"
+  ],
+  "bottom": [
+   "LANDMARK",
+   "GREENLAM",
+   "KEC"
+  ],
+  "tercile_diff": -0.016758901490070685,
+  "tercile_ci": [
+   -0.33962887354722904,
+   0.3061110705670876
+  ]
+ },
+ "b_excess_return": {
+  "label": "(b) 12m excess return vs Nifty 500 (real-time cred)",
+  "n": 2,
+  "note": "too few"
+ },
+ "sens_with_speaker_bug": {
+  "label": "(a) strict incl. INTELLECT/RATEGAIN/SFL",
+  "n": 12,
+  "rho": -0.2596507211543264,
+  "rho_ci": [
+   -0.8303810559755929,
+   0.4609813662021186
+  ],
+  "boot_skipped": 0,
+  "top": [
+   "US-AOS",
+   "KPIL",
+   "RATEGAIN",
+   "SKIPPER"
+  ],
+  "bottom": [
+   "UNIPARTS",
+   "SFL",
+   "KEC",
+   "LANDMARK"
+  ],
+  "tercile_diff": -0.14230151981641948,
+  "tercile_ci": [
+   -0.43007554852604657,
+   0.16636871574111078
+  ]
+ },
+ "pooled_test_top": [
+  19.0,
+  51
+ ],
+ "pooled_test_bottom": [
+  31.0,
+  69
+ ],
+ "verdict": "NOT ADOPTED",
+ "n_companies_primary": 9,
+ "n_promises_primary": 402,
+ "n_cred_promises": 224,
+ "n_test_promises": 178
+}

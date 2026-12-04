@@ -59,7 +59,7 @@ Last updated: 2026-11-24
 Infra FROZEN (no new lanes/models/comms features; fix only breakages). Every week until 20-Jan-2027:
 - 1 live deep dive, agy-first (agy blind second opinion → our write-up → dated calls). Stage 4→7.
 - 1 pre-registered test answering an edge question (queue: lender AR-signals test when data done; promise credibility
-  descriptive check on agy ledgers vs delivery so far; card v1.6/v1.6b readiness on historical panels).
+  ~~descriptive check on agy ledgers vs delivery so far~~ DONE 04-Dec on the resolved ledgers (agy ledgers have no outcomes yet): NOT ADOPTED, L71 — next: agy resolves its 18 ledgers on a common FY25–26 window, then rerun; card v1.6/v1.6b readiness on historical panels).
 - agy queue (no Claude usage): promise ledgers for every company with open calls, lender AR data.
 - Scoring-season prep (runbook dry-run mid-Jan), then 20-Jan → score, post-mortems, card patches.
 User only for approvals; Claude reports progress as edge questions answered and calls added.
