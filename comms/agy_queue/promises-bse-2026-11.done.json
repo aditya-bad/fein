@@ -1,0 +1,36 @@
+{
+ "id": "promises-bse-2026-11",
+ "status": "done",
+ "started": "2026-12-04T10:01:45",
+ "finished": "2026-12-04T10:12:49",
+ "minutes": 10.2,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 8,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "promises.jsonl",
+  "summary.md"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 12,
+  "Gemini Models | Five Hour": 72,
+  "Claude and GPT models | Weekly": 49,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 9,
+  "Gemini Models | Five Hour": 61,
+  "Claude and GPT models | Weekly": 49,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 3,
+  "Gemini Models | Five Hour": 11,
+  "Claude and GPT models | Weekly": 0,
+  "Claude and GPT models | Five Hour": 0
+ }
+}

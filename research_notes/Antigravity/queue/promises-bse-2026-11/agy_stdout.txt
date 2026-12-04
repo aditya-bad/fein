@@ -1,0 +1,22 @@
+Extracted **50** forward-looking, measurable management promises, dated milestones, reaffirmed/back-referenced guidance items, and comparisons against a measurable base across all eight BSE Limited earnings transcripts (`Q3 FY25` through `Q2 FY27`).
+
+### Output Files
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/promises.jsonl) — 50 JSON objects (one per line) with verbatim quotes, `call_date`, `speaker`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source` (`management` | `analyst`), and `publicly_reported` (`yes` | `no`).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/summary.md) — Per-call counts and top 3 promises, dedicated tables for reaffirmed/back-referenced guidance and comparisons against a measurable base, plus a multi-call promise tracker.
+
+### Summary by Call
+| Call Date | Quarter | Transcript | Promises | `number_source` (Mgmt / Analyst) | `publicly_reported` (Yes / No) |
+|-----------|---------|------------|----------|----------------------------------|--------------------------------|
+| 2025-02-06 | Q3 FY25 | [BSE_TR_2025-02-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/docs/BSE_TR_2025-02-12.txt) | 7 | 7 / 0 | 6 / 1 |
+| 2025-05-06 | Q4 & FY25 | [BSE_TR_2025-05-09.txt](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/docs/BSE_TR_2025-05-09.txt) | 7 | 7 / 0 | 4 / 3 |
+| 2025-08-07 | Q1 FY26 | [BSE_TR_2025-08-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/docs/BSE_TR_2025-08-13.txt) | 4 | 4 / 0 | 1 / 3 |
+| 2025-11-11 | Q2 FY26 | [BSE_TR_2025-11-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/docs/BSE_TR_2025-11-17.txt) | 5 | 4 / 1 | 2 / 3 |
+| 2026-02-09 | Q3 FY26 | [BSE_TR_2026-02-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/docs/BSE_TR_2026-02-13.txt) | 5 | 5 / 0 | 2 / 3 |
+| 2026-05-07 | Q4 & FY26 | [BSE_TR_2026-05-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/docs/BSE_TR_2026-05-13.txt) | 9 | 8 / 1 | 7 / 2 |
+| 2026-08-04 | Q1 FY27 | [BSE_TR_2026-08-10.txt](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/docs/BSE_TR_2026-08-10.txt) | 5 | 5 / 0 | 4 / 1 |
+| 2026-11-04 | Q2 FY27 | [BSE_TR_2026-11-11.txt](file:///home/aditya/Desktop/money/agy-work/q/j4f8b8341d5/docs/BSE_TR_2026-11-11.txt) | 8 | 5 / 3 | 6 / 2 |
+| **Total** | | **8 Transcripts** | **50** | **45 / 5** | **32 / 18** |
+
+- **Debt guidance:** `not in the documents` across all eight transcripts.
+
+--stderr--

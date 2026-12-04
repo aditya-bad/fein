@@ -1,0 +1,8 @@
+docs/BSE_TR_2025-02-12.txt
+docs/BSE_TR_2025-05-09.txt
+docs/BSE_TR_2025-08-13.txt
+docs/BSE_TR_2025-11-17.txt
+docs/BSE_TR_2026-02-13.txt
+docs/BSE_TR_2026-05-13.txt
+docs/BSE_TR_2026-08-10.txt
+docs/BSE_TR_2026-11-11.txt
