@@ -1,0 +1,14 @@
+Extracted the FY2018 (as at 31 March 2018, standalone) metrics for AU Small Finance Bank Limited from [540611_AUSMALLFINANCEBANK_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/j769fd0c4ae/docs/540611_AUSMALLFINANCEBANK_AR_FY2018.txt) and wrote them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/j769fd0c4ae/extract.json). None of the cited pages are tagged `[OCR]`; page numbers below refer to `=== PAGE n ===` markers.
+
+| Field | Value | Unit | Page | Basis / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `2.01` | `%` | 204 | Schedule 18A, Note 17 (Sector wise advances, Total A+B: Gross NPAs ₹269.74 cr / Gross Advances ₹13,412.52 cr = `2.01%`; also rounded to `2.0%` in MD&A p. 82 & Directors' Report p. 93) |
+| `nnpa_pct` | `1.27` | `%` | 196 | Schedule 18A, Note 4.1 (`Net NPAs to Net Advances (%)`: `1.27%`; rounded to `1.3%` in MD&A p. 82) |
+| `crar_pct` | `19.31` | `%` | 193 | Schedule 18A, Note 1 (`Total Capital Ratio (CRAR) (%)`: `19.31%`, Basel II NCAF) |
+| `tier1_pct` | `18.42` | `%` | 193 | Schedule 18A, Note 1 (both `Tier 1 capital ratio (%)` and `Common Equity Tier 1 capital ratio (%)` printed as `18.42%`; AT1 is Nil) |
+| `alm_liab_lt1y` | `6782.4` | `INR crore` | 199 | Schedule 18A, Note 6 (ALM table): Deposits `4,331.05` + Borrowings `2,451.35` + FC liabilities `0` = `6,782.40` across 8 buckets ≤ 1y (`344.76 + 313.10 + 425.74 + 186.44 + 532.31 + 863.32 + 1,721.11 + 2,395.62`) |
+| `alm_assets_lt1y` | `5180.76` | `INR crore` | 199 | Schedule 18A, Note 6 (ALM table): Advances `3,295.20` + Investments `1,885.56` + FC assets `0` = `5,180.76` across 8 buckets ≤ 1y (`364.67 + 337.74 + 352.23 + 342.75 + 473.75 + 602.84 + 890.71 + 1,816.07`) |
+| `cp_share_pct` | `0.0` | `%` | 87 | MD&A funding profile chart (p. 87, total funding ₹15,562 cr = Deposits ₹7,923.32 cr + Borrowings ₹7,638.86 cr) prints `CPs` at `0.0%` as at 31 Mar 2018; Total Borrowings printed as `₹7,63,88,647` thousand (`₹7,638.86` cr) on Balance Sheet (p. 173) and Schedule 4 (p. 178), with no separate CP borrowing line item. (`₹371.58` cr of CPs on p. 195 are *investments/assets*, not borrowings.) |
+| `top20_conc_pct` | `8.34` | `%` | 203 | Schedule 18A, Note 16(ii): top-20 borrowers' share of total advances (`₹1,108.90` cr). Also printed: top-20 borrowers/customers' share of total exposures = `9.68%` (`₹1,365.57` cr, Note 16(iii), p. 203) and top-20 depositors' share of total deposits = `40.92%` (`₹3,242.08` cr, Note 16(i), p. 202). |
+
+--stderr--
