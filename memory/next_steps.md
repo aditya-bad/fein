@@ -10,6 +10,9 @@ Last updated: 2026-11-24
 
 - **25-Nov-2026: user deferred the Pi setup** ("will take a bit more time"); proceed with non-Pi work; remind before late-Jan 2027 results season.
 
+## In flight (04-Dec-2026)
+- Live dive #12 JKPAPER DONE (cloud-only). When the Pi is back: let `second-opinion-jkpaper-2026-12` + `promises-jkpaper-2026-12` finish, then score them in JKPAPER_live.md §9 as a **non-blind** second opinion (agy P(3x) vs ours 2%); retry `consensus.py JKPAPER.NS` on the Pi; open items in §12 (CCPS 2018 terms, Rs 133 cr loan counterparty, MIP date).
+
 ## In flight (25-Nov-2026)
 - ~~Lender base rates + bank.py CET1 book~~ DONE 25-Nov (card v1.5, bank.py v1.2).
 - ~~BSE pagination + resolver bank XBRL~~ DONE 25-Nov (3 UTKARSHBNK calls now auto; 59 structured / 38 assisted of 163 open).

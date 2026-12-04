@@ -554,3 +554,13 @@ complete-case and permanent-blow-up runs agree (L58's post-hoc "permanent" hope 
 ALM gap pointed the wrong way (it separates banks from NBFCs). **Rules:** lender card floor stays at the class rate; in lender dives
 treat thin capital as the red flag and read NPA *flows*, not GNPA levels; the next lender idea is changes over 2 years, not levels.
 Plumbing worked: blind agy extraction of 107 ARs on Google's quota, ~90% of printed values verbatim in their own snippets.
+
+## L70 (2026-12-04) — A "fair" swap ratio can still move value: price each instrument holder's cost, not just the ratio (JKPAPER dd12)
+Live dive #12 (JK Paper, cloud-only because the Pi was down — agy did not read first, so the L61 order was broken and agy will be scored
+later as a non-blind second opinion). The Mar-2026 composite scheme issued 1.19 cr shares (+7%) at a swap that matched the valuer's number
+(BDO: ETVL Rs 813 cr; JKP Rs 470 ≈ market). But the shares went to promoter entities for ETVL CCPS that cost them Rs 63 cr — worth
+Rs 425–560 cr as listed shares; owners' book/share fell ~7%; promoter 49.6% → 52.9% with no open offer; minorities voted 99% for.
+The scheme's own FY26 EBITDA projection missed by 18% within 15 months. **Rules:** in any scheme that issues shares, tabulate each
+instrument holder (what paid, when, what received at today's price) and read the valuation annexure (scanned → page images); add
+scheme projections to the promise ledger. Also: a trough draw failed the card like the peak one (12/12 size 0) — through-cycle ROIC
+≤ CoE sinks both; and "no earnings call for 2.5 years while Reg-30 is busy" is a cheap disclosure flag.
