@@ -40,6 +40,22 @@ eng.ruralvoice.in (Yogi government raises UP sugarcane prices by up to Rs 50) �
   This is evidence **against** all three margin/profit calls (Q3 OPM ≥12% P0.45; FY27 OPM ≥10% P0.35; FY27 PAT ≥₹100 cr P0.25). Calls are frozen; this is logged, not edited.
   Base rate check: UP SAP rose in 2025-26 (+₹30) and the market/MSP did not offset it in-year (dive §6). An MSP hike before the 2027 polls is plausible but undated.
 
+## 04-Dec-2026 (late): the sugar-price offset — what ex-mill price would neutralise the SAP hike
+Counter-evidence logged in daily_analysis_2026-12-04.md: mills (UPSMA) *welcomed* the hike and sugar stocks kept rallying, because ISMA (26-Nov)
+forecasts 2026-27 gross output −15% (265.2 lakh t) → the market expects higher sugar prices.
+- Cane cost per kg of sugar = SAP rise ÷ recovery. At 9.42% recovery: **+₹40/qtl cane = +₹4.2/kg sugar; +₹50/qtl = +₹5.3/kg** [derived].
+- So the hike is **neutral for margins if ex-mill sugar rises ~₹4–5/kg** (roughly +10–13% on an ex-mill near ₹40/kg [EST — current ex-mill not verified]).
+  Each ₹1/kg on ~0.28–0.37 mt of sugar (3.0–3.9 mt crush × 9.42%, zero ethanol diversion this season) ≈ **₹28–37 cr EBITDA**.
+- Three cases for a full season (UP + Uttarakhand following, cost ₹120–195 cr):
+  | Ex-mill move | Net EBITDA effect | Calls (Q3 OPM ≥12%, FY27 OPM ≥10%, FY27 PAT ≥₹100 cr) |
+  |---|---|---|
+  | +₹0–2/kg (MSP unchanged, supply loose) | −₹65 to −195 cr | all three very unlikely |
+  | +₹4–5/kg (market prices the shortfall) | ≈ 0 | unchanged from issue |
+  | +₹7/kg+ or MSP to ₹38–40 | +₹50 cr or more | improve |
+- **What to watch:** weekly ex-mill prices (UP), the fortnightly release quota (a tighter quota = higher price), any MSP decision, and Q3 FY27
+  realisation per tonne in Uttam's results (early Feb-2027). The market's rally says it expects case 2 or 3; our calls (P 0.45/0.35/0.25) were
+  issued before both the SAP and the ISMA forecast. Frozen; logged as evidence both ways.
+
 ## Next dated checks
 1. **2-Dec-2026**: SC hearing on ethanol allocation (cause list and order).
 2. **By 30-Nov-2026**: stock-limit expiry or extension; 1st-fortnight-Dec release quota.
