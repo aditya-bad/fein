@@ -1,0 +1,16 @@
+Extracted standalone FY2018 (as at 31 March 2018) metrics from [540749_MASFINANCIALSERVIC_AR_FY2018.txt](file:///home/aditya/Desktop/money/agy-work/q/jde7f81f2fc/docs/540749_MASFINANCIALSERVIC_AR_FY2018.txt) and saved them to [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jde7f81f2fc/extract.json).
+
+### Summary of Extracted Values
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Source / Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | `not in document` | % | — | Gross NPA as % of on-book gross advances is not printed. Annexure A Item 25 (Page 100 / printed p. 97) prints on-book Gross NPA closing balance of ₹4,200.98 lakhs and `Net NPAs to Net Advances (%)` of 1.28% without a Gross NPA % of advances. Separately, Note 41 (Page 96 / printed p. 93) and Other Key Achievements (Page 11) print `Gross NPA as % of AUM` = `1.15%` (includes off-book assigned portfolio). |
+| `nnpa_pct` | `1.28` | % | 100 | Annexure A Item 25(i) (printed p. 97): `Net NPAs to Net Advances (%)` = `1.28%`. (`Net NPA as % of AUM` = `0.91%` is also printed in Note 41, Page 96.) |
+| `crar_pct` | `31.29` | % | 97 | Annexure A Item 1 (printed p. 94): `CRAR (%)` = `31.29`. |
+| `tier1_pct` | `29.06` | % | 97 | Annexure A Item 1 (printed p. 94): printed as `CRAR - Tier I Capital (%)` (Tier-1, not CET1) = `29.06`. |
+| `alm_liab_lt1y` | `108209.26` | INR Lakhs | 98 | Annexure A Item 8 (printed p. 95), Borrowings ≤ 1 year: `1,860.05 + 662.57 + 3,047.61 + 4,011.57 + 98,627.46 = 1,08,209.26` (Foreign Currency liabilities = `0`). `Bank Fixed Deposits` in the same table is an asset (reconciles to Notes 15 & 16, Page 85). |
+| `alm_assets_lt1y` | `130175.46` | INR Lakhs | 98 | Annexure A Item 8 (printed p. 95), Bank Fixed Deposits (`5.35 + 3.43 + 5.72 + 651.28 + 53.23 = 719.01`) + Advances Net of Security Deposits (`23,757.54 + 9,905.84 + 9,792.33 + 28,548.02 + 57,452.72 = 1,29,456.45`) + Investments (`0`) + Foreign Currency assets (`0`) = `1,30,175.46` (combined buckets: `23,762.89 + 9,909.27 + 9,798.05 + 29,199.30 + 57,505.95`). |
+| `cp_share_pct` | `0.0` | % | 102 | Annexure B Item 1(e) (Page 102 / printed p. 99): `Commercial Paper` outstanding = `Nil` (`0`). Total borrowings = `₹1,28,723.65` lakhs (Annexure A Item 8, Page 98; matches Notes 5, 8 & 9 on Pages 69, 78, 81 and MGT-9 Principal Indebtedness of `₹1,28,723.66` lakhs on Page 36). |
+| `top20_conc_pct` | `26.45` | % | 100 | Annexure A Item 21 (printed p. 97): top-20 borrowers' share of Total Advances = `26.45%` (₹66,233.34 lakhs). Item 22 on the same page prints top-20 borrowers' share of Total Exposure = `26.87%` (₹62,224.42 lakhs); Item 20 (Deposits) is `Not Applicable`. |
+
+--stderr--
