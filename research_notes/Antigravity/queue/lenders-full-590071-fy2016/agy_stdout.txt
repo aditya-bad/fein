@@ -1,0 +1,16 @@
+Extracted all requested standalone metrics for Sundaram Finance Limited as at 31 March 2016 from [590071_SUNDARAMFINANCE_AR_FY2016.txt](file:///home/aditya/Desktop/money/agy-work/q/jcae58ee5a0/docs/590071_SUNDARAMFINANCE_AR_FY2016.txt) and wrote [extract.json](file:///home/aditya/Desktop/money/agy-work/q/jcae58ee5a0/extract.json).
+
+### Summary of Extracted Values (Standalone, 31 March 2016)
+
+| Field | Value | Unit | Page (`=== PAGE n ===`) | Notes |
+|---|---|---|---|---|
+| `gnpa_pct` | **2.08** | `%` | 11 | Board's Report (revised 3-month NPA norm); Gross NPAs = Rs 29,320.69 lakhs (Note 27.16, p. 109). |
+| `nnpa_pct` | **0.92** | `%` | 109 | Note 27.16 (`Net NPAs to Net Advances (%)`); also printed on p. 11. Net NPAs = Rs 12,770.93 lakhs. |
+| `crar_pct` | **18.43** | `%` | 104 | Audited Note 27.01 (Tier I `14.84%` + Tier II `3.59%`). Board's Report on p. 11 prints `18.51%`. |
+| `tier1_pct` | **14.84** | `%` | 104 | Printed as `CRAR - Tier I Capital (%)` (Tier-1, not CET1) in Note 27.01. |
+| `alm_liab_lt1y` | **775,498.29** | `INR lakhs` | 106 | Note 27.05 sum of <=1y buckets across Deposits + Borrowings + FX Liabilities: `84,938.66` (<=30/31d) + `103,187.77` (1–2m) + `22,588.22` (2–3m) + `175,876.44` (3–6m) + `388,907.20` (6m–1y). |
+| `alm_assets_lt1y` | **798,817.29** | `INR lakhs` | 106 | Note 27.05 sum of <=1y buckets across Advances + Investments + FX Assets: `115,361.99` (<=30/31d) + `77,335.76` (1–2m) + `80,896.88` (2–3m) + `191,258.28` (3–6m) + `333,964.38` (6m–1y). |
+| `cp_share_pct` | **8.20** | `%` | 111 / 63 / 65 | CP carrying value Rs `103,453.01` lakhs (Schedule 9BB, p. 111; = Note 7 `66,505.45` p. 82 + Note 9 `36,947.55` p. 83) ÷ Total Borrowings principal Rs `1,262,015.44` lakhs (MGT-9 Section V, p. 63; also Rs `12,620.15` cr in Financial Highlights, p. 65). CP face value = Rs `105,000.00` lakhs (p. 82 / Rs `1,050` cr p. 11, or `8.32%`). |
+| `top20_conc_pct` | **3.21** | `%` | 108 | Note 27.13 top-20 borrowers' share of total exposures as at 31.03.2016 (`Rs 45,411.26` lakhs). Note 27.12 (2015–16 advances/disbursements) prints `1.71%` (`Rs 19,619.90` lakhs); Note 27.11 (31.03.2016 deposits, top-20 depositors) prints `3.83%` (`Rs 8,606.89` lakhs). |
+
+--stderr--
