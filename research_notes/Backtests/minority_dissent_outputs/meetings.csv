@@ -55,3 +55,104 @@ isin:INE232I01014,Sun Pharma Advanced Research Company Ltd,532872,2017-08-05,AGM
 isin:INE232I01014,Sun Pharma Advanced Research Company Ltd,532872,2018-07-30,AGM,23982,4,ok,4,4,2018-08-01T11:27:02,,xbrl,ok
 isin:INE232I01014,Sun Pharma Advanced Research Company Ltd,532872,2019-07-29,AGM,31570,2,ok,2,2,2019-07-30T18:30:54,,xbrl,ok
 isin:INE232I01014,Sun Pharma Advanced Research Company Ltd,532872,2020-09-30,AGM,42398,12,ok,12,12,2020-10-07T09:15:58,,xbrl,ok
+isin:INE245C01019,LEEL Electricals Ltd,517518,2017-09-26,AGM,19759,8,ok,8,8,2017-09-27T11:30:03,,xbrl,ok
+isin:INE245C01019,LEEL Electricals Ltd,517518,2018-09-28,AGM,27987,8,ok,8,8,2018-10-01T15:28:47,,xbrl,ok
+isin:INE251H01024,GVK Power & Infrastructure Ltd,532708,2017-09-27,AGM,19909,4,ok,4,4,2017-09-27T18:09:09,,xbrl,ok
+isin:INE251H01024,GVK Power & Infrastructure Ltd,532708,2018-11-14,AGM,29426,3,ok,3,3,2018-11-16T10:33:39,,xbrl,ok
+isin:INE251H01024,GVK Power & Infrastructure Ltd,532708,2019-09-25,AGM,34110,9,ok,9,9,2019-09-26T16:58:06,,xbrl,ok
+isin:INE306R01017,Intellect Design Arena Ltd,538835,2018-01-18,Court Convened,22550,1,ok,1,1,2018-02-15T10:47:14,,xbrl,ok
+isin:INE306R01017,Intellect Design Arena Ltd,538835,2018-08-23,AGM,24839,12,ok,12,12,2018-08-24T17:06:36,,xbrl,ok
+isin:INE306R01017,Intellect Design Arena Ltd,538835,2019-08-21,AGM,32430,7,ok,7,7,2019-08-23T13:12:45,,xbrl,ok
+isin:INE306R01017,Intellect Design Arena Ltd,538835,2020-08-21,AGM,39372,5,ok,5,5,2020-08-24T09:31:19,,xbrl,ok
+isin:INE306R01017,Intellect Design Arena Ltd,538835,2017-08-21,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE306R01017,Intellect Design Arena Ltd,538835,2018-02-15,Court Convened Meeting,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE330H01018,Reliance Communications Ltd,532712,2017-04-24,Court Convened,17388,1,ok,1,1,2017-04-24T18:52:19,,xbrl,ok
+isin:INE330H01018,Reliance Communications Ltd,532712,2017-09-26,AGM,19785,8,ok,8,8,2017-09-27T10:51:02,,xbrl,ok
+isin:INE330H01018,Reliance Communications Ltd,532712,2018-02-15,Postal Ballot,22565,1,ok,1,1,2018-02-16T16:44:03,,xbrl,ok
+isin:INE330H01018,Reliance Communications Ltd,532712,2018-09-18,AGM,25571,11,ok,11,11,2018-09-19T10:04:56,,xbrl,ok
+isin:INE330H01018,Reliance Communications Ltd,532712,2019-09-30,AGM,36707,3,ok,3,3,2019-10-03T14:51:34,,xbrl,ok
+isin:INE330H01018,Reliance Communications Ltd,532712,2020-09-26,AGM,40774,4,ok,4,4,2020-09-28T10:10:47,,xbrl,ok
+isin:INE335K01011,Coffee Day Enterprises Ltd,539436,2017-09-14,AGM,18953,4,ok,4,4,2017-09-15T15:33:24,,xbrl,ok
+isin:INE335K01011,Coffee Day Enterprises Ltd,539436,2018-09-27,AGM,26998,4,ok,4,4,2018-09-29T09:50:02,,xbrl,ok
+isin:INE335K01011,Coffee Day Enterprises Ltd,539436,2019-12-14,AGM,37847,3,ok,3,3,2019-12-16T14:56:34,,xbrl,ok
+isin:INE335K01011,Coffee Day Enterprises Ltd,539436,2020-10-09,Postal Ballot,43230,1,ok,1,1,2020-12-16T19:17:43,,xbrl,ok
+isin:INE335K01011,Coffee Day Enterprises Ltd,539436,2020-12-31,AGM,44360,8,ok,8,8,2021-01-04T18:21:02,,xbrl,ok
+isin:INE335K01011,Coffee Day Enterprises Ltd,539436,2020-12-16,Postal Ballot,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE336H01023,Gayatri Projects Ltd,532767,2017-12-30,AGM,22280,7,ok,7,7,2018-01-02T11:30:14,,xbrl,ok
+isin:INE336H01023,Gayatri Projects Ltd,532767,2018-09-28,AGM,27359,6,ok,6,6,2018-09-29T16:57:41,,xbrl,ok
+isin:INE336H01023,Gayatri Projects Ltd,532767,2019-09-30,AGM,36645,7,ok,7,7,2019-10-03T15:12:13,,xbrl,ok
+isin:INE336H01023,Gayatri Projects Ltd,532767,2019-12-10,EGM,37818,1,ok,1,1,2019-12-11T11:44:04,,xbrl,ok
+isin:INE336H01023,Gayatri Projects Ltd,532767,2020-09-29,AGM,41692,10,ok,10,10,2020-10-01T13:16:34,,xbrl,ok
+isin:INE416L01017,Eros International Media Ltd,533261,2017-09-28,AGM,21714,6,ok,6,6,2017-10-11T15:42:14,,xbrl,ok
+isin:INE416L01017,Eros International Media Ltd,533261,2018-09-27,AGM,27082,6,ok,6,6,2018-09-29T12:45:33,,xbrl,ok
+isin:INE416L01017,Eros International Media Ltd,533261,2019-09-25,AGM,34574,4,ok,4,4,2019-09-28T11:39:00,,xbrl,ok
+isin:INE416L01017,Eros International Media Ltd,533261,2020-12-15,AGM,43233,6,ok,6,6,2020-12-17T10:25:18,,xbrl,ok
+isin:INE416L01017,Eros International Media Ltd,533261,2017-10-11,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE421A01028,Aban Offshore Ltd,523204,2018-09-24,AGM,26201,6,ok,6,6,2018-09-26T14:09:37,,xbrl,ok
+isin:INE421A01028,Aban Offshore Ltd,523204,2019-09-09,AGM,32913,8,ok,8,8,2019-09-10T13:12:20,,xbrl,ok
+isin:INE421A01028,Aban Offshore Ltd,523204,2020-09-21,AGM,40309,2,ok,2,2,2020-09-24T18:14:14,,xbrl,ok
+isin:INE421A01028,Aban Offshore Ltd,523204,2021-03-29,EGM,44943,2,ok,2,2,2021-04-05T19:41:46,,xbrl,ok
+isin:INE421A01028,Aban Offshore Ltd,523204,2017-09-11,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE452O01016,Future Lifestyle Fashions Ltd,536507,2017-08-29,AGM,18602,7,ok,7,7,2017-08-30T15:19:20,,xbrl,ok
+isin:INE452O01016,Future Lifestyle Fashions Ltd,536507,2018-06-14,EGM,23370,2,ok,2,2,2018-06-15T12:58:46,,xbrl,ok
+isin:INE452O01016,Future Lifestyle Fashions Ltd,536507,2018-08-29,AGM,24974,7,ok,7,7,2018-08-30T15:58:51,,xbrl,ok
+isin:INE452O01016,Future Lifestyle Fashions Ltd,536507,2019-07-30,AGM,31647,9,ok,9,9,2019-08-01T11:43:10,,xbrl,ok
+isin:INE452O01016,Future Lifestyle Fashions Ltd,536507,2019-08-26,EGM,32511,2,ok,2,2,2019-08-27T15:51:54,,xbrl,ok
+isin:INE452O01016,Future Lifestyle Fashions Ltd,536507,2020-12-29,AGM,43773,8,ok,8,8,2020-12-30T13:01:08,,xbrl,ok
+isin:INE473D01015,Kingfa Science & Technology (India) Ltd,524019,2018-09-27,AGM,27025,6,ok,6,6,2018-09-29T12:11:27,,xbrl,ok
+isin:INE473D01015,Kingfa Science & Technology (India) Ltd,524019,2019-09-27,AGM,34879,8,ok,8,8,2019-09-28T15:42:11,,xbrl,ok
+isin:INE473D01015,Kingfa Science & Technology (India) Ltd,524019,2020-07-12,Postal Ballot,38739,2,ok,2,2,2020-07-13T19:52:07,,xbrl,ok
+isin:INE473D01015,Kingfa Science & Technology (India) Ltd,524019,2020-09-29,AGM,41490,6,ok,6,6,2020-09-30T19:40:58,,xbrl,ok
+isin:INE473D01015,Kingfa Science & Technology (India) Ltd,524019,2017-09-26,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE510K01019,Shilpi Cable Technologies Ltd,533389,2017-11-30,AGM,22068,7,ok,7,7,2017-12-04T11:11:55,,xbrl,ok
+isin:INE549A01026,Hindustan Construction Company Ltd,500185,2017-07-06,AGM,17776,12,ok,12,12,2017-07-13T18:19:31,,xbrl,ok
+isin:INE549A01026,Hindustan Construction Company Ltd,500185,2018-07-12,AGM,23602,10,ok,10,10,2018-07-13T17:31:53,,xbrl,ok
+isin:INE549A01026,Hindustan Construction Company Ltd,500185,2018-10-08,EGM,29084,1,ok,1,1,2018-10-08T16:58:02,,xbrl,ok
+isin:INE549A01026,Hindustan Construction Company Ltd,500185,2019-09-09,Postal Ballot,32918,3,ok,3,3,2019-09-11T11:00:24,,xbrl,ok
+isin:INE549A01026,Hindustan Construction Company Ltd,500185,2019-09-26,AGM,34452,13,ok,13,13,2019-09-27T19:06:47,,xbrl,ok
+isin:INE549A01026,Hindustan Construction Company Ltd,500185,2020-12-24,AGM,43503,5,ok,5,5,2020-12-24T18:14:32,,xbrl,ok
+isin:INE565L01011,Zee Learn Ltd,533287,2017-09-28,AGM,21557,8,ok,8,8,2017-10-05T14:35:44,,xbrl,ok
+isin:INE565L01011,Zee Learn Ltd,533287,2018-07-06,Postal Ballot,23544,4,ok,4,4,2018-07-16T14:10:12,,xbrl,ok
+isin:INE565L01011,Zee Learn Ltd,533287,2018-09-24,AGM,26188,8,ok,8,8,2018-09-26T12:28:56,,xbrl,ok
+isin:INE565L01011,Zee Learn Ltd,533287,2019-09-26,AGM,34543,6,ok,6,6,2019-09-28T11:39:08,,xbrl,ok
+isin:INE565L01011,Zee Learn Ltd,533287,2020-12-30,AGM,44140,10,ok,10,10,2021-01-01T16:16:20,,xbrl,ok
+isin:INE565L01011,Zee Learn Ltd,533287,2017-10-26,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE573R01012,Seya Industries Ltd,524324,2017-09-27,AGM,20351,5,ok,5,5,2017-09-29T17:23:21,,xbrl,ok
+isin:INE573R01012,Seya Industries Ltd,524324,2018-09-28,AGM,27641,7,ok,7,7,2018-10-01T15:08:23,,xbrl,ok
+isin:INE573R01012,Seya Industries Ltd,524324,2019-03-12,EGM,30101,3,ok,3,3,2019-03-14T14:33:46,,xbrl,ok
+isin:INE573R01012,Seya Industries Ltd,524324,2019-09-27,AGM,35202,6,ok,6,6,2019-09-30T14:13:50,,xbrl,ok
+isin:INE573R01012,Seya Industries Ltd,524324,2020-12-26,AGM,43650,7,ok,7,7,2020-12-28T13:15:02,,xbrl,ok
+isin:INE589G01011,Bombay Rayon Fashions Ltd,532678,2017-05-20,EGM,17499,4,ok,4,4,2017-05-21T17:19:36,,xbrl,ok
+isin:INE589G01011,Bombay Rayon Fashions Ltd,532678,2017-09-26,AGM,19885,6,ok,6,6,2017-09-27T16:53:29,,xbrl,ok
+isin:INE589G01011,Bombay Rayon Fashions Ltd,532678,2018-09-28,AGM,27314,4,ok,4,4,2018-09-29T16:15:08,,xbrl,ok
+isin:INE589G01011,Bombay Rayon Fashions Ltd,532678,2018-11-22,EGM,29473,1,ok,1,1,2018-11-24T10:51:40,,xbrl,ok
+isin:INE589G01011,Bombay Rayon Fashions Ltd,532678,2018-12-03,Postal Ballot,29513,1,ok,1,1,2018-12-04T12:08:57,,xbrl,ok
+isin:INE589G01011,Bombay Rayon Fashions Ltd,532678,2019-09-27,AGM,35030,9,ok,9,9,2019-09-30T11:14:47,,xbrl,ok
+isin:INE589G01011,Bombay Rayon Fashions Ltd,532678,2020-09-30,AGM,42235,12,ok,12,12,2020-10-03T12:44:42,,xbrl,ok
+isin:INE703A01011,Videocon Industries Ltd,511389,2017-12-22,AGM,22223,6,ok,6,6,2017-12-28T13:12:39,,xbrl,ok
+isin:INE703A01011,Videocon Industries Ltd,511389,2018-12-17,AGM,29586,3,ok,3,3,2018-12-20T08:52:38,,xbrl,ok
+isin:INE703A01011,Videocon Industries Ltd,511389,2019-12-30,AGM,38015,4,ok,4,4,2020-01-01T12:29:34,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2017-04-06,Court Convened,17329,1,ok,1,1,2017-04-07T10:19:55,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2017-08-29,AGM,18585,8,ok,8,8,2017-08-30T12:47:02,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2017-09-26,Court Convened,19641,1,ok,1,1,2017-09-26T14:26:16,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2017-11-03,EGM,21947,1,ok,1,1,2017-11-03T15:22:22,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2018-03-19,Postal Ballot,22773,1,ok,1,1,2018-03-20T12:00:36,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2018-08-29,AGM,24955,7,ok,7,7,2018-08-29T17:03:39,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2019-01-28,Postal Ballot,29851,1,ok,1,1,2019-01-29T12:25:56,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2019-03-05,EGM,30024,2,ok,2,2,2019-03-05T17:13:56,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2019-07-30,AGM,31565,7,ok,7,7,2019-07-30T17:37:18,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2019-11-08,EGM,37669,1,ok,1,1,2019-11-12T11:04:59,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2020-01-01,Postal Ballot,38029,1,ok,1,1,2020-01-02T17:24:11,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2020-04-05,Postal Ballot,38492,3,ok,3,3,2020-04-06T17:41:03,,xbrl,ok
+isin:INE752P01024,Future Retail Ltd,540064,2020-12-30,AGM,43854,3,ok,3,3,2020-12-30T19:06:28,,xbrl,ok
+isin:INE775B01025,Kwality Ltd,531882,2017-09-29,AGM,20645,7,ok,7,7,2017-09-30T13:33:57,,xbrl,ok
+isin:INE775B01025,Kwality Ltd,531882,2018-09-29,AGM,28343,12,ok,12,12,2018-10-01T18:48:51,,xbrl,ok
+isin:INE775B01025,Kwality Ltd,531882,2018-12-29,Postal Ballot,29714,1,ok,1,1,2019-01-01T12:37:16,,xbrl,ok
+isin:INE775B01025,Kwality Ltd,531882,2019-11-29,AGM,37763,4,ok,4,4,2019-12-02T11:12:13,,xbrl,ok
+isin:INE775B01025,Kwality Ltd,531882,2020-12-24,AGM,43564,2,ok,2,2,2020-12-25T16:31:19,,xbrl,ok
+isin:INE775B01025,Kwality Ltd,531882,2017-10-14,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE775B01025,Kwality Ltd,531882,2020-11-12,Outcome of Board Meeting,,0,no_xbrl_gap,0,0,,,none,unknown:table_unverified
+isin:INE785C01048,Lanco Infratech Ltd,532778,2017-12-22,AGM,22207,8,ok,8,8,2017-12-24T11:46:59,,xbrl,ok
+isin:INE802G01018,Jet Airways (India) Ltd,532617,2017-09-11,AGM,18868,5,ok,5,5,2017-09-13T11:07:55,,xbrl,ok
+isin:INE802G01018,Jet Airways (India) Ltd,532617,2018-08-09,AGM,24410,10,ok,10,10,2018-08-10T16:06:56,,xbrl,ok
+isin:INE802G01018,Jet Airways (India) Ltd,532617,2019-02-21,EGM,29985,5,ok,5,5,2019-02-24T15:58:25,,xbrl,ok
