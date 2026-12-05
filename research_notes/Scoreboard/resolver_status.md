@@ -1,6 +1,6 @@
-# Resolver status (2026-12-04)
+# Resolver status (2026-12-05)
 
-Counts: not_due 279, waiting_data 12
+Counts: not_due 287, waiting_data 12
 
 | Call | Type | State | Check from | Resolve by | Reason |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Counts: not_due 279, waiting_data 12
 | `TATASTEEL:nl-binding-decarb-agreement-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 11 docs scanned since 2026-11-21, no match yet |
 | `US-AAPL:buyback-authorization-100bn-may27` | c/assisted | waiting_data | 2026-11-21 | 2027-05-31 | assisted (human confirms): 0 docs scanned since 2026-11-21, no match yet |
 | `US-CAT:dividend-raise-7pct-by-jun27` | c/structured | waiting_data | 2026-11-21 | 2027-06-30 | latest dividend seen None; need >= 1.745 |
-| `US-NEE:virginia-scc-approves-dominion-merger-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 3 docs scanned since 2026-11-21, no match yet |
+| `US-NEE:virginia-scc-approves-dominion-merger-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 6 docs scanned since 2026-11-21, no match yet |
 | `US-OPTU:chapter11-filing-by-jun27` | c/structured | waiting_data | 2026-11-21 | 2027-06-30 | no 8-K Item 1.03 yet (window to 2027-06-30) |
 | `GOLD:gold-new-record-by-2028-12-31` | b/structured | not_due | 2026-11-30 | 2028-12-31 | not touched yet; window ends 2028-12-31 |
 | `GOLD:gold-touch-3070-or-less-by-2027-12-31` | b/structured | not_due | 2026-11-30 | 2027-12-31 | not touched yet; window ends 2027-12-31 |
@@ -21,6 +21,7 @@ Counts: not_due 279, waiting_data 12
 | `SUNFLAG:lmel-stake-reduced-by-sep27` | c/assisted | waiting_data | 2026-12-01 | 2027-09-30 | assisted (human confirms): 5 docs scanned since 2026-11-23, no match yet |
 | `US-UNH:2027-initial-eps-guide-22-50` | c/assisted | waiting_data | 2026-12-01 | 2027-01-31 | assisted (human confirms): 0 docs scanned since 2026-12-01, no match yet |
 | `CHENNPETRO:cbrpl-final-approval-by-sep27` | c/assisted | not_due | 2026-12-15 | 2027-10-15 | check from 2026-12-15 (resolve by 2027-10-15) |
+| `JKPAPER:board-antidumping-by-sep27` | c/assisted | not_due | 2026-12-15 | 2027-10-15 | check from 2026-12-15 (resolve by 2027-10-15) |
 | `SONACOMS:jv1-denso-closed-by-jan27-cred` | c/assisted | not_due | 2027-01-01 | 2027-02-28 | check from 2027-01-01 (resolve by 2027-02-28) |
 | `US-ISRG:fy2026-procedure-growth-14-5-plus` | a/assisted | not_due | 2027-01-08 | 2027-01-31 | check from 2027-01-08 (resolve by 2027-01-31) |
 | `AFCONS:q3fy27-revenue-yoy-nonnegative` | a/structured | not_due | 2027-01-10 | 2027-02-28 | check from 2027-01-10 (resolve by 2027-02-28) |
@@ -66,6 +67,7 @@ Counts: not_due 279, waiting_data 12
 | `UTTAMSUGAR:q3fy27-revenue-550cr-plus` | a/structured | not_due | 2027-01-20 | 2027-03-15 | check from 2027-01-20 (resolve by 2027-03-15) |
 | `CHENNPETRO:q3fy27-net-profit-1000cr-plus` | a/structured | not_due | 2027-01-25 | 2027-03-15 | check from 2027-01-25 (resolve by 2027-03-15) |
 | `INTELLECT:quarterly-revenue-900cr-by-q4fy27-pft2` | a/assisted | not_due | 2027-01-25 | 2027-06-15 | check from 2027-01-25 (resolve by 2027-06-15) |
+| `JKPAPER:q3fy27-net-profit-90cr-plus` | a/structured | not_due | 2027-01-25 | 2027-03-15 | check from 2027-01-25 (resolve by 2027-03-15) |
 | `US-AMD:q4-2026-revenue-above-top-of-guide` | a/structured | not_due | 2027-01-25 | 2027-02-20 | check from 2027-01-25 (resolve by 2027-02-20) |
 | `US-XOM:q4-2026-adj-eps-above-q3` | a/assisted | not_due | 2027-01-25 | 2027-02-15 | check from 2027-01-25 (resolve by 2027-02-15) |
 | `UTKARSHBNK:q3fy27-net-profit-positive` | a/structured | not_due | 2027-01-25 | 2027-02-28 | check from 2027-01-25 (resolve by 2027-02-28) |
@@ -233,6 +235,7 @@ Counts: not_due 279, waiting_data 12
 | `US-DECK:fy27-eps-at-or-above-7-95` | a/structured | not_due | 2027-05-20 | 2027-06-05 | check from 2027-05-20 (resolve by 2027-06-05) |
 | `VIYASH:fy27-net-profit-375cr-plus` | a/structured | not_due | 2027-05-20 | 2027-06-30 | check from 2027-05-20 (resolve by 2027-06-30) |
 | `VIYASH:fy27-revenue-4100cr-plus` | a/structured | not_due | 2027-05-20 | 2027-06-30 | check from 2027-05-20 (resolve by 2027-06-30) |
+| `JKPAPER:fy27-net-profit-450cr-plus` | a/structured | not_due | 2027-05-25 | 2027-06-15 | check from 2027-05-25 (resolve by 2027-06-15) |
 | `GOLD:gold-close-4000-plus-2027-06-30` | b/structured | not_due | 2027-06-30 | 2027-06-30 | check from 2027-06-30 (resolve by 2027-06-30) |
 | `GOLD:gold-close-4000-plus-2027-06-30-v2` | b/structured | not_due | 2027-06-30 | 2027-06-30 | check from 2027-06-30 (resolve by 2027-06-30) |
 | `UTKARSHBNK:reverse-merger-effective-by-jun27` | c/assisted | not_due | 2027-06-30 | 2027-06-30 | check from 2027-06-30 (resolve by 2027-06-30) |
@@ -249,6 +252,7 @@ Counts: not_due 279, waiting_data 12
 | `HARSHA:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
 | `INDIACEM:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-10-15 | check from 2027-10-02 (resolve by 2027-10-15) |
 | `INDRAMEDCO:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
+| `JKPAPER:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-10-15 | check from 2027-10-02 (resolve by 2027-10-15) |
 | `SHK:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
 | `SUNFLAG:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
 | `US-KEX:beats-spy-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
@@ -262,6 +266,7 @@ Counts: not_due 279, waiting_data 12
 | `GOLD:gold-close-4500-plus-2027-12-31-v2` | b/structured | not_due | 2027-12-31 | 2027-12-31 | check from 2027-12-31 (resolve by 2027-12-31) |
 | `CHENNPETRO:fy28-net-profit-3000cr-plus` | a/structured | not_due | 2028-05-01 | 2028-06-15 | check from 2028-05-01 (resolve by 2028-06-15) |
 | `INDIACEM:fy28-net-profit-456cr-plus` | a/structured | not_due | 2028-05-01 | 2028-06-15 | check from 2028-05-01 (resolve by 2028-06-15) |
+| `JKPAPER:fy28-net-profit-550cr-plus` | a/structured | not_due | 2028-05-25 | 2028-06-15 | check from 2028-05-25 (resolve by 2028-06-15) |
 | `SUNFLAG:card-2026-11-23-5y-blowup` | d/human | not_due | 2031-11-21 | 2031-11-20 | check from 2031-11-21 (resolve by 2031-11-20) |
 | `SUNFLAG:card-2026-11-23-5y-ge3x` | d/human | not_due | 2031-11-21 | 2031-11-20 | check from 2031-11-21 (resolve by 2031-11-20) |
 | `SUNFLAG:card-2026-11-23-5y-le0p5x` | d/human | not_due | 2031-11-21 | 2031-11-20 | check from 2031-11-21 (resolve by 2031-11-20) |
@@ -295,3 +300,6 @@ Counts: not_due 279, waiting_data 12
 | `CHENNPETRO:card-2026-12-03-5y-blowup` | d/human | not_due | 2031-12-03 | 2031-12-02 | check from 2031-12-03 (resolve by 2031-12-02) |
 | `CHENNPETRO:card-2026-12-03-5y-ge3x` | d/human | not_due | 2031-12-03 | 2031-12-02 | check from 2031-12-03 (resolve by 2031-12-02) |
 | `CHENNPETRO:card-2026-12-03-5y-le0p5x` | d/human | not_due | 2031-12-03 | 2031-12-02 | check from 2031-12-03 (resolve by 2031-12-02) |
+| `JKPAPER:card-2026-12-04-5y-blowup` | d/human | not_due | 2031-12-05 | 2031-12-04 | check from 2031-12-05 (resolve by 2031-12-04) |
+| `JKPAPER:card-2026-12-04-5y-ge3x` | d/human | not_due | 2031-12-05 | 2031-12-04 | check from 2031-12-05 (resolve by 2031-12-04) |
+| `JKPAPER:card-2026-12-04-5y-le0p5x` | d/human | not_due | 2031-12-05 | 2031-12-04 | check from 2031-12-05 (resolve by 2031-12-04) |

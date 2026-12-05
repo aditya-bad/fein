@@ -52,11 +52,11 @@ companies; written post-mortems on misses. Until then: no idea-pitching (except 
 | 2026-11-20 | set 1: 0 of 10 usable (all recognised) | – | – | 0 | method fixed → v2 anonymisation; forward calls prioritised |
 
 <!-- SCOREBOARD:START -->
-**Auto scoreboard** — `tools/scoreboard/scoreboard.py`, updated 2026-12-04. Generated block: do not edit inside the markers. Full: `research_notes/Scoreboard/scoreboard.md`.
+**Auto scoreboard** — `tools/scoreboard/scoreboard.py`, updated 2026-12-05. Generated block: do not edit inside the markers. Full: `research_notes/Scoreboard/scoreboard.md`.
 
 | As of | Resolved | Void | Open | Brier (ours) | Brier (base, paired) | Skill vs base | Log loss ours / base | Next |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04 | 0 | 0 | 291 | – | – | – | – / – | next check 2026-12-15 (CHENNPETRO); earliest open resolve-by 2027-01-31 |
+| 2026-12-05 | 0 | 0 | 299 | – | – | – | – / – | next check 2026-12-15 (CHENNPETRO); earliest open resolve-by 2027-01-31 |
 <!-- SCOREBOARD:END -->
 
 ## Forward paper calls = main skill engine (L15)
