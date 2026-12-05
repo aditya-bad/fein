@@ -30,47 +30,47 @@ isin:INE752P01024,Future Retail Ltd,540064,done,13,37,0
 isin:INE775B01025,Kwality Ltd,531882,done,7,26,2
 isin:INE785C01048,Lanco Infratech Ltd,532778,done,1,8,0
 isin:INE802G01018,Jet Airways (India) Ltd,532617,done,3,20,0
-isin:INE811D01024,Monotype India Ltd,505343,pending,0,0,0
-isin:INE890C01046,Sanwaria Consumer Ltd,519260,pending,0,0,0
-isin:INE899L01030,Ujaas Energy Ltd,533644,pending,0,0,0
-isin:INE934B01028,Mercator Ltd,526235,pending,0,0,0
-isin:INE942G01012,Mcleod Russel India Ltd,532654,pending,0,0,0
-isin:INE945H01021,V2 Retail Ltd,532867,pending,0,0,0
-isin:INE946H01037,Vipul Ltd,511726,pending,0,0,0
-isin:INE956G01038,Va Tech Wabag Ltd,533269,pending,0,0,0
-isin:INE965H01011,Siti Networks Ltd,532795,pending,0,0,0
-isin:INE010J01012,Tejas Networks Ltd,540595,pending,0,0,0
-isin:INE019C01026,Himadri Speciality Chemical Ltd,500184,pending,0,0,0
-isin:INE050A01025,The Bombay Burmah Trading Corporation Ltd,501425,pending,0,0,0
-isin:INE064C01022,Trident Ltd,521064,pending,0,0,0
-isin:INE070D01027,Jai Corp Ltd,512237,pending,0,0,0
-isin:INE075D01018,G M Breweries Ltd,507488,pending,0,0,0
-isin:INE076B01028,Siyaram Silk Mills Ltd,503811,pending,0,0,0
-isin:INE101D01020,Granules India Ltd,532482,pending,0,0,0
-isin:INE123F01029,MMTC Ltd,513377,pending,0,0,0
-isin:INE124G01033,Delta Corp Ltd,532848,pending,0,0,0
-isin:INE150G01020,Lux Industries Ltd,539542,pending,0,0,0
-isin:INE153T01027,BLS International Services Ltd,540073,pending,0,0,0
-isin:INE163A01018,NOCIL Ltd,500730,pending,0,0,0
-isin:INE170I01016,Hinduja Global Solutions Ltd,532859,pending,0,0,0
-isin:INE175A01038,Jain Irrigation Systems Ltd,500219,pending,0,0,0
-isin:INE186A01019,Gujarat Alkalies & Chemicals Ltd,530001,pending,0,0,0
-isin:INE189B01011,Styrenix Performance Materials Ltd,506222,pending,0,0,0
-isin:INE191B01025,Welspun Corp Ltd,532144,pending,0,0,0
-isin:INE195J01029,PNC Infratech Ltd,539150,pending,0,0,0
-isin:INE197D01010,Jindal Poly Films Ltd,500227,pending,0,0,0
-isin:INE205C01021,Poly Medicure Ltd,531768,pending,0,0,0
-isin:INE208C01025,Aegis Logistics Ltd,500003,pending,0,0,0
-isin:INE220G01021,Jindal Stainless Ltd,532508,pending,0,0,0
-isin:INE224A01026,Greaves Cotton Ltd,501455,pending,0,0,0
-isin:INE233B01017,Blue Dart Express Ltd,526612,pending,0,0,0
-isin:INE246B01019,Ramco Systems Ltd,532370,pending,0,0,0
-isin:INE265F01028,Entertainment Network (India) Ltd,532700,pending,0,0,0
-isin:INE266D01021,Grauer & Weil (India) Ltd,505710,pending,0,0,0
-isin:INE285A01027,Elgi Equipments Ltd,522074,pending,0,0,0
-isin:INE302A01020,Exide Industries Ltd,500086,pending,0,0,0
-isin:INE320J01015,Rites Ltd,541556,pending,0,0,0
-isin:INE337A01034,L G Balakrishnan & Bros Ltd,500250,pending,0,0,0
+isin:INE811D01024,Monotype India Ltd,505343,done,3,6,1
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,done,9,33,1
+isin:INE899L01030,Ujaas Energy Ltd,533644,done,5,22,0
+isin:INE934B01028,Mercator Ltd,526235,done,10,18,3
+isin:INE942G01012,Mcleod Russel India Ltd,532654,done,5,44,0
+isin:INE945H01021,V2 Retail Ltd,532867,done,7,29,0
+isin:INE946H01037,Vipul Ltd,511726,done,7,24,2
+isin:INE956G01038,Va Tech Wabag Ltd,533269,done,4,21,1
+isin:INE965H01011,Siti Networks Ltd,532795,done,4,17,1
+isin:INE010J01012,Tejas Networks Ltd,540595,done,5,29,0
+isin:INE019C01026,Himadri Speciality Chemical Ltd,500184,done,7,42,0
+isin:INE050A01025,The Bombay Burmah Trading Corporation Ltd,501425,done,5,39,0
+isin:INE064C01022,Trident Ltd,521064,done,7,66,2
+isin:INE070D01027,Jai Corp Ltd,512237,done,4,32,0
+isin:INE075D01018,G M Breweries Ltd,507488,done,6,17,2
+isin:INE076B01028,Siyaram Silk Mills Ltd,503811,done,4,33,0
+isin:INE101D01020,Granules India Ltd,532482,done,9,33,2
+isin:INE123F01029,MMTC Ltd,513377,done,7,41,1
+isin:INE124G01033,Delta Corp Ltd,532848,done,5,27,0
+isin:INE150G01020,Lux Industries Ltd,539542,done,5,23,0
+isin:INE153T01027,BLS International Services Ltd,540073,done,6,26,2
+isin:INE163A01018,NOCIL Ltd,500730,done,7,32,0
+isin:INE170I01016,Hinduja Global Solutions Ltd,532859,done,6,23,0
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,done,10,37,3
+isin:INE186A01019,Gujarat Alkalies & Chemicals Ltd,530001,done,4,28,0
+isin:INE189B01011,Styrenix Performance Materials Ltd,506222,done,6,31,0
+isin:INE191B01025,Welspun Corp Ltd,532144,done,12,51,3
+isin:INE195J01029,PNC Infratech Ltd,539150,done,4,43,0
+isin:INE197D01010,Jindal Poly Films Ltd,500227,done,8,34,0
+isin:INE205C01021,Poly Medicure Ltd,531768,done,7,37,1
+isin:INE208C01025,Aegis Logistics Ltd,500003,done,6,30,0
+isin:INE220G01021,Jindal Stainless Ltd,532508,done,9,44,0
+isin:INE224A01026,Greaves Cotton Ltd,501455,done,7,39,0
+isin:INE233B01017,Blue Dart Express Ltd,526612,done,5,26,0
+isin:INE246B01019,Ramco Systems Ltd,532370,done,4,17,0
+isin:INE265F01028,Entertainment Network (India) Ltd,532700,done,5,37,0
+isin:INE266D01021,Grauer & Weil (India) Ltd,505710,done,4,27,0
+isin:INE285A01027,Elgi Equipments Ltd,522074,done,8,37,0
+isin:INE302A01020,Exide Industries Ltd,500086,done,5,30,0
+isin:INE320J01015,Rites Ltd,541556,done,4,33,0
+isin:INE337A01034,L G Balakrishnan & Bros Ltd,500250,done,7,37,0
 isin:INE342J01019,ZF Commercial Vehicle Control System India Ltd,533023,pending,0,0,0
 isin:INE343B01030,Rajesh Exports Ltd,531500,pending,0,0,0
 isin:INE349A01021,NRB Bearings Ltd,530367,pending,0,0,0

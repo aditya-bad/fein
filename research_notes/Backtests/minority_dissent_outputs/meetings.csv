@@ -156,3 +156,255 @@ isin:INE785C01048,Lanco Infratech Ltd,532778,2017-12-22,AGM,22207,8,ok,8,8,2017-
 isin:INE802G01018,Jet Airways (India) Ltd,532617,2017-09-11,AGM,18868,5,ok,5,5,2017-09-13T11:07:55,,xbrl,ok
 isin:INE802G01018,Jet Airways (India) Ltd,532617,2018-08-09,AGM,24410,10,ok,10,10,2018-08-10T16:06:56,,xbrl,ok
 isin:INE802G01018,Jet Airways (India) Ltd,532617,2019-02-21,EGM,29985,5,ok,5,5,2019-02-24T15:58:25,,xbrl,ok
+isin:INE811D01024,Monotype India Ltd,505343,2018-09-28,AGM,27228,4,ok,4,4,2018-09-29T15:23:20,,xbrl,ok
+isin:INE811D01024,Monotype India Ltd,505343,2019-09-28,AGM,35397,2,ok,2,2,2019-09-30T16:29:05,,xbrl,ok
+isin:INE811D01024,Monotype India Ltd,505343,2017-09-11,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,2017-06-26,Postal Ballot,17648,2,ok,2,2,2017-06-27T11:03:06,,xbrl,ok
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,2017-08-11,Postal Ballot,18306,1,ok,1,1,2017-08-11T17:32:34,,xbrl,ok
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,2017-09-29,AGM,20754,8,ok,8,8,2017-09-30T15:55:21,,xbrl,ok
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,2018-06-18,Postal Ballot,23407,3,ok,3,3,2018-06-21T18:52:32,,xbrl,ok
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,2018-09-29,AGM,28602,8,ok,8,7,2018-10-04T17:54:26,,xbrl,ok
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,2019-02-20,EGM,29984,5,ok,5,5,2019-02-24T14:50:03,,xbrl,ok
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,2019-12-26,AGM,37980,3,ok,3,3,2019-12-30T11:16:36,,xbrl,ok
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,2020-12-25,AGM,43600,3,ok,3,3,2020-12-26T13:45:55,,xbrl,ok
+isin:INE890C01046,Sanwaria Consumer Ltd,519260,2021-02-02,Outcome of Board Meeting,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_unparsed
+isin:INE899L01030,Ujaas Energy Ltd,533644,2017-09-19,AGM,19202,6,ok,6,6,2017-09-21T18:11:08,,xbrl,ok
+isin:INE899L01030,Ujaas Energy Ltd,533644,2018-03-20,Postal Ballot,22811,1,ok,1,1,2018-03-22T18:14:21,,xbrl,ok
+isin:INE899L01030,Ujaas Energy Ltd,533644,2018-09-18,AGM,25686,7,ok,7,1,2018-09-20T19:51:07,,xbrl,ok
+isin:INE899L01030,Ujaas Energy Ltd,533644,2019-08-12,AGM,32230,3,ok,3,3,2019-08-14T12:11:31,,xbrl,ok
+isin:INE899L01030,Ujaas Energy Ltd,533644,2020-12-30,AGM,44178,5,ok,5,0,2021-01-01T17:39:47,,xbrl,ok
+isin:INE934B01028,Mercator Ltd,526235,2018-06-06,Postal Ballot,23318,1,ok,1,1,2018-06-06T17:08:19,,xbrl,ok
+isin:INE934B01028,Mercator Ltd,526235,2018-07-13,Postal Ballot,23601,1,ok,1,1,2018-07-13T17:26:13,,xbrl,ok
+isin:INE934B01028,Mercator Ltd,526235,2018-09-26,AGM,26703,5,ok,5,5,2018-09-28T12:32:13,,xbrl,ok
+isin:INE934B01028,Mercator Ltd,526235,2019-05-30,Postal Ballot,31216,4,ok,4,4,2019-07-15T15:42:41,,xbrl,ok
+isin:INE934B01028,Mercator Ltd,526235,2019-11-10,Postal Ballot,37670,2,ok,2,2,2019-11-12T11:06:39,,xbrl,ok
+isin:INE934B01028,Mercator Ltd,526235,2019-12-31,AGM,38013,4,ok,4,4,2020-01-01T12:27:44,,xbrl,ok
+isin:INE934B01028,Mercator Ltd,526235,2020-01-10,Postal Ballot,38063,1,ok,1,1,2020-01-11T11:26:02,,xbrl,ok
+isin:INE934B01028,Mercator Ltd,526235,2017-09-15,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE934B01028,Mercator Ltd,526235,2019-07-12,Postal Ballot,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded|table_unverified
+isin:INE934B01028,Mercator Ltd,526235,2021-01-05,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:no_vote_table|unparsed
+isin:INE942G01012,Mcleod Russel India Ltd,532654,2017-08-09,AGM,18277,14,ok,14,14,2017-08-11T11:31:59,,xbrl,ok
+isin:INE942G01012,Mcleod Russel India Ltd,532654,2018-08-09,AGM,24459,9,ok,9,9,2018-08-11T11:37:22,,xbrl,ok
+isin:INE942G01012,Mcleod Russel India Ltd,532654,2019-09-09,AGM,33163,12,ok,12,12,2019-09-18T11:32:35,,xbrl,ok
+isin:INE942G01012,Mcleod Russel India Ltd,532654,2020-09-24,Postal Ballot,40588,3,ok,3,3,2020-09-26T15:24:39,,xbrl,ok
+isin:INE942G01012,Mcleod Russel India Ltd,532654,2020-12-30,AGM,43920,6,ok,6,6,2020-12-31T13:41:59,,xbrl,ok
+isin:INE945H01021,V2 Retail Ltd,532867,2017-09-23,Postal Ballot,19344,2,ok,2,2,2017-09-25T10:51:28,,xbrl,ok
+isin:INE945H01021,V2 Retail Ltd,532867,2017-09-29,AGM,20385,7,ok,7,7,2017-09-29T17:17:02,,xbrl,ok
+isin:INE945H01021,V2 Retail Ltd,532867,2017-10-06,EGM,21645,1,ok,1,1,2017-10-06T19:41:59,,xbrl,ok
+isin:INE945H01021,V2 Retail Ltd,532867,2018-01-12,EGM,22378,2,ok,2,2,2018-01-12T18:56:29,,xbrl,ok
+isin:INE945H01021,V2 Retail Ltd,532867,2018-09-29,AGM,27476,3,ok,3,3,2018-10-01T12:49:17,,xbrl,ok
+isin:INE945H01021,V2 Retail Ltd,532867,2019-09-07,AGM,32862,5,ok,5,5,2019-09-08T16:48:16,,xbrl,ok
+isin:INE945H01021,V2 Retail Ltd,532867,2020-09-28,AGM,40850,9,ok,9,9,2020-09-28T17:28:50,,xbrl,ok
+isin:INE946H01037,Vipul Ltd,511726,2017-09-22,AGM,19316,5,ok,5,5,2017-09-24T19:09:15,,xbrl,ok
+isin:INE946H01037,Vipul Ltd,511726,2018-09-29,AGM,27492,5,ok,5,5,2018-10-01T12:53:45,,xbrl,ok
+isin:INE946H01037,Vipul Ltd,511726,2019-03-30,Postal Ballot,30466,1,ok,1,1,2019-03-31T12:32:44,,xbrl,ok
+isin:INE946H01037,Vipul Ltd,511726,2019-09-21,AGM,33542,8,ok,8,8,2019-09-21T20:10:43,,xbrl,ok
+isin:INE946H01037,Vipul Ltd,511726,2020-09-25,AGM,40497,5,ok,5,5,2020-09-25T19:07:02,,xbrl,ok
+isin:INE946H01037,Vipul Ltd,511726,2019-10-19,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:no_vote_table
+isin:INE946H01037,Vipul Ltd,511726,2020-10-13,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE956G01038,Va Tech Wabag Ltd,533269,2018-08-10,AGM,24463,9,ok,9,9,2018-08-11T11:24:43,,xbrl,ok
+isin:INE956G01038,Va Tech Wabag Ltd,533269,2019-08-13,AGM,32276,5,ok,5,5,2019-08-16T16:30:52,,xbrl,ok
+isin:INE956G01038,Va Tech Wabag Ltd,533269,2020-09-23,AGM,40272,7,ok,7,7,2020-09-24T12:14:22,,xbrl,ok
+isin:INE956G01038,Va Tech Wabag Ltd,533269,2017-07-27,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE965H01011,Siti Networks Ltd,532795,2018-09-25,AGM,26371,5,ok,5,5,2018-09-27T14:15:18,,xbrl,ok
+isin:INE965H01011,Siti Networks Ltd,532795,2019-09-28,AGM,35510,6,ok,6,6,2019-09-30T17:41:02,,xbrl,ok
+isin:INE965H01011,Siti Networks Ltd,532795,2020-09-29,AGM,41380,6,ok,6,6,2020-09-30T18:08:50,,xbrl,ok
+isin:INE965H01011,Siti Networks Ltd,532795,2017-09-27,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:no_vote_table
+isin:INE010J01012,Tejas Networks Ltd,540595,2017-09-27,AGM,20408,11,ok,11,11,2017-09-29T17:34:34,,xbrl,ok
+isin:INE010J01012,Tejas Networks Ltd,540595,2018-07-24,AGM,23804,6,ok,6,0,2018-07-26T16:22:55,,xbrl,ok
+isin:INE010J01012,Tejas Networks Ltd,540595,2019-07-25,AGM,31483,8,ok,8,8,2019-07-27T12:03:42,,xbrl,ok
+isin:INE010J01012,Tejas Networks Ltd,540595,2020-01-03,Postal Ballot,38038,1,ok,1,1,2020-01-06T11:24:22,,xbrl,ok
+isin:INE010J01012,Tejas Networks Ltd,540595,2020-07-28,AGM,38896,3,ok,3,3,2020-07-29T18:38:16,,xbrl,ok
+isin:INE019C01026,Himadri Speciality Chemical Ltd,500184,2017-09-22,AGM,19454,8,ok,8,8,2017-09-25T12:37:29,,xbrl,ok
+isin:INE019C01026,Himadri Speciality Chemical Ltd,500184,2017-12-09,Postal Ballot,22097,1,ok,1,1,2017-12-09T14:16:18,,xbrl,ok
+isin:INE019C01026,Himadri Speciality Chemical Ltd,500184,2018-09-04,AGM,25145,9,ok,9,9,2018-09-05T18:37:22,,xbrl,ok
+isin:INE019C01026,Himadri Speciality Chemical Ltd,500184,2019-02-01,Postal Ballot,29888,2,ok,2,2,2019-02-02T12:03:38,,xbrl,ok
+isin:INE019C01026,Himadri Speciality Chemical Ltd,500184,2019-02-13,Court Convened,29946,1,ok,1,1,2019-02-15T14:53:56,,xbrl,ok
+isin:INE019C01026,Himadri Speciality Chemical Ltd,500184,2019-09-25,AGM,34100,14,ok,14,14,2019-09-26T16:23:09,,xbrl,ok
+isin:INE019C01026,Himadri Speciality Chemical Ltd,500184,2020-12-11,AGM,43185,7,ok,7,7,2020-12-14T10:15:24,,xbrl,ok
+isin:INE050A01025,The Bombay Burmah Trading Corporation Ltd,501425,2017-08-03,AGM,18147,8,ok,8,8,2017-08-04T18:53:31,,xbrl,ok
+isin:INE050A01025,The Bombay Burmah Trading Corporation Ltd,501425,2018-08-08,AGM,24914,10,ok,10,10,2018-08-28T12:23:09,,xbrl,ok
+isin:INE050A01025,The Bombay Burmah Trading Corporation Ltd,501425,2019-08-12,AGM,32274,11,ok,11,11,2019-08-16T16:27:37,,xbrl,ok
+isin:INE050A01025,The Bombay Burmah Trading Corporation Ltd,501425,2020-04-20,Postal Ballot,38513,1,ok,1,1,2020-04-22T07:52:50,,xbrl,ok
+isin:INE050A01025,The Bombay Burmah Trading Corporation Ltd,501425,2020-07-24,AGM,38865,9,ok,9,9,2020-07-27T10:57:10,,xbrl,ok
+isin:INE064C01022,Trident Ltd,521064,2017-09-23,AGM,19405,12,ok,12,12,2017-09-25T12:13:28,,xbrl,ok
+isin:INE064C01022,Trident Ltd,521064,2018-09-14,AGM,25409,13,ok,13,13,2018-09-14T18:17:48,,xbrl,ok
+isin:INE064C01022,Trident Ltd,521064,2019-09-30,AGM,35670,21,ok,21,21,2019-10-01T12:08:48,,xbrl,ok
+isin:INE064C01022,Trident Ltd,521064,2020-07-09,AGM,38719,19,ok,19,19,2020-07-10T18:05:20,,xbrl,ok
+isin:INE064C01022,Trident Ltd,521064,2020-09-30,Postal Ballot,41516,1,ok,1,1,2020-09-30T20:32:32,,xbrl,ok
+isin:INE064C01022,Trident Ltd,521064,2020-02-20,Outcome of Board Meeting,,0,no_xbrl_gap,0,0,,,none,unknown:no_vote_table
+isin:INE064C01022,Trident Ltd,521064,2020-05-16,Outcome of Board Meeting,,0,no_xbrl_gap,0,0,,,none,unknown:no_vote_table
+isin:INE070D01027,Jai Corp Ltd,512237,2017-09-12,AGM,18895,7,ok,7,7,2017-09-13T16:54:38,,xbrl,ok
+isin:INE070D01027,Jai Corp Ltd,512237,2018-09-25,AGM,26498,7,ok,7,7,2018-09-27T14:57:31,,xbrl,ok
+isin:INE070D01027,Jai Corp Ltd,512237,2019-09-30,AGM,35893,10,ok,10,10,2019-10-01T14:16:26,,xbrl,ok
+isin:INE070D01027,Jai Corp Ltd,512237,2020-12-28,AGM,43719,8,ok,8,8,2020-12-29T18:32:27,,xbrl,ok
+isin:INE075D01018,G M Breweries Ltd,507488,2019-05-14,AGM,30783,6,ok,6,6,2019-05-16T17:59:46,,xbrl,ok
+isin:INE075D01018,G M Breweries Ltd,507488,2020-08-06,AGM,39029,5,ok,5,5,2020-08-07T11:52:55,,xbrl,ok
+isin:INE075D01018,G M Breweries Ltd,507488,2017-05-19,AGM,,0,no_xbrl_gap,0,0,,4162cbc8-dc17-44b5-ab60-3957068c1632.pdf,pdf,ok
+isin:INE075D01018,G M Breweries Ltd,507488,2017-06-09,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:no_vote_table
+isin:INE075D01018,G M Breweries Ltd,507488,2018-05-11,AGM,,0,no_xbrl_gap,0,0,,b8eb2c7d-d2e8-40e9-b79a-e59742295ae3.pdf,pdf,ok
+isin:INE075D01018,G M Breweries Ltd,507488,2020-09-03,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:no_vote_table
+isin:INE076B01028,Siyaram Silk Mills Ltd,503811,2017-09-09,AGM,18845,14,ok,14,14,2017-09-11T19:46:01,,xbrl,ok
+isin:INE076B01028,Siyaram Silk Mills Ltd,503811,2018-08-14,AGM,24715,4,ok,4,4,2018-08-17T11:42:05,,xbrl,ok
+isin:INE076B01028,Siyaram Silk Mills Ltd,503811,2019-07-25,AGM,31471,7,ok,7,7,2019-07-31T13:17:07,,xbrl,ok
+isin:INE076B01028,Siyaram Silk Mills Ltd,503811,2020-09-05,AGM,39657,8,ok,8,8,2020-09-07T10:22:20,,xbrl,ok
+isin:INE101D01020,Granules India Ltd,532482,2017-06-12,EGM,17655,1,ok,1,1,2017-06-27T18:32:21,,xbrl,ok
+isin:INE101D01020,Granules India Ltd,532482,2017-09-28,AGM,20396,11,ok,11,11,2017-09-29T17:36:42,,xbrl,ok
+isin:INE101D01020,Granules India Ltd,532482,2018-09-06,AGM,25203,3,ok,3,3,2018-09-08T14:32:09,,xbrl,ok
+isin:INE101D01020,Granules India Ltd,532482,2019-08-29,AGM,32654,12,ok,12,12,2019-09-27T17:10:43,,xbrl,ok
+isin:INE101D01020,Granules India Ltd,532482,2019-10-10,Postal Ballot,37523,1,ok,1,1,2019-10-11T13:57:27,,xbrl,ok
+isin:INE101D01020,Granules India Ltd,532482,2020-03-09,Postal Ballot,38330,1,ok,1,1,2020-03-11T09:29:18,,xbrl,ok
+isin:INE101D01020,Granules India Ltd,532482,2020-08-13,AGM,39200,4,ok,4,4,2020-08-14T16:59:59,,xbrl,ok
+isin:INE101D01020,Granules India Ltd,532482,2017-06-27,EGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE101D01020,Granules India Ltd,532482,2019-09-20,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_unparsed
+isin:INE123F01029,MMTC Ltd,513377,2017-09-26,AGM,21748,10,ok,10,10,2017-11-02T17:30:17,,xbrl,ok
+isin:INE123F01029,MMTC Ltd,513377,2018-04-25,Postal Ballot,23088,3,ok,3,3,2018-05-02T12:42:19,,xbrl,ok
+isin:INE123F01029,MMTC Ltd,513377,2018-08-24,Postal Ballot,24841,1,ok,1,1,2018-08-24T17:22:17,,xbrl,ok
+isin:INE123F01029,MMTC Ltd,513377,2018-09-28,AGM,26992,9,ok,9,9,2018-09-28T18:29:09,,xbrl,ok
+isin:INE123F01029,MMTC Ltd,513377,2019-09-30,AGM,36501,8,ok,8,8,2019-10-01T18:47:39,,xbrl,ok
+isin:INE123F01029,MMTC Ltd,513377,2020-12-24,AGM,43796,10,ok,10,10,2020-12-30T13:43:33,,xbrl,ok
+isin:INE123F01029,MMTC Ltd,513377,2017-10-13,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE124G01033,Delta Corp Ltd,532848,2017-04-18,EGM,17378,1,ok,1,1,2017-04-20T10:07:28,,xbrl,ok
+isin:INE124G01033,Delta Corp Ltd,532848,2017-09-22,AGM,19420,6,ok,6,6,2017-09-24T17:14:24,,xbrl,ok
+isin:INE124G01033,Delta Corp Ltd,532848,2018-08-30,AGM,25045,6,ok,6,6,2018-09-01T18:31:14,,xbrl,ok
+isin:INE124G01033,Delta Corp Ltd,532848,2019-07-24,AGM,31419,10,ok,10,10,2019-07-26T11:02:45,,xbrl,ok
+isin:INE124G01033,Delta Corp Ltd,532848,2020-08-17,AGM,39275,4,ok,4,4,2020-08-19T09:18:19,,xbrl,ok
+isin:INE150G01020,Lux Industries Ltd,539542,2017-09-21,AGM,19604,5,ok,5,5,2017-09-26T11:26:23,,xbrl,ok
+isin:INE150G01020,Lux Industries Ltd,539542,2018-09-27,AGM,26919,7,ok,7,7,2018-09-28T17:16:36,,xbrl,ok
+isin:INE150G01020,Lux Industries Ltd,539542,2019-09-05,AGM,32967,7,ok,7,7,2019-09-12T12:19:01,,xbrl,ok
+isin:INE150G01020,Lux Industries Ltd,539542,2020-09-24,AGM,40498,3,ok,3,3,2020-09-25T19:08:23,,xbrl,ok
+isin:INE150G01020,Lux Industries Ltd,539542,2020-11-27,Court Convened,43053,1,ok,1,1,2020-11-30T12:55:10,,xbrl,ok
+isin:INE153T01027,BLS International Services Ltd,540073,2018-09-19,AGM,26388,5,ok,5,0,2018-09-27T17:13:54,,xbrl,ok
+isin:INE153T01027,BLS International Services Ltd,540073,2019-09-26,AGM,35941,9,ok,9,0,2019-10-07T14:36:21,,xbrl,ok
+isin:INE153T01027,BLS International Services Ltd,540073,2020-06-25,Postal Ballot,38650,4,ok,4,4,2020-06-26T18:27:24,,xbrl,ok
+isin:INE153T01027,BLS International Services Ltd,540073,2020-09-21,AGM,40224,8,ok,8,8,2020-09-23T13:42:57,,xbrl,ok
+isin:INE153T01027,BLS International Services Ltd,540073,2017-04-01,EGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE153T01027,BLS International Services Ltd,540073,2017-09-21,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text|unparsed
+isin:INE163A01018,NOCIL Ltd,500730,2017-07-27,AGM,17989,7,ok,7,4,2017-07-29T11:53:47,,xbrl,ok
+isin:INE163A01018,NOCIL Ltd,500730,2018-07-25,AGM,23807,6,ok,6,6,2018-07-26T17:19:39,,xbrl,ok
+isin:INE163A01018,NOCIL Ltd,500730,2019-03-13,Postal Ballot,30093,5,ok,5,5,2019-03-14T11:12:02,,xbrl,ok
+isin:INE163A01018,NOCIL Ltd,500730,2019-07-30,AGM,31637,8,ok,8,8,2019-08-07T14:16:40,,xbrl,ok
+isin:INE163A01018,NOCIL Ltd,500730,2020-07-08,Postal Ballot,38733,1,ok,1,1,2020-07-11T15:49:17,,xbrl,ok
+isin:INE163A01018,NOCIL Ltd,500730,2020-08-28,AGM,39496,4,ok,4,4,2020-08-29T18:36:25,,xbrl,ok
+isin:INE163A01018,NOCIL Ltd,500730,2020-09-15,Court Convened,39978,1,ok,1,1,2020-09-18T10:35:29,,xbrl,ok
+isin:INE170I01016,Hinduja Global Solutions Ltd,532859,2017-07-11,Postal Ballot,17775,2,ok,2,2,2017-08-14T14:16:08,,xbrl,ok
+isin:INE170I01016,Hinduja Global Solutions Ltd,532859,2017-09-28,AGM,20233,4,ok,4,4,2017-09-29T12:58:06,,xbrl,ok
+isin:INE170I01016,Hinduja Global Solutions Ltd,532859,2018-06-08,Postal Ballot,23328,1,ok,1,1,2018-06-08T16:52:56,,xbrl,ok
+isin:INE170I01016,Hinduja Global Solutions Ltd,532859,2018-09-29,AGM,27852,4,ok,4,4,2018-10-01T15:33:06,,xbrl,ok
+isin:INE170I01016,Hinduja Global Solutions Ltd,532859,2019-09-28,AGM,35233,5,ok,5,5,2019-09-30T14:25:39,,xbrl,ok
+isin:INE170I01016,Hinduja Global Solutions Ltd,532859,2020-09-30,AGM,42303,7,ok,7,7,2020-10-03T13:20:13,,xbrl,ok
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2017-09-28,AGM,21811,6,ok,6,6,2017-10-16T15:16:00,,xbrl,ok
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2017-09-28,Postal Ballot,21813,1,ok,1,1,2017-10-16T15:18:28,,xbrl,ok
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2018-09-28,AGM,29210,12,ok,12,12,2018-10-11T11:19:04,,xbrl,ok
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2019-03-29,Postal Ballot,30548,1,ok,1,1,2019-04-03T09:16:37,,xbrl,ok
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2019-09-30,AGM,37461,7,ok,7,7,2019-10-08T14:35:18,,xbrl,ok
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2019-12-27,AGM,37987,1,ok,1,1,2019-12-30T11:52:16,,xbrl,ok
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2020-12-30,AGM,44038,9,ok,9,9,2020-12-31T20:08:46,,xbrl,ok
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2017-04-10,EGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2017-10-16,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE175A01038,Jain Irrigation Systems Ltd,500219,2018-10-11,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE186A01019,Gujarat Alkalies & Chemicals Ltd,530001,2017-09-16,AGM,19036,7,ok,7,7,2017-09-17T13:40:57,,xbrl,ok
+isin:INE186A01019,Gujarat Alkalies & Chemicals Ltd,530001,2018-09-28,AGM,27192,6,ok,6,6,2018-09-29T14:43:22,,xbrl,ok
+isin:INE186A01019,Gujarat Alkalies & Chemicals Ltd,530001,2019-09-27,AGM,35252,7,ok,7,7,2019-09-30T14:30:56,,xbrl,ok
+isin:INE186A01019,Gujarat Alkalies & Chemicals Ltd,530001,2020-09-25,AGM,40530,8,ok,8,8,2020-09-26T11:56:11,,xbrl,ok
+isin:INE189B01011,Styrenix Performance Materials Ltd,506222,2017-08-10,AGM,18349,7,ok,7,7,2017-08-12T15:42:51,,xbrl,ok
+isin:INE189B01011,Styrenix Performance Materials Ltd,506222,2017-10-30,Postal Ballot,21907,3,ok,3,3,2017-10-30T19:25:12,,xbrl,ok
+isin:INE189B01011,Styrenix Performance Materials Ltd,506222,2018-08-09,AGM,24599,4,ok,4,4,2018-08-13T18:36:05,,xbrl,ok
+isin:INE189B01011,Styrenix Performance Materials Ltd,506222,2019-08-08,AGM,32041,11,ok,11,11,2019-08-10T11:45:09,,xbrl,ok
+isin:INE189B01011,Styrenix Performance Materials Ltd,506222,2019-09-29,Postal Ballot,36607,1,ok,1,1,2019-10-03T12:50:28,,xbrl,ok
+isin:INE189B01011,Styrenix Performance Materials Ltd,506222,2020-08-27,AGM,39451,5,ok,5,5,2020-08-28T16:50:41,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2017-09-20,AGM,19189,9,ok,9,9,2017-09-21T15:45:24,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2018-08-14,AGM,24684,11,ok,11,11,2018-08-16T10:59:40,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2019-03-07,Court Convened,30057,1,ok,1,1,2019-03-08T18:32:34,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2019-03-19,EGM,30182,5,ok,5,5,2019-03-20T18:28:03,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2019-06-22,Postal Ballot,31026,1,ok,1,1,2019-06-25T11:10:11,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2019-08-12,AGM,32211,9,ok,9,9,2019-08-14T11:02:22,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2020-03-18,Postal Ballot,38392,5,ok,5,5,2020-03-20T11:05:54,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2020-08-31,AGM,39564,8,ok,8,8,2020-09-02T10:10:24,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2020-09-28,EGM,41192,2,ok,2,2,2020-09-30T13:25:00,,xbrl,ok
+isin:INE191B01025,Welspun Corp Ltd,532144,2017-04-07,EGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE191B01025,Welspun Corp Ltd,532144,2017-10-12,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:scanned_no_text
+isin:INE191B01025,Welspun Corp Ltd,532144,2018-09-07,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE195J01029,PNC Infratech Ltd,539150,2017-09-29,AGM,20691,11,ok,11,11,2017-09-30T14:55:30,,xbrl,ok
+isin:INE195J01029,PNC Infratech Ltd,539150,2018-09-29,AGM,27996,12,ok,12,12,2018-10-01T16:10:43,,xbrl,ok
+isin:INE195J01029,PNC Infratech Ltd,539150,2019-09-30,AGM,36976,15,ok,15,15,2019-10-03T14:21:11,,xbrl,ok
+isin:INE195J01029,PNC Infratech Ltd,539150,2020-09-30,AGM,42289,5,ok,5,5,2020-10-03T13:06:33,,xbrl,ok
+isin:INE197D01010,Jindal Poly Films Ltd,500227,2017-08-19,AGM,18468,7,ok,7,7,2017-08-22T11:38:14,,xbrl,ok
+isin:INE197D01010,Jindal Poly Films Ltd,500227,2017-11-07,Postal Ballot,21960,5,ok,5,5,2017-11-08T16:17:43,,xbrl,ok
+isin:INE197D01010,Jindal Poly Films Ltd,500227,2018-09-29,AGM,28097,8,ok,8,8,2018-10-01T16:18:18,,xbrl,ok
+isin:INE197D01010,Jindal Poly Films Ltd,500227,2019-06-21,Court Convened,31016,1,ok,1,1,2019-06-22T13:54:52,,xbrl,ok
+isin:INE197D01010,Jindal Poly Films Ltd,500227,2019-09-18,Postal Ballot,33373,2,ok,2,2,2019-09-20T17:13:47,,xbrl,ok
+isin:INE197D01010,Jindal Poly Films Ltd,500227,2019-09-25,AGM,34138,5,ok,5,5,2019-09-26T18:39:52,,xbrl,ok
+isin:INE197D01010,Jindal Poly Films Ltd,500227,2020-09-30,AGM,42169,5,ok,5,5,2020-10-03T11:23:49,,xbrl,ok
+isin:INE197D01010,Jindal Poly Films Ltd,500227,2021-03-17,Postal Ballot,44787,1,ok,1,1,2021-03-19T12:45:22,,xbrl,ok
+isin:INE205C01021,Poly Medicure Ltd,531768,2017-09-28,AGM,21821,6,ok,6,6,2017-10-16T17:33:20,,xbrl,ok
+isin:INE205C01021,Poly Medicure Ltd,531768,2018-09-26,AGM,26917,7,ok,7,7,2018-09-28T17:11:38,,xbrl,ok
+isin:INE205C01021,Poly Medicure Ltd,531768,2019-03-30,Postal Ballot,30523,3,ok,3,3,2019-04-01T18:38:01,,xbrl,ok
+isin:INE205C01021,Poly Medicure Ltd,531768,2019-09-23,AGM,33880,13,ok,13,13,2019-09-25T17:27:49,,xbrl,ok
+isin:INE205C01021,Poly Medicure Ltd,531768,2020-09-29,AGM,41585,7,ok,7,7,2020-10-01T09:20:00,,xbrl,ok
+isin:INE205C01021,Poly Medicure Ltd,531768,2021-01-14,Postal Ballot,44437,1,ok,1,1,2021-01-14T18:32:42,,xbrl,ok
+isin:INE205C01021,Poly Medicure Ltd,531768,2017-10-16,AGM,,0,no_xbrl_gap,0,0,,,none,unknown:not_downloaded
+isin:INE208C01025,Aegis Logistics Ltd,500003,2017-08-10,AGM,18472,6,ok,6,6,2017-08-22T11:59:36,,xbrl,ok
+isin:INE208C01025,Aegis Logistics Ltd,500003,2018-08-09,AGM,24450,9,ok,9,9,2018-08-11T11:14:38,,xbrl,ok
+isin:INE208C01025,Aegis Logistics Ltd,500003,2019-01-10,Postal Ballot,29798,1,ok,1,1,2019-01-10T18:12:15,,xbrl,ok
+isin:INE208C01025,Aegis Logistics Ltd,500003,2019-05-08,Postal Ballot,30741,6,ok,6,6,2019-05-14T12:33:09,,xbrl,ok
+isin:INE208C01025,Aegis Logistics Ltd,500003,2019-07-30,AGM,31630,4,ok,4,4,2019-08-01T09:42:50,,xbrl,ok
+isin:INE208C01025,Aegis Logistics Ltd,500003,2020-09-22,AGM,40288,4,ok,4,4,2020-10-05T19:08:05,,xbrl,ok
+isin:INE220G01021,Jindal Stainless Ltd,532508,2017-05-23,EGM,17515,1,ok,1,1,2017-05-26T10:37:42,,xbrl,ok
+isin:INE220G01021,Jindal Stainless Ltd,532508,2017-09-26,AGM,19994,7,ok,7,7,2017-09-28T12:54:31,,xbrl,ok
+isin:INE220G01021,Jindal Stainless Ltd,532508,2018-03-03,EGM,22661,4,ok,4,4,2018-03-05T14:13:56,,xbrl,ok
+isin:INE220G01021,Jindal Stainless Ltd,532508,2018-09-27,AGM,27107,9,ok,9,9,2018-09-29T13:04:30,,xbrl,ok
+isin:INE220G01021,Jindal Stainless Ltd,532508,2019-01-11,EGM,29807,5,ok,5,5,2019-01-12T16:22:56,,xbrl,ok
+isin:INE220G01021,Jindal Stainless Ltd,532508,2019-09-04,AGM,32791,9,ok,9,9,2019-09-06T10:59:48,,xbrl,ok
+isin:INE220G01021,Jindal Stainless Ltd,532508,2020-08-21,AGM,39373,6,ok,6,6,2020-08-24T09:33:45,,xbrl,ok
+isin:INE220G01021,Jindal Stainless Ltd,532508,2020-09-17,EGM,40003,2,ok,2,2,2020-09-18T17:58:44,,xbrl,ok
+isin:INE220G01021,Jindal Stainless Ltd,532508,2020-12-24,EGM,43549,1,ok,1,1,2020-12-25T12:50:32,,xbrl,ok
+isin:INE224A01026,Greaves Cotton Ltd,501455,2017-08-03,AGM,18142,10,ok,10,10,2017-08-05T10:10:24,,xbrl,ok
+isin:INE224A01026,Greaves Cotton Ltd,501455,2018-08-13,AGM,24628,7,ok,7,7,2018-08-14T16:44:16,,xbrl,ok
+isin:INE224A01026,Greaves Cotton Ltd,501455,2019-06-23,Postal Ballot,31032,1,ok,1,1,2019-06-25T18:41:35,,xbrl,ok
+isin:INE224A01026,Greaves Cotton Ltd,501455,2019-08-08,AGM,32047,7,ok,7,7,2019-08-10T09:29:51,,xbrl,ok
+isin:INE224A01026,Greaves Cotton Ltd,501455,2019-12-01,Postal Ballot,37785,4,ok,4,4,2019-12-02T20:05:11,,xbrl,ok
+isin:INE224A01026,Greaves Cotton Ltd,501455,2020-07-11,Postal Ballot,38738,2,ok,2,2,2020-07-13T16:47:51,,xbrl,ok
+isin:INE224A01026,Greaves Cotton Ltd,501455,2020-08-13,AGM,39229,8,ok,8,8,2020-08-17T12:12:24,,xbrl,ok
+isin:INE233B01017,Blue Dart Express Ltd,526612,2017-07-27,AGM,17971,5,ok,5,5,2017-07-28T16:04:09,,xbrl,ok
+isin:INE233B01017,Blue Dart Express Ltd,526612,2018-07-31,AGM,24032,8,ok,8,8,2018-08-01T17:54:19,,xbrl,ok
+isin:INE233B01017,Blue Dart Express Ltd,526612,2019-03-23,Postal Ballot,30219,1,ok,1,1,2019-03-23T16:34:00,,xbrl,ok
+isin:INE233B01017,Blue Dart Express Ltd,526612,2019-07-31,AGM,31680,7,ok,7,7,2019-08-01T17:07:54,,xbrl,ok
+isin:INE233B01017,Blue Dart Express Ltd,526612,2020-07-31,AGM,38970,5,ok,5,5,2020-08-01T20:19:29,,xbrl,ok
+isin:INE246B01019,Ramco Systems Ltd,532370,2017-08-04,AGM,18196,5,ok,5,5,2017-08-06T15:26:16,,xbrl,ok
+isin:INE246B01019,Ramco Systems Ltd,532370,2018-08-03,AGM,24145,5,ok,5,5,2018-08-04T13:16:43,,xbrl,ok
+isin:INE246B01019,Ramco Systems Ltd,532370,2019-08-08,AGM,32055,5,ok,5,5,2019-08-10T12:09:57,,xbrl,ok
+isin:INE246B01019,Ramco Systems Ltd,532370,2020-09-07,AGM,39669,2,ok,2,2,2020-09-08T10:19:12,,xbrl,ok
+isin:INE265F01028,Entertainment Network (India) Ltd,532700,2017-08-30,AGM,18631,7,ok,7,7,2017-09-01T10:31:05,,xbrl,ok
+isin:INE265F01028,Entertainment Network (India) Ltd,532700,2018-09-26,AGM,26670,10,ok,10,10,2018-09-27T18:16:38,,xbrl,ok
+isin:INE265F01028,Entertainment Network (India) Ltd,532700,2019-08-05,AGM,31841,11,ok,11,11,2019-08-06T15:36:35,,xbrl,ok
+isin:INE265F01028,Entertainment Network (India) Ltd,532700,2020-09-23,AGM,40357,8,ok,8,8,2020-09-25T09:20:43,,xbrl,ok
+isin:INE265F01028,Entertainment Network (India) Ltd,532700,2020-12-10,Postal Ballot,43174,1,ok,1,1,2020-12-11T16:04:32,,xbrl,ok
+isin:INE266D01021,Grauer & Weil (India) Ltd,505710,2017-09-25,AGM,19876,7,ok,7,7,2017-09-27T16:35:54,,xbrl,ok
+isin:INE266D01021,Grauer & Weil (India) Ltd,505710,2018-08-30,AGM,25043,6,ok,6,6,2018-09-01T18:51:48,,xbrl,ok
+isin:INE266D01021,Grauer & Weil (India) Ltd,505710,2019-09-05,AGM,32817,8,ok,8,8,2019-09-07T11:38:33,,xbrl,ok
+isin:INE266D01021,Grauer & Weil (India) Ltd,505710,2020-09-29,AGM,42713,6,ok,6,6,2020-10-20T12:56:02,,xbrl,ok
+isin:INE285A01027,Elgi Equipments Ltd,522074,2017-07-28,AGM,18046,6,ok,6,6,2017-07-31T10:40:55,,xbrl,ok
+isin:INE285A01027,Elgi Equipments Ltd,522074,2018-08-10,AGM,24503,6,ok,6,6,2018-08-13T08:44:51,,xbrl,ok
+isin:INE285A01027,Elgi Equipments Ltd,522074,2019-08-02,AGM,31802,10,ok,10,10,2019-08-05T12:34:03,,xbrl,ok
+isin:INE285A01027,Elgi Equipments Ltd,522074,2020-01-31,Postal Ballot,38152,3,ok,3,3,2020-02-03T15:00:11,,xbrl,ok
+isin:INE285A01027,Elgi Equipments Ltd,522074,2020-08-14,AGM,39235,7,ok,7,7,2020-08-17T12:30:35,,xbrl,ok
+isin:INE285A01027,Elgi Equipments Ltd,522074,2020-09-18,Postal Ballot,40051,4,ok,4,4,2020-09-19T15:34:27,,xbrl,ok
+isin:INE285A01027,Elgi Equipments Ltd,522074,2021-03-18,Postal Ballot,44796,1,ok,1,1,2021-03-19T17:35:02,,xbrl,ok
+isin:INE285A01027,Elgi Equipments Ltd,522074,2017-07-28,AGM,18019,6,superseded,6,6,2017-07-29T16:43:22,,xbrl,ok
+isin:INE302A01020,Exide Industries Ltd,500086,2017-07-27,AGM,17987,6,ok,6,6,2017-07-29T11:17:45,,xbrl,ok
+isin:INE302A01020,Exide Industries Ltd,500086,2018-08-02,AGM,24105,7,ok,7,7,2018-08-03T17:53:28,,xbrl,ok
+isin:INE302A01020,Exide Industries Ltd,500086,2019-08-03,AGM,31801,11,ok,11,11,2019-08-05T12:30:28,,xbrl,ok
+isin:INE302A01020,Exide Industries Ltd,500086,2020-03-25,Postal Ballot,38442,2,ok,2,2,2020-03-27T08:29:14,,xbrl,ok
+isin:INE302A01020,Exide Industries Ltd,500086,2020-09-15,AGM,39942,4,ok,4,4,2020-09-16T20:05:54,,xbrl,ok
+isin:INE320J01015,Rites Ltd,541556,2018-09-19,AGM,25693,11,ok,11,11,2018-09-20T20:08:02,,xbrl,ok
+isin:INE320J01015,Rites Ltd,541556,2019-07-30,AGM,31633,8,ok,8,8,2019-08-01T10:25:55,,xbrl,ok
+isin:INE320J01015,Rites Ltd,541556,2020-08-28,AGM,39471,8,ok,8,8,2020-09-12T14:34:06,,xbrl,ok
+isin:INE320J01015,Rites Ltd,541556,2020-09-11,AGM,,0,no_xbrl_gap,0,0,,f3d9c491-0b04-403a-9479-c390ab2dd478.pdf,pdf,ok
+isin:INE337A01034,L G Balakrishnan & Bros Ltd,500250,2017-07-27,AGM,17974,9,ok,9,9,2017-07-28T17:03:10,,xbrl,ok
+isin:INE337A01034,L G Balakrishnan & Bros Ltd,500250,2018-02-26,Court Convened,22627,1,ok,1,1,2018-02-28T12:52:01,,xbrl,ok
+isin:INE337A01034,L G Balakrishnan & Bros Ltd,500250,2018-06-09,Postal Ballot,23339,1,ok,1,1,2018-06-11T12:06:14,,xbrl,ok
+isin:INE337A01034,L G Balakrishnan & Bros Ltd,500250,2018-08-30,AGM,25017,7,ok,7,7,2018-09-01T16:32:05,,xbrl,ok
+isin:INE337A01034,L G Balakrishnan & Bros Ltd,500250,2018-10-23,Postal Ballot,29332,3,ok,3,3,2018-10-24T11:04:05,,xbrl,ok
+isin:INE337A01034,L G Balakrishnan & Bros Ltd,500250,2019-07-18,AGM,31327,11,ok,11,11,2019-07-22T15:57:11,,xbrl,ok
+isin:INE337A01034,L G Balakrishnan & Bros Ltd,500250,2020-08-20,AGM,39323,5,ok,5,5,2020-08-21T15:48:22,,xbrl,ok
