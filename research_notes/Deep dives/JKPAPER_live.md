@@ -362,3 +362,7 @@ projection missed FY26 by 18%. FY28 ≥ 550 = our normalised year arriving on ti
   source). Globally, Moody's downgraded **Sappi** (28-Nov-2026, TimesLive) on mounting debt. Read: sector stress at the cycle low is spreading to
   weaker balance sheets; consistent with our normalised (not trailing) view and with the S3/ICR watch on JKPAPER. Action: read the ORIENTPPR
   rationale when NSE serves it (Pi or retry); if it cites realisations/imports, it bears on the JKPAPER Q3 FY27 ≥ ₹90 cr call (P 0.55).
+- **Consensus (filled 05-Dec-2026; the dive's run errored):** `consensus.py JKPAPER.NS` → prev close ₹355.55, trailing P/E 18.3, **forward P/E 6.0
+  from 2 analysts (next FY)** → implied forward EPS ≈ ₹59, about 2x our normalised ₹30 and 3x TTM. Single source (Yahoo), thin coverage: L47 says
+  thin-coverage consensus tends to be optimistic — this is the season test case. If consensus is right, the FY28 ≥ ₹550 cr call (P 0.35) is too
+  low; if L47 is right, it is fine. No call edited (frozen); logged for scoring.
