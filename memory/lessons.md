@@ -583,3 +583,14 @@ meeting that declared "no further capital"). Australia promises were 0/5 kept. *
 votes, write down what it enables and add a dated call "used within 12 months?"; (2) weather/seasonal franchises get the cyclicals treatment —
 normal-season EPS, three EPS views (L44), seasonal-average net cash (L45); (3) a high-ROIC, ~5%-growth core is worth ~12–15x at our CoE: when the
 card's EV clears only at market exit P/Es (exit-gap warning), say plainly that the case is a multiple bet. Honest limit: one company, one vote.
+
+## L73 (2026-12-05) — The card is not closed; its yes just isn't an edge on generic inputs (13/13 zeros = our inputs)
+Pre-registered test (`research_notes/Backtests/card_strictness_test.md`; prereg b77ea7f before any outcome): card v1.5 run as coded
+on per-firm mechanical worksheets for the L48 India non-fin panel (205 rows, FY2016/FY2018). Yes-rate **10.7%** [6.3, 15.2], sensitivity
+to later ≥3x **8.7%**, ≥3x rate yes 17% vs no 22% → **lift 0.79** [0, 1.62], mean 5-yr 2.10x vs 2.25x, AUC of EV÷hurdle 0.49 →
+rule 4 "selective, not shown to discriminate", **no patch**. Only the EV gate ever binds (Kelly never disagrees). All 13 live zeros:
+EV gate only, every base-case IRR below the 12.5% CoE, price falls of 9% (SHK) to 70% (INDIACEM) needed; 13/13 zeros has ~23% odds
+at the historical yes-rate. Optimist growth raises yeses (16%) but not hit rate. Blind spot: 40% of rejected later-3x names crashed the
+worksheet (low trailing ROIC → year-5 equity ≤ 0 → log error) and tripled at 26%. **Rules:** read size 0 as "our inputs say not cheap";
+don't loosen the gate — edge has to come from inputs that differ from generic, and only stage-7 scoring of live calls can show it;
+value turnaround/trough names from normalised earnings (L68); fix the mult5 ≤ 0 crash (should be a "no").

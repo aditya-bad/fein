@@ -11,6 +11,7 @@ Last updated: 2026-11-24
 - **25-Nov-2026: user deferred the Pi setup** ("will take a bit more time"); proceed with non-Pi work; remind before late-Jan 2027 results season.
 
 ## In flight (05-Dec-2026)
+- Card strictness test DONE (L73): card not closed (10.7% historical yes-rate on generic inputs) but its yes had no lift (0.79) → no patch; card stays frozen to the season. Follow-ups: (a) worksheet robustness — a scenario with 5-yr multiple ≤ 0 should give EV/"no", not a `math domain error` (fix after season with tests; no stored card is affected); (b) stage 7: watch the near-the-line cards (SHK −9%, HARSHA −14%, SYMPHONY −18% price to open) — the live calls are the only test of whether our inputs beat generic ones; (c) turnaround/trough names need a normalised-earnings start (L68) or the card cannot value them.
 - Live dive #13 SYMPHONY DONE (cloud-only; Pi down, no agy job). Card size 0 (EV 1.53x vs 1.76x; 13/13 size 0); P(3x) 9% (card 10%) vs 21.3%; 6 dated calls + 3 card calls in specs.json. Open items in SYMPHONY_live.md §12 (peer multiples, GSK last Rs 4 cr, consensus basis, IMD summer-2027 outlook in Apr-2027). First resolution: Q3 FY27 PAT call from 25-Jan-2027.
 
 ## In flight (04-Dec-2026)
