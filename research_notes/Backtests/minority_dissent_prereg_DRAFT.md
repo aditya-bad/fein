@@ -33,3 +33,13 @@ be proxy-advisor driven (box-ticking) rather than informed; survivorship (delist
 
 **Next steps:** (1) confirm a cloud/Pi-reachable source for voting XBRL for 2017–2021 and a promoter-vote split (scrutiniser reports give
 category-wise votes); (2) a 20-company pilot to check extraction accuracy; (3) freeze this file (remove DRAFT) and commit before outcomes.
+
+## Source check — 05-Dec-2026 (step 1 done)
+- BSE announcements (category AGM/EGM, sub-category "Scrutinizer's Report" / "Voting Results") are reachable from the cloud with the repo's
+  `tools/bse_fetch.py announcements <scrip>`; attachments download from bseindia.com/xml-data/corpfiling/AttachHis|AttachLive (curl --http2).
+- Tested on SYMPHONY (517385) 38th AGM, 01-Aug-2025: the scrutiniser PDF has the Reg 44 category table for every resolution — **Promoter &
+  Promoter Group / Public Institutions / Public Non-Institutions × (E-voting, Poll, Postal ballot)** with shares held, votes polled, for, against —
+  plus "Whether promoter/promoter group are interested". So non-promoter against-% can be computed directly; no estimation needed.
+- pdftotext -layout keeps the table columns → a parser is feasible; scanned reports need OCR (tesseract is on the Pi, not the cloud) or agy.
+- **Next:** 20-company pilot for FY2017–FY2021 meetings (check coverage of older AttachHis files, scanned share, parser accuracy vs hand count),
+  then freeze this prereg.
