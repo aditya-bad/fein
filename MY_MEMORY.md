@@ -160,6 +160,31 @@ India, small size by itself has not).
   interest rates to turn down means buying AFTER the low (gold bottomed first in 2015, 2018, 2022). The only clean sign so far:
   hedge funds turning net short on gold (happened near all 3 lows, no false alarms) — today they are still clearly net long.
 
+## 5h. What we learned 1–5 Dec 2026 (plain language)
+
+**Four honest tests — three said "no edge here", and that is useful:**
+- **Lender red flags in annual reports (L69): failed.** Bad-loan %, funding gaps, CP borrowing and top-20 concentration did not predict which of
+  107 lenders blew up. Only *low capital* held up (45% of thin-capital lenders blew up vs 20%). The card keeps its simple base rate for lenders.
+- **"Management that kept promises keeps the next ones" (L71): not shown.** With 9 companies the result was noise (even slightly negative).
+  A promise score is now descriptive only. The forward test (to ~Jun-2027) decides.
+- **Is our decision card too strict? (L73): no — but it isn't an edge either.** On 205 past cases it says yes about 1 in 9, but its yeses did no
+  better than its nos at finding 3-baggers. So the card is a *price discipline* (don't overpay), not a stock picker. Any edge must come from what
+  a formula can't see: governance, capital allocation, where the cycle is. That's what the deep dives are for. Also fixed a bug: the valuation
+  sheet crashed on turnaround companies (the very names that often triple).
+- **13 live deep dives, all size 0.** Statistically that happens ~1 time in 4 by chance with this card; it is not proof the card is broken.
+
+**Live deep dives this week (calls are dated and will be scored):**
+- **CHENNPETRO** (refiner): 3.3x trailing P/E is a mirage — 10.6x on normal earnings; Indian Oil takes value via pricing. Size 0.
+- **JKPAPER** (paper): a merger moved value to promoters (7% new shares for an investment that cost them ₹63 cr); management kept 43% of 69
+  promises and stopped holding earnings calls in May-2024. Size 0.
+- **SYMPHONY** (air coolers): a brilliant Indian business, but shareholders' money keeps going into a loss-making Australian unit (₹217 cr
+  after 34.5% of non-promoter shareholders voted against). Size 0.
+
+**Things that moved our open calls:** UP raised the cane price ₹40–50/qtl (bad for Uttam Sugar's margin calls unless sugar prices rise ₹4–5/kg,
+which the market expects). RBI raised the repo rate 0.5% to 6.00% on 4-Dec (inflation 6.1%); we tilted our macro view toward "inflation sticks".
+
+**The Pi was down 4–5 Dec:** the cloud ran the daily jobs itself (collect, alerts, news, scoreboard) and did the dives without Antigravity.
+
 ## 5d. Your Raspberry Pi is ready to set up (24 Nov 2026)
 When you have the Pi: follow `deploy/pi/README.md` — run `install.sh`, then `healthcheck.sh`. It schedules all the nightly checks.
 Nothing on the Pi accepts incoming connections, passwords stay only on the Pi, and it never pushes to GitHub unless you turn that on.
