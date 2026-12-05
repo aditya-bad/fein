@@ -355,3 +355,10 @@ projection missed FY26 by 18%. FY28 ≥ 550 = our normalised year arriving on ti
 - screener.in consolidated (04-Dec-2026); Yahoo v8 chart JKPAPER.NS, ^CRSLDX (04-Dec-2026).
 - Pi NSE checks: `research_notes/Deep dives/JKPAPER_selection/pi_nse_checks/` (pledge, transcripts, AR list).
 - News: Google News items via `tools/news/news.py` (04-Dec-2026), verified against BSE filings as noted.
+
+## Post-dive watch (added 05-Dec-2026)
+- **Orient Paper (ORIENTPPR, CK Birla group) credit rating downgraded, 03-Dec-2026** (NSE filing; the PDF returned HTTP 503 to the cloud and the
+  agency rationale was not found — unread). Context: Orient Paper reported losses in the Dec-2025 quarter (pre-tax ≈ −₹31 cr, MarketsMojo, single
+  source). Globally, Moody's downgraded **Sappi** (28-Nov-2026, TimesLive) on mounting debt. Read: sector stress at the cycle low is spreading to
+  weaker balance sheets; consistent with our normalised (not trailing) view and with the S3/ICR watch on JKPAPER. Action: read the ORIENTPPR
+  rationale when NSE serves it (Pi or retry); if it cites realisations/imports, it bears on the JKPAPER Q3 FY27 ≥ ₹90 cr call (P 0.55).
