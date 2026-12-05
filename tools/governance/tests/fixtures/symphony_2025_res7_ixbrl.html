@@ -1,0 +1,29 @@
+<html><body><ix:header><ix:resources>
+<xbrli:context id='Resolution7D' xmlns:xbrli='http://www.xbrl.org/2003/instance'><xbrli:period><xbrli:startDate>2025-05-02</xbrli:startDate><xbrli:endDate>2025-08-01</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember  dimension='in-bse-voting:DetailsOfResolutionsAxis'><in-bse-voting:ResolutionsDomain>Resolution7</in-bse-voting:ResolutionsDomain></xbrldi:typedMember></xbrli:scenario></xbrli:context>
+<xbrli:context id='ResolutionPPGTotal7' xmlns:xbrli='http://www.xbrl.org/2003/instance'><xbrli:period><xbrli:instant>2025-08-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension='in-bse-voting:CategoryOfShareholdersAxis'>in-bse-voting:PromoterAndPromoterGroupMember</xbrldi:explicitMember><xbrldi:explicitMember dimension='in-bse-voting:ModeOfVotingAxis'>in-bse-voting:TotalVotingMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context>
+<xbrli:context id='ResolutionPITotal7' xmlns:xbrli='http://www.xbrl.org/2003/instance'><xbrli:period><xbrli:instant>2025-08-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension='in-bse-voting:CategoryOfShareholdersAxis'>in-bse-voting:PublicInstitutionMember</xbrldi:explicitMember><xbrldi:explicitMember dimension='in-bse-voting:ModeOfVotingAxis'>in-bse-voting:TotalVotingMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context>
+<xbrli:context id='ResolutionPNITotal7' xmlns:xbrli='http://www.xbrl.org/2003/instance'><xbrli:period><xbrli:instant>2025-08-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension='in-bse-voting:CategoryOfShareholdersAxis'>in-bse-voting:PublicNonInstitutionMember</xbrldi:explicitMember><xbrldi:explicitMember dimension='in-bse-voting:ModeOfVotingAxis'>in-bse-voting:TotalVotingMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context>
+<xbrli:context id='TotalShareholding7' xmlns:xbrli='http://www.xbrl.org/2003/instance'><xbrli:period><xbrli:instant>2025-08-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension='in-bse-voting:CategoryOfShareholdersAxis'>in-bse-voting:TotalShareholdingMember</xbrldi:explicitMember><xbrldi:typedMember  dimension='in-bse-voting:DetailsOfResolutionsAxis'><in-bse-voting:ResolutionsDomain>Resolution7</in-bse-voting:ResolutionsDomain></xbrldi:typedMember></xbrli:scenario></xbrli:context>
+</ix:resources></ix:header>
+<table>
+<td><ix:nonNumeric name='in-bse-voting:TypeOfResolution' contextRef='Resolution7D'>Special</ix:nonNumeric></td>
+<td><ix:nonNumeric name='in-bse-voting:WhetherPromoterOrPromoterGroupAreInterestedInTheAgendaOrResolution' contextRef='Resolution7D' format='ixt2:booleantrue'>false</ix:nonNumeric></td>
+<td><ix:nonNumeric name='in-bse-voting:DescriptionOfResolutionConsidered' contextRef='Resolution7D'>Enhancement of the existing limit under Section 186 of the Companies Act, 2013.</ix:nonNumeric></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfSharesHeld' contextRef='ResolutionPPGTotal7' decimals='INF' unitRef='shares'>50422182</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesPolled' contextRef='ResolutionPPGTotal7' decimals='INF'  unitRef='pure'>50422182</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesInFavour' contextRef='ResolutionPPGTotal7' decimals='INF'  unitRef='pure'>50422182</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesAgainst' contextRef='ResolutionPPGTotal7' decimals='INF'  unitRef='pure'>0</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfSharesHeld' contextRef='ResolutionPITotal7' decimals='INF' unitRef='shares'>10447775</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesPolled' contextRef='ResolutionPITotal7' decimals='INF'  unitRef='pure'>9433343</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesInFavour' contextRef='ResolutionPITotal7' decimals='INF'  unitRef='pure'>5344020</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesAgainst' contextRef='ResolutionPITotal7' decimals='INF'  unitRef='pure'>4089323</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfSharesHeld' contextRef='ResolutionPNITotal7' decimals='INF' unitRef='shares'>7801443</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesPolled' contextRef='ResolutionPNITotal7' decimals='INF'  unitRef='pure'>2412589</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesInFavour' contextRef='ResolutionPNITotal7' decimals='INF'  unitRef='pure'>2410136</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesAgainst' contextRef='ResolutionPNITotal7' decimals='INF'  unitRef='pure'>2453</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfSharesHeld' contextRef='TotalShareholding7' decimals='INF' unitRef='shares'>68671400</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesPolled' contextRef='TotalShareholding7' decimals='INF'  unitRef='pure'>62268114</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesInFavour' contextRef='TotalShareholding7' decimals='INF'  unitRef='pure'>58176338</ix:nonFraction></td>
+<td><ix:nonFraction name='in-bse-voting:NumberOfVotesAgainst' contextRef='TotalShareholding7' decimals='INF'  unitRef='pure'>4091776</ix:nonFraction></td>
+<td><ix:nonNumeric name='in-bse-voting:WhetherResolutionIsPassed' contextRef='Resolution7D' format='ixt2:booleantrue'>true</ix:nonNumeric></td>
+</table></body></html>

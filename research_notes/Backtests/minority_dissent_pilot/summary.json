@@ -1,0 +1,201 @@
+{
+ "companies_with_any_meeting": 13,
+ "meetings": 70,
+ "meetings_by_type": {
+  "AGM": 45,
+  "Court Convened": 2,
+  "EGM": 4,
+  "Postal Ballot": 19
+ },
+ "meetings_xbrl_ok": 70,
+ "meeting_filings_superseded": 0,
+ "meetings_by_company": {
+  "BAJAJCON": 6,
+  "BOMDYEING": 6,
+  "GODREJAGRO": 4,
+  "JMFINANCIL": 8,
+  "MIDHANI": 3,
+  "NAVA": 6,
+  "ORCHPHARMA": 4,
+  "PUNJABCHEM": 7,
+  "SANGHVIMOV": 6,
+  "SATIN": 8,
+  "SUDARSCHEM": 6,
+  "TTKHLTCARE": 4,
+  "UNITECH": 2
+ },
+ "pdf_docs": 187,
+ "pdf_downloaded": 117,
+ "pdf_download_route": {
+  "AttachHis": 61,
+  "CorpAttachment": 56,
+  "no_attachment": 70
+ },
+ "pdf_status": {
+  "": 70,
+  "no_vote_table": 39,
+  "ok": 32,
+  "scanned_no_text": 23,
+  "scanned_unparsed": 13,
+  "table_unverified": 10
+ },
+ "pdf_scanned": 93,
+ "pdf_vote_docs_downloaded": 78,
+ "pdf_vote_docs_scanned": 63,
+ "pdf_vote_docs_machine_readable_ok": 32,
+ "resolutions": 390,
+ "resolutions_check_ok": 390,
+ "resolutions_by_source": {
+  "xbrl": 390
+ },
+ "by_category": {
+  "accounts_dividend": {
+   "n": 83,
+   "np_against_ge25": 2,
+   "np_against_ge15": 2,
+   "np_against_ge35": 2,
+   "headline_ge25": 0
+  },
+  "asset_sale": {
+   "n": 3,
+   "np_against_ge25": 0,
+   "np_against_ge15": 0,
+   "np_against_ge35": 0,
+   "headline_ge25": 0
+  },
+  "auditor": {
+   "n": 48,
+   "np_against_ge25": 0,
+   "np_against_ge15": 1,
+   "np_against_ge35": 0,
+   "headline_ge25": 0
+  },
+  "director_appointment": {
+   "n": 158,
+   "np_against_ge25": 13,
+   "np_against_ge15": 19,
+   "np_against_ge35": 9,
+   "headline_ge25": 0
+  },
+  "other": {
+   "n": 38,
+   "np_against_ge25": 1,
+   "np_against_ge15": 4,
+   "np_against_ge35": 1,
+   "headline_ge25": 0
+  },
+  "preferential": {
+   "n": 9,
+   "np_against_ge25": 0,
+   "np_against_ge15": 0,
+   "np_against_ge35": 0,
+   "headline_ge25": 0
+  },
+  "related_party": {
+   "n": 8,
+   "np_against_ge25": 2,
+   "np_against_ge15": 4,
+   "np_against_ge35": 0,
+   "headline_ge25": 2
+  },
+  "remuneration": {
+   "n": 23,
+   "np_against_ge25": 4,
+   "np_against_ge15": 5,
+   "np_against_ge35": 2,
+   "headline_ge25": 0
+  },
+  "s180_borrowing_charge": {
+   "n": 16,
+   "np_against_ge25": 4,
+   "np_against_ge15": 4,
+   "np_against_ge35": 4,
+   "headline_ge25": 0
+  },
+  "s186_loans_investments": {
+   "n": 2,
+   "np_against_ge25": 1,
+   "np_against_ge15": 1,
+   "np_against_ge35": 0,
+   "headline_ge25": 0
+  },
+  "scheme": {
+   "n": 2,
+   "np_against_ge25": 0,
+   "np_against_ge15": 0,
+   "np_against_ge35": 0,
+   "headline_ge25": 0
+  }
+ },
+ "narrow_flag_np_against_ge15": 8,
+ "narrow_flag_np_against_ge15_companies": 4,
+ "narrow_flag_np_against_ge25": 6,
+ "narrow_flag_np_against_ge25_companies": 4,
+ "narrow_flag_np_against_ge35": 1,
+ "narrow_flag_np_against_ge35_companies": 1,
+ "narrow_flag_resolutions": 45,
+ "director_appointment_np_ge25_turnout_ge5": 11,
+ "asset_sale_np_ge25": 0,
+ "flag_np_against_ge25_turnout_ge5pct": 6,
+ "flag_np_against_ge25_turnout_ge5pct_companies": 4,
+ "flag_np_against_ge25_turnout_ge10pct": 5,
+ "flag_np_against_ge25_turnout_ge10pct_companies": 3,
+ "flag_category_resolutions": 60,
+ "flag_np_against_ge15": 14,
+ "flag_np_against_ge15_companies": 4,
+ "flag_np_against_ge25": 11,
+ "flag_np_against_ge25_companies": 4,
+ "flag_np_against_ge35": 6,
+ "flag_np_against_ge35_companies": 2,
+ "flag_np_ge25_list": [
+  "NAVA 2019-08-08 #10 remuneration int=yes np=28.83 head=12.04 np_turnout=47.1%",
+  "JMFINANCIL 2018-07-18 #5 related_party int=yes np=34.95 head=34.95 np_turnout=21.6%",
+  "JMFINANCIL 2018-07-18 #6 related_party int=yes np=34.95 head=34.95 np_turnout=21.6%",
+  "JMFINANCIL 2018-07-18 #9 s186_loans_investments int=no np=34.56 head=7.3 np_turnout=21.9%",
+  "BAJAJCON 2018-07-23 #6 remuneration int=no np=42.36 head=10.99 np_turnout=70.7%",
+  "BOMDYEING 2017-05-11 #1 s180_borrowing_charge int=no np=77.78 head=3.12 np_turnout=4.6%",
+  "BOMDYEING 2017-05-11 #2 s180_borrowing_charge int=no np=77.78 head=3.12 np_turnout=4.6%",
+  "BOMDYEING 2018-08-07 #9 remuneration int=yes np=30.98 head=1.38 np_turnout=5.1%",
+  "BOMDYEING 2020-07-15 #5 remuneration int=yes np=95.62 head=0.62 np_turnout=0.7%",
+  "BOMDYEING 2020-07-15 #8 s180_borrowing_charge int=no np=95.07 head=0.62 np_turnout=0.7%",
+  "BOMDYEING 2020-07-15 #9 s180_borrowing_charge int=no np=95.07 head=0.62 np_turnout=0.7%"
+ ],
+ "pdf_vs_xbrl": {
+  "pairs": 189,
+  "all_9_vote_numbers_equal": 133,
+  "np_against_within_0.1pt": 173,
+  "mismatches": [
+   "JMFINANCIL 2020-02-12 #2 p_polled pdf=168648215 xbrl=522008258, p_for pdf=168648215 xbrl=522008258, i_polled pdf=43084860 xbrl=168648215, i_for pdf=43078123 xbrl=168648215, i_against pdf=6737 xbrl=0, ni_polled pdf=733741333 xbrl=43084860, ni_for pdf=733734596 xbrl=43078123",
+   "JMFINANCIL 2019-07-19 #6 i_polled pdf=521433258 xbrl=167920961, i_for pdf=1433258 xbrl=118395750, i_against pdf=521433258 xbrl=49525211, ni_polled pdf=16 xbrl=44937030, ni_for pdf=16 xbrl=44935885, ni_against pdf=0 xbrl=1145",
+   "JMFINANCIL 2019-03-06 #2 p_polled pdf=47499511 xbrl=521238258, p_for pdf=47397759 xbrl=521238258, p_against pdf=101752 xbrl=0, i_polled pdf=521238258 xbrl=157157845, i_for pdf=521238258 xbrl=106209115, i_against pdf=0 xbrl=50948730, ni_polled pdf=157157845 xbrl=47499511, ni_for pdf=151413364 xbrl=47397759, ni_against pdf=5744481 xbrl=101752",
+   "JMFINANCIL 2019-03-06 #4 ni_against pdf=851 xbrl=106851",
+   "BAJAJCON 2020-09-21 #3 p_polled pdf=110670649 xbrl=56125000, p_for pdf=7958 xbrl=56125000, p_against pdf=110678607 xbrl=0, i_polled pdf=110670649 xbrl=53100784, i_for pdf=7958 xbrl=40703934, i_against pdf=110678607 xbrl=12396850, ni_polled pdf=110670649 xbrl=1410334, ni_for pdf=7958 xbrl=1409489, ni_against pdf=110678607 xbrl=845",
+   "BAJAJCON 2020-09-21 #3 p_polled pdf=110670649 xbrl=56125000, p_for pdf=7958 xbrl=56125000, p_against pdf=110678607 xbrl=0, i_polled pdf=110670649 xbrl=53100784, i_for pdf=7958 xbrl=40703934, i_against pdf=110678607 xbrl=12396850, ni_polled pdf=110670649 xbrl=1410334, ni_for pdf=7958 xbrl=1409489, ni_against pdf=110678607 xbrl=845",
+   "BAJAJCON 2020-07-30 #2 p_polled pdf=251732 xbrl=56125000, p_for pdf=250794 xbrl=56125000, p_against pdf=938 xbrl=0, i_polled pdf=110260058 xbrl=53879193, i_for pdf=6702 xbrl=41849445, i_against pdf=110266760 xbrl=12029748, ni_polled pdf=110260058 xbrl=251732, ni_for pdf=6702 xbrl=250794, ni_against pdf=110266760 xbrl=938",
+   "BAJAJCON 2020-07-30 #2 p_polled pdf=251732 xbrl=56125000, p_for pdf=250794 xbrl=56125000, p_against pdf=938 xbrl=0, i_polled pdf=110260058 xbrl=53879193, i_for pdf=6702 xbrl=41849445, i_against pdf=110266760 xbrl=12029748, ni_polled pdf=110260058 xbrl=251732, ni_for pdf=6702 xbrl=250794, ni_against pdf=110266760 xbrl=938",
+   "BAJAJCON 2019-07-15 #1 p_polled pdf=130214501 xbrl=88525000, p_for pdf=362 xbrl=88525000, p_against pdf=130214863 xbrl=0, i_polled pdf=130214501 xbrl=41038405, i_for pdf=362 xbrl=41038405, i_against pdf=130214863 xbrl=0, ni_polled pdf=130214501 xbrl=591395, ni_for pdf=362 xbrl=591392, ni_against pdf=130214863 xbrl=3",
+   "SANGHVIMOV 2019-08-08 #2 i_for pdf=45 xbrl=2698392, i_against pdf=2698392 xbrl=0",
+   "SANGHVIMOV 2019-08-08 #6 i_for pdf=45 xbrl=2698392, i_against pdf=2698392 xbrl=0, ni_polled pdf=8011540 xbrl=5313148, ni_for pdf=8011510 xbrl=5313118",
+   "ORCHPHARMA 2020-12-30 #1 p_polled pdf=40003236 xbrl=0, p_for pdf=26 xbrl=0, p_against pdf=40003262 xbrl=0, i_polled pdf=40003236 xbrl=12058, i_for pdf=26 xbrl=12058, i_against pdf=40003262 xbrl=0, ni_polled pdf=40003236 xbrl=39991204, ni_for pdf=26 xbrl=39991195, ni_against pdf=40003262 xbrl=9",
+   "ORCHPHARMA 2020-12-30 #4 p_polled pdf=40003236 xbrl=0, p_for pdf=26 xbrl=0, p_against pdf=40003262 xbrl=0, i_polled pdf=40003236 xbrl=12058, i_for pdf=23 xbrl=12058, i_against pdf=40003259 xbrl=0, ni_polled pdf=40003234 xbrl=39991204, ni_for pdf=23 xbrl=39991192, ni_against pdf=40003257 xbrl=12",
+   "ORCHPHARMA 2020-12-30 #7 p_polled pdf=40003236 xbrl=0, p_for pdf=23 xbrl=0, p_against pdf=40003259 xbrl=0, i_polled pdf=40003236 xbrl=12058, i_for pdf=23 xbrl=12058, i_against pdf=40003259 xbrl=0, ni_polled pdf=40003236 xbrl=39991201, ni_for pdf=23 xbrl=39991192, ni_against pdf=40003259 xbrl=9",
+   "ORCHPHARMA 2020-12-30 #10 p_polled pdf=40003236 xbrl=0, p_for pdf=23 xbrl=0, p_against pdf=40003259 xbrl=0, i_polled pdf=13164 xbrl=12058, i_for pdf=23 xbrl=12058, i_against pdf=13187 xbrl=0, ni_polled pdf=40003236 xbrl=39991201, ni_for pdf=45 xbrl=39991192, ni_against pdf=40003281 xbrl=9",
+   "ORCHPHARMA 2020-12-30 #13 p_polled pdf=40003236 xbrl=0, p_for pdf=23 xbrl=0, p_against pdf=40003259 xbrl=0, i_polled pdf=0 xbrl=12058, i_for pdf=0 xbrl=12058, ni_polled pdf=12058 xbrl=39991201, ni_for pdf=12058 xbrl=39991192, ni_against pdf=0 xbrl=9",
+   "ORCHPHARMA 2020-12-30 #6 p_polled pdf=40003262 xbrl=0, p_for pdf=40003253 xbrl=0, p_against pdf=9 xbrl=0, i_polled pdf=0 xbrl=12058, i_for pdf=0 xbrl=12058, ni_polled pdf=12058 xbrl=39991199, ni_for pdf=12058 xbrl=39991190, ni_against pdf=0 xbrl=9",
+   "ORCHPHARMA 2020-12-30 #7 p_polled pdf=40003262 xbrl=0, p_for pdf=40003253 xbrl=0, p_against pdf=9 xbrl=0, i_polled pdf=0 xbrl=12058, i_for pdf=0 xbrl=12058, ni_polled pdf=12058 xbrl=39991201, ni_for pdf=12058 xbrl=39991192, ni_against pdf=0 xbrl=9",
+   "ORCHPHARMA 2020-12-30 #8 p_polled pdf=40003262 xbrl=0, p_for pdf=40003253 xbrl=0, p_against pdf=9 xbrl=0, i_polled pdf=0 xbrl=12058, i_for pdf=0 xbrl=12058, ni_polled pdf=12058 xbrl=39991201, ni_for pdf=12058 xbrl=39991192, ni_against pdf=0 xbrl=9",
+   "ORCHPHARMA 2020-12-30 #9 p_polled pdf=40003262 xbrl=0, p_for pdf=40003250 xbrl=0, p_against pdf=12 xbrl=0, i_polled pdf=0 xbrl=12058, i_for pdf=0 xbrl=12058, ni_polled pdf=12058 xbrl=39991201, ni_for pdf=12058 xbrl=39991192, ni_against pdf=0 xbrl=9"
+  ]
+ },
+ "pdf_parse_ok_resolutions": 191,
+ "pdf_parse_resolutions": 295,
+ "known_answer_symphony_2025": [
+  "xbrl #1 accounts_dividend np=0.0 head=0.0 [ok]",
+  "xbrl #2 accounts_dividend np=0.0 head=0.0 [ok]",
+  "xbrl #3 accounts_dividend np=0.0 head=0.0 [ok]",
+  "xbrl #4 director_appointment np=1.58 head=0.3 [ok]",
+  "xbrl #5 auditor np=0.0 head=0.0 [ok]",
+  "xbrl #6 auditor np=0.0 head=0.0 [ok]",
+  "xbrl #7 s186_loans_investments np=34.54 head=6.57 [ok]"
+ ]
+}

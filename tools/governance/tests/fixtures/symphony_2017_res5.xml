@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbrli:xbrl xmlns:in-bse-voting="http://www.bseindia.com/xbrl/voting/2016-01-12/in-bse-voting" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrli="http://www.xbrl.org/2003/instance">
+<xbrli:context id="OneD"><xbrli:period><xbrli:startDate>2017-06-09</xbrli:startDate><xbrli:endDate>2017-09-08</xbrli:endDate></xbrli:period></xbrli:context>
+<xbrli:context id="OneI"><xbrli:period><xbrli:instant>2017-09-08</xbrli:instant></xbrli:period></xbrli:context>
+<xbrli:context id="Resolution5D"><xbrli:period><xbrli:startDate>2017-06-09</xbrli:startDate><xbrli:endDate>2017-09-08</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-bse-voting:DetailsOfResolutionsAxis"><in-bse-voting:ResolutionsDomain>Resolution5</in-bse-voting:ResolutionsDomain></xbrldi:typedMember></xbrli:scenario></xbrli:context>
+<xbrli:context id="ResolutionPPGPoll5"><xbrli:period><xbrli:instant>2017-09-08</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-bse-voting:DetailsOfResolutionsAxis"><in-bse-voting:ResolutionsDomain>Resolution5</in-bse-voting:ResolutionsDomain></xbrldi:typedMember><xbrldi:explicitMember dimension="in-bse-voting:CategoryOfShareholdersAxis">in-bse-voting:PromoterAndPromoterGroupMember</xbrldi:explicitMember><xbrldi:explicitMember dimension="in-bse-voting:ModeOfVotingAxis">in-bse-voting:PollMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context>
+<xbrli:context id="ResolutionPPGTotal5"><xbrli:period><xbrli:instant>2017-09-08</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-bse-voting:DetailsOfResolutionsAxis"><in-bse-voting:ResolutionsDomain>Resolution5</in-bse-voting:ResolutionsDomain></xbrldi:typedMember><xbrldi:explicitMember dimension="in-bse-voting:CategoryOfShareholdersAxis">in-bse-voting:PromoterAndPromoterGroupMember</xbrldi:explicitMember><xbrldi:explicitMember dimension="in-bse-voting:ModeOfVotingAxis">in-bse-voting:TotalVotingMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context>
+<xbrli:context id="ResolutionPIPoll5"><xbrli:period><xbrli:instant>2017-09-08</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-bse-voting:DetailsOfResolutionsAxis"><in-bse-voting:ResolutionsDomain>Resolution5</in-bse-voting:ResolutionsDomain></xbrldi:typedMember><xbrldi:explicitMember dimension="in-bse-voting:CategoryOfShareholdersAxis">in-bse-voting:PublicInstitutionMember</xbrldi:explicitMember><xbrldi:explicitMember dimension="in-bse-voting:ModeOfVotingAxis">in-bse-voting:PollMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context>
+<xbrli:context id="ResolutionPITotal5"><xbrli:period><xbrli:instant>2017-09-08</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-bse-voting:DetailsOfResolutionsAxis"><in-bse-voting:ResolutionsDomain>Resolution5</in-bse-voting:ResolutionsDomain></xbrldi:typedMember><xbrldi:explicitMember dimension="in-bse-voting:CategoryOfShareholdersAxis">in-bse-voting:PublicInstitutionMember</xbrldi:explicitMember><xbrldi:explicitMember dimension="in-bse-voting:ModeOfVotingAxis">in-bse-voting:TotalVotingMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context>
+<xbrli:context id="ResolutionPNIPoll5"><xbrli:period><xbrli:instant>2017-09-08</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-bse-voting:DetailsOfResolutionsAxis"><in-bse-voting:ResolutionsDomain>Resolution5</in-bse-voting:ResolutionsDomain></xbrldi:typedMember><xbrldi:explicitMember dimension="in-bse-voting:CategoryOfShareholdersAxis">in-bse-voting:PublicNonInstitutionMember</xbrldi:explicitMember><xbrldi:explicitMember dimension="in-bse-voting:ModeOfVotingAxis">in-bse-voting:PollMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context>
+<xbrli:context id="ResolutionPNITotal5"><xbrli:period><xbrli:instant>2017-09-08</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-bse-voting:DetailsOfResolutionsAxis"><in-bse-voting:ResolutionsDomain>Resolution5</in-bse-voting:ResolutionsDomain></xbrldi:typedMember><xbrldi:explicitMember dimension="in-bse-voting:CategoryOfShareholdersAxis">in-bse-voting:PublicNonInstitutionMember</xbrldi:explicitMember><xbrldi:explicitMember dimension="in-bse-voting:ModeOfVotingAxis">in-bse-voting:TotalVotingMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context>
+<in-bse-voting:TypeOfMeeting contextRef="OneD">AGM</in-bse-voting:TypeOfMeeting>
+<in-bse-voting:DateOfMeeting contextRef="OneI">2017-09-08</in-bse-voting:DateOfMeeting>
+<in-bse-voting:TypeOfResolution contextRef="Resolution5D">Special</in-bse-voting:TypeOfResolution>
+<in-bse-voting:WhetherPromoterOrPromoterGroupAreInterestedInTheAgendaOrResolution contextRef="Resolution5D">true</in-bse-voting:WhetherPromoterOrPromoterGroupAreInterestedInTheAgendaOrResolution>
+<in-bse-voting:DescriptionOfResolutionConsidered contextRef="Resolution5D">Re-appointment of Mr. Achal Bakeri as Managing Director</in-bse-voting:DescriptionOfResolutionConsidered>
+<in-bse-voting:NumberOfSharesHeld contextRef="ResolutionPPGPoll5">52467740</in-bse-voting:NumberOfSharesHeld>
+<in-bse-voting:NumberOfVotesPolled contextRef="ResolutionPPGPoll5">0</in-bse-voting:NumberOfVotesPolled>
+<in-bse-voting:NumberOfVotesInFavour contextRef="ResolutionPPGPoll5">0</in-bse-voting:NumberOfVotesInFavour>
+<in-bse-voting:NumberOfVotesAgainst contextRef="ResolutionPPGPoll5">0</in-bse-voting:NumberOfVotesAgainst>
+<in-bse-voting:NumberOfSharesHeld contextRef="ResolutionPPGTotal5">52467740</in-bse-voting:NumberOfSharesHeld>
+<in-bse-voting:NumberOfVotesPolled contextRef="ResolutionPPGTotal5">52467740</in-bse-voting:NumberOfVotesPolled>
+<in-bse-voting:NumberOfVotesInFavour contextRef="ResolutionPPGTotal5">52467740</in-bse-voting:NumberOfVotesInFavour>
+<in-bse-voting:NumberOfVotesAgainst contextRef="ResolutionPPGTotal5">0</in-bse-voting:NumberOfVotesAgainst>
+<in-bse-voting:NumberOfSharesHeld contextRef="ResolutionPIPoll5">9070753</in-bse-voting:NumberOfSharesHeld>
+<in-bse-voting:NumberOfVotesPolled contextRef="ResolutionPIPoll5">0</in-bse-voting:NumberOfVotesPolled>
+<in-bse-voting:NumberOfVotesInFavour contextRef="ResolutionPIPoll5">0</in-bse-voting:NumberOfVotesInFavour>
+<in-bse-voting:NumberOfVotesAgainst contextRef="ResolutionPIPoll5">0</in-bse-voting:NumberOfVotesAgainst>
+<in-bse-voting:NumberOfSharesHeld contextRef="ResolutionPITotal5">9070753</in-bse-voting:NumberOfSharesHeld>
+<in-bse-voting:NumberOfVotesPolled contextRef="ResolutionPITotal5">8423525</in-bse-voting:NumberOfVotesPolled>
+<in-bse-voting:NumberOfVotesInFavour contextRef="ResolutionPITotal5">8375939</in-bse-voting:NumberOfVotesInFavour>
+<in-bse-voting:NumberOfVotesAgainst contextRef="ResolutionPITotal5">47586</in-bse-voting:NumberOfVotesAgainst>
+<in-bse-voting:NumberOfSharesHeld contextRef="ResolutionPNIPoll5">8418507</in-bse-voting:NumberOfSharesHeld>
+<in-bse-voting:NumberOfVotesPolled contextRef="ResolutionPNIPoll5">14379</in-bse-voting:NumberOfVotesPolled>
+<in-bse-voting:NumberOfVotesInFavour contextRef="ResolutionPNIPoll5">14379</in-bse-voting:NumberOfVotesInFavour>
+<in-bse-voting:NumberOfVotesAgainst contextRef="ResolutionPNIPoll5">0</in-bse-voting:NumberOfVotesAgainst>
+<in-bse-voting:NumberOfSharesHeld contextRef="ResolutionPNITotal5">8418507</in-bse-voting:NumberOfSharesHeld>
+<in-bse-voting:NumberOfVotesPolled contextRef="ResolutionPNITotal5">1390202</in-bse-voting:NumberOfVotesPolled>
+<in-bse-voting:NumberOfVotesInFavour contextRef="ResolutionPNITotal5">1389202</in-bse-voting:NumberOfVotesInFavour>
+<in-bse-voting:NumberOfVotesAgainst contextRef="ResolutionPNITotal5">1000</in-bse-voting:NumberOfVotesAgainst>
+</xbrli:xbrl>

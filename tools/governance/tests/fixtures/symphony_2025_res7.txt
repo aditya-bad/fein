@@ -1,0 +1,34 @@
+
+Resolution 7 :
+Enhancement of existing limit under Section 186 of the Companies Act, 2013.
+
+Resolution required :(Ordinary / Special)               Special Resolution
+Whether promoter/promoter group are                     No
+interested in the agenda/resolution ?
+
+
+
+
+                                    No. of shares       No. of votes        % of Votes       No. of        No. of         % of Votes in       % of Votes
+                                        held              polled            Polled on        Votes          Votes        favour on votes    against on votes
+  Category      Mode of Voting                                             outstanding      in favor       against           polled              polled
+                                                                              shares
+                                            (1)              (2)        (3)=[(2)/(1)]*100     (4)            (5)         (6)=[(4)/(2)]*100 (7)=[(5)/(2)]*100
+
+
+               E-VOTING                 5,04,22,182       5,04,22,182             100.00    5,04,22,182              0             100.00               0.00
+Promoter &                                         0               0                 0.00              0             0               0.00               0.00
+               POLL
+Promoter                                           0               0                 0.00              0             0               0.00               0.00
+               POSTAL BALLOT
+Group
+               TOTAL                    5,04,22,182       5,04,22,182             100.00    5,04,22,182              0             100.00               0.00
+               E-VOTING                 1,04,47,775         94,33,343              90.29      53,44,020    40,89,323                56.65              43.35
+Public -       POLL                                0               0                 0.00              0             0               0.00               0.00
+Institutions   POSTAL BALLOT                       0               0                 0.00              0             0               0.00               0.00
+               TOTAL                    1,04,47,775         94,33,343              90.29      53,44,020    40,89,323                56.65              43.35
+               E-VOTING                     78,01,443       24,12,589              30.93      24,10,136       2,453                 99.90               0.10
+Public-Non     POLL                                0               0                 0.00              0             0               0.00               0.00
+Institutions   POSTAL BALLOT                       0               0                 0.00              0             0               0.00               0.00
+               TOTAL                        78,01,443       24,12,589              30.92      24,10,136       2,453                 99.90               0.10
+TOTAL                                   6,86,71,400       6,22,68,144              90.68    5,81,76,338    40,91,776                93.42               6.57
