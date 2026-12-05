@@ -51,7 +51,7 @@ Shares 6,86,71,400 [AR26; SCR] → mcap **Rs 3,598 cr**.
 - FY26 interim results showed CHPL (Australia) and IMPCO (Mexico) as *discontinued*, with prior periods restated. The divestment was rolled back on 28-Jan-2026 and the annual accounts re-consolidate them, so FY26 vs FY25 in the AR is like-for-like.
 - **Quarterly numbers published during FY26 are not**: Q1–Q3 FY26 press releases used the discontinued-operations split.
 - Screener's quarterly history follows the later restatement. Where a FY26 quarter is quoted below, the basis is [SCR].
-- No mergers, no share issue. Buyback in FY23: Rs 200 cr at Rs 2,000 (Jul-2022) [TR Jul-22], so FY22 vs FY24 share counts differ by ~1.4%.
+- No mergers, no share issue. Two buybacks `[AR25; AR26 Note 14.5]`: **FY24 Rs 199.80 cr at Rs 2,000** (10 lakh shares, ~1.4%) and **FY25 Rs 71.40 cr at Rs 2,500** (2,85,600 shares, 0.41%, completed by 18-Sep-2024). Buyback tax was 46.14 + 16.53. Per-share series are comparable once the ~1.8% share-count change is allowed for.
 
 ## 0b. Rule zero: edge before depth
 **Sector sensitivity:** a Consumer Durables row exists. It had no evidence from our own dives, so this dive adds `[E: SYMPHONY]`: summer heat and its timing, Chinese/imported components,
@@ -92,7 +92,7 @@ Rates matter little here: the company has net cash, and its borrowings of 23 cr 
 | Exit triggers | **none** | Results on time (Q2 FY27 29-Oct-2026) |
 | G pledge | **clear** | Promoter 73.43%, 0% pledged (NSE pledge API, 04-Dec-2026). The founder gifts ~3.43 lakh shares (0.5%) to employees' families over 4 years `[NSE ann 07-Sep-2026]` |
 | G accounting trouble | **watch** | Discontinued-ops restatement then roll-back (Note 51). Audit-trail exception. DTA write-down 44.32. Two-year impairment chain on the same CGU (Note 39: FY25 test assumed **20–45%** annual growth for Australia; FY26 assumed 6–9%) |
-| G dilution | **clear** | No issue. Buyback FY23 |
+| G dilution | **clear** | No issue. Buybacks FY24 (Rs 2,000) and FY25 (Rs 2,500): ~Rs 334 cr incl. tax returned at **3.8–4.8x today's price** (capital-allocation note, §6) |
 | G solvency | **watch (S3, S4 fired; not red)** | solvency_screen FY26: S3 (short-term debt vs cash + ½ CFO, CFO −81) and S4 (CFO < 0) fired. ICR 5.89x. S5 (India) needs ≥2 of S1/S2/S4 → not red. The US S5 definition would fire. FY26 CFO −81, FCF −96 `[SCR]`: inventory days 193 after a mild summer |
 | Q CFO/PAT | **watch** | 10-yr CFO/EBITDA ≥ 78% except FY22 (58%) and FY26 (−26%) `[SCR]`. FY26 is a weather/inventory year, reversed by Sep-2026 (inventory 312 → 218) `[Q2R]` |
 | Q other income | **watch** | TTM other income ≈ 38 = **24%** of PBT before exceptionals (~158) [EST from SCR quarters]. FY26: 60.77 on PBT pre-exceptional 148.27 (41%) `[AR26 p.100]`. Treasury is real money but must be valued apart (L44) |

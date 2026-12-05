@@ -1,0 +1,1170 @@
+{
+ "input": {
+  "company": "Symphony Ltd (Bakeri family, promoter 73.43%; outsourced branded air coolers - India residential + commercial, Climate Technologies Australia, IMPCO Mexico, GSK China, Bonaire USA; room ACs, BLDC fans and air purifiers from Q3 FY27)",
+  "ticker": "SYMPHONY",
+  "market": "india",
+  "practice": false,
+  "currency": "INR",
+  "units": "INR cr",
+  "as_of": "2026-12-04",
+  "price": 523.95,
+  "shares": 6.86714,
+  "net_debt": -320.0,
+  "non_operating_value": 20.0,
+  "other_income_recurring_post_tax": 0.0,
+  "treasury_income_post_tax": 26.0,
+  "nopat_margin": 0.105,
+  "nopat_margin_basis": "normalised",
+  "base": {
+   "fy": "Normalised year (normal Indian summer; revenue 1,350 vs TTM Sep-2026 1,224), consolidated",
+   "revenue": 1350.0,
+   "ebitda": 209.0,
+   "ebit": 187.0,
+   "pat": 161.0,
+   "fcf": 120.0,
+   "eps": 23.5,
+   "eps_basis": "normalised",
+   "eps_normalised": 23.5,
+   "eps_forward": 20.2,
+   "pe_trailing": null,
+   "sbc": 0.0,
+   "exceptional_items_cr": 0.0,
+   "other_income_cr": 35.0,
+   "core_eps": 19.571466432896376
+  },
+  "tax_rate": 0.24,
+  "roiic": 0.25,
+  "terminal_roic": 0.2,
+  "incremental_roic_5y": null,
+  "years": 10,
+  "coe": 0.125,
+  "terminal_growth": 0.04,
+  "payout_of_fcf": 0.6,
+  "dispersion": 0.33,
+  "base_case": {
+   "name": "base",
+   "growth": 0.07,
+   "growth_end": 0.06,
+   "margin_end": 0.105,
+   "roiic": 0.25,
+   "exit_pe": 28.0,
+   "eps_path": [
+    21.0,
+    24.0
+   ],
+   "prob": 0.0
+  },
+  "scenarios": [
+   {
+    "name": "bear",
+    "prob": 0.35,
+    "growth": 0.03,
+    "growth_end": 0.04,
+    "margin_end": 0.075,
+    "roiic": 0.1,
+    "exit_pe": 18.0,
+    "eps_path": [
+     15.0,
+     16.0
+    ]
+   },
+   {
+    "name": "base",
+    "prob": 0.45,
+    "growth": 0.07,
+    "growth_end": 0.06,
+    "margin_end": 0.105,
+    "roiic": 0.25,
+    "exit_pe": 28.0,
+    "eps_path": [
+     21.0,
+     24.0
+    ]
+   },
+   {
+    "name": "bull",
+    "prob": 0.17,
+    "growth": 0.11,
+    "growth_end": 0.07,
+    "margin_end": 0.13,
+    "roiic": 0.4,
+    "exit_pe": 38.0,
+    "eps_path": [
+     25.0,
+     30.0
+    ]
+   }
+  ],
+  "blowup": {
+   "prob": 0.03,
+   "multiple": 0.4,
+   "note": "Blow-up (<=0.2x) needs the price at ~Rs 105: P/E ~5-7 on a franchise that has never earned less than EPS 13 in a year before FY26's write-offs. Raw 3% far below the India class 15.4%: net cash ~Rs 180-460 cr through the season (no rated debt; borrowings 23 at Sep-2026, all Australian working capital), promoter 73.43% with 0% pledge, asset-light (capex ~= D&A). Paths that remain: a third consecutive mild summer plus new-category losses plus more cash into Australia; a governance break by the founder family (none seen). Treasury of Rs 468 cr (company) bounds the downside per share (~Rs 68)."
+  },
+  "twin_engine": {
+   "targets": [
+    2,
+    3,
+    5
+   ],
+   "horizon": 5,
+   "exit_pes": null,
+   "hist_eps_cagr": 0.033,
+   "hist_eps_note": "Consolidated reported EPS FY17-FY26 (screener): 23.77, 27.52, 13.19, 25.94, 15.34, 17.20, 16.64, 21.48, 30.94, -20.54. FY17->FY25 (best year) CAGR 3.3%; 10-yr average adjusted for the FY25/FY26 exceptionals ~20.8. The 2009-18 ~540x run was ~58% re-rating (memdb case_study:symphony-2009-2018)."
+  },
+  "pe_history": [
+   {
+    "date": "FY17",
+    "pe": 64.3
+   },
+   {
+    "date": "FY18",
+    "pe": 65.1
+   },
+   {
+    "date": "FY19",
+    "pe": 105.9
+   },
+   {
+    "date": "FY20",
+    "pe": 30.0
+   },
+   {
+    "date": "FY21",
+    "pe": 82.5
+   },
+   {
+    "date": "FY22",
+    "pe": 63.8
+   },
+   {
+    "date": "FY23",
+    "pe": 60.9
+   },
+   {
+    "date": "FY24",
+    "pe": 39.5
+   },
+   {
+    "date": "FY25",
+    "pe": 36.2
+   }
+  ],
+  "sector_pes": {},
+  "market_pe": {
+   "index": "Nifty 50",
+   "pe": 21.03,
+   "as_of": "2026-11-25 (research_notes/Macro/snapshot_2026-11.md)"
+  },
+  "notes": [
+   "Price Rs 523.95 = latest available close 04-Dec-2026: NSE bhavcopy sec_bhavdata_full_04122026.csv CLOSE_PRICE (DATE1 04-Dec-2026) = Yahoo v8 SYMPHONY.NS regularMarketPrice (15:29:57 IST); screener 'Current Price 524'. Mcap Rs 3,598 cr. 10-yr high Rs 2,147.55 (11-Jan-2018); 1-yr high 957.75 (10-Feb-2026), low 485.5 (26-Oct-2026); 1-yr vol 33.2%; 6-month median ADV Rs 3.38 cr [YH].",
+   "Shares 6.86714 cr = 6,86,71,400 after the FY25 buyback (AR25; AR26). No ESOP dilution of note; founder gift of ~3.43 lakh existing shares to employees' families (07-Sep-2026) is not dilutive.",
+   "net_debt -320 [EST] = average of Mar-2026 (investments 154 + 113 + cash 49 - borrowings 144 = ~172-178, AR26 p.100) and Sep-2026 (investments 159 + 293 + cash 30 - borrowings 23 = ~459, Q2 FY27 results) per L45 (seasonal working capital: inventory 312 at Mar vs 218 at Sep). Company states treasury Rs 468 cr at Sep-2026.",
+   "non_operating_value 20 = Bodakdev land sale Rs 27 cr (board 30-Oct-2026; book 5.68, AR26 Note 42) less ~22% tax on the gain; not yet in the Sep-2026 cash.",
+   "treasury_income_post_tax 26 = ~35 pre-tax (FY26 'corporate funds' segment income 33.36 on capital 268.30, AR26 segment note; TTM other income ~38) x 0.76 -> Rs 3.8/share, held flat.",
+   "NORMALISED START: revenue 1,350 (a normal-summer year: FY24 1,156, FY25 1,576 hot summer, FY26 1,130 mild; H1 FY27 653 + H2 ~700) x OPM 15.5% (FY17-FY26 median ~16%, screener) = EBITDA 209; D&A 22 -> EBIT 187 -> NOPAT at 24% tax = 142 = 10.5% of revenue; less interest ~10 pre-tax, plus treasury -> PAT ~161 -> EPS 23.5 (P/E 22.3x). Ex treasury EPS 19.6. Sensitivity: 1 pp OPM = Rs 13.5 cr EBITDA = Rs 1.5/share.",
+   "Three EPS views (L44): TTM reported -19.67 (n/m); TTM adjusted (ex exceptionals 207.51 and DTA write-down 44.32) ~17.2 -> 30.4x; core (ex other income ~38, after interest) ~13.1 -> 40x; normalised 23.5 -> 22.3x; consensus FY27 20.2 / FY28 27.1 (Yahoo, 4/6 analysts, 04-Dec-2026; basis unknown) -> 25.9x / 19.3x.",
+   "eps_path: year 1 (to Dec-2027, mostly FY28 summer) 21 base / 15 bear / 25 bull; year 2 24 / 16 / 30. H1 FY27 EPS 9.33; Q3 FY27 adds a one-off land gain (~Rs 2.4/share after tax) that is excluded from the path. Base = a normal summer 2027, Australia near breakeven after the restructuring, new categories small. Bear = a third mild summer or new-category losses, Australia keeps needing money. Bull = hot summer + India double-digit growth + BISP margin to ~12%.",
+   "No capex_step: management says zero capex for ACs and fans (Q2 FY27 call p.6); PPE purchases 18.95 (FY26) ~= D&A.",
+   "Scenarios (written before outputs; tails started from the India class 21%/11%/15%): bear 35% = revenue growth 3%, NOPAT margin 7.5% (OPM ~11-12%, like FY23/FY26), ROIIC 10% (reinvestment into BISP/overseas earns little), exit 18x (a mature durables P/E; India durables mid-caps trade 25-45x but this is a weather franchise with flat decade EPS); base 45% = growth 7% -> 6%, margin 10.5%, ROIIC 25% (core ~48-93% pre-tax on segment capital, diluted by BISP), exit 28x; bull 17% = growth 11%, margin 13% (FY25-like OPM ~19%), ROIIC 40%, exit 38x (FY24-FY25 FY-end P/Es 39.5/36.2).",
+   "ROIIC base 25% [EST]: air-cooling segment PBIT/capital employed 48% (FY26) and 93% (FY25) pre-tax (AR26 segment note) for the India-led core; group-level incremental returns FY17-FY26 are negative because of Australia (standalone CHPL investment impaired 50.15 + 298; consolidated goodwill 173.09 + PPE 35.47 in FY26; A$25m + A$7.6m sent in Mar/Jun-2026).",
+   "Tax 24% normalised (FY25 effective ~26%; FY26 distorted by a DTA write-down 44.32 and non-deductible impairments).",
+   "fcf 120 [EST] normalised = NOPAT 142 - working capital ~15 - capex ~= D&A; FY17-FY26 FCF 88/108/131/140/73/48/114/156/237/-96 (screener).",
+   "base.exceptional_items_cr 0 and other_income_cr 35 because the base is the NORMALISED year (no exceptionals by construction; treasury ~35 pre-tax); the TTM exceptionals (207.51 + DTA 44.32) are shown in the three-EPS-views note, not in the base. Core P/E row = normalised ex treasury (EPS 19.6).",
+   "payout_of_fcf 0.60: FY25 total payout Rs 178 cr = 84% of profit incl. buyback (Q4 FY25 call); FY27 interim Rs 2 + final Rs 5 for FY26 (stated policy 50%+ of PAT).",
+   "Dispersion 0.33: 1-yr daily-return volatility 33.2% [YH].",
+   "pe_history: FY-end close (Yahoo, last trading day of March) / reported consolidated EPS (screener); FY26 negative EPS omitted. Median FY17-FY25 63.8 - those multiples were paid for a franchise the market thought was compounding; FY24-FY25 36-40.",
+   "Consensus (L47): Yahoo quoteSummary earningsTrend 04-Dec-2026: FY27 EPS 20.2 (4 analysts, 17.6-22.7), FY28 27.1 (6) - the year-2 base path (24) sits below FY28 consensus."
+  ],
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md",
+   "NSE SYMPHONY annual report FY2025-26 (AR_29742, filed 11-Jul-2026) and FY2024-25 (AR_26806, filed 09-Jul-2025)",
+   "NSE/BSE 517385 Q2 FY27 results + media release (29-Oct-2026); FY26 media release (15-May-2026); earnings-call transcripts May-2022..Nov-2026",
+   "NSE filings 27-Mar-2026 (CHPL infusion), 15-May-2026 (board), 04-Jun-2026 (BUSA/IPR transfer), 30-Oct-2026 (land sale)",
+   "https://www.screener.in/company/SYMPHONY/consolidated/ (04-Dec-2026)",
+   "NSE bhavcopy 04-Dec-2026; Yahoo v8 chart SYMPHONY.NS and ^CRSLDX (04-Dec-2026)"
+  ],
+  "_warnings": [],
+  "non_operating_growth": null,
+  "hurdle_cagr": 0.12,
+  "cash_tax_rate": null,
+  "cash_tax_rate_end": null,
+  "_inc_roic_method": null,
+  "_nopat_margin_method": "given",
+  "_eps_method": "given",
+  "_core_eps_method": "(PAT 161.0 - (exceptional 0.0 + other income 35.0) x (1 - tax 24%)) / shares"
+ },
+ "snapshot": {
+  "mcap": 3598.038003,
+  "ev": 3278.038003,
+  "pe": 22.295744680851065,
+  "ev_ebitda": 15.684392358851674,
+  "p_fcf": 29.983650025,
+  "fcf_yield": 0.03335150987842415,
+  "ev_sales": 2.4281762985185185
+ },
+ "base": {
+  "rows": [
+   {
+    "t": 1,
+    "g": 0.07,
+    "revenue": 1444.5,
+    "margin": 0.08568643971157673,
+    "nopat": 123.77406216337259,
+    "reinv_rate": 0.28,
+    "fcf": 89.11732475762827,
+    "eps": 21.0,
+    "fcf_normal": 89.11732475762827,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 2,
+    "g": 0.06888888888888889,
+    "revenue": 1544.0100000000002,
+    "margin": 0.09413487449389929,
+    "nopat": 145.34518756732547,
+    "reinv_rate": 0.27555555555555555,
+    "fcf": 105.29451365988467,
+    "eps": 24.0,
+    "fcf_normal": 105.29451365988467,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 3,
+    "g": 0.06777777777777778,
+    "revenue": 1648.6595666666667,
+    "margin": 0.09549301518216188,
+    "nopat": 157.43547302991644,
+    "reinv_rate": 0.27111111111111114,
+    "fcf": 114.75296700847242,
+    "eps": 25.681454059931724,
+    "fcf_normal": 114.75296700847242,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 4,
+    "g": 0.06666666666666667,
+    "revenue": 1758.5702044444445,
+    "margin": 0.09685115587042446,
+    "nopat": 170.3195569797331,
+    "reinv_rate": 0.26666666666666666,
+    "fcf": 124.90100845180429,
+    "eps": 27.473305487505684,
+    "fcf_normal": 124.90100845180429,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 5,
+    "g": 0.06555555555555556,
+    "revenue": 1873.854251180247,
+    "margin": 0.09820929655868706,
+    "nopat": 184.02990786191734,
+    "reinv_rate": 0.26222222222222225,
+    "fcf": 135.77317646701457,
+    "eps": 29.38006982530957,
+    "fcf_normal": 135.77317646701457,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 6,
+    "g": 0.06444444444444444,
+    "revenue": 1994.6137473674187,
+    "margin": 0.09956743724694964,
+    "nopat": 198.59857912290852,
+    "reinv_rate": 0.2577777777777778,
+    "fcf": 147.404278726781,
+    "eps": 31.406204900068552,
+    "fcf_normal": 147.404278726781,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 7,
+    "g": 0.06333333333333334,
+    "revenue": 2120.9392847006884,
+    "margin": 0.10092557793521223,
+    "nopat": 214.0570230739126,
+    "reinv_rate": 0.25333333333333335,
+    "fcf": 159.82924389518806,
+    "eps": 33.55608493574411,
+    "fcf_normal": 159.82924389518806,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 8,
+    "g": 0.06222222222222222,
+    "revenue": 2252.9088401931754,
+    "margin": 0.10228371862347482,
+    "nopat": 230.43589389465777,
+    "reinv_rate": 0.24888888888888888,
+    "fcf": 173.0829603030985,
+    "eps": 35.833973156320276,
+    "fcf_normal": 173.0829603030985,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 9,
+    "g": 0.06111111111111111,
+    "revenue": 2390.586602649425,
+    "margin": 0.1036418593117374,
+    "nopat": 247.76484034431599,
+    "reinv_rate": 0.24444444444444444,
+    "fcf": 187.2001015934832,
+    "eps": 38.24399295711603,
+    "fcf_normal": 187.2001015934832,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 10,
+    "g": 0.06,
+    "revenue": 2534.0217988083905,
+    "margin": 0.105,
+    "nopat": 266.072288874881,
+    "reinv_rate": 0.24,
+    "fcf": 202.21493954490956,
+    "eps": 40.79009774132123,
+    "fcf_normal": 202.21493954490956,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   }
+  ],
+  "pv_fcf": 733.697450806729,
+  "pv_tv": 802.0082241102444,
+  "tv_share": 0.5222408415946007,
+  "pv_oi": 0.0,
+  "ev": 1535.7056749169733,
+  "equity": 1875.7056749169733,
+  "value_ps": 273.14219237076475,
+  "cum_dist_ps_5y": 49.78832442718257,
+  "value5_ps": 381.6925299888059,
+  "dcf_pe5": 12.991546046633133,
+  "max_reinv_rate": 0.28,
+  "extra5_ps": 0.0
+ },
+ "reverse": {
+  "g_flat_margin": 0.2122155723571778,
+  "g_base_margin": 0.2122155723571778,
+  "g_fade_start": 0.36763998985290525,
+  "m_needed_base_growth": 0.2664639396667481,
+  "implied_coe_base": 0.0825347455596924,
+  "gordon_g_on_fcf": 0.0852711918228067,
+  "path_case": "fade",
+  "path": {
+   "rows": [
+    {
+     "t": 1,
+     "g": 0.36763998985290525,
+     "revenue": 1846.3139863014221,
+     "margin": 0.105,
+     "nopat": 193.86296856164932,
+     "reinv_rate": 1.470559959411621,
+     "fcf": -91.22415061778607,
+     "eps": 30.747600797698716
+    },
+    {
+     "t": 2,
+     "g": 0.3312355465359158,
+     "revenue": 2457.878808630879,
+     "margin": 0.105,
+     "nopat": 258.0772749062423,
+     "reinv_rate": 1.3249421861436632,
+     "fcf": -83.86019390203353,
+     "eps": 39.67819275459667
+    },
+    {
+     "t": 3,
+     "g": 0.2948311032189263,
+     "revenue": 3182.5379293579417,
+     "margin": 0.105,
+     "nopat": 334.16648258258385,
+     "reinv_rate": 1.1793244128757052,
+     "fcf": -59.924208291861426,
+     "eps": 50.26028426602031
+    },
+    {
+     "t": 4,
+     "g": 0.2584266599019368,
+     "revenue": 4004.9905764531404,
+     "margin": 0.105,
+     "nopat": 420.5240105275797,
+     "reinv_rate": 1.0337066396077472,
+     "fcf": -14.174451269257629,
+     "eps": 62.270440388311115
+    },
+    {
+     "t": 5,
+     "g": 0.22202221658494736,
+     "revenue": 4894.187461639092,
+     "margin": 0.105,
+     "nopat": 513.8896834721047,
+     "reinv_rate": 0.8880888663397895,
+     "fcf": 57.509977053650005,
+     "eps": 75.25525289059473
+    },
+    {
+     "t": 6,
+     "g": 0.1856177732679579,
+     "revenue": 5802.635640224499,
+     "margin": 0.105,
+     "nopat": 609.2767422235723,
+     "reinv_rate": 0.7424710930718316,
+     "fcf": 156.90637344159202,
+     "eps": 88.52118922426251
+    },
+    {
+     "t": 7,
+     "g": 0.1492133299509684,
+     "revenue": 6668.466226594566,
+     "margin": 0.105,
+     "nopat": 700.1889537924294,
+     "reinv_rate": 0.5968533198038736,
+     "fcf": 282.27885223141686,
+     "eps": 101.1647870708817
+    },
+    {
+     "t": 8,
+     "g": 0.11280888663397892,
+     "revenue": 7420.72847717299,
+     "margin": 0.105,
+     "nopat": 779.1764901031639,
+     "reinv_rate": 0.4512355465359157,
+     "fcf": 427.58436074352625,
+     "eps": 112.14996306400722
+    },
+    {
+     "t": 9,
+     "g": 0.07640444331698948,
+     "revenue": 7987.705105477923,
+     "margin": 0.105,
+     "nopat": 838.7090360751819,
+     "reinv_rate": 0.3056177732679579,
+     "fcf": 582.3846480501694,
+     "eps": 120.42944012287806
+    },
+    {
+     "t": 10,
+     "g": 0.03999999999999998,
+     "revenue": 8307.213309697041,
+     "margin": 0.105,
+     "nopat": 872.2573975181892,
+     "reinv_rate": 0.15999999999999992,
+     "fcf": 732.696213915279,
+     "eps": 125.09517185658626
+    }
+   ],
+   "pv_fcf": 628.8366390497797,
+   "pv_tv": 2629.201294538228,
+   "tv_share": 0.8069891597740683,
+   "pv_oi": 0.0,
+   "ev": 3258.037933588008,
+   "equity": 3598.037933588008,
+   "value_ps": 523.9499898921542,
+   "cum_dist_ps_5y": 5.024797256527464,
+   "value5_ps": 915.1866633682856,
+   "dcf_pe5": 12.161100098869829,
+   "max_reinv_rate": 1.470559959411621
+  }
+ },
+ "scenarios": {
+  "scenarios": [
+   {
+    "name": "bear",
+    "prob": 0.35,
+    "growth": 0.03,
+    "growth_end": 0.04,
+    "margin_end": 0.075,
+    "roiic": 0.1,
+    "exit_pe": 18.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 12.022745711605141,
+    "value_ps": 166.88322568287649,
+    "value_vs_price": -0.6814901695145024,
+    "eps5": 18.39671772932717,
+    "eps_cagr5": -0.047786144554048726,
+    "dist_ps_5y": 27.51628468177317,
+    "mult5": 0.6845256299449609,
+    "tv_share": 0.5340923700567395,
+    "nonop5_ps": 0.0,
+    "extra5_ps": 0.0,
+    "path_rows": [
+     {
+      "t": 1,
+      "eps": 15.0,
+      "margin": 0.05798763851525839,
+      "nopat": 80.6318113554668,
+      "fcf_normal": 56.44226794882675,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 56.44226794882675
+     },
+     {
+      "t": 2,
+      "eps": 16.0,
+      "margin": 0.06125305943122821,
+      "nopat": 87.82218649011776,
+      "fcf_normal": 60.49972847097001,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 60.49972847097001
+     },
+     {
+      "t": 3,
+      "eps": 16.74724049108758,
+      "margin": 0.06297142700232468,
+      "nopat": 93.1951259368383,
+      "fcf_normal": 63.1655853571904,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 63.1655853571904
+     },
+     {
+      "t": 4,
+      "eps": 17.54474937984841,
+      "margin": 0.06468979457342115,
+      "nopat": 98.92951402024725,
+      "fcf_normal": 65.95300934683151,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 65.95300934683151
+     },
+     {
+      "t": 5,
+      "eps": 18.39671772932717,
+      "margin": 0.06640816214451763,
+      "nopat": 105.05548605584896,
+      "fcf_normal": 68.86970752550098,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 68.86970752550098
+     },
+     {
+      "t": 6,
+      "eps": 19.307707789288404,
+      "margin": 0.0681265297156141,
+      "nopat": 111.60584633090842,
+      "fcf_normal": 71.92376763547432,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 71.92376763547432
+     },
+     {
+      "t": 7,
+      "eps": 20.282689899241774,
+      "margin": 0.06984489728671057,
+      "nopat": 118.61633345104666,
+      "fcf_normal": 75.12367785232955,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 75.12367785232955
+     },
+     {
+      "t": 8,
+      "eps": 21.32708326670764,
+      "margin": 0.07156326485780705,
+      "nopat": 126.12591355126762,
+      "fcf_normal": 78.47834620967762,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 78.47834620967762
+     },
+     {
+      "t": 9,
+      "eps": 22.446801059662178,
+      "margin": 0.07328163242890352,
+      "nopat": 134.17710452755418,
+      "fcf_normal": 81.99711943350533,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 81.99711943350533
+     },
+     {
+      "t": 10,
+      "eps": 23.648300304281285,
+      "margin": 0.075,
+      "nopat": 142.8163348203653,
+      "fcf_normal": 85.6898008922192,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 85.6898008922192
+     }
+    ]
+   },
+   {
+    "name": "base",
+    "prob": 0.45,
+    "growth": 0.07,
+    "growth_end": 0.06,
+    "margin_end": 0.105,
+    "roiic": 0.25,
+    "exit_pe": 28.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 12.991546046633133,
+    "value_ps": 273.14219237076475,
+    "value_vs_price": -0.4786865304499194,
+    "eps5": 29.38006982530957,
+    "eps_cagr5": 0.045675643443578995,
+    "dist_ps_5y": 49.78832442718257,
+    "mult5": 1.6651021653513702,
+    "tv_share": 0.5222408415946007,
+    "nonop5_ps": 0.0,
+    "extra5_ps": 0.0,
+    "path_rows": [
+     {
+      "t": 1,
+      "eps": 21.0,
+      "margin": 0.08568643971157673,
+      "nopat": 123.77406216337259,
+      "fcf_normal": 89.11732475762827,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 89.11732475762827
+     },
+     {
+      "t": 2,
+      "eps": 24.0,
+      "margin": 0.09413487449389929,
+      "nopat": 145.34518756732547,
+      "fcf_normal": 105.29451365988467,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 105.29451365988467
+     },
+     {
+      "t": 3,
+      "eps": 25.681454059931724,
+      "margin": 0.09549301518216188,
+      "nopat": 157.43547302991644,
+      "fcf_normal": 114.75296700847242,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 114.75296700847242
+     },
+     {
+      "t": 4,
+      "eps": 27.473305487505684,
+      "margin": 0.09685115587042446,
+      "nopat": 170.3195569797331,
+      "fcf_normal": 124.90100845180429,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 124.90100845180429
+     },
+     {
+      "t": 5,
+      "eps": 29.38006982530957,
+      "margin": 0.09820929655868706,
+      "nopat": 184.02990786191734,
+      "fcf_normal": 135.77317646701457,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 135.77317646701457
+     },
+     {
+      "t": 6,
+      "eps": 31.406204900068552,
+      "margin": 0.09956743724694964,
+      "nopat": 198.59857912290852,
+      "fcf_normal": 147.404278726781,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 147.404278726781
+     },
+     {
+      "t": 7,
+      "eps": 33.55608493574411,
+      "margin": 0.10092557793521223,
+      "nopat": 214.0570230739126,
+      "fcf_normal": 159.82924389518806,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 159.82924389518806
+     },
+     {
+      "t": 8,
+      "eps": 35.833973156320276,
+      "margin": 0.10228371862347482,
+      "nopat": 230.43589389465777,
+      "fcf_normal": 173.0829603030985,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 173.0829603030985
+     },
+     {
+      "t": 9,
+      "eps": 38.24399295711603,
+      "margin": 0.1036418593117374,
+      "nopat": 247.76484034431599,
+      "fcf_normal": 187.2001015934832,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 187.2001015934832
+     },
+     {
+      "t": 10,
+      "eps": 40.79009774132123,
+      "margin": 0.105,
+      "nopat": 266.072288874881,
+      "fcf_normal": 202.21493954490956,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 202.21493954490956
+     }
+    ]
+   },
+   {
+    "name": "bull",
+    "prob": 0.17,
+    "growth": 0.11,
+    "growth_end": 0.07,
+    "margin_end": 0.13,
+    "roiic": 0.4,
+    "exit_pe": 38.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 14.096002402175909,
+    "value_ps": 390.0657933023496,
+    "value_vs_price": -0.25552859375446213,
+    "eps5": 40.20896418129163,
+    "eps_cagr5": 0.11339945562867704,
+    "dist_ps_5y": 68.80180013050497,
+    "mult5": 3.0475091879369915,
+    "tv_share": 0.5351317117025584,
+    "nonop5_ps": 0.0,
+    "extra5_ps": 0.0,
+    "path_rows": [
+     {
+      "t": 1,
+      "eps": 25.0,
+      "margin": 0.1017921673019529,
+      "nopat": 152.53556270197643,
+      "fcf_normal": 110.58828295893292,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 110.58828295893292
+     },
+     {
+      "t": 2,
+      "eps": 30.0,
+      "margin": 0.11377454140083673,
+      "nopat": 188.48743837523125,
+      "fcf_normal": 138.74769769287857,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 138.74769769287857
+     },
+     {
+      "t": 3,
+      "eps": 33.165057472447394,
+      "margin": 0.11580272372573214,
+      "nopat": 211.24538892485822,
+      "fcf_normal": 157.84724894663017,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 157.84724894663017
+     },
+     {
+      "t": 4,
+      "eps": 36.569303898786785,
+      "margin": 0.11783090605062754,
+      "nopat": 235.7231977810334,
+      "fcf_normal": 178.75675831728367,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 178.75675831728367
+     },
+     {
+      "t": 5,
+      "eps": 40.20896418129163,
+      "margin": 0.11985908837552296,
+      "nopat": 261.8937205749329,
+      "fcf_normal": 201.5126683312678,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 201.5126683312678
+     },
+     {
+      "t": 6,
+      "eps": 44.07650244567107,
+      "margin": 0.12188727070041837,
+      "nopat": 289.70277154343796,
+      "fcf_normal": 226.12910778807242,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 226.12910778807242
+     },
+     {
+      "t": 7,
+      "eps": 48.16032506800801,
+      "margin": 0.12391545302531377,
+      "nopat": 319.0669881814146,
+      "fcf_normal": 252.59469897695323,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 252.59469897695323
+     },
+     {
+      "t": 8,
+      "eps": 52.4445441185179,
+      "margin": 0.1259436353502092,
+      "nopat": 349.8721303135989,
+      "fcf_normal": 280.86957127952803,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 280.86957127952803
+     },
+     {
+      "t": 9,
+      "eps": 56.90881478574393,
+      "margin": 0.1279718176751046,
+      "nopat": 381.9719111135726,
+      "fcf_normal": 310.88269432299103,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 310.88269432299103
+     },
+     {
+      "t": 10,
+      "eps": 61.52825948763691,
+      "margin": 0.13,
+      "nopat": 415.18745143395904,
+      "fcf_normal": 342.5296474330162,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 342.5296474330162
+     }
+    ]
+   }
+  ],
+  "blowup": {
+   "prob": 0.03,
+   "multiple": 0.4,
+   "note": "Blow-up (<=0.2x) needs the price at ~Rs 105: P/E ~5-7 on a franchise that has never earned less than EPS 13 in a year before FY26's write-offs. Raw 3% far below the India class 15.4%: net cash ~Rs 180-460 cr through the season (no rated debt; borrowings 23 at Sep-2026, all Australian working capital), promoter 73.43% with 0% pledge, asset-light (capex ~= D&A). Paths that remain: a third consecutive mild summer plus new-category losses plus more cash into Australia; a governance break by the founder family (none seen). Treasury of Rs 468 cr (company) bounds the downside per share (~Rs 68)."
+  },
+  "pw_value": 253.92170041725035,
+  "pw_vs_price": -0.5153703589707981,
+  "bear_value": 166.88322568287649,
+  "downside_bear": -0.6814901695145024,
+  "p_value_below_price": 1.0,
+  "p_ge_3x": 0.10497390851343873,
+  "p_ge_2x": 0.283244983571445,
+  "p_ge_5x": 0.011543688616317268,
+  "p_le_half": 0.08976330792867579,
+  "p_blowup": 0.03,
+  "ev_mult5": 1.5189565068381414,
+  "ev_cagr5": 0.08719905873963585,
+  "median_mult5": 1.3704211258938872,
+  "hurdle_mult5": 1.7623416832000007,
+  "exit_bet": {
+   "own_median": 63.8,
+   "n_hist": 9,
+   "rows": [
+    {
+     "name": "bear",
+     "prob": 0.35,
+     "exit_pe": 18.0,
+     "dcf_pe5": 12.022745711605141,
+     "own_median": 63.8,
+     "mult_stated": 0.6845256299449609,
+     "mult_dcf": 0.47465472634726913,
+     "mult_own": 2.2926364649543785,
+     "stated_vs_dcf": 1.4971621650972142,
+     "stated_vs_own": 0.2821316614420063
+    },
+    {
+     "name": "base",
+     "prob": 0.45,
+     "exit_pe": 28.0,
+     "dcf_pe5": 12.991546046633133,
+     "own_median": 63.8,
+     "mult_stated": 1.6651021653513702,
+     "mult_dcf": 0.8235153247752427,
+     "mult_own": 3.672558028975919,
+     "stated_vs_dcf": 2.1552477202862574,
+     "stated_vs_own": 0.438871473354232
+    },
+    {
+     "name": "bull",
+     "prob": 0.17,
+     "exit_pe": 38.0,
+     "dcf_pe5": 14.096002402175909,
+     "own_median": 63.8,
+     "mult_stated": 3.0475091879369915,
+     "mult_dcf": 1.2130689108101855,
+     "mult_own": 5.027452457098788,
+     "stated_vs_dcf": 2.695799767608878,
+     "stated_vs_own": 0.5956112852664577
+    }
+   ],
+   "ev_stated": 1.5189565068381414,
+   "ev_dcf": 0.754932765208135,
+   "ev_own": 3.3217407934799903,
+   "hurdle": 1.7623416832000007
+  }
+ },
+ "twin": {
+  "pe0": 22.295744680851065,
+  "eps0": 23.5,
+  "horizon": 5.0,
+  "exit_pes": [
+   11.1,
+   16.7,
+   22.3,
+   63.8
+  ],
+  "table": [
+   {
+    "target": 2,
+    "cells": [
+     {
+      "exit_pe": 11.1,
+      "eps_cagr": 0.32064411329871567,
+      "rerating_share": -1.0062087100882777
+     },
+     {
+      "exit_pe": 16.7,
+      "eps_cagr": 0.21704630283387805,
+      "rerating_share": -0.4169202839643315
+     },
+     {
+      "exit_pe": 22.3,
+      "eps_cagr": 0.14865451238493432,
+      "rerating_share": 0.0002753234819213433
+     },
+     {
+      "exit_pe": 63.8,
+      "eps_cagr": -0.0691359463299639,
+      "rerating_share": 1.5167880373264857
+     }
+    ]
+   },
+   {
+    "target": 3,
+    "cells": [
+     {
+      "exit_pe": 11.1,
+      "eps_cagr": 0.4322012606708725,
+      "rerating_share": -0.634847013497451
+     },
+     {
+      "exit_pe": 16.7,
+      "eps_cagr": 0.31985235966386627,
+      "rerating_share": -0.2630474120205577
+     },
+     {
+      "exit_pe": 22.3,
+      "eps_cagr": 0.24568339354031865,
+      "rerating_share": 0.00017370977660106872
+     },
+     {
+      "exit_pe": 63.8,
+      "eps_cagr": 0.009495789027813561,
+      "rerating_share": 0.9569867026105341
+     }
+    ]
+   },
+   {
+    "target": 5,
+    "cells": [
+     {
+      "exit_pe": 11.1,
+      "eps_cagr": 0.5862579130768291,
+      "rerating_share": -0.43335050396428804
+     },
+     {
+      "exit_pe": 16.7,
+      "eps_cagr": 0.4618240516205352,
+      "rerating_share": -0.17955779288873994
+     },
+     {
+      "exit_pe": 22.3,
+      "eps_cagr": 0.37967700102857127,
+      "rerating_share": 0.00011857536955066619
+     },
+     {
+      "exit_pe": 63.8,
+      "eps_cagr": 0.1180835595780827,
+      "rerating_share": 0.6532450512426681
+     }
+    ]
+   }
+  ],
+  "hist_eps_cagr": 0.033,
+  "hist_eps_note": "Consolidated reported EPS FY17-FY26 (screener): 23.77, 27.52, 13.19, 25.94, 15.34, 17.20, 16.64, 21.48, 30.94, -20.54. FY17->FY25 (best year) CAGR 3.3%; 10-yr average adjusted for the FY25/FY26 exceptionals ~20.8. The 2009-18 ~540x run was ~58% re-rating (memdb case_study:symphony-2009-2018)."
+ },
+ "temperature": {
+  "pes": {
+   "trailing (price / base EPS)": 22.295744680851065,
+   "normalised EPS": 22.295744680851065,
+   "forward EPS": 25.938118811881193,
+   "core EPS (ex exceptional, ex other income)": 26.77111609375
+  },
+  "n_hist": 9,
+  "own_median": 63.8,
+  "sector_median": null,
+  "sector": {},
+  "rows": [
+   {
+    "basis": "trailing (price / base EPS)",
+    "pe": 22.295744680851065,
+    "vs_own": 0.3494630827719603,
+    "own_band": "COLD",
+    "pctile": 0.0
+   },
+   {
+    "basis": "normalised EPS",
+    "pe": 22.295744680851065,
+    "vs_own": 0.3494630827719603,
+    "own_band": "COLD",
+    "pctile": 0.0
+   },
+   {
+    "basis": "forward EPS",
+    "pe": 25.938118811881193,
+    "vs_own": 0.40655358639312217,
+    "own_band": "COLD",
+    "pctile": 0.0
+   },
+   {
+    "basis": "core EPS (ex exceptional, ex other income)",
+    "pe": 26.77111609375,
+    "vs_own": 0.41960997012147333,
+    "own_band": "COLD",
+    "pctile": 0.0
+   }
+  ],
+  "core": {
+   "core_eps": 19.571466432896376,
+   "method": "(PAT 161.0 - (exceptional 0.0 + other income 35.0) x (1 - tax 24%)) / shares",
+   "trailing_pe": 22.295744680851065,
+   "core_pe": 26.77111609375,
+   "gap": 0.20072760416666657,
+   "flag": false
+  },
+  "market": {
+   "index": "Nifty 50",
+   "pe": 21.03,
+   "as_of": "2026-11-25 (research_notes/Macro/snapshot_2026-11.md)",
+   "note": "around the long-run average"
+  }
+ },
+ "sensitivity": {
+  "coe_x_growth": {
+   "rows": [
+    [
+     0.105,
+     [
+      295.15235325253883,
+      317.05501453041177,
+      349.7782142567563,
+      388.96250929466186,
+      435.64975114304866
+     ]
+    ],
+    [
+     0.115,
+     [
+      264.1050652058652,
+      280.991863386857,
+      306.2352366440696,
+      336.4571376442309,
+      372.4435408980454
+     ]
+    ],
+    [
+     0.125,
+     [
+      240.25545420226362,
+      253.42051496038073,
+      273.14219237076475,
+      296.76077571649364,
+      324.87750524411007
+     ]
+    ],
+    [
+     0.135,
+     [
+      221.3385525891665,
+      231.6595534614011,
+      247.18407856787547,
+      265.7935821232976,
+      287.9522008057096
+     ]
+    ],
+    [
+     0.145,
+     [
+      205.95155409921776,
+      214.0489953066983,
+      226.31003149762947,
+      241.03300851978264,
+      258.57814099554685
+     ]
+    ]
+   ],
+   "cols": [
+    -0.06,
+    -0.03,
+    0.0,
+    0.03,
+    0.06
+   ]
+  },
+  "tg_x_margin": {
+   "rows": [
+    [
+     0.03,
+     [
+      236.54626847538626,
+      251.42913445072725,
+      266.3120004260682,
+      281.1948664014092,
+      296.0777323767502
+     ]
+    ],
+    [
+     0.04,
+     [
+      242.0754714782358,
+      257.6088319245003,
+      273.14219237076475,
+      288.6755528170292,
+      304.2089132632937
+     ]
+    ],
+    [
+     0.05,
+     [
+      248.95034314051335,
+      265.292512017634,
+      281.63468089475464,
+      297.97684977187527,
+      314.3190186489959
+     ]
+    ]
+   ],
+   "cols": [
+    0.08499999999999999,
+    0.095,
+    0.105,
+    0.11499999999999999,
+    0.125
+   ]
+  }
+ },
+ "version": "1.4 (2026-12-03; per-year EPS/cash path, capex step-change, basis-mismatch warning; 1.3 cash tax, reinvestment realism, exit-multiple bet; 1.2 non-operating growth; 1.1 bank mode)",
+ "generated": "2026-12-04",
+ "basis_check": {
+  "margin_basis": "normalised",
+  "margin_basis_how": "given",
+  "eps_basis": "normalised",
+  "eps_basis_how": "given",
+  "trailing_margin": 0.10527407407407408,
+  "warnings": []
+ }
+}
