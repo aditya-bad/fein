@@ -71,3 +71,33 @@ Full write-up: `research_notes/Backtests/minority_dissent_pilot.md`; tool `tools
 7. Optional, coordinator's call before freeze: a *secondary* arm for heavy dissent on director appointments (most common heavy-dissent
    item in the pilot, 11 at ≥ 25% with turnout ≥ 5%; L68 pattern). Not recommended as primary.
 Full run estimate: ~800 companies ≈ 7–9 h of polite BSE requests on the XBRL path, no LLM tokens; ~70–100 gap meetings to agy/Pi OCR.
+
+## FROZEN DEFINITIONS — 05-Dec-2026 (coordinator decisions; written before any outcome was looked at; supersede the proposals above)
+Decisions on the pilot's D1–D6 (method choices; the user delegated these calls):
+- **D1 Frame → the existing L48/L54/L73 India non-financial panel** (`research_notes/Backtests/solvency_india_outputs/panel.csv`, the same
+  row rule and weights as `card_strictness_outputs/card_strictness.py`: 205 rows / 129 companies, mcap ₹1,000–20,000 cr at T, failures and
+  delistings kept). This removes the look-ahead of today's universe and reuses outcomes built before this hypothesis existed.
+- **Primary design (cohort):** FY2018 cohort only (vote XBRL starts 2017, so the FY2016 cohort cannot be flagged). Flag a row if, at any
+  meeting dated 01-Apr-2017 … T (the row's start date), a flag-category resolution had non-promoter against ≥ 25% with turnout ≥ 5% (D2).
+  Outcomes = the panel's own columns, unchanged: `r5` (5-yr return), `winner` (≥3x), `o_fail` (blow-up), with the panel's `weight`.
+  Test: weighted difference flagged − unflagged in mean r5 and in rates of winner / o_fail, bootstrap CIs by company (10,000 draws, seed
+  20261205); plus the same within size tercile. **Expected n: ~100 rows, perhaps 10–20 flagged → low power; stated now.**
+- **Secondary (event study, all 129 companies, meetings 01-Apr-2017 … 31-Mar-2021):** for each company-meeting with ≥1 flagged resolution
+  (D4: one event per company-meeting), 3-yr total return from the meeting date vs the Nifty 500 (Yahoo/NSE public prices; delisted → the
+  panel's last price / o_fail rule), compared with all unflagged company-meetings in the same quarter; bootstrap by company.
+- **D2 Turnout floor:** non-promoter votes polled ≥ 5% of non-promoter shares held (sensitivity 10%).
+- **D3 Categories (flag set):** related-party transactions; s.186 loans/investments/guarantee limits; s.180(1)(c) borrowing limits;
+  **s.180(1)(a) asset sales / sale of a subsidiary or stake (included — a classic value-transfer route; sensitivity excluding it)**; schemes of
+  arrangement; preferential issues **only when the promoter group is interested**; remuneration **only executive / promoter / KMP** pay.
+  Director appointments are **not** in the flag set; they are a separate exploratory line (no weight).
+- **D4 Unit:** one event per company-meeting; clustering by company in all CIs.
+- **D5 Control-change guard:** drop meetings where the promoter group holds < 10% (sensitivity: keep them).
+- **D6 Source:** BSE vote XBRL first (`tools/governance/votes.py`), PDFs only where XBRL is missing; scanned PDFs without XBRL → count as
+  "unknown" (not unflagged) and report how many.
+- **Threshold sensitivity:** 15% and 35% against (descriptive). **Single-holder check:** report how many flags rest on one holder's votes
+  where identifiable (descriptive).
+**Decision rule (unchanged in spirit, made concrete):** adopt "minority dissent" as a card **soft flag** only if, in the primary design,
+flagged rows have lower weighted mean r5 by ≥ 0.5x (5-yr multiple) **or** a higher o_fail rate by ≥ 10 pp, with the bootstrap CI excluding 0,
+**and** the secondary event study points the same way (3-yr excess return ≤ −5 pp/yr, CI excluding 0). Otherwise "not adopted"; if only one
+design passes, "promising, re-test forward" (log events from 2026 onward and score in 2029).
+**Status: FROZEN.** (File name keeps "DRAFT" for link stability; this section governs.)
