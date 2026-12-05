@@ -10,6 +10,9 @@ Last updated: 2026-11-24
 
 - **25-Nov-2026: user deferred the Pi setup** ("will take a bit more time"); proceed with non-Pi work; remind before late-Jan 2027 results season.
 
+## In flight (05-Dec-2026)
+- Live dive #13 SYMPHONY DONE (cloud-only; Pi down, no agy job). Card size 0 (EV 1.53x vs 1.76x; 13/13 size 0); P(3x) 9% (card 10%) vs 21.3%; 6 dated calls + 3 card calls in specs.json. Open items in SYMPHONY_live.md §12 (peer multiples, GSK last Rs 4 cr, consensus basis, IMD summer-2027 outlook in Apr-2027). First resolution: Q3 FY27 PAT call from 25-Jan-2027.
+
 ## In flight (04-Dec-2026)
 - Live dive #12 JKPAPER DONE (cloud-only). When the Pi is back: let `second-opinion-jkpaper-2026-12` + `promises-jkpaper-2026-12` finish, then score them in JKPAPER_live.md §9 as a **non-blind** second opinion (agy P(3x) vs ours 2%); retry `consensus.py JKPAPER.NS` on the Pi; open items in §12 (CCPS 2018 terms, Rs 133 cr loan counterparty, MIP date).
 

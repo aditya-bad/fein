@@ -231,3 +231,139 @@ Notes on the table:
 | Jul–Sep (Q2) | Off-season; the smallest quarter | Q2 PAT 17–56 over 3 years [SCR] |
 | 1-Jul-2026 | Price increase | partial pass-through so far |
 | Q3 FY27 | New categories launch; Bodakdev land gain (~21.3) | one-off in Q3 |
+
+## 6. Governance, ownership, related parties (L5)
+### 6.1 Capital to Australia after a dissent vote (L42) `[NSE ann; AGM scrutiniser reports 01-Aug-2025, 04-Aug-2026]`
+- **AGM 2025:** the special resolution raising the s.186 limit (loans, guarantees, investments) passed with 40,91,776 votes against out of 6,22,68,144, which is **6.57% headline**.
+  - The promoter's ~5.04 cr votes were all for. **Net of promoter votes, 34.5% of the other votes were against**; institutions voted 43.35% against.
+- What the raised limit funded:
+  - **27-Mar-2026:** A$25m (~Rs 165 cr) into CHPL, to prepay the A$20m acquisition loan and add A$5m of working capital.
+  - **15-May-2026:** the board "balance sheet reset" (impairments 215 + DTA 44) and "no further capital allocation" to Australia. *At the same meeting* it approved buying BUSA and IPRs from CTPL.
+  - **04-Jun-2026:** A$7.6m (~Rs 52 cr) paid; CTPL used all of it to cut its working-capital debt to ~A$5.5m.
+- On a consolidated view these moves are cash reshuffles that repaid external debt. For minorities they mean the standalone company's cash keeps backing a subsidiary that has lost money for a decade:
+  - the standalone CHPL investment was impaired 50.15 (FY25) + 298 (FY26);
+  - the divestment was explored on 12-Apr-2025 and rolled back on 28-Jan-2026 (Note 51).
+- **AGM 2026** (04-Aug-2026): about 0 dissent on every item. That includes the appointment of Jonaki Bakeri (promoter relative), where the promoter voted although marked "not interested".
+- **Capital-return timing:** buybacks of Rs 199.80 cr at Rs 2,000 (FY24) and Rs 71.40 cr at Rs 2,500 (FY25) + tax 62.67. That is ~Rs 334 cr returned at **3.8–4.8x today's price**.
+  Dividends are steady (FY25 total payout Rs 178 cr = 84% of profit incl. buyback [TR May-25]).
+
+### 6.2 Board, management, pay `[AR26]`
+- CMD Achal Bakeri waived 9 months of salary in FY26 (paid Rs 9.09 lakh). ED & Group CFO Nrupesh Shah Rs 168.81 lakh.
+- Group CEO Amit Kumar: Rs 316.72 lakh; **resigned effective 27-Mar-2026**, in the restructuring year.
+- Median employee Rs 10.44 lakh; 479 permanent employees (standalone). KMP short-term pay 4.85 cr. Pay is not a flag here.
+- Founder gift: ~3.43 lakh shares (0.5%) to employees' families over 4 years `[NSE ann 07-Sep-2026]`. Unusual and pro-staff; not dilutive.
+
+### 6.3 Related parties, legal tails, other items
+- Related parties: Elephant Design consultancy Rs 0.15 cr. Otherwise intra-group only (GSK loans, now Rs 4 cr; BUSA/IPR purchase).
+- Regulatory: NSE fine of Rs 5,000 for a late RPT disclosure, waived 11-Mar-2026. PIT code violation by a relative of a designated person (Feb-2025, disclosed).
+  Tax orders: GST/CE Daman (Nov-2025, under challenge), Bihar VAT, GST UP order (23-Apr-2026). All small in what we read.
+- NCLT: the company's own Sharepro-era register-rectification petition, dismissed 04-Dec-2025 (selection check a).
+- Audit-trail (edit-log) exception in both auditor reports. The KAM on goodwill: the auditor "compared the previous forecast to actual results".
+  That previous forecast (FY25 test: 20–45% annual growth for Australia) was the one that failed.
+
+### 6.4 News (run 05-Dec-2026, `tools/news/news.py --tickers SYMPHONY`; SYMPHONY added to `watchlist.csv`) and L50 verification
+- The default run returned 98 items, **all name collisions** (orchestras).
+- The watchlist name was tightened to "Symphony Ltd". A targeted 365-day Google News query through the tool's own `fetch`/`gnews_url` gave the items below.
+
+| Date | Item | Verified? |
+|---|---|---|
+| 18-May-2026 | "Symphony shares fall most in 15 months after weather-led softness leads to Q4 loss" (CNBC TV18) | **yes**: Q4 FY26 PAT −218 [SCR]; impairments `[AR26 Note 43]` |
+| 04-Aug-2026 | "Q1 profit slips 5% to Rs 40 cr" | **yes**: 40 vs 42 [SCR] |
+| 07/08-Sep-2026 | Entry into room ACs, BLDC fans, air purifiers; shares +9–13% | **yes**: Q2MR and TR Oct-26 p.6 (launch in the Dec-2026 quarter; zero capex for ACs/fans) |
+| 29-Oct-2026 | "Q2 FY27: overseas units lift consolidated revenue 31%" (BusinessLine) | partly: revenue 275 vs 210 = +31% [SCR]; the attribution to overseas is plausible (RoW Q2 114) but the Q2 FY26 RoW figure was not checked |
+| 28-Jan-2026 | "Q3 profit dips 39%" (CNBC TV18) | **not reconciled**: [SCR] Q3 FY26 19 vs Q3 FY25 −10. Probably on the then discontinued-ops basis (Note 51, L53) |
+| 09-Sep-2026 | "Downgraded to Strong Sell" (MarketsMojo) | noise (algorithmic rating) |
+
+## 7. Override table (L7)
+| Date | Flag | Decision | Why |
+|---|---|---|---|
+| 04-Dec-2026 | L61 order | broken (deviation) | Pi down; cloud-only; no agy job queued |
+| 04-Dec-2026 | Survival core-asset threat | not set | no licence, lease or administered price is a core asset |
+| 04-Dec-2026 | Both-flags (L39) | not triggered | pledge 0; ICR 5.89x FY / ~10x TTM; net cash |
+| 04-Dec-2026 | L44 core EPS | done | adjusted 30x, core 40x, normalised 22.3x; Q3 FY27 land gain flagged |
+| 04-Dec-2026 | L68 basis | both normalised | no basis warning |
+| 04-Dec-2026 | L45 seasonal balance sheet | average net cash ~320 | Mar ~178 vs Sep ~459 |
+| 05-Dec-2026 | Credibility | descriptive only (L71) | 0.37 (n=19), no peer median |
+
+## 8. Promise credibility: **0.37 strict (7/19 resolved; 0.53 with partly as half); descriptive only (L71)**
+The full ledger is `SYMPHONY_promises/` (29 rows, 15 transcripts + 2 filings, every quote page-matched).
+- **Australia / overseas turnaround: 0 of 5 kept.** The statements ran from "witness in the next two years" (Feb-2023) to "entire turnaround in 12 months or maybe less" (Aug-2024) to "a matter of time" (Nov-2024).
+  Then came the sale process, the rollback, impairments, and "no further capital".
+- **Everything else:** 7 delivered, 6 partly, 1 missed (A&P back to 4.5–5%).
+- **Open:** H2 FY27 standalone margin above 14.4%, zero capex for ACs/fans, no new Australia capital, India double-digit CAGR.
+- Card use: none as a signal. The working rule for reading this management is to put zero weight on overseas promises.
+
+## 9. agy comparison (L61 scoring): NOT DONE (deviation)
+The Pi was down and no agy job was queued. If the user wants a second opinion later, it will be non-blind (this file exists). P(3x) is recorded below, before any calls.
+
+## 10. Valuation, card and forward calls (L8)
+**Worksheet** (`tools/valuation/live/SYMPHONY_worksheet.md`, **v1.4**):
+- Inputs: normalised start (revenue 1,350, OPM 15.5% → NOPAT 10.5%, EPS 23.5 incl. treasury 3.8/share); average net cash 320 (L45); land proceeds 20 as non-operating.
+- `eps_path` years 1–2: 21/24 base, 15/16 bear, 25/30 bull. No capex step (zero-capex model). Both bases "normalised" → no basis warning.
+- Scenarios (written before running): bear 35% / base 45% / bull 17% / blow-up 3% (×0.4).
+- Results:
+  - base IRR **8.3%** vs CoE 12.5%;
+  - the margin needed by year 10 for the price is **26.6% NOPAT** (base 10.5%);
+  - scenario 5-yr multiples: bear **0.68x** / base **1.67x** / bull **3.05x**;
+  - **EV 1.52x** (EV CAGR 8.7%); P(≥2x) 28%, **P(≥3x) 10%**, P(≤0.5x) 9%, P(blow-up) 3%;
+  - probability-weighted DCF Rs 254 (−52%).
+- **Exit-multiple gap fired:** the exit P/Es used (18/28/38) are 1.5–2.7x the DCF-consistent P/Es (12–14). At DCF exits EV is 0.75x; at the own median P/E (63.8, the glory years) it is 3.32x.
+  The answer is mostly a bet on what the market will pay for the brand.
+
+**Our P(3x in 5 yrs), recorded before any calls:** **9%** (worksheet 10%; judgement 7–10%) vs the **21.3%** class base rate (`thesis:forecast:CLAUDE:SYMPHONY:p3x-5y-2026-12`).
+A 3x needs ~Rs 1,570 in 2031. That means EPS ~41 at 38x or ~55 at 28x; the best year so far was EPS 30.94 (FY25, a record summer).
+
+**Card** (`tools/decision/live/SYMPHONY_card.md`, **card v1.5**, code unchanged, run without `--with-worksheet`): **size 0**.
+- EV **1.53x anchored (raw 1.52x)** vs hurdle **1.76x**.
+- Gates: S2 7/7 pass; PEAD Q3 clear; survival clear (FY 5.89x); 6 soft flags; credibility descriptive.
+- Tails vs class:
+  - P(≥3x) 10% vs 21.3% (0.49x);
+  - P(≤0.5x) 9% vs 11.3% (anchored 10.1%);
+  - P(blow-up) 3% vs 15.4% (anchored 9.2%).
+- **13 of 13 live cards are size 0.** This one is the closest yet to the hurdle among non-cyclicals, but it still fails. The core franchise is excellent (48–93% pre-tax on segment capital), but growth is ~4–7%, and at a 12.5% CoE that is worth ~12–13x.
+  The price (22x normalised) relies on the market's brand multiple persisting.
+
+**Forward calls** (live; tags paper-call, deepdive-generated, live, india, sector-consumer-durables; specs appended to `tools/scoreboard/specs.json`).
+Starting price = **latest available close 04-Dec-2026, Rs 523.95** (Nifty 500 24,066.25 the same day) [BHAV; YH].
+
+| id (thesis:paper-call:SYMPHONY:…) | Claim | P | Base | Base reasoning | Resolver |
+|---|---|---|---|---|---|
+| q3fy27-net-profit-35cr-plus | Q3 FY27 consolidated PAT ≥ ₹35 cr (reported, incl. land gain) | 0.60 | 0.33 | last 4 quarters 19 / −218 / 40 / 24 → 1/4 → Laplace 2/6 | india_fin structured |
+| fy27-net-profit-140cr-plus | FY27 consolidated PAT ≥ ₹140 cr (= consensus EPS 20.2) | 0.45 | 0.50 | coin flip around consensus | india_fin structured |
+| fy28-net-profit-186cr-plus | FY28 consolidated PAT ≥ ₹186 cr (= consensus EPS 27.1) | 0.35 | 0.50 | coin flip around consensus | india_fin structured |
+| beats-nifty500-to-sep27 | Total return beats Nifty 500, 04-Dec-2026 → 30-Sep-2027 | 0.45 | 0.50 | coin flip | price_relative structured |
+| h2fy27-standalone-ebitda-margin-above-14p4 | H2 FY27 standalone EBITDA margin > 14.4% (management, TR Oct-26 p.13) | 0.55 | 0.50 | coin flip | doc_scan assisted |
+| australia-new-capital-by-sep27 | New equity/loan/guarantee/asset purchase > ₹10 cr to Australian subs disclosed by 30-Sep-2027 | 0.30 | 0.60 | 2 flows in 15 months to Jun-2026 [EST] | doc_scan assisted |
+| card 5y-ge3x / le0p5x / blowup | from the card | 0.10 / 0.09 / 0.03 | 0.213 / 0.113 / 0.154 | class base rates | human |
+
+Reasoning per call:
+- **Q3:** reported Q3 includes ~16.5 cr of land gain after tax, plus summer channel fill.
+- **FY27:** needs Q4 ≥ ~36 after Q3 ~40; a bit below consensus odds given the track record.
+- **FY28 ≥ 186:** only the record summer of FY25 cleared it in 10 years.
+- **Australia:** the board said no, but its last "no" came with a Rs 52 cr purchase at the same meeting.
+
+## 11. What this run taught the method (lesson candidates)
+1. **Dissent → use (→ L72).** A resolution with heavy minority dissent net of promoter votes (34.5% here, vs 6.57% headline) told us where the money would go: the raised s.186 limit funded ~Rs 217 cr into Australia within 10 months. Add a dated "is it used within 12 months?" call to any ≥25% net-dissent approval.
+2. **Weather businesses need three EPS views plus a seasonal balance sheet.** Reported TTM is a loss, adjusted is 30x, normalised is 22x; net cash swings from 178 to 459 within the year. Value from a normal-season year (L38/L68/L45), as with cyclicals.
+3. **Separate the profit engine from the revenue engine.** BISP is 51% of revenue but a small share of profit. Group margins hide a ~18% EBITDA India franchise and a ~8% rest.
+4. **A great core still fails the hurdle at ~4–7% growth.** This is the first non-cyclical in a while where through-cycle ROIC ≫ CoE, and EV is still below 1.76x. A high-ROIC/low-growth business is worth ~12–15x at our CoE, so most of the gap is the brand-multiple bet (exit-gap warning fired).
+5. **News name collisions:** a one-word company name ("Symphony") gives 98/98 noise. The watchlist name needs the legal suffix plus product aliases; the daily run would otherwise miss real items.
+6. **NSE from the cloud worked** with the repo's unchanged tools (plain UA), so this dive needed no BSE fallback, unlike dd12.
+
+## 12. Open items
+- Q2 FY26 rest-of-world revenue (to check the "overseas lifted revenue" news); Q3 FY26 "−39%" basis.
+- GSK's last Rs 4 cr (due ~Nov-2026); whether the 7.7 cr loan impairment was reversed.
+- Peer multiples (Crompton, V-Guard, Orient Electric, Bajaj Electricals, Voltas) on normalised EPS. Not fetched; the exit P/Es rest on own history.
+- IMD summer-2027 outlook (Apr-2027) → Q4 FY27 / Q1 FY28 calls.
+- Auditor's report read in text extraction only: an EoM was not found, but confirm on the page images.
+- Consensus basis (adjusted vs reported).
+
+## Sources
+- NSE corporate archive (https://nsearchives.nseindia.in/corporate/ + file), fetched only through `tools/nse_fetch.py`:
+  - AR FY26 `AR_29742_SYMPHONY_2025_2026_A_4453216_11072026142456.pdf`; AR FY25 `AR_26806_SYMPHONY_2024_2025_A_09072025142443.pdf`;
+  - transcripts `SYMPHONY_*_Transcript_*.pdf` (20; list in `SYMPHONY_selection/nse_checks/SYMPHONY_tr.json`);
+  - filings: board outcomes 12-Apr-2025 (IPR; subsidiary), 15-May-2026 (×2), media releases 15-May-2026, 04-Aug-2026 and 29-Oct-2026, BUSA update 04-Jun-2026, gift of shares 07-Sep-2026, AGM voting results 01-Aug-2025 and 04-Aug-2026, CTPL/WOS loan disclosures, resignation of the WTD 27-Mar-2026, GST UP order 23-Apr-2026, corporate presentation 05-Nov-2026.
+- NSE bhavcopy sec_bhavdata_full_04122026.csv (via `tools/detectors/fein_common.http_get`).
+- screener.in consolidated and standalone (04-Dec-2026); Yahoo v8 chart and quoteSummary SYMPHONY.NS, ^CRSLDX (04-Dec-2026).
+- News: Google News RSS via `tools/news/news.py` functions (05-Dec-2026), verified as in §6.4.
+- memdb: `case_study:symphony-2009-2018`, `insight:india-mb-pe70-exit`.

@@ -575,3 +575,11 @@ Returns test could not run (2 cos had ≥ 8 promises due by the cutoff); explora
 return (ρ +0.55, n 8) — coincident, not predictive. Hand-check 7/10 agree, 3 debatable (vague promises, one 5–15% case), 0 wrong.
 **Rules:** absolute credibility on 10–40 promises gets no weight beyond the sector base rate (keep L18 sector-adjust + −15 pt flag only);
 to separate trait from period, compare companies over the SAME window (resolve the agy ledgers, FY25–26, ~15 cos); drop vague promises.
+
+## L72 (2026-12-05) — Heavy dissent net of promoter votes tells you where the cash goes next; check whether the approval gets used (SYMPHONY dd13)
+Symphony's AGM-2025 s.186 limit increase looked clean (6.57% against) but was **34.5% against net of promoter votes** (institutions 43%). Within
+10 months the raised limit carried ~Rs 217 cr into the loss-making Australian subsidiary (A$25m Mar-2026; A$7.6m Jun-2026, paid in the same board
+meeting that declared "no further capital"). Australia promises were 0/5 kept. **Rules:** (1) for every resolution with ≥25% dissent net of promoter
+votes, write down what it enables and add a dated call "used within 12 months?"; (2) weather/seasonal franchises get the cyclicals treatment —
+normal-season EPS, three EPS views (L44), seasonal-average net cash (L45); (3) a high-ROIC, ~5%-growth core is worth ~12–15x at our CoE: when the
+card's EV clears only at market exit P/Es (exit-gap warning), say plainly that the case is a multiple bet. Honest limit: one company, one vote.

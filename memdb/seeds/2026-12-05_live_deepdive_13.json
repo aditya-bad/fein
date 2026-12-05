@@ -1,0 +1,720 @@
+[
+ {
+  "type": "analysis",
+  "id": "analysis:symphony-live-deepdive-2026-12",
+  "title": "Symphony Ltd live deep dive #13 (Consumer Durables, random draw seed 20261216): card size 0 (EV 1.53x vs 1.76x); P(3x) 10% vs 21.3%",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "deep-dive",
+   "live",
+   "india",
+   "sector-consumer-durables",
+   "method-test",
+   "stage-4"
+  ],
+  "date": "2026-12-05",
+  "body": "Cloud-only dive (Pi down; agy not first; no agy job). Core India cooler franchise earns 48-93% pre-tax on segment capital but EPS flat for a decade (3.3%/yr FY17-25); FY26 loss -141 after Australian impairments 208 + DTA 44. Three EPS views: TTM adjusted ~17.2 (30x), core ~13.1 (40x), normalised 23.5 (22.3x). Worksheet: base IRR 8.3%; EV 1.52x raw / 1.53x anchored vs 1.76x hurdle; P(>=3x) 10%, P(<=0.5x) 9%, P(blow-up) 3%; at DCF-consistent exits EV 0.75x. Governance: s.186 limit raised over 34.5% non-promoter dissent (AGM 2025), then A$32.6m sent to Australia in 2026; buybacks at Rs 2,000/2,500. Promise ledger 7/19 strict (Australia 0/5). 6 dated calls + 3 card calls.",
+  "data": {
+   "price": 523.95,
+   "price_date": "2026-12-04",
+   "card_size": 0,
+   "ev_anchored": 1.53,
+   "ev_raw": 1.52,
+   "hurdle": 1.76,
+   "p3x": 0.1,
+   "p_le0p5": 0.09,
+   "p_blowup": 0.03,
+   "credibility": 0.37,
+   "credibility_n": 19
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md",
+   "tools/valuation/live/SYMPHONY_worksheet.md",
+   "tools/decision/live/SYMPHONY_card.md"
+  ],
+  "links": [
+   {
+    "to": "case_study:symphony-2009-2018",
+    "rel": "follows"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "company",
+  "id": "company:SYMPHONY",
+  "title": "Symphony Ltd (NSE SYMPHONY, BSE 517385) - air coolers, asset-light; Australia/Mexico/China/US subsidiaries",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "india",
+   "sector-consumer-durables",
+   "live"
+  ],
+  "date": "2026-12-05",
+  "body": "Promoter Bakeri family 73.43% (0% pledged). FY26 revenue 1,130 cr, PAT -141 (impairments). India summer coolers ~half of revenue, ~90-95% of operating profit; BISP (Beyond India Summer Products) 51% of TTM revenue at high-single-digit EBITDA. New ACs/BLDC fans/purifiers from Q3 FY27, zero capex. Net cash ~180 (Mar) - ~460 (Sep). Auditor BSR & Co. Live dive #13: analysis:symphony-live-deepdive-2026-12.",
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "analysed_in"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:SYMPHONY:variant-view-2026-12",
+  "title": "Symphony variant view (Dec-2026): great core, wrong reinvestment, price already pays for a normal summer",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "variant-view",
+   "live",
+   "india",
+   "sector-consumer-durables"
+  ],
+  "date": "2026-12-05",
+  "body": "At Rs 523.95: 22.3x normalised EPS 23.5, 25.9x/19.3x consensus FY27/FY28. DCF at 12.5% CoE says ~12-13x (Rs 273 base) because growth is ~7% and the core's cash goes to Australia, buybacks at peak prices and crowded new categories. No claimable mispricing; size 0. Would change: two years of adjusted EPS >= 30 without a record summer, or BISP EBITDA margin >= 12% for a year, with no new capital to Australia.",
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "part_of"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "insight",
+  "id": "insight:dissent-then-capital-out",
+  "title": "A shareholder-approved limit passed over heavy minority dissent is a leading indicator of where the cash goes next",
+  "tags": [
+   "governance",
+   "capital-allocation",
+   "l42",
+   "deep-dive-lesson"
+  ],
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "date": "2026-12-05",
+  "body": "Symphony AGM 2025: the s.186 (loans/investments) limit increase got 6.57% against headline but 34.5% against net of promoter votes (institutions 43.35%). Within 10 months the raised limit was used for A$25m (Mar-2026) and A$7.6m (Jun-2026) into the loss-making Australian subsidiary, the second after a board 'no further capital' statement. Rule candidate: for every resolution with >=25% dissent net of promoter votes, list what the approval enables and add a dated call on whether it is used within 12 months.",
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "derived_from"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "insight",
+  "id": "insight:normalise-the-weather",
+  "title": "Weather-driven franchises need a normal-season EPS and a seasonal-average balance sheet; reported TTM can be a loss or a record",
+  "tags": [
+   "valuation",
+   "l38",
+   "l44",
+   "l45",
+   "l68",
+   "deep-dive-lesson"
+  ],
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "date": "2026-12-05",
+  "body": "Symphony: FY25 (hot summer) EPS 30.94, FY26 (mild summer + impairments) -20.54, TTM adjusted 17.2, normalised 23.5; net cash 178 at Mar vs 459 at Sep. Valued from a normal-summer year (revenue 1,350, OPM 15.5%) with average net cash; reported trailing P/E is meaningless either way. Also: separate the profit engine (India summer, ~90-95% of operating profit) from the revenue engine (BISP 51% of revenue) before using group margins.",
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "derived_from"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SYMPHONY:q3fy27-net-profit-35cr-plus",
+  "title": "Paper call: Symphony (SYMPHONY) Q3 FY27 consolidated net profit >= Rs 35 cr",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #13, company drawn at random (seed 20261216) from Consumer Durables names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.6 (naive base rate 0.33) that: Symphony Q3 FY27 (quarter ended 31-Dec-2026) consolidated profit for the period is >= Rs 35 cr. Our reasoning: Q3 includes the Bodakdev land gain (~Rs 21.3 cr pre-tax, ~16.5 after tax; board 30-Oct-2026); operating Q3 ~20-30 (Q3 FY24 41, Q3 FY25 -10 with the Pathways write-off, Q3 FY26 19), Australia smaller after restructuring, channel fill for summer 2027. Naive base: last 4 quarters 19 / -218 / 40 / 24 (screener consolidated) -> 1 of 4 >= 35 (Laplace 2/6 = 0.33). Resolution: YES if consolidated profit for the period for the quarter ended 31-Dec-2026, first reported, is >= Rs 35 cr (land gain included - this call is on reported profit). Source: BSE/NSE results (consolidated) / screener consolidated. Resolve by 2027-03-15; score with Brier vs the base rate.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-consumer-durables",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-12-05",
+  "status": "open",
+  "data": {
+   "probability": 0.6,
+   "base_rate_probability": 0.33,
+   "method": "deep-dive protocol v1.5 (live #13, Consumer Durables frame; cloud-only, L61 order broken)",
+   "made_on": "2026-12-05",
+   "resolve_by": "2027-03-15",
+   "resolution_rule": "YES if consolidated profit for the period for the quarter ended 31-Dec-2026, first reported, is >= Rs 35 cr (land gain included - this call is on reported profit).",
+   "resolution_source": "BSE/NSE results (consolidated) / screener consolidated",
+   "base_rate_reasoning": "last 4 quarters 19 / -218 / 40 / 24 (screener consolidated) -> 1 of 4 >= 35 (Laplace 2/6 = 0.33).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 523.95,
+   "entry_price_note": "latest available close 04-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SYMPHONY:fy27-net-profit-140cr-plus",
+  "title": "Paper call: Symphony (SYMPHONY) FY27 consolidated net profit >= Rs 140 cr (consensus EPS 20.2)",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #13, company drawn at random (seed 20261216) from Consumer Durables names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.45 (naive base rate 0.5) that: Symphony FY27 consolidated profit for the period is >= Rs 140 cr (= consensus EPS 20.2 x 6.867 cr shares). Our reasoning: H1 64 + Q3 ~40 incl. land gain leaves Q4 >= ~36; Q4 depends on channel fill for summer 2027 (Q4 FY24 48, FY25 79); new categories start with costs; promises on Australia have missed 5 of 5. Slightly below a coin flip. Naive base: coin flip around consensus (Yahoo FY27 EPS 20.2, 4 analysts). Resolution: YES if consolidated profit for the period for FY ended 31-Mar-2027, first reported, is >= Rs 140 cr. Source: BSE/NSE results (consolidated) / screener consolidated. Resolve by 2027-06-15; score with Brier vs the base rate.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-consumer-durables",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-12-05",
+  "status": "open",
+  "data": {
+   "probability": 0.45,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #13, Consumer Durables frame; cloud-only, L61 order broken)",
+   "made_on": "2026-12-05",
+   "resolve_by": "2027-06-15",
+   "resolution_rule": "YES if consolidated profit for the period for FY ended 31-Mar-2027, first reported, is >= Rs 140 cr.",
+   "resolution_source": "BSE/NSE results (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip around consensus (Yahoo FY27 EPS 20.2, 4 analysts).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 523.95,
+   "entry_price_note": "latest available close 04-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SYMPHONY:fy28-net-profit-186cr-plus",
+  "title": "Paper call: Symphony (SYMPHONY) FY28 consolidated net profit >= Rs 186 cr (consensus EPS 27.1)",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #13, company drawn at random (seed 20261216) from Consumer Durables names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.35 (naive base rate 0.5) that: Symphony FY28 consolidated profit for the period is >= Rs 186 cr (= consensus FY28 EPS 27.1 x 6.867 cr shares). Our reasoning: Our base path is EPS 24 (PAT ~165) in year 2; 186 needs a hot summer 2027 and BISP margin repair; only FY25 (a record summer, PAT 212.5) cleared it in 10 years. Naive base: coin flip around consensus (Yahoo FY28 EPS 27.1, 6 analysts). Resolution: YES if consolidated profit for the period for FY ended 31-Mar-2028, first reported, is >= Rs 186 cr. Source: BSE/NSE results (consolidated) / screener consolidated. Resolve by 2028-06-15; score with Brier vs the base rate.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-consumer-durables",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-12-05",
+  "status": "open",
+  "data": {
+   "probability": 0.35,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #13, Consumer Durables frame; cloud-only, L61 order broken)",
+   "made_on": "2026-12-05",
+   "resolve_by": "2028-06-15",
+   "resolution_rule": "YES if consolidated profit for the period for FY ended 31-Mar-2028, first reported, is >= Rs 186 cr.",
+   "resolution_source": "BSE/NSE results (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip around consensus (Yahoo FY28 EPS 27.1, 6 analysts).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 523.95,
+   "entry_price_note": "latest available close 04-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SYMPHONY:beats-nifty500-to-sep27",
+  "title": "Paper call: Symphony (SYMPHONY) total return beats Nifty 500 from 04-Dec-2026 to 30-Sep-2027",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #13, company drawn at random (seed 20261216) from Consumer Durables names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.45 (naive base rate 0.5) that: SYMPHONY total return from 04-Dec-2026 (Rs 523.95) to 30-Sep-2027 beats the Nifty 500 (^CRSLDX 24,066.25). Our reasoning: The summer-2027 outcome lands inside the window; consensus already expects a recovery (FY28 P/E 19x); the stock is near its 1-yr low. Slightly below a coin flip. Naive base: coin flip. Resolution: YES if SYMPHONY.NS total return exceeds ^CRSLDX return over the window. Source: Yahoo adjusted closes. Resolve by 2027-10-15; score with Brier vs the base rate.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-consumer-durables",
+   "method-test",
+   "cat-price"
+  ],
+  "date": "2026-12-05",
+  "status": "open",
+  "data": {
+   "probability": 0.45,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #13, Consumer Durables frame; cloud-only, L61 order broken)",
+   "made_on": "2026-12-05",
+   "resolve_by": "2027-10-15",
+   "resolution_rule": "YES if SYMPHONY.NS total return exceeds ^CRSLDX return over the window.",
+   "resolution_source": "Yahoo adjusted closes",
+   "base_rate_reasoning": "coin flip.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 523.95,
+   "entry_price_note": "latest available close 04-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SYMPHONY:h2fy27-standalone-ebitda-margin-above-14p4",
+  "title": "Paper call: Symphony (SYMPHONY) H2 FY27 standalone EBITDA margin above H1's 14.4% (management guidance)",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #13, company drawn at random (seed 20261216) from Consumer Durables names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.55 (naive base rate 0.5) that: Symphony's standalone EBITDA margin for H2 FY27 (Oct-2026..Mar-2027), as computed from the standalone results (EBITDA ex other income / revenue from operations), is > 14.4%. Our reasoning: Achal Bakeri, Q2 FY27 call p.13: 'In the next two quarters... it should be somewhat better than this'. H2 holds the summer channel fill (high-margin coolers), but Q2 gross margin fell 2.3 pp and new categories start in Q3. Ledger: operational promises 7/14 delivered, 6 partly. Naive base: coin flip. Resolution: YES if standalone (revenue - operating expenses) / revenue for H2 FY27 > 14.4%, from FY27 standalone results minus H1, excluding the land gain (exceptional/other income). Source: BSE/NSE FY27 standalone results; company media release. Resolve by 2027-06-15; score with Brier vs the base rate.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-consumer-durables",
+   "method-test",
+   "cat-margin"
+  ],
+  "date": "2026-12-05",
+  "status": "open",
+  "data": {
+   "probability": 0.55,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #13, Consumer Durables frame; cloud-only, L61 order broken)",
+   "made_on": "2026-12-05",
+   "resolve_by": "2027-06-15",
+   "resolution_rule": "YES if standalone (revenue - operating expenses) / revenue for H2 FY27 > 14.4%, from FY27 standalone results minus H1, excluding the land gain (exceptional/other income).",
+   "resolution_source": "BSE/NSE FY27 standalone results; company media release",
+   "base_rate_reasoning": "coin flip.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 523.95,
+   "entry_price_note": "latest available close 04-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SYMPHONY:australia-new-capital-by-sep27",
+  "title": "Paper call: Symphony (SYMPHONY) new capital to the Australian subsidiaries disclosed by 30-Sep-2027",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #13, company drawn at random (seed 20261216) from Consumer Durables names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.3 (naive base rate 0.6) that: Symphony discloses, by 30-Sep-2027, any new equity infusion, loan, guarantee/SBLC, or purchase of assets/shares from CTPL/CHPL (Australia) above Rs 10 cr. Our reasoning: The board said 15-May-2026 'no further capital allocation' (repeated 04-Jun-2026, 'restricted to regulatory requirements'); but the same meeting approved a Rs 52 cr purchase from CTPL, and Australia remains loss-making with ~A$5.5m debt. Naive base: two such flows in the 15 months to Jun-2026 (A$25m Mar-2026, A$7.6m Jun-2026) -> naive 0.60 for a 10-month window [EST]. Resolution: YES if a Reg-30 filing, results note or AR FY27 related-party note discloses such a transaction dated 05-Dec-2026..30-Sep-2027. Source: NSE/BSE filings; AR FY27. Resolve by 2027-10-15; score with Brier vs the base rate.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-consumer-durables",
+   "method-test",
+   "cat-capital-allocation"
+  ],
+  "date": "2026-12-05",
+  "status": "open",
+  "data": {
+   "probability": 0.3,
+   "base_rate_probability": 0.6,
+   "method": "deep-dive protocol v1.5 (live #13, Consumer Durables frame; cloud-only, L61 order broken)",
+   "made_on": "2026-12-05",
+   "resolve_by": "2027-10-15",
+   "resolution_rule": "YES if a Reg-30 filing, results note or AR FY27 related-party note discloses such a transaction dated 05-Dec-2026..30-Sep-2027.",
+   "resolution_source": "NSE/BSE filings; AR FY27",
+   "base_rate_reasoning": "two such flows in the 15 months to Jun-2026 (A$25m Mar-2026, A$7.6m Jun-2026) -> naive 0.60 for a 10-month window [EST].",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 523.95,
+   "entry_price_note": "latest available close 04-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:symphony-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SYMPHONY:card-2026-12-04-5y-ge3x",
+  "title": "Paper call: Symphony Ltd (Bakeri family, promoter 73.43%; outsourced branded air coolers - India residential + commercial, Climate Technologies Australia, IMPCO Mexico, GSK China, Bonaire USA; room ACs, BLDC fans and air purifiers from Q3 FY27) 5-year outcome ≥3.0x from 2026-12-04 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.10 (base rate 0.213, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-04 (entry INR 523.95) to the last close on or before 2031-12-04 is ≥ 3.0. Model: worksheet scenarios bear 35%→0.68x, base 45%→1.67x, bull 17%→3.05x with σ=0.33; reverse DCF base-case IRR 8.3%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.53x anchored (raw 1.52x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "status": "open",
+  "data": {
+   "probability": 0.105,
+   "base_rate_probability": 0.2129,
+   "anchored_probability": null,
+   "anchor_weight": null,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-04",
+   "resolve_by": "2031-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 523.95,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-04 (entry INR 523.95) to the last close on or before 2031-12-04 is ≥ 3.0.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md",
+   "NSE SYMPHONY annual report FY2025-26 (AR_29742, filed 11-Jul-2026) and FY2024-25 (AR_26806, filed 09-Jul-2025)",
+   "NSE/BSE 517385 Q2 FY27 results + media release (29-Oct-2026); FY26 media release (15-May-2026); earnings-call transcripts May-2022..Nov-2026",
+   "NSE filings 27-Mar-2026 (CHPL infusion), 15-May-2026 (board), 04-Jun-2026 (BUSA/IPR transfer), 30-Oct-2026 (land sale)",
+   "https://www.screener.in/company/SYMPHONY/consolidated/ (04-Dec-2026)",
+   "NSE bhavcopy 04-Dec-2026; Yahoo v8 chart SYMPHONY.NS and ^CRSLDX (04-Dec-2026)"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SYMPHONY:card-2026-12-04-5y-le0p5x",
+  "title": "Paper call: Symphony Ltd (Bakeri family, promoter 73.43%; outsourced branded air coolers - India residential + commercial, Climate Technologies Australia, IMPCO Mexico, GSK China, Bonaire USA; room ACs, BLDC fans and air purifiers from Q3 FY27) 5-year outcome ≤0.5x from 2026-12-04 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.09 (base rate 0.113, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple from 2026-12-04 (entry INR 523.95) to the last close on or before 2031-12-04 is ≤ 0.5, or the stock is delisted/suspended below that level. Model: worksheet scenarios bear 35%→0.68x, base 45%→1.67x, bull 17%→3.05x with σ=0.33; reverse DCF base-case IRR 8.3%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.53x anchored (raw 1.52x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "status": "open",
+  "data": {
+   "probability": 0.0898,
+   "base_rate_probability": 0.1127,
+   "anchored_probability": 0.1012,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-04",
+   "resolve_by": "2031-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 523.95,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple from 2026-12-04 (entry INR 523.95) to the last close on or before 2031-12-04 is ≤ 0.5, or the stock is delisted/suspended below that level.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md",
+   "NSE SYMPHONY annual report FY2025-26 (AR_29742, filed 11-Jul-2026) and FY2024-25 (AR_26806, filed 09-Jul-2025)",
+   "NSE/BSE 517385 Q2 FY27 results + media release (29-Oct-2026); FY26 media release (15-May-2026); earnings-call transcripts May-2022..Nov-2026",
+   "NSE filings 27-Mar-2026 (CHPL infusion), 15-May-2026 (board), 04-Jun-2026 (BUSA/IPR transfer), 30-Oct-2026 (land sale)",
+   "https://www.screener.in/company/SYMPHONY/consolidated/ (04-Dec-2026)",
+   "NSE bhavcopy 04-Dec-2026; Yahoo v8 chart SYMPHONY.NS and ^CRSLDX (04-Dec-2026)"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SYMPHONY:card-2026-12-04-5y-blowup",
+  "title": "Paper call: Symphony Ltd (Bakeri family, promoter 73.43%; outsourced branded air coolers - India residential + commercial, Climate Technologies Australia, IMPCO Mexico, GSK China, Bonaire USA; room ACs, BLDC fans and air purifiers from Q3 FY27) 5-year outcome blow-up from 2026-12-04 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.03 (base rate 0.154, class india_nonfin_1000_20000cr_5y) that: YES if between 2026-12-04 and 2031-12-04: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples). Model: worksheet scenarios bear 35%→0.68x, base 45%→1.67x, bull 17%→3.05x with σ=0.33; reverse DCF base-case IRR 8.3%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.53x anchored (raw 1.52x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "status": "open",
+  "data": {
+   "probability": 0.03,
+   "base_rate_probability": 0.1537,
+   "anchored_probability": 0.0919,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-04",
+   "resolve_by": "2031-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 523.95,
+   "currency": "INR",
+   "resolution_rule": "YES if between 2026-12-04 and 2031-12-04: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples).",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md",
+   "NSE SYMPHONY annual report FY2025-26 (AR_29742, filed 11-Jul-2026) and FY2024-25 (AR_26806, filed 09-Jul-2025)",
+   "NSE/BSE 517385 Q2 FY27 results + media release (29-Oct-2026); FY26 media release (15-May-2026); earnings-call transcripts May-2022..Nov-2026",
+   "NSE filings 27-Mar-2026 (CHPL infusion), 15-May-2026 (board), 04-Jun-2026 (BUSA/IPR transfer), 30-Oct-2026 (land sale)",
+   "https://www.screener.in/company/SYMPHONY/consolidated/ (04-Dec-2026)",
+   "NSE bhavcopy 04-Dec-2026; Yahoo v8 chart SYMPHONY.NS and ^CRSLDX (04-Dec-2026)"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "decision",
+  "id": "decision:card:SYMPHONY:2026-12-04",
+  "title": "Decision card SYMPHONY 2026-12-04 (paper)",
+  "body": "Decision card v1 for Symphony Ltd (Bakeri family, promoter 73.43%; outsourced branded air coolers - India residential + commercial, Climate Technologies Australia, IMPCO Mexico, GSK China, Bonaire USA; room ACs, BLDC fans and air purifiers from Q3 FY27). Rule output: size 0: blocked by Expected value vs hurdle (EV 1.53x anchored (raw 1.52x) vs hurdle 1.76x → below hurdle → size 0). Thesis: Method-test thesis: Symphony Ltd (SYMPHONY) is India's air-cooler leader, asset-light (outsourced manufacturing; capex ~= D&A), with overseas subsidiaries Climate Technologies (Australia, acquired 2016), IMPCO (Mexico), GSK (China) and Bonaire USA, and new room ACs / BLDC fans / air purifiers from Q3 FY27. FY26 consolidated revenue Rs 1,130 cr, PBT before exceptionals 148, exceptionals 207.51 (Australian goodwill 173.09 + PPE 35.47), PAT -141.05, EPS -20.54 (AR26 p.100). The India summer business (~half of revenue) makes ~90-95% of operating profit; the 'Beyond India Summer Products' half (51% of TTM revenue) earns a high-single-digit EBITDA margin (Q2 FY27 media release). Air-cooling segment PBIT / capital employed 48% (FY26) and 93% (FY25) pre-tax. Net cash ~Rs 180 cr (Mar) to ~460 cr (Sep). Variant view: Market: at Rs 523.95 (mcap Rs 3,598 cr, latest close 04-Dec-2026) the stock is 76% below its Jan-2018 high (2,147.55) and 45% below Feb-2026 (957.75); it trades at ~30x TTM adjusted EPS (~17.2), ~40x core EPS (ex other income), 22.3x our normalised EPS 23.5 (incl. treasury; ~24x ex net cash on ex-treasury EPS 19.6), 25.9x/19.3x consensus FY27/FY28 (20.2/27.1, Yahoo), 6.4x book. Our read: no claimable mispricing. (1) The core is a superb capital-light franchise, but EPS has been flat for a decade (FY17 23.77 -> FY25 30.94 best year; 3.3%/yr) and the earnings are weather-driven; (2) at a 12.5% CoE a 7%-growth, 20-25% ROIC business is worth ~12-13x normalised EPS (base DCF Rs 273); the price needs the market to keep paying 28x+ at exit; (3) reinvestment has gone to the wrong places: ~Rs 350 cr written off in the standalone CHPL investment, A$25m + A$7.6m more sent to Australia in Mar/Jun-2026 after a 34.5% non-promoter dissent on raising the s.186 limit (AGM 2025); buybacks at Rs 2,000 and Rs 2,500 (3.8-4.8x today); (4) promise ledger: Australia promises 0/5 kept. For the other side: net cash, 0% pledge, 73% promoter, high payout, a normal summer 2027 would lift EPS to the low-20s, new categories have no capex, and Australia funding is formally stopped. Departure from the outside view: raw P(blow-up) 3% << class 15% (net cash, asset-light); raw P(>=3x) 10% < class 21% because a 3x needs both a hot-summer EPS and a re-rating to the FY24-25 multiple. Default w=0.5. Checked by paper calls thesis:paper-call:SYMPHONY:*. Open soft flags: 4. P(≥3x) 10% vs base 21%; P(≤0.5x) 9% vs base 11.3%; EV 5-yr multiple 1.52x vs hurdle 1.76x. Review 2027-06-30.",
+  "tickers": [
+   "SYMPHONY"
+  ],
+  "tags": [
+   "decision-card",
+   "stage-6",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "data": {
+   "gates": [
+    {
+     "gate": "Stage 2 hard filters",
+     "result": "passed (7 rules)",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 PEAD avoid flag",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 survival cap",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 4 soft flags",
+     "result": "4 open, variant view written",
+     "blocks": false
+    },
+    {
+     "gate": "Expected value vs hurdle",
+     "result": "EV 1.53x anchored (raw 1.52x) vs hurdle 1.76x → below hurdle → size 0",
+     "blocks": true
+    }
+   ],
+   "size_after_gates": 0.0,
+   "survival_cap": {
+    "status": "clear",
+    "triggered": false,
+    "blocks": false,
+    "mode": null,
+    "cap_size": null,
+    "reasons": [],
+    "already_owned": false
+   },
+   "anchor_weight": 0.5,
+   "ev_mult5_raw": 1.5189565068381414,
+   "ev_mult5_anchored": 1.5309408507570956,
+   "p_blowup_anchored": 0.09185,
+   "p_le_half_anchored": 0.10123165396433789,
+   "anchor_lowered_tails": [],
+   "rule_size": 0.0,
+   "kelly_f_star": 0.0,
+   "open_soft_flags": 4,
+   "review_date": "2027-06-30",
+   "kill_criteria": [
+    {
+     "if": "Any new equity, loan or guarantee to the Australian subsidiaries beyond regulatory minimums",
+     "measure": "NSE/BSE Reg-30; AR related-party note",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "A new acquisition outside India above Rs 100 cr",
+     "measure": "Reg-30",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "Standalone EBITDA margin below 12% in a normal summer year (FY28)",
+     "measure": "results / media release",
+     "by": "2028-05-31"
+    },
+    {
+     "if": "Statutory auditor resigns or a modified opinion",
+     "measure": "Reg-30; AR",
+     "by": "2028-03-31"
+    }
+   ],
+   "override_log": [
+    {
+     "date": "2026-12-04",
+     "flag": "Survival cap core-asset threat (v1.4)",
+     "decision": "not set",
+     "why": "L40: no licence/lease/administered price is a core asset; BIS/BEE rules and import duties are cost factors only."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "Both-flags balance-sheet question (L39 addendum)",
+     "decision": "not triggered",
+     "why": "Pledge 0%. ICR FY26 5.89x (solvency_screen, FY) and ~10x TTM; net cash. S3/S4 fired on FY26 (seasonal inventory) and are noted as soft flags."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "L44 core EPS",
+     "decision": "done",
+     "why": "TTM reported -19.67 (impairments); adjusted ~17.2 (30x); core ex other income ~13.1 (40x); normalised 23.5 (22.3x) incl. treasury, 19.6 ex treasury. Q3 FY27 land gain to be stripped."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "L68 basis check",
+     "decision": "both normalised",
+     "why": "nopat_margin_basis and base.eps_basis both 'normalised' (revenue 1,350, OPM 15.5%); no basis warning."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "L61 order",
+     "decision": "broken (deviation)",
+     "why": "Pi down 04/05-Dec; agy did not read first; no agy job queued; cloud-only dive."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "Credibility",
+     "decision": "descriptive only (L71)",
+     "why": "0.37 strict (n=19), absolute, no peer median: not used as a signal."
+    }
+   ],
+   "paper_calls": [
+    "thesis:paper-call:SYMPHONY:card-2026-12-04-5y-ge3x",
+    "thesis:paper-call:SYMPHONY:card-2026-12-04-5y-le0p5x",
+    "thesis:paper-call:SYMPHONY:card-2026-12-04-5y-blowup"
+   ],
+   "practice": false
+  },
+  "sources": [
+   "research_notes/Deep dives/SYMPHONY_live.md",
+   "NSE SYMPHONY annual report FY2025-26 (AR_29742, filed 11-Jul-2026) and FY2024-25 (AR_26806, filed 09-Jul-2025)",
+   "NSE/BSE 517385 Q2 FY27 results + media release (29-Oct-2026); FY26 media release (15-May-2026); earnings-call transcripts May-2022..Nov-2026",
+   "NSE filings 27-Mar-2026 (CHPL infusion), 15-May-2026 (board), 04-Jun-2026 (BUSA/IPR transfer), 30-Oct-2026 (land sale)",
+   "https://www.screener.in/company/SYMPHONY/consolidated/ (04-Dec-2026)",
+   "NSE bhavcopy 04-Dec-2026; Yahoo v8 chart SYMPHONY.NS and ^CRSLDX (04-Dec-2026)"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "thesis:paper-call:SYMPHONY:card-2026-12-04-5y-ge3x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:SYMPHONY:card-2026-12-04-5y-le0p5x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:SYMPHONY:card-2026-12-04-5y-blowup",
+    "rel": "about"
+   }
+  ]
+ }
+]

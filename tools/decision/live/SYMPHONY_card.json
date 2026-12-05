@@ -1,0 +1,74 @@
+# LIVE deep dive #13 (method test; random draw, seed 20261216, "Consumer Durables" frame in the Rs 1,000-20,000 cr band; walk #2 after 1 skip). See research_notes/Deep dives/SYMPHONY_live.md. L9/L21: no buy/sell verdict; the card's paper calls are LIVE. Card v1.5 (code unchanged). DEVIATION: Pi down 04/05-Dec; agy did not read first; L61 order broken for dd13; no agy job queued. Credibility is descriptive only (L71): absolute, no peer median.
+{
+ "worksheet": "../../valuation/live/SYMPHONY.json",
+ "decision_date": "2026-12-04", "practice": false, "analyst": "Claude",
+ "deep_dive": "research_notes/Deep dives/SYMPHONY_live.md",
+ "thesis": "Method-test thesis: Symphony Ltd (SYMPHONY) is India's air-cooler leader, asset-light (outsourced manufacturing; capex ~= D&A), with overseas subsidiaries Climate Technologies (Australia, acquired 2016), IMPCO (Mexico), GSK (China) and Bonaire USA, and new room ACs / BLDC fans / air purifiers from Q3 FY27. FY26 consolidated revenue Rs 1,130 cr, PBT before exceptionals 148, exceptionals 207.51 (Australian goodwill 173.09 + PPE 35.47), PAT -141.05, EPS -20.54 (AR26 p.100). The India summer business (~half of revenue) makes ~90-95% of operating profit; the 'Beyond India Summer Products' half (51% of TTM revenue) earns a high-single-digit EBITDA margin (Q2 FY27 media release). Air-cooling segment PBIT / capital employed 48% (FY26) and 93% (FY25) pre-tax. Net cash ~Rs 180 cr (Mar) to ~460 cr (Sep).",
+ "variant_view": "Market: at Rs 523.95 (mcap Rs 3,598 cr, latest close 04-Dec-2026) the stock is 76% below its Jan-2018 high (2,147.55) and 45% below Feb-2026 (957.75); it trades at ~30x TTM adjusted EPS (~17.2), ~40x core EPS (ex other income), 22.3x our normalised EPS 23.5 (incl. treasury; ~24x ex net cash on ex-treasury EPS 19.6), 25.9x/19.3x consensus FY27/FY28 (20.2/27.1, Yahoo), 6.4x book. Our read: no claimable mispricing. (1) The core is a superb capital-light franchise, but EPS has been flat for a decade (FY17 23.77 -> FY25 30.94 best year; 3.3%/yr) and the earnings are weather-driven; (2) at a 12.5% CoE a 7%-growth, 20-25% ROIC business is worth ~12-13x normalised EPS (base DCF Rs 273); the price needs the market to keep paying 28x+ at exit; (3) reinvestment has gone to the wrong places: ~Rs 350 cr written off in the standalone CHPL investment, A$25m + A$7.6m more sent to Australia in Mar/Jun-2026 after a 34.5% non-promoter dissent on raising the s.186 limit (AGM 2025); buybacks at Rs 2,000 and Rs 2,500 (3.8-4.8x today); (4) promise ledger: Australia promises 0/5 kept. For the other side: net cash, 0% pledge, 73% promoter, high payout, a normal summer 2027 would lift EPS to the low-20s, new categories have no capex, and Australia funding is formally stopped. Departure from the outside view: raw P(blow-up) 3% << class 15% (net cash, asset-light); raw P(>=3x) 10% < class 21% because a 3x needs both a hot-summer EPS and a re-rating to the FY24-25 multiple. Default w=0.5. Checked by paper calls thesis:paper-call:SYMPHONY:*.",
+ "stage2": {
+  "source": "S2 checklist in research_notes/Deep dives/SYMPHONY_live.md section 1 (FY26 AR filed 11-Jul-2026 and FY25 AR, via NSE; NSE announcements 2024-2026 incl. board outcomes, Australia/BUSA updates, voting results; Q2 FY27 results 29-Oct-2026; solvency_screen (selection, 04-Dec-2026); NSE pledge API 04-Dec-2026; news.py 05-Dec-2026). NSE reached only via the repo's own nse_fetch.py / fein_common.py, unchanged.",
+  "hard": [
+   {"rule": "H1a fake-cash signal", "status": "pass", "evidence": "Treasury is liquid and earns: Mar-2026 investments 154 + 113, cash 49 vs borrowings 144 (AR26 p.100); Sep-2026 investments 159 + 293, cash 30 vs borrowings 23 (Q2 FY27); 'corporate funds' segment income 33.36 on capital 268.30 (12%, AR26 segment note)"},
+   {"rule": "H1b economics implausible", "status": "pass", "evidence": "OPM 11-28% FY17-FY26 moves with summer weather and Australian losses (screener); FY26 gross margin ~47.7% derived from AR26 p.100"},
+   {"rule": "H1c profits unverifiable by outsiders", "status": "pass", "evidence": "Audited by B S R & Co. LLP (FRN 101248W/W-100022); KAMs goodwill impairment (consolidated) and revenue (standalone); no rated debt"},
+   {"rule": "H2 auditor exit / qualified opinion", "status": "pass", "evidence": "Statutory auditor change was a rotation (Deloitte -> BSR); FY26 opinions unmodified as read in text extraction; audit-trail (edit-log) exception noted in both reports"},
+   {"rule": "H3 rating 'issuer not cooperating'", "status": "pass", "evidence": "No rated borrowings found (borrowings are Australian working-capital lines, Rs 23 cr at Sep-2026)"},
+   {"rule": "H4 SME/Telegram pump", "status": "pass", "evidence": "Main board; 6-month median ADV Rs 3.38 cr; 1-yr vol 33.2% [YH]"},
+   {"rule": "H5 related-party cash leakage to promoter entities", "status": "pass", "evidence": "Related parties small: Elephant Design consultancy Rs 0.15 cr; KMP short-term pay Rs 4.85 cr; CMD waived 9 months' salary (AR26). Intra-group flows to Australia are capital allocation, not promoter leakage (soft flag)"}
+  ],
+  "graded": [
+   {"rule": "G1 promoter pledge > 25% (v3: >50% strong red)", "status": "clear", "evidence": "NSE pledge data 04-Dec-2026: promoter 73.43%, pledged 0%"},
+   {"rule": "G2 accounting-trouble events in 5 years", "status": "watch", "evidence": "No restatement for error. FY26 interim results showed Australia/Mexico as discontinued and restated prior periods; rolled back 28-Jan-2026 (AR26 Note 51). Goodwill test assumed 20-45% annual growth for Australia in FY25, 6-9% in FY26 (Note 39) - two-step impairment. DTA write-down 44.32. Audit-trail exception"},
+   {"rule": "G3 dilution", "status": "clear", "evidence": "No issuance; buybacks FY24 (Rs 199.80 cr at Rs 2,000) and FY25 (Rs 71.40 cr at Rs 2,500)"},
+   {"rule": "G4 solvency set (S1/S5 India)", "status": "watch", "evidence": "solvency_screen FY26: not red; S3 and S4 fired (CFO -81 after a mild summer; inventory 312); ICR 5.89x; Sep-2026 net cash ~459 after inventory unwound (218)"},
+   {"rule": "Q CFO/PAT 5y (question)", "status": "watch", "evidence": "CFO/EBITDA >= 78% in 8 of 10 years; FY22 58%, FY26 -26% (screener)"},
+   {"rule": "Q negative FCF (question)", "status": "watch", "evidence": "FY26 FCF -96 (first negative in 10 years; screener); seasonal inventory, reversed by Sep-2026"},
+   {"rule": "Q other-income share", "status": "watch", "evidence": "FY26 other income 60.77 vs PBT before exceptionals 148.27 (41%); TTM ~38 vs ~158 (24%) - treasury on net cash, valued separately (L44)"}
+  ]
+ },
+ "stage3": {
+  "pead": {"applicable": true, "quintile": 3, "event_date": "2026-10-29", "note": "Q2 FY27 SUE +0.16 -> quintile 3 (live_tracker.sue_for on eps_history.csv; selection log). Not in the avoid window."},
+  "credibility": {"score": 0.37, "peer_median": null, "n": 19, "category": "hand promise ledger (research_notes/Deep dives/SYMPHONY_promises/, 29 rows from 15 call transcripts Jul-2022..Nov-2026 + 2 filings; every quote page-matched)", "note": "Resolved 19: delivered 7, partly 6, missed 6 -> 0.37 strict (0.53 with partly as half). Australia/overseas turnaround promises 0 of 5 kept; operational/India/treasury promises 7 of 14 delivered, 6 partly. Descriptive only (L71: past delivery did not predict future delivery; absolute credibility on 10-40 promises gets no weight)."},
+  "detectors": [
+   {"name": "Capital to Australia after a dissent vote", "date": "2026-06-04", "detail": "AGM 2025 s.186 limit increase: 6.57% against headline, 34.5% against net of promoter votes, institutions 43.35% against. Then A$25m (~Rs 165 cr, 27-Mar-2026) to CHPL to prepay the acquisition loan, and A$7.6m (~Rs 52 cr, 04-Jun-2026) to CTPL for BUSA + IPRs, approved at the same 15-May-2026 meeting that declared 'no further capital allocation' to Australia", "severity": "med"},
+   {"name": "Australia write-offs", "date": "2026-05-15", "detail": "FY26 goodwill 173.09 + PPE/intangibles 35.47 (consolidated); standalone CHPL investment impaired 298 (FY26) + 50.15 (FY25); divestment explored 12-Apr-2025, rolled back 28-Jan-2026", "severity": "med"},
+   {"name": "Group CEO exit", "date": "2026-03-27", "detail": "Whole-time director and Group CEO Amit Kumar resigned effective 27-Mar-2026 (pay Rs 316.72 lakh FY26)", "severity": "low"},
+   {"name": "Founder gift to employees", "date": "2026-09-07", "detail": "Achal Bakeri gifts ~3.43 lakh shares (0.5%) to employees' families over 4 years; not dilutive", "severity": "low"},
+   {"name": "Land sale one-off", "date": "2026-10-30", "detail": "Bodakdev land sold for Rs 27 cr vs book 5.68: ~Rs 21.3 cr pre-tax one-off gain in Q3 FY27 (strip from core, L44)", "severity": "low"}
+  ]
+ },
+ "stage4": {
+  "soft_flags": [
+   {"flag": "Flat decade EPS at a premium multiple: FY17 23.77 -> FY25 30.94 (3.3%/yr), FY26 -20.54; still ~30x TTM adjusted, 22x normalised", "status": "open", "changes_mind": "Two consecutive years of adjusted EPS >= 30 without a record summer", "review": "2028-08-31"},
+   {"flag": "Weather dependence: India summer coolers make ~90-95% of operating profit; summers 2025 and 2026 both called mild by management", "status": "open", "changes_mind": "BISP EBITDA margin >= 12% for a full year", "review": "2027-08-31"},
+   {"flag": "Capital allocation outside the core: Australia (standalone write-offs ~Rs 348 cr; A$32.6m more in 2026), buybacks at 3.8-4.8x today's price, new categories (ACs, BLDC fans) in crowded markets", "status": "open", "changes_mind": "Australia breakeven at PBT for FY28 with no new capital", "review": "2028-08-31"},
+   {"flag": "Minority voice: s.186 limit raised over 34.5% non-promoter dissent (AGM 2025) and then used for Australia", "status": "open", "changes_mind": "-", "review": "2027-09-30"},
+   {"flag": "Gross-margin pass-through: 'entire price increase' from 1-Jul-2026 promised; Q2 FY27 standalone gross margin -2.3 pp", "status": "watch", "changes_mind": "Standalone gross margin back to >= 48% in H2 FY27", "review": "2027-05-31"},
+   {"flag": "Other income ~24-41% of PBT; treasury Rs 468 cr", "status": "watch", "changes_mind": "-", "review": "2027-11-30"}
+  ],
+  "override_log": [
+   {"date": "2026-12-04", "flag": "Survival cap core-asset threat (v1.4)", "decision": "not set", "why": "L40: no licence/lease/administered price is a core asset; BIS/BEE rules and import duties are cost factors only."},
+   {"date": "2026-12-04", "flag": "Both-flags balance-sheet question (L39 addendum)", "decision": "not triggered", "why": "Pledge 0%. ICR FY26 5.89x (solvency_screen, FY) and ~10x TTM; net cash. S3/S4 fired on FY26 (seasonal inventory) and are noted as soft flags."},
+   {"date": "2026-12-04", "flag": "L44 core EPS", "decision": "done", "why": "TTM reported -19.67 (impairments); adjusted ~17.2 (30x); core ex other income ~13.1 (40x); normalised 23.5 (22.3x) incl. treasury, 19.6 ex treasury. Q3 FY27 land gain to be stripped."},
+   {"date": "2026-12-04", "flag": "L68 basis check", "decision": "both normalised", "why": "nopat_margin_basis and base.eps_basis both 'normalised' (revenue 1,350, OPM 15.5%); no basis warning."},
+   {"date": "2026-12-04", "flag": "L61 order", "decision": "broken (deviation)", "why": "Pi down 04/05-Dec; agy did not read first; no agy job queued; cloud-only dive."},
+   {"date": "2026-12-04", "flag": "Credibility", "decision": "descriptive only (L71)", "why": "0.37 strict (n=19), absolute, no peer median: not used as a signal."}
+  ]
+ },
+ "survival": {"pledge_pct_of_promoter": 0.0, "interest_cover": 5.89, "already_owned": false, "is_financial": false, "as_of": "2026-12-04", "source": "NSE pledge API 04-Dec-2026; solvency_screen FY26 consolidated ICR 5.89x (selection)", "note": "Period stated (L64): FY26 5.89x; TTM ~10x (EBIT ex OI 133 / finance 13). Net cash at both Mar and Sep 2026.", "core_asset_threat": null},
+ "tail_anchor": {"base_weight": 0.5, "evidence": "Default weight. Raw P(blow-up) 3% << class 15% (net cash, asset-light, 0% pledge) and raw P(>=3x) 10% < class 21%; departures argued in the worksheet notes but not documented well enough for w below 0.5."},
+ "base_rate_class": "india_nonfin_1000_20000cr_5y",
+ "sizing": {"tier": "satellite", "kelly_fraction": 0.25, "max_pct_at_cost": null, "portfolio_value": 1.0, "adv_value": 3.38, "adv_pct": 0.1, "days_to_exit": 5},
+ "kill_criteria": [
+  {"if": "Any new equity, loan or guarantee to the Australian subsidiaries beyond regulatory minimums", "measure": "NSE/BSE Reg-30; AR related-party note", "by": "2028-03-31"},
+  {"if": "A new acquisition outside India above Rs 100 cr", "measure": "Reg-30", "by": "2028-03-31"},
+  {"if": "Standalone EBITDA margin below 12% in a normal summer year (FY28)", "measure": "results / media release", "by": "2028-05-31"},
+  {"if": "Statutory auditor resigns or a modified opinion", "measure": "Reg-30; AR", "by": "2028-03-31"}
+ ],
+ "pre_mortem": [
+  "The franchise stayed flat: coolers lost share to cheap ACs and BLDC fans as AC prices fell, summers were average, EPS stayed at Rs 18-24 and the market moved the P/E from 25-30x to 18x - the stock was where it started five years later, plus a 2% dividend yield.",
+  "BISP ate the India profit: new categories (ACs, fans) needed price-led entry and service costs, Australia needed 'regulatory' funding again, and consolidated OPM stayed at 11-13%.",
+  "Capital went out at the wrong price again: another overseas deal or buyback at a high multiple, approved over minority dissent."
+ ],
+ "review_date": "2027-06-30"
+}
