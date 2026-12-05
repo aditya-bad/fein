@@ -116,3 +116,13 @@ are in-sample (level only). 19 yes rows: the lift CI is wide — "not shown to d
   any card output that exists today).
 
 _Research, not SEBI-registered advice._
+
+## Addendum 05-Dec-2026 (post-hoc, no effect on the pre-registered verdict)
+- **Worksheet v1.4.1** fixes the deviation-1 crash: a scenario with a 5-yr multiple ≤ 0 is now a 0x point mass (limited liability) instead of
+  `math.log` failing; `eps_cagr5` is n/a when year-5 EPS ≤ 0 (it went complex). Test: `tools/valuation/tests/test_worksheet_v141.py`; all stored
+  outputs unchanged (135 tests pass).
+- **A post-hoc rerun of the panel was attempted and stopped:** those 67 rows now get past the worksheet but crash in the frozen card
+  (`decision_card.anchor_outcomes`: p_blowup / p_le_half arrive as None for these synthetic inputs, and `_outcomes_tagged` would carry negative
+  multiples). The card stays frozen until after the Jan–Feb 2027 season; this goes into the post-season patch set with v1.6/v1.6b.
+  **Practical rule until then:** for a turnaround or trough-cycle subject with a bear case below zero equity value, set that scenario's
+  `eps_path` so year-5 EPS is ≥ 0 and carry the loss through the blow-up probability instead (document it in the dive).

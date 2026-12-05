@@ -458,6 +458,10 @@ class TestInputValidation(unittest.TestCase):
             ws_v13 = ("1.3 (2026-11-23; cash-tax input, reinvestment-realism check, exit-multiple bet line; "
                       "1.2 non-operating growth; 1.1 bank mode)")
             md_old = md_old.replace(ws_v13, F["worksheet_version"])
+            # worksheet v1.4.1 (L73) changed only the version string for every stored card (no stored input has a <=0 multiple)
+            ws_v14 = ("1.4 (2026-12-03; per-year EPS/cash path, capex step-change, basis-mismatch warning; 1.3 cash tax, "
+                      "reinvestment realism, exit-multiple bet; 1.2 non-operating growth; 1.1 bank mode)")
+            md_old = md_old.replace(ws_v14, F["worksheet_version"])
             self.assertEqual(md_old, dc.fill(tmpl, F) + "\n", p)
             self.assertEqual(calls_old, new_calls, p)
             same += 1

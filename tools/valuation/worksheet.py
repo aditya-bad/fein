@@ -45,7 +45,7 @@ import math
 import os
 import sys
 
-VERSION = "1.4 (2026-12-03; per-year EPS/cash path, capex step-change, basis-mismatch warning; 1.3 cash tax, reinvestment realism, exit-multiple bet; 1.2 non-operating growth; 1.1 bank mode)"
+VERSION = "1.4.1 (2026-12-05; non-positive 5-yr multiple = 0x point mass, L73; 1.4 per-year EPS/cash path, capex step-change, basis-mismatch warning; 1.3 cash tax, reinvestment realism, exit-multiple bet; 1.2 non-operating growth; 1.1 bank mode)"
 
 MARKET_DEFAULTS = {
     # cost of equity, terminal growth, hurdle CAGR (what an index fund is assumed to earn)
@@ -740,7 +740,7 @@ def scenario_analysis(d):
                     "margin_end": s["margin_end"], "roiic": s["roiic"], "exit_pe": exit_pe,
                     "exit_pe_is_dcf": s["exit_pe"] == "dcf", "dcf_pe5": p["dcf_pe5"],
                     "value_ps": p["value_ps"], "value_vs_price": p["value_ps"] / price - 1, "eps5": eps5,
-                    "eps_cagr5": (eps5 / d["base"]["eps"]) ** 0.2 - 1 if eps5 and d["base"]["eps"] > 0 else None,
+                    "eps_cagr5": (eps5 / d["base"]["eps"]) ** 0.2 - 1 if eps5 and eps5 > 0 and d["base"]["eps"] > 0 else None,
                     "dist_ps_5y": p["cum_dist_ps_5y"], "mult5": mult5, "tv_share": p["tv_share"],
                     "nonop5_ps": nonop5_ps})
         if extra5 is not None:
@@ -765,20 +765,32 @@ def scenario_analysis(d):
         out["dcf_below_net_debt"] = {"today": below, "year5": below5}
     # 5-year outcome distribution: lognormal around each scenario's 5-yr multiple, plus a blow-up point mass
     sig = d["dispersion"]
-    if all(r["mult5"] for r in res):
+    # v1.4.1 (L73): a scenario whose 5-yr multiple is <= 0 (low-ROIC firm where growth needs more reinvestment than profit) used to
+    # crash on math.log. Limited liability: treat it as a point mass at 0x (total loss) instead of a lognormal. Positive multiples unchanged.
+    if all(r["mult5"] is not None for r in res) and any(r["mult5"] > 0 for r in res):
+        def _ge1(r, k):
+            if r["mult5"] <= 0:
+                return 0.0
+            return 1 - norm_cdf((math.log(k) - math.log(r["mult5"])) / sig)
+
+        def _le1(r, k):
+            if r["mult5"] <= 0:
+                return 1.0
+            return norm_cdf((math.log(k) - math.log(r["mult5"])) / sig)
+
         def p_ge(k):
-            return sum(r["prob"] * (1 - norm_cdf((math.log(k) - math.log(r["mult5"])) / sig)) for r in res) + \
+            return sum(r["prob"] * _ge1(r, k) for r in res) + \
                 (bl["prob"] if bl["multiple"] >= k else 0.0)
 
         def p_le(k):
-            return sum(r["prob"] * norm_cdf((math.log(k) - math.log(r["mult5"])) / sig) for r in res) + \
+            return sum(r["prob"] * _le1(r, k) for r in res) + \
                 (bl["prob"] if bl["multiple"] <= k else 0.0)
         out["p_ge_3x"] = p_ge(3.0)
         out["p_ge_2x"] = p_ge(2.0)
         out["p_ge_5x"] = p_ge(5.0)
         out["p_le_half"] = p_le(0.5)
         out["p_blowup"] = bl["prob"]
-        out["ev_mult5"] = sum(r["prob"] * r["mult5"] for r in res) + bl["prob"] * bl["multiple"]
+        out["ev_mult5"] = sum(r["prob"] * max(r["mult5"], 0.0) for r in res) + bl["prob"] * bl["multiple"]
         out["ev_cagr5"] = out["ev_mult5"] ** 0.2 - 1 if out["ev_mult5"] > 0 else -1.0
         # median of the mixture, by bisection on the CDF
         lo, hi = 0.01, 50.0
