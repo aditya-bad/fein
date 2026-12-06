@@ -199,6 +199,17 @@ Nothing on the Pi accepts incoming connections, passwords stay only on the Pi, a
   predict results. Checking promises vs delivery is the edge.
 - **Never trust a company's own "no pledge" statement** — check the exchange data.
 
+## 5i. 6 Dec 2026 (plain language)
+- **Minority-dissent idea tested and rejected (L74).** When outside shareholders voted heavily against related-party, loan or pay
+  resolutions (2017–21, 129 companies), those stocks did *not* do worse later. We keep it as a reading habit in deep dives, not a score.
+- **The decision card's fixes for after the season are ready and tested.** One fix also corrects a hidden error (scenarios worth less
+  than zero were pulling the average below what limited liability allows). No live card was affected; all 14 stay "size 0".
+- **Live dive #14: Pearl Global (PGIL, textiles).** Card: size 0 — expected 1.14x over 5 years vs the 1.76x needed. The stock doubled
+  in 2026 to 36x earnings vs its own usual ~14x; cash from operations nearly vanished in H1 FY27 after it stopped factoring receivables.
+  9 calls added (319 on the scoreboard).
+- **Solvency screen** (weekly, run in the cloud): same 66 red names. SEPC's lenders declared its loans bad on 04-Dec — the screen
+  missed it (its year-end numbers looked fine). Logged as a miss.
+
 ## 6. Our rules
 
 1. No F&O, no day trading, no borrowed money that could force us to sell.
