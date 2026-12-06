@@ -1,6 +1,6 @@
-# Resolver status (2026-12-05)
+# Resolver status (2026-12-06)
 
-Counts: not_due 287, waiting_data 12
+Counts: not_due 296, waiting_data 12
 
 | Call | Type | State | Check from | Resolve by | Reason |
 |---|---|---|---|---|---|
@@ -22,6 +22,7 @@ Counts: not_due 287, waiting_data 12
 | `US-UNH:2027-initial-eps-guide-22-50` | c/assisted | waiting_data | 2026-12-01 | 2027-01-31 | assisted (human confirms): 0 docs scanned since 2026-12-01, no match yet |
 | `CHENNPETRO:cbrpl-final-approval-by-sep27` | c/assisted | not_due | 2026-12-15 | 2027-10-15 | check from 2026-12-15 (resolve by 2027-10-15) |
 | `JKPAPER:board-antidumping-by-sep27` | c/assisted | not_due | 2026-12-15 | 2027-10-15 | check from 2026-12-15 (resolve by 2027-10-15) |
+| `SYMPHONY:australia-new-capital-by-sep27` | c/assisted | not_due | 2026-12-15 | 2027-10-15 | check from 2026-12-15 (resolve by 2027-10-15) |
 | `SONACOMS:jv1-denso-closed-by-jan27-cred` | c/assisted | not_due | 2027-01-01 | 2027-02-28 | check from 2027-01-01 (resolve by 2027-02-28) |
 | `US-ISRG:fy2026-procedure-growth-14-5-plus` | a/assisted | not_due | 2027-01-08 | 2027-01-31 | check from 2027-01-08 (resolve by 2027-01-31) |
 | `AFCONS:q3fy27-revenue-yoy-nonnegative` | a/structured | not_due | 2027-01-10 | 2027-02-28 | check from 2027-01-10 (resolve by 2027-02-28) |
@@ -68,6 +69,7 @@ Counts: not_due 287, waiting_data 12
 | `CHENNPETRO:q3fy27-net-profit-1000cr-plus` | a/structured | not_due | 2027-01-25 | 2027-03-15 | check from 2027-01-25 (resolve by 2027-03-15) |
 | `INTELLECT:quarterly-revenue-900cr-by-q4fy27-pft2` | a/assisted | not_due | 2027-01-25 | 2027-06-15 | check from 2027-01-25 (resolve by 2027-06-15) |
 | `JKPAPER:q3fy27-net-profit-90cr-plus` | a/structured | not_due | 2027-01-25 | 2027-03-15 | check from 2027-01-25 (resolve by 2027-03-15) |
+| `SYMPHONY:q3fy27-net-profit-35cr-plus` | a/structured | not_due | 2027-01-25 | 2027-03-15 | check from 2027-01-25 (resolve by 2027-03-15) |
 | `US-AMD:q4-2026-revenue-above-top-of-guide` | a/structured | not_due | 2027-01-25 | 2027-02-20 | check from 2027-01-25 (resolve by 2027-02-20) |
 | `US-XOM:q4-2026-adj-eps-above-q3` | a/assisted | not_due | 2027-01-25 | 2027-02-15 | check from 2027-01-25 (resolve by 2027-02-15) |
 | `UTKARSHBNK:q3fy27-net-profit-positive` | a/structured | not_due | 2027-01-25 | 2027-02-28 | check from 2027-01-25 (resolve by 2027-02-28) |
@@ -229,6 +231,7 @@ Counts: not_due 287, waiting_data 12
 | `SUPRAJIT:fy27-gcm-ebitda-margin-9p7pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `SUPRAJIT:fy27-gcm-revenue-growth-9p5pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `SUPRAJIT:fy27-operational-ebitda-margin-11p7pct-plus-pft2` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
+| `SYMPHONY:h2fy27-standalone-ebitda-margin-above-14p4` | c/assisted | not_due | 2027-05-01 | 2027-06-15 | check from 2027-05-01 (resolve by 2027-06-15) |
 | `TATAPOWER:fy27-capacity-addition-2-5gw` | d/human | not_due | 2027-05-01 | 2027-05-31 | check from 2027-05-01 (resolve by 2027-05-31) |
 | `YASHO:fy27-capex-237cr-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
 | `YASHO:fy27-utilisation-69p7pct-plus-pft` | a/assisted | not_due | 2027-05-01 | 2027-06-30 | check from 2027-05-01 (resolve by 2027-06-30) |
@@ -236,6 +239,7 @@ Counts: not_due 287, waiting_data 12
 | `VIYASH:fy27-net-profit-375cr-plus` | a/structured | not_due | 2027-05-20 | 2027-06-30 | check from 2027-05-20 (resolve by 2027-06-30) |
 | `VIYASH:fy27-revenue-4100cr-plus` | a/structured | not_due | 2027-05-20 | 2027-06-30 | check from 2027-05-20 (resolve by 2027-06-30) |
 | `JKPAPER:fy27-net-profit-450cr-plus` | a/structured | not_due | 2027-05-25 | 2027-06-15 | check from 2027-05-25 (resolve by 2027-06-15) |
+| `SYMPHONY:fy27-net-profit-140cr-plus` | a/structured | not_due | 2027-05-25 | 2027-06-15 | check from 2027-05-25 (resolve by 2027-06-15) |
 | `GOLD:gold-close-4000-plus-2027-06-30` | b/structured | not_due | 2027-06-30 | 2027-06-30 | check from 2027-06-30 (resolve by 2027-06-30) |
 | `GOLD:gold-close-4000-plus-2027-06-30-v2` | b/structured | not_due | 2027-06-30 | 2027-06-30 | check from 2027-06-30 (resolve by 2027-06-30) |
 | `UTKARSHBNK:reverse-merger-effective-by-jun27` | c/assisted | not_due | 2027-06-30 | 2027-06-30 | check from 2027-06-30 (resolve by 2027-06-30) |
@@ -255,6 +259,7 @@ Counts: not_due 287, waiting_data 12
 | `JKPAPER:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-10-15 | check from 2027-10-02 (resolve by 2027-10-15) |
 | `SHK:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
 | `SUNFLAG:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
+| `SYMPHONY:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-10-15 | check from 2027-10-02 (resolve by 2027-10-15) |
 | `US-KEX:beats-spy-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
 | `UTKARSHBNK:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-09-30 | check from 2027-10-02 (resolve by 2027-09-30) |
 | `UTTAMSUGAR:beats-nifty500-to-sep27` | b/structured | not_due | 2027-10-02 | 2027-10-15 | check from 2027-10-02 (resolve by 2027-10-15) |
@@ -267,6 +272,7 @@ Counts: not_due 287, waiting_data 12
 | `CHENNPETRO:fy28-net-profit-3000cr-plus` | a/structured | not_due | 2028-05-01 | 2028-06-15 | check from 2028-05-01 (resolve by 2028-06-15) |
 | `INDIACEM:fy28-net-profit-456cr-plus` | a/structured | not_due | 2028-05-01 | 2028-06-15 | check from 2028-05-01 (resolve by 2028-06-15) |
 | `JKPAPER:fy28-net-profit-550cr-plus` | a/structured | not_due | 2028-05-25 | 2028-06-15 | check from 2028-05-25 (resolve by 2028-06-15) |
+| `SYMPHONY:fy28-net-profit-186cr-plus` | a/structured | not_due | 2028-05-25 | 2028-06-15 | check from 2028-05-25 (resolve by 2028-06-15) |
 | `SUNFLAG:card-2026-11-23-5y-blowup` | d/human | not_due | 2031-11-21 | 2031-11-20 | check from 2031-11-21 (resolve by 2031-11-20) |
 | `SUNFLAG:card-2026-11-23-5y-ge3x` | d/human | not_due | 2031-11-21 | 2031-11-20 | check from 2031-11-21 (resolve by 2031-11-20) |
 | `SUNFLAG:card-2026-11-23-5y-le0p5x` | d/human | not_due | 2031-11-21 | 2031-11-20 | check from 2031-11-21 (resolve by 2031-11-20) |
@@ -303,3 +309,6 @@ Counts: not_due 287, waiting_data 12
 | `JKPAPER:card-2026-12-04-5y-blowup` | d/human | not_due | 2031-12-05 | 2031-12-04 | check from 2031-12-05 (resolve by 2031-12-04) |
 | `JKPAPER:card-2026-12-04-5y-ge3x` | d/human | not_due | 2031-12-05 | 2031-12-04 | check from 2031-12-05 (resolve by 2031-12-04) |
 | `JKPAPER:card-2026-12-04-5y-le0p5x` | d/human | not_due | 2031-12-05 | 2031-12-04 | check from 2031-12-05 (resolve by 2031-12-04) |
+| `SYMPHONY:card-2026-12-04-5y-blowup` | d/human | not_due | 2031-12-05 | 2031-12-04 | check from 2031-12-05 (resolve by 2031-12-04) |
+| `SYMPHONY:card-2026-12-04-5y-ge3x` | d/human | not_due | 2031-12-05 | 2031-12-04 | check from 2031-12-05 (resolve by 2031-12-04) |
+| `SYMPHONY:card-2026-12-04-5y-le0p5x` | d/human | not_due | 2031-12-05 | 2031-12-04 | check from 2031-12-05 (resolve by 2031-12-04) |
