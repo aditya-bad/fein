@@ -97,3 +97,4 @@ User only for approvals; Claude reports progress as edge questions answered and 
 - Feb 2027: Q3 FY27 results — re-check all watchlist kill criteria.
 
 - 05-Dec-2026: worksheet v1.4.1 fixed the <=0 multiple crash (L73). **Post-season card patch set:** decision_card anchor_outcomes/_outcomes_tagged must handle <=0 scenario multiples (crash seen in the card-strictness rerun); until then, model trough/turnaround bear cases via blow-up probability, not negative EPS.
+- 06-Dec-2026: minority-dissent test DONE → NOT ADOPTED (L74). Optional only: send the 14 unchecked flagged scans + 60 "unknown" meetings to agy/Pi OCR to close the hand-check gap (would not change the verdict unless many unknown FY18 meetings turn out flagged); keep the L72 dive habit.

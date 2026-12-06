@@ -594,3 +594,12 @@ at the historical yes-rate. Optimist growth raises yeses (16%) but not hit rate.
 worksheet (low trailing ROIC → year-5 equity ≤ 0 → log error) and tripled at 26%. **Rules:** read size 0 as "our inputs say not cheap";
 don't loosen the gate — edge has to come from inputs that differ from generic, and only stage-7 scoring of live calls can show it;
 value turnaround/trough names from normalised earnings (L68); fix the mult5 ≤ 0 crash (should be a "no").
+
+## L74 (2026-12-06) — Heavy minority dissent did NOT predict worse returns or blow-ups (frozen test, low power)
+Frozen test (`research_notes/Backtests/minority_dissent_test.md`; plan 4fd8884, analysis code ee86a7f, both before outcomes): BSE vote XBRL for
+127/129 panel companies, 760 meetings FY18–FY21 (60 unreadable scans/no XBRL = "unknown"). ≥25% non-promoter against, turnout ≥5%, value-moving
+categories → 35 resolutions / 25 meetings / 20 cos. Primary FY2018 cohort (9 flagged vs 66): r5 **+0.89x [−0.85, +3.39]**, o_fail −6.6 pp
+[−17.4, +9.8]; event study −0.8 pp/yr [−20.4, +14.5] vs same-quarter meetings → **NOT ADOPTED**; no sensitivity passes (≥35%: r5 −0.78x on 5
+rows, CI across 0); director-appointment dissent shows nothing either. 19 flags checked against source, 0 wrong; 14 rest on XBRL identities only.
+**Rules:** no card soft flag; keep L72 as a reading habit in dives (what does the approval enable, is it used within 12 months), not a score.
+Most flags are pay resolutions; the SYMPHONY-type "limit raised then used" case is too rare in 129 companies to test.

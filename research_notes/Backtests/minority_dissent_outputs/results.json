@@ -1,0 +1,606 @@
+{
+ "frozen_at": "4fd8884",
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 20261205,
+  "ci": "95% percentile, by company"
+ },
+ "extraction": {
+  "meetings": 760,
+  "meetings_ok": 700,
+  "meetings_unknown": 60,
+  "meetings_by_source": {
+   "xbrl": 690,
+   "pdf": 10,
+   "none": 60
+  },
+  "resolutions": 3899,
+  "resolutions_check_ok": 3843,
+  "flag_set_resolutions": 438,
+  "qualifying_resolutions": 35,
+  "qualifying_meetings": 25,
+  "qualifying_meetings_guard_dropped": 0,
+  "qualifying_by_category": {
+   "asset_sale": 2,
+   "preferential": 3,
+   "related_party": 2,
+   "remuneration": 19,
+   "s180_borrowing_charge": 5,
+   "s186_loans_investments": 3,
+   "scheme": 1
+  },
+  "single_holder_proxy": 1,
+  "single_category_dissent": 2
+ },
+ "primary": {
+  "status_counts": {
+   "unflagged": 66,
+   "flagged": 9,
+   "unknown:unreadable_meeting": 21,
+   "unknown:no_bse_code": 2,
+   "unknown:flag_set_row_fails_checks": 1,
+   "unknown:no_meeting_in_window": 1
+  },
+  "n_used": 75,
+  "companies_flagged": [
+   "Bajaj Consumer Care Ltd",
+   "Indian Hotels Co Ltd",
+   "Jindal Poly Films Ltd",
+   "Jindal Stainless Ltd",
+   "Mcleod Russel India Ltd",
+   "TCI Express Ltd",
+   "Texmaco Rail & Engineering Ltd",
+   "ZF Commercial Vehicle Control System India Ltd",
+   "Zee Learn Ltd"
+  ],
+  "all": {
+   "R_flagged": 3.0614861165006326,
+   "R_unflagged": 2.17289214464219,
+   "R_diff": 0.8885939718584428,
+   "winner_flagged": 0.1802536970309621,
+   "winner_unflagged": 0.23160441773545834,
+   "winner_diff": -0.05135072070449623,
+   "fail_flagged": 0.054348121457181826,
+   "fail_unflagged": 0.12070435568576925,
+   "fail_diff": -0.06635623422858741,
+   "n_flagged": 9,
+   "n_unflagged": 66,
+   "ci95": {
+    "R_diff": [
+     -0.8546365794138928,
+     3.386094456877472
+    ],
+    "winner_diff": [
+     -0.2975957813976907,
+     0.3284719365072046
+    ],
+    "fail_diff": [
+     -0.17394562644855052,
+     0.09803129894837313
+    ]
+   },
+   "boot_skipped": 0
+  },
+  "tercile_cuts_mcap_cr": [
+   1870.5,
+   4270.0
+  ],
+  "by_tercile": {
+   "1": {
+    "R_flagged": 2.1800014555349523,
+    "R_unflagged": 2.2695987873636434,
+    "R_diff": -0.08959733182869112,
+    "winner_flagged": 0.0,
+    "winner_unflagged": 0.22586028721178836,
+    "winner_diff": -0.22586028721178836,
+    "fail_flagged": 0.1507545264046553,
+    "fail_unflagged": 0.19946554992126583,
+    "fail_diff": -0.048711023516610524,
+    "n_flagged": 4,
+    "n_unflagged": 21,
+    "ci95": {
+     "R_diff": [
+      -2.5986097192088455,
+      1.030590863150875
+     ],
+     "winner_diff": [
+      -0.43167297896348067,
+      -0.0544809737774107
+     ],
+     "fail_diff": [
+      -0.3092954872720091,
+      0.8766569259765186
+     ]
+    },
+    "boot_skipped": 137
+   },
+   "2": {
+    "R_flagged": 5.7562,
+    "R_unflagged": 2.41183220069403,
+    "R_diff": 3.34436779930597,
+    "winner_flagged": 0.5,
+    "winner_unflagged": 0.3551485283164329,
+    "winner_diff": 0.1448514716835671,
+    "fail_flagged": 0.0,
+    "fail_unflagged": 0.13749643123152008,
+    "fail_diff": -0.13749643123152008,
+    "n_flagged": 2,
+    "n_unflagged": 23,
+    "ci95": {
+     "R_diff": [
+      -0.18235555671746706,
+      6.866895271731073
+     ],
+     "winner_diff": [
+      -0.49205924438945914,
+      0.780733140597921
+     ],
+     "fail_diff": [
+      -0.29604303029383383,
+      -0.024732211974842395
+     ]
+    },
+    "boot_skipped": 1224
+   },
+   "3": {
+    "R_flagged": 1.5397964032413218,
+    "R_unflagged": 1.8296434719742238,
+    "R_diff": -0.289847068732902,
+    "winner_flagged": 0.08152218218577274,
+    "winner_unflagged": 0.10689434664713461,
+    "winner_diff": -0.025372164461361868,
+    "fail_flagged": 0.0,
+    "fail_unflagged": 0.02846316013184136,
+    "fail_diff": -0.02846316013184136,
+    "n_flagged": 3,
+    "n_unflagged": 22,
+    "ci95": {
+     "R_diff": [
+      -1.4249764383977683,
+      1.3918985524761966
+     ],
+     "winner_diff": [
+      -0.2322066161964661,
+      0.9470551525666498
+     ],
+     "fail_diff": [
+      -0.0720662845094551,
+      0.0
+     ]
+    },
+    "boot_skipped": 403
+   }
+  },
+  "pass": false,
+  "pass_detail": "r5 test fail, o_fail test fail"
+ },
+ "secondary": {
+  "diff_vs_same_q_unflagged_pp_yr": -0.8264871808193142,
+  "flagged_excess_vs_n500_pp_yr": -9.792957569714561,
+  "unflagged_excess_vs_n500_pp_yr": -10.357463290391458,
+  "n_flag_events": 25,
+  "n_unflagged_events": 655,
+  "n_flag_companies": 20,
+  "ci95": [
+   -20.374188715105152,
+   14.536369959699918
+  ],
+  "boot_skipped": 0,
+  "n_no_price": 8,
+  "how": {
+   "full": 24,
+   "stopped_o_fail_zero": 1
+  },
+  "pass": false
+ },
+ "verdict": "not adopted",
+ "sensitivities": {
+  "turnout_10pct": {
+   "primary": {
+    "status_counts": {
+     "unflagged": 67,
+     "flagged": 8,
+     "unknown:unreadable_meeting": 21,
+     "unknown:no_bse_code": 2,
+     "unknown:flag_set_row_fails_checks": 1,
+     "unknown:no_meeting_in_window": 1
+    },
+    "n_used": 75,
+    "all": {
+     "R_flagged": 2.014678320953588,
+     "R_unflagged": 2.2898199518381515,
+     "R_diff": -0.27514163088456334,
+     "winner_flagged": 0.03208573307878652,
+     "winner_unflagged": 0.24505432190447488,
+     "winner_diff": -0.21296858882568837,
+     "fail_flagged": 0.06417146615757303,
+     "fail_unflagged": 0.11859156111194832,
+     "fail_diff": -0.05442009495437529,
+     "n_flagged": 8,
+     "n_unflagged": 67,
+     "ci95": {
+      "R_diff": [
+       -1.2818314296816353,
+       0.47254120776032504
+      ],
+      "winner_diff": [
+       -0.3412090008315064,
+       -0.04926106358789656
+      ],
+      "fail_diff": [
+       -0.1671389477722658,
+       0.1559120612656486
+      ]
+     },
+     "boot_skipped": 1
+    }
+   },
+   "primary_pass": false,
+   "secondary": {
+    "diff_vs_same_q_unflagged_pp_yr": -1.4952851891963592,
+    "flagged_excess_vs_n500_pp_yr": -9.386058730991016,
+    "unflagged_excess_vs_n500_pp_yr": -10.37148930625836,
+    "n_flag_events": 24,
+    "n_unflagged_events": 656,
+    "n_flag_companies": 19,
+    "ci95": [
+     -22.54379708092237,
+     14.670542104170009
+    ],
+    "boot_skipped": 0,
+    "n_no_price": 8,
+    "how": {
+     "full": 23,
+     "stopped_o_fail_zero": 1
+    }
+   },
+   "secondary_pass": false
+  },
+  "threshold_15": {
+   "primary": {
+    "status_counts": {
+     "unflagged": 64,
+     "flagged": 12,
+     "unknown:unreadable_meeting": 20,
+     "unknown:no_bse_code": 2,
+     "unknown:flag_set_row_fails_checks": 1,
+     "unknown:no_meeting_in_window": 1
+    },
+    "n_used": 76,
+    "all": {
+     "R_flagged": 2.8552497097749154,
+     "R_unflagged": 2.1363595607670702,
+     "R_diff": 0.7188901490078452,
+     "winner_flagged": 0.2284295815432861,
+     "winner_unflagged": 0.2216877489902654,
+     "winner_diff": 0.006741832553020716,
+     "fail_flagged": 0.0372441559263832,
+     "fail_unflagged": 0.12516413516998565,
+     "fail_diff": -0.08791997924360245,
+     "n_flagged": 12,
+     "n_unflagged": 64,
+     "ci95": {
+      "R_diff": [
+       -0.635178806946999,
+       2.493357135749389
+      ],
+      "winner_diff": [
+       -0.25421060733607975,
+       0.335876928720926
+      ],
+      "fail_diff": [
+       -0.1857584008829079,
+       0.022581428476108487
+      ]
+     },
+     "boot_skipped": 0
+    }
+   },
+   "primary_pass": false,
+   "secondary": {
+    "diff_vs_same_q_unflagged_pp_yr": -6.233923093350199,
+    "flagged_excess_vs_n500_pp_yr": -12.240852723594257,
+    "unflagged_excess_vs_n500_pp_yr": -10.21770044610234,
+    "n_flag_events": 40,
+    "n_unflagged_events": 640,
+    "n_flag_companies": 29,
+    "ci95": [
+     -23.418819126553124,
+     8.16761984892682
+    ],
+    "boot_skipped": 0,
+    "n_no_price": 8,
+    "how": {
+     "full": 39,
+     "stopped_o_fail_zero": 1
+    }
+   },
+   "secondary_pass": false
+  },
+  "threshold_35": {
+   "primary": {
+    "status_counts": {
+     "unflagged": 69,
+     "flagged": 5,
+     "unknown:unreadable_meeting": 21,
+     "unknown:no_bse_code": 2,
+     "unknown:flag_set_row_fails_checks": 2,
+     "unknown:no_meeting_in_window": 1
+    },
+    "n_used": 74,
+    "all": {
+     "R_flagged": 1.509903969411072,
+     "R_unflagged": 2.2912297240062314,
+     "R_diff": -0.7813257545951593,
+     "winner_flagged": 0.0700937854849789,
+     "winner_unflagged": 0.23676568554428865,
+     "winner_diff": -0.16667190005930976,
+     "fail_flagged": 0.1401875709699578,
+     "fail_unflagged": 0.11458035935960006,
+     "fail_diff": 0.025607211610357727,
+     "n_flagged": 5,
+     "n_unflagged": 69,
+     "ci95": {
+      "R_diff": [
+       -2.220870358112359,
+       0.5605172594437726
+      ],
+      "winner_diff": [
+       -0.3261148111031494,
+       0.32057720432922066
+      ],
+      "fail_diff": [
+       -0.1493564816602863,
+       0.8797763291679899
+      ]
+     },
+     "boot_skipped": 63
+    }
+   },
+   "primary_pass": false,
+   "secondary": {
+    "diff_vs_same_q_unflagged_pp_yr": 2.827057214924645,
+    "flagged_excess_vs_n500_pp_yr": -9.12429756612407,
+    "unflagged_excess_vs_n500_pp_yr": -10.395940143666822,
+    "n_flag_events": 17,
+    "n_unflagged_events": 662,
+    "n_flag_companies": 13,
+    "ci95": [
+     -17.767642276270376,
+     24.701440497226695
+    ],
+    "boot_skipped": 0,
+    "n_no_price": 8,
+    "how": {
+     "full": 16,
+     "stopped_o_fail_zero": 1
+    }
+   },
+   "secondary_pass": false
+  },
+  "asset_sales_excluded": {
+   "primary": {
+    "status_counts": {
+     "unflagged": 66,
+     "flagged": 9,
+     "unknown:unreadable_meeting": 21,
+     "unknown:no_bse_code": 2,
+     "unknown:flag_set_row_fails_checks": 1,
+     "unknown:no_meeting_in_window": 1
+    },
+    "n_used": 75,
+    "all": {
+     "R_flagged": 3.0614861165006326,
+     "R_unflagged": 2.17289214464219,
+     "R_diff": 0.8885939718584428,
+     "winner_flagged": 0.1802536970309621,
+     "winner_unflagged": 0.23160441773545834,
+     "winner_diff": -0.05135072070449623,
+     "fail_flagged": 0.054348121457181826,
+     "fail_unflagged": 0.12070435568576925,
+     "fail_diff": -0.06635623422858741,
+     "n_flagged": 9,
+     "n_unflagged": 66,
+     "ci95": {
+      "R_diff": [
+       -0.8546365794138928,
+       3.386094456877472
+      ],
+      "winner_diff": [
+       -0.2975957813976907,
+       0.3284719365072046
+      ],
+      "fail_diff": [
+       -0.17394562644855052,
+       0.09803129894837313
+      ]
+     },
+     "boot_skipped": 0
+    }
+   },
+   "primary_pass": false,
+   "secondary": {
+    "diff_vs_same_q_unflagged_pp_yr": 0.07763664590487573,
+    "flagged_excess_vs_n500_pp_yr": -7.865090434711838,
+    "unflagged_excess_vs_n500_pp_yr": -10.423234877398624,
+    "n_flag_events": 23,
+    "n_unflagged_events": 657,
+    "n_flag_companies": 18,
+    "ci95": [
+     -20.28450375014771,
+     15.38331944699134
+    ],
+    "boot_skipped": 0,
+    "n_no_price": 8,
+    "how": {
+     "full": 23
+    }
+   },
+   "secondary_pass": false
+  },
+  "control_guard_off": {
+   "primary": {
+    "status_counts": {
+     "unflagged": 66,
+     "flagged": 9,
+     "unknown:unreadable_meeting": 21,
+     "unknown:no_bse_code": 2,
+     "unknown:flag_set_row_fails_checks": 1,
+     "unknown:no_meeting_in_window": 1
+    },
+    "n_used": 75,
+    "all": {
+     "R_flagged": 3.0614861165006326,
+     "R_unflagged": 2.17289214464219,
+     "R_diff": 0.8885939718584428,
+     "winner_flagged": 0.1802536970309621,
+     "winner_unflagged": 0.23160441773545834,
+     "winner_diff": -0.05135072070449623,
+     "fail_flagged": 0.054348121457181826,
+     "fail_unflagged": 0.12070435568576925,
+     "fail_diff": -0.06635623422858741,
+     "n_flagged": 9,
+     "n_unflagged": 66,
+     "ci95": {
+      "R_diff": [
+       -0.8546365794138928,
+       3.386094456877472
+      ],
+      "winner_diff": [
+       -0.2975957813976907,
+       0.3284719365072046
+      ],
+      "fail_diff": [
+       -0.17394562644855052,
+       0.09803129894837313
+      ]
+     },
+     "boot_skipped": 0
+    }
+   },
+   "primary_pass": false,
+   "secondary": {
+    "diff_vs_same_q_unflagged_pp_yr": -1.3752934595704618,
+    "flagged_excess_vs_n500_pp_yr": -9.792957569714561,
+    "unflagged_excess_vs_n500_pp_yr": -9.966032773075208,
+    "n_flag_events": 25,
+    "n_unflagged_events": 661,
+    "n_flag_companies": 20,
+    "ci95": [
+     -20.994084952372877,
+     14.015209722520913
+    ],
+    "boot_skipped": 0,
+    "n_no_price": 8,
+    "how": {
+     "full": 24,
+     "stopped_o_fail_zero": 1
+    }
+   },
+   "secondary_pass": false
+  },
+  "director_appointment_exploratory": {
+   "primary": {
+    "status_counts": {
+     "unflagged": 65,
+     "unknown:unreadable_meeting": 18,
+     "flagged": 12,
+     "unknown:no_bse_code": 2,
+     "unknown:flag_set_row_fails_checks": 2,
+     "unknown:no_meeting_in_window": 1
+    },
+    "n_used": 77,
+    "all": {
+     "R_flagged": 3.2335530853890595,
+     "R_unflagged": 2.2486656167841246,
+     "R_diff": 0.9848874686049349,
+     "winner_flagged": 0.38628563591791953,
+     "winner_unflagged": 0.2027476382553212,
+     "winner_diff": 0.18353799766259835,
+     "fail_flagged": 0.017142955102600586,
+     "fail_unflagged": 0.10475491596120488,
+     "fail_diff": -0.0876119608586043,
+     "n_flagged": 12,
+     "n_unflagged": 65,
+     "ci95": {
+      "R_diff": [
+       -0.6706115264881392,
+       3.415296330783509
+      ],
+      "winner_diff": [
+       -0.134236914553708,
+       0.5197013401042796
+      ],
+      "fail_diff": [
+       -0.17279488296581585,
+       -0.006308578570752045
+      ]
+     },
+     "boot_skipped": 0
+    }
+   },
+   "primary_pass": false,
+   "secondary": {
+    "diff_vs_same_q_unflagged_pp_yr": 2.2244924970560516,
+    "flagged_excess_vs_n500_pp_yr": -8.983018522538282,
+    "unflagged_excess_vs_n500_pp_yr": -10.321151512703716,
+    "n_flag_events": 54,
+    "n_unflagged_events": 620,
+    "n_flag_companies": 38,
+    "ci95": [
+     -10.102289052386,
+     14.527337336526573
+    ],
+    "boot_skipped": 0,
+    "n_no_price": 8,
+    "how": {
+     "stopped_o_fail_zero": 3,
+     "full": 51
+    }
+   },
+   "secondary_pass": false
+  },
+  "unknown_rows_as_unflagged": {
+   "primary": {
+    "status_counts": {
+     "unflagged": 66,
+     "flagged": 9,
+     "unknown:unreadable_meeting": 21,
+     "unknown:no_bse_code": 2,
+     "unknown:flag_set_row_fails_checks": 1,
+     "unknown:no_meeting_in_window": 1
+    },
+    "n_used": 100,
+    "all": {
+     "R_flagged": 3.0614861165006326,
+     "R_unflagged": 2.4273899139712247,
+     "R_diff": 0.6340962025294079,
+     "winner_flagged": 0.1802536970309621,
+     "winner_unflagged": 0.26921915605956526,
+     "winner_diff": -0.08896545902860314,
+     "fail_flagged": 0.054348121457181826,
+     "fail_unflagged": 0.10335503648132786,
+     "fail_diff": -0.04900691502414604,
+     "n_flagged": 9,
+     "n_unflagged": 91,
+     "ci95": {
+      "R_diff": [
+       -1.1073263227430372,
+       3.032561066489369
+      ],
+      "winner_diff": [
+       -0.3216000781751682,
+       0.28119678396721987
+      ],
+      "fail_diff": [
+       -0.1405815434968488,
+       0.109073480201491
+      ]
+     },
+     "boot_skipped": 0
+    }
+   },
+   "primary_pass": false
+  }
+ }
+}
