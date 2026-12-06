@@ -1,0 +1,127 @@
+diff --git a/tools/decision/decision_card.py b/tools/decision/decision_card.py
+index 9bf46d1..4e0ec81 100644
+--- a/tools/decision/decision_card.py
++++ b/tools/decision/decision_card.py
+@@ -33,7 +33,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
+ sys.path.insert(0, os.path.join(HERE, "..", "valuation"))
+ import worksheet as ws  # noqa: E402
+ 
+-CARD_VERSION = "1.6 (proposed; EV gate = mean of the outcome distribution, scenario-shape warning, blow-up model floor; 1.5 lender class, L41)"
++CARD_VERSION = "1.6c (proposed; non-positive scenario multiple = 0x point mass, L73; EV gate = mean of the outcome distribution, scenario-shape warning, blow-up model floor; 1.5 lender class, L41)"
+ # v1.6 blow-up floor (research_notes/Decision audits/blowup_model_test.md, adopted 2026-11-26 by its pre-registered rule):
+ # the P(blow-up) the EV gate and Kelly use = max(anchored P(blow-up), model P(blow-up)), where the model is a small
+ # L2-penalised logistic fitted on the class panel (all start cohorts). Unknown flag -> 0 (as in training). Prediction
+@@ -174,8 +174,11 @@ def _kelly(outcomes, hurdle):
+ def _outcomes(sc, sigma):
+     out = []
+     for r in sc["scenarios"]:
+-        if not r.get("mult5"):
++        if r.get("mult5") is None:
+             return None
++        if r["mult5"] <= 0:   # v1.6c (L73): non-positive scenario multiple = 0x point mass (limited liability)
++            out.append((r["prob"], 0.0))
++            continue
+         for z, w in GH:
+             out.append((r["prob"] * w, r["mult5"] * math.exp(sigma * z)))
+     bl = sc["blowup"]
+@@ -257,6 +260,16 @@ def anchor_weight(spec):
+     return w, ("evidence: %s" % ev) if w < ANCHOR_WEIGHT_DEFAULT else "stated"
+ 
+ 
++def _wmedian(tagged):
++    """v1.6c: weighted median multiple of a tagged outcome list [(prob, multiple, is_blowup)]."""
++    tot, acc = sum(p for p, _, _ in tagged), 0.0
++    for p, m, _ in sorted(tagged, key=lambda t: t[1]):
++        acc += p
++        if acc >= tot / 2:
++            return m
++    return None
++
++
+ def anchor_p(p_model, p_base, w):
+     """Outside-view-anchored probability = w*base + (1-w)*model. None base -> model (no anchor)."""
+     if p_model is None:
+@@ -270,8 +283,11 @@ def _outcomes_tagged(sc, sigma):
+     """Like _outcomes but each item is (prob, multiple, is_blowup); the blow-up point is always present."""
+     out = []
+     for r in sc["scenarios"]:
+-        if not r.get("mult5"):
++        if r.get("mult5") is None:
+             return None
++        if r["mult5"] <= 0:   # v1.6c (L73): non-positive scenario multiple = 0x point mass
++            out.append((r["prob"], 0.0, False))
++            continue
+         for z, w in GH:
+             out.append((r["prob"] * w, r["mult5"] * math.exp(sigma * z), False))
+     bl = sc["blowup"]
+@@ -780,6 +796,17 @@ def build(card, card_path):
+             edge_claims.append("%s is %.2fx the base rate" % (label, ratio))
+     # v1.2 tail anchoring (L36)
+     aw, aw_note = anchor_weight(card.get("tail_anchor"))
++    if sc.get("scenarios") and (sc.get("p_le_half") is None or sc.get("p_blowup") is None):
++        # v1.6c (L73): the worksheet leaves these None when no scenario multiple is > 0; derive them from the outcome list
++        _t = _outcomes_tagged(sc, wd["dispersion"])
++        if _t:
++            _bl = sc["blowup"]
++            _ev = sum(r["prob"] * max(r["mult5"], 0.0) for r in sc["scenarios"]) + (_bl["prob"] or 0.0) * _bl["multiple"]
++            sc = dict(sc, p_le_half=sum(p for p, m, _ in _t if m <= 0.5), p_blowup=_bl["prob"] or 0.0,
++                      hurdle_mult5=sc.get("hurdle_mult5") or (1 + wd["hurdle_cagr"]) ** 5,
++                      ev_mult5=sc["ev_mult5"] if sc.get("ev_mult5") is not None else _ev,
++                      median_mult5=sc.get("median_mult5") if sc.get("median_mult5") is not None else _wmedian(_t),
++                      ev_cagr5=sc.get("ev_cagr5") if sc.get("ev_cagr5") is not None else (_ev ** 0.2 - 1 if _ev > 0 else -1.0))
+     anc = {"p_blowup": anchor_p(sc.get("p_blowup"), br("p_blowup"), aw),
+            "p_le_half": anchor_p(sc.get("p_le_half"), br("p_le_half"), aw)}
+     anchored_on = cls is not None and any(br(k) is not None for k in anc)
+diff --git a/tools/decision/tests/test_decision_card_v16c.py b/tools/decision/tests/test_decision_card_v16c.py
+new file mode 100644
+index 0000000..b9084c7
+--- /dev/null
++++ b/tools/decision/tests/test_decision_card_v16c.py
+@@ -0,0 +1,47 @@
++"""v1.6c (L73): a scenario 5-yr multiple <= 0 must not crash the card; it is a 0x point mass, and when the worksheet
++leaves P(<=0.5x) / P(blow-up) empty (no scenario > 0) the card derives them from its own outcome list."""
++import copy, json, os, sys, tempfile, unittest
++
++HERE = os.path.dirname(os.path.abspath(__file__))
++DEC = os.path.dirname(HERE)
++sys.path.insert(0, DEC)
++import decision_card as dc  # noqa: E402
++import worksheet as ws  # noqa: E402
++
++
++def _build(n_negative):
++    card = dc._load_json(os.path.join(DEC, "live", "CHENNPETRO_card.json"))
++    wpath = os.path.normpath(os.path.join(DEC, "live", card["worksheet"]))
++    wd = copy.deepcopy(ws.load_input(wpath))
++    for s in wd["scenarios"][:n_negative]:
++        s["eps_path"] = [-500.0] * min(5, wd.get("years", 10))
++    d = tempfile.mkdtemp()
++    wp, cp = os.path.join(d, "ws.json"), os.path.join(d, "card.json")
++    json.dump(wd, open(wp, "w"))
++    card = dict(card, worksheet=wp)
++    json.dump(card, open(cp, "w"))
++    F, recs, wres = dc.build(card, cp)
++    dec = [x for x in recs if x["type"] == "decision"][-1]["data"]
++    return wd, wres, dec
++
++
++class NonPositiveScenario(unittest.TestCase):
++    def test_bear_negative_builds(self):
++        wd, wres, dec = _build(1)
++        sc = wres["scenarios"]
++        self.assertGreaterEqual(sc["p_le_half"], wd["scenarios"][0]["prob"] - 1e-9)
++        self.assertIsNotNone(dec.get("ev_mult5_anchored"))
++
++    def test_all_negative_builds_and_says_no(self):
++        wd, wres, dec = _build(len(wd_scen()))
++        self.assertIsNotNone(dec.get("ev_mult5_anchored"))
++        self.assertLess(dec["ev_mult5_anchored"], 1.0)
++
++
++def wd_scen():
++    card = dc._load_json(os.path.join(DEC, "live", "CHENNPETRO_card.json"))
++    return ws.load_input(os.path.normpath(os.path.join(DEC, "live", card["worksheet"])))["scenarios"]
++
++
++if __name__ == "__main__":
++    unittest.main()
