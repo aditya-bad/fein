@@ -80,3 +80,44 @@ any candidate were looked at. industry_map row of SYMPHONY only.
    run as coded (frozen), without --with-worksheet. L72/L74: contested approvals are a reading-habit note, not a score.
 
 ## Frame and walk log
+(appended 2026-12-06 ~17:55 UTC, after the frame, the draw and the checks; folder renamed dd14_selection -> PGIL_selection)
+Prereg text above, up to and including the "## Frame and walk log" heading: sha256 623f38c840b69f50815ff34be85e116757ffcb25130551696f690e150dc74bcd
+(committed and pushed as 88f1671 at 17:46:26 UTC BEFORE the frame was built; hash re-checked before this append). Draw script: session scratchpad
+`dd14/scripts/draw.py` (full output in selection_order.json, incl. the unused rule-7 queue for the other 11 sectors).
+**Sector set (rule 1):** 12 map sectors after removing the 10 covered ones: Construction, Consumer Services, Diversified, Information Technology,
+"Media, Entertainment & Publication", Metals & Mining, Power, Realty, Services, Telecommunication, Textiles, Utilities. random.Random(20261223).choice ->
+**Textiles**. 35 eligible (>= 5, no second sector).
+**Bhavcopy (rule 2):** `sec_bhavdata_full_05122026.csv` -> HTTP 404 (05-Dec-2026 is a Saturday, no session); `sec_bhavdata_full_04122026.csv` fetched from
+the cloud with fein_common.http_get (3,563 rows); every row DATE1 = 04-Dec-2026 -> **frame close = 04-Dec-2026** (same file as dd13). Frame: 1,547 universe
+symbols, 1 unpriced (LAL); **811** in Rs 1,000-20,000 cr; 0 in-band names missing from the map; 35 excluded names present in the band (none in Textiles;
+list in selection_order.json `excluded_present`).
+Fresh random.Random(20261223).shuffle -> order starts: PGIL, LUXIND, SPAL, KKCL, FAZE3Q, SPORTKING, GHCLTEXTIL, SBC, ... (35 names).
+**NSE access:** tools/nse_fetch.py (unchanged) answered 200 from the cloud on 06-Dec-2026 ~17:47 UTC for transcripts, annual_reports, announcements,
+pledge, shareholding and the SHP XBRL; the rule-6a NSE-unreachable fallback was NOT needed. No workaround of any kind was used. Raw output in nse_checks/.
+
+| # | Symbol | Mcap Rs cr | Result | Reason |
+|---|---|---|---|---|
+| 1 | **PGIL** (Pearl Global Industries Ltd; Seth family, Gurugram; map: Textiles / Garments & Apparels; BSE 532808) | 6,971 by rule 2 (universe shares 46,184,200 x close Rs 1,509.40, 04-Dec-2026) | **SUBJECT** | see below |
+
+PGIL checks: **a** pass - 197 NSE announcements 04-Dec-2024 -> 04-Dec-2026: no scheme, merger, delisting, open offer or NCLT/IBC item. Corporate actions:
+1:1 bonus (board 05-Aug-2026, postal ballot results 07-Sep-2026, Yahoo split event 11-Sep-2026, allotment committee 15-Sep-2026), ESOP allotments, new
+subsidiaries (Singapore Mar-2026, Vietnam Oct-2026), +9.99% of PT Pinnacle Apparels bought from the minority (May-2026). Q2 FY27 in eps_history (event
+05-Nov-2026). **FY26 AR on NSE (25-Jun-2026)**, 16 ARs; **20 transcript filings** (Aug-2022 -> Q2 FY27 16-Nov-2026; one of them, 01-Oct-2026, is an
+analyst/investor meet, the rest earnings calls).
+**b** pass - no forensic audit, SEBI/ED/SFIO, search, default or INC item. "Change in Auditors" 20-May-2025 = appointment of RSM & Co. as **secretarial**
+auditor for 5 years (not a statutory-auditor resignation). Credit rating 28-Jan-2026 = **upgrade** ICRA A (Stable)/A1 -> A+ (Stable)/A1+. Soft items for
+the dive: NSE clarification 05-Mar-2025 (Q3 FY25 results "not as per Schedule III format", company replied); Reg-32 deviation statement + monitoring-agency
+reports (QIP proceeds); 3 independent-director exits (Dec-2024, Mar-2025, Jun-2026) and a whole-time director resignation (Jun-2026); exchange price/volume
+queries (Feb-2026, Jun-2026). Audit opinions FY25/FY26 to read in the dive.
+**c** pass - NSE pledge API returned 0 rows; SHP XBRL 30-Sep-2026: promoter & group 59.91%, all promoter encumbrance flags false (pledged / NDU / other).
+**d** pass - Q2 FY27 SUE **+3.32** (consolidated, 8 prior changes, Yahoo split factors 2024-01-05 x2 and 2026-09-11 x2 applied by live_tracker.sue_for)
+-> quintile 5 (event 05-Nov-2026). Q1 FY27 SUE +2.45 (Q5), Q4 FY26 +1.04 (Q4).
+**e** pass - solvency_screen 06-Dec-2026 (FY26 consolidated, Rs cr): grade blank (not red), 0 flags; net worth 1,460, ICR 3.52x, short-term borrowings 584
+< cash 747 + 0.5 x CFO 398; dividends 60 < FCF 208.
+**Skips: 0.** Subject = first name walked.
+Frame-data note (not a deviation; rule 2 was applied as written): universe.csv shares for PGIL (46,184,200) pre-date the Sep-2026 1:1 bonus while the
+04-Dec close is post-bonus, so the rule-2 mcap (Rs 6,971 cr) is about half the true mcap (~92.38m shares -> ~Rs 13,944 cr). Both are inside the band, so
+eligibility is unchanged. The dive uses the true post-bonus share count. Seen after the draw: memdb has PGIL only as a one-line rejection in the
+19-Nov-2026 idea pipeline (weak-rupee exporters theme: "borrowings 463 -> 1,218").
+Comparability note (L53): no scheme in the last 2 years; the bonus halves per-share history (adjust all EPS/DPS by 2, and by 4 before Jan-2024).
+Unverified items: none at selection.
