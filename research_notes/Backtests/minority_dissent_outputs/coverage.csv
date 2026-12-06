@@ -100,26 +100,26 @@ isin:INE659A01023,Sudarshan Chemical Industries Ltd,506655,done,6,49,0
 isin:INE665A01038,Swan Corp Ltd,503310,done,7,39,1
 isin:INE668F01031,Jyothy Labs Ltd,532926,done,6,30,0
 isin:INE702C01027,APL Apollo Tubes Ltd,533758,done,9,42,1
-isin:INE710A01016,VST Industries Ltd,509966,pending,0,0,0
-isin:INE716A01013,Whirlpool of India Ltd,500238,pending,0,0,0
-isin:INE727S01012,Bharat Road Network Ltd,540700,pending,0,0,0
-isin:INE758C01029,Ahluwalia Contracts (India) Ltd,532811,pending,0,0,0
-isin:INE760A01029,Kokuyo Camlin Ltd,523207,pending,0,0,0
-isin:INE786A01032,JK Lakshmi Cement Ltd,500380,pending,0,0,0
-isin:INE793A01012,Accelya Solutions India Ltd,532268,pending,0,0,0
-isin:INE794B01026,Balaji Telefilms Ltd,532382,pending,0,0,0
-isin:INE811K01011,Prestige Estates Projects Ltd,533274,pending,0,0,0
-isin:INE818H01020,L T Foods Ltd,532783,pending,0,0,0
-isin:INE823G01014,J K Cements Ltd,532644,pending,0,0,0
-isin:INE825A01020,Vardhman Textiles Ltd,502986,pending,0,0,0
-isin:INE836A01035,Birlasoft Ltd,532400,pending,0,0,0
-isin:INE838B01021,Bharat Rasayan Ltd,590021,pending,0,0,0
-isin:INE839M01018,Schneider Electric Infrastructure Ltd,534139,pending,0,0,0
-isin:INE850D01014,Godrej Agrovet Ltd,540743,pending,0,0,0
-isin:INE871K01015,Hindustan Media Ventures Ltd,533217,pending,0,0,0
-isin:INE872H01027,Lumax Auto Technologies Ltd,532796,pending,0,0,0
-isin:INE877F01012,PTC India Ltd,532524,pending,0,0,0
-isin:INE883N01014,Parag Milk Foods Ltd,539889,pending,0,0,0
+isin:INE710A01016,VST Industries Ltd,509966,done,5,25,1
+isin:INE716A01013,Whirlpool of India Ltd,500238,done,4,29,0
+isin:INE727S01012,Bharat Road Network Ltd,540700,done,5,24,0
+isin:INE758C01029,Ahluwalia Contracts (India) Ltd,532811,done,6,28,0
+isin:INE760A01029,Kokuyo Camlin Ltd,523207,done,10,37,0
+isin:INE786A01032,JK Lakshmi Cement Ltd,500380,done,5,35,0
+isin:INE793A01012,Accelya Solutions India Ltd,532268,done,5,26,0
+isin:INE794B01026,Balaji Telefilms Ltd,532382,done,7,35,0
+isin:INE811K01011,Prestige Estates Projects Ltd,533274,done,7,44,0
+isin:INE818H01020,L T Foods Ltd,532783,done,6,33,0
+isin:INE823G01014,J K Cements Ltd,532644,done,6,39,1
+isin:INE825A01020,Vardhman Textiles Ltd,502986,done,4,31,0
+isin:INE836A01035,Birlasoft Ltd,532400,done,7,43,0
+isin:INE838B01021,Bharat Rasayan Ltd,590021,done,2,0,2
+isin:INE839M01018,Schneider Electric Infrastructure Ltd,534139,done,6,25,1
+isin:INE850D01014,Godrej Agrovet Ltd,540743,done,4,31,0
+isin:INE871K01015,Hindustan Media Ventures Ltd,533217,done,12,36,0
+isin:INE872H01027,Lumax Auto Technologies Ltd,532796,done,9,33,1
+isin:INE877F01012,PTC India Ltd,532524,done,5,46,1
+isin:INE883N01014,Parag Milk Foods Ltd,539889,done,6,34,1
 isin:INE884A01027,Vaibhav Global Ltd,532156,pending,0,0,0
 isin:INE910A01012,Nirlon Ltd,500307,pending,0,0,0
 isin:INE927D01051,JBM Auto Ltd,532605,pending,0,0,0
