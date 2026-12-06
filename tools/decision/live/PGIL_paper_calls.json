@@ -1,0 +1,299 @@
+[
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:PGIL:card-2026-12-04-5y-ge3x",
+  "title": "Paper call: Pearl Global Industries Ltd (Seth family, promoter 59.91%; apparel exporter / garment maker for US, UK and EU brands - factories in India, Bangladesh, Vietnam, Indonesia and Guatemala; ~90% of profit earned through the Hong Kong subsidiary group) 5-year outcome ≥3.0x from 2026-12-04 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.03 (base rate 0.213, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-04 (entry INR 1,509) to the last close on or before 2031-12-04 is ≥ 3.0. Model: worksheet scenarios bear 35%→0.43x, base 47%→1.18x, bull 14%→2.17x with σ=0.40; reverse DCF base-case IRR 8.5%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.14x anchored (raw 1.02x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "PGIL"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "status": "open",
+  "data": {
+   "probability": 0.0338,
+   "base_rate_probability": 0.2129,
+   "anchored_probability": null,
+   "anchor_weight": null,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-04",
+   "resolve_by": "2031-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 1509.4,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-04 (entry INR 1,509) to the last close on or before 2031-12-04 is ≥ 3.0.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/PGIL_live.md",
+   "NSE PGIL annual report FY2025-26 (AR_29444, filed 25-Jun-2026) and FY2024-25",
+   "NSE/BSE 532808 Q2 FY27 results, press release and investor presentation (05-Nov-2026); FY26 press release and investor presentation (14-May-2026); earnings-call transcripts Aug-2022..Nov-2026 (20 files)",
+   "https://www.screener.in/company/PGIL/consolidated/ (04/05-Dec-2026)",
+   "NSE bhavcopy 04-Dec-2026; Yahoo v8 chart PGIL.NS (12y daily) and ^CRSLDX; Yahoo quoteSummary 06-Dec-2026"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:PGIL:card-2026-12-04-5y-le0p5x",
+  "title": "Paper call: Pearl Global Industries Ltd (Seth family, promoter 59.91%; apparel exporter / garment maker for US, UK and EU brands - factories in India, Bangladesh, Vietnam, Indonesia and Guatemala; ~90% of profit earned through the Hong Kong subsidiary group) 5-year outcome ≤0.5x from 2026-12-04 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.28 (base rate 0.113, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple from 2026-12-04 (entry INR 1,509) to the last close on or before 2031-12-04 is ≤ 0.5, or the stock is delisted/suspended below that level. Model: worksheet scenarios bear 35%→0.43x, base 47%→1.18x, bull 14%→2.17x with σ=0.40; reverse DCF base-case IRR 8.5%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.14x anchored (raw 1.02x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "PGIL"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "status": "open",
+  "data": {
+   "probability": 0.276,
+   "base_rate_probability": 0.1127,
+   "anchored_probability": 0.1944,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-04",
+   "resolve_by": "2031-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 1509.4,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple from 2026-12-04 (entry INR 1,509) to the last close on or before 2031-12-04 is ≤ 0.5, or the stock is delisted/suspended below that level.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/PGIL_live.md",
+   "NSE PGIL annual report FY2025-26 (AR_29444, filed 25-Jun-2026) and FY2024-25",
+   "NSE/BSE 532808 Q2 FY27 results, press release and investor presentation (05-Nov-2026); FY26 press release and investor presentation (14-May-2026); earnings-call transcripts Aug-2022..Nov-2026 (20 files)",
+   "https://www.screener.in/company/PGIL/consolidated/ (04/05-Dec-2026)",
+   "NSE bhavcopy 04-Dec-2026; Yahoo v8 chart PGIL.NS (12y daily) and ^CRSLDX; Yahoo quoteSummary 06-Dec-2026"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:PGIL:card-2026-12-04-5y-blowup",
+  "title": "Paper call: Pearl Global Industries Ltd (Seth family, promoter 59.91%; apparel exporter / garment maker for US, UK and EU brands - factories in India, Bangladesh, Vietnam, Indonesia and Guatemala; ~90% of profit earned through the Hong Kong subsidiary group) 5-year outcome blow-up from 2026-12-04 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.04 (base rate 0.154, class india_nonfin_1000_20000cr_5y) that: YES if between 2026-12-04 and 2031-12-04: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples). Model: worksheet scenarios bear 35%→0.43x, base 47%→1.18x, bull 14%→2.17x with σ=0.40; reverse DCF base-case IRR 8.5%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.14x anchored (raw 1.02x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "PGIL"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "status": "open",
+  "data": {
+   "probability": 0.04,
+   "base_rate_probability": 0.1537,
+   "anchored_probability": 0.0969,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-04",
+   "resolve_by": "2031-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 1509.4,
+   "currency": "INR",
+   "resolution_rule": "YES if between 2026-12-04 and 2031-12-04: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples).",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/PGIL_live.md",
+   "NSE PGIL annual report FY2025-26 (AR_29444, filed 25-Jun-2026) and FY2024-25",
+   "NSE/BSE 532808 Q2 FY27 results, press release and investor presentation (05-Nov-2026); FY26 press release and investor presentation (14-May-2026); earnings-call transcripts Aug-2022..Nov-2026 (20 files)",
+   "https://www.screener.in/company/PGIL/consolidated/ (04/05-Dec-2026)",
+   "NSE bhavcopy 04-Dec-2026; Yahoo v8 chart PGIL.NS (12y daily) and ^CRSLDX; Yahoo quoteSummary 06-Dec-2026"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "decision",
+  "id": "decision:card:PGIL:2026-12-04",
+  "title": "Decision card PGIL 2026-12-04 (paper)",
+  "body": "Decision card v1 for Pearl Global Industries Ltd (Seth family, promoter 59.91%; apparel exporter / garment maker for US, UK and EU brands - factories in India, Bangladesh, Vietnam, Indonesia and Guatemala; ~90% of profit earned through the Hong Kong subsidiary group). Rule output: size 0: blocked by Expected value vs hurdle (EV 1.14x anchored (raw 1.02x) vs hurdle 1.76x → below hurdle → size 0). Thesis: Method-test thesis: Pearl Global Industries (PGIL) is a multi-country apparel maker for US/UK/EU brands (factories in India, Bangladesh, Vietnam, Indonesia, Guatemala; ~101 mn pieces capacity, 78.1 mn shipped in FY26). FY26 consolidated revenue Rs 5,024.60 cr, EBITDA 463.9 (9.2%; 'adjusted' 10.3%), PAT 270.03, attributable 277.65, EPS 30.17 post-bonus (AR26). ~90.8% of profit comes through Pearl Global (HK) and its Bangladesh/Vietnam/Indonesia units (AR26 Note 49), taxed ~12-13%. Revenue grew 1,491 (FY21) -> 5,025 (FY26); H1 FY27 revenue 3,329.79 (+31.1%), attributable PAT 226.29 (Q2 FY27 results). 90% of revenue from 11 customers; US ~half. Variant view: Market: at Rs 1,509.40 (mcap Rs 13,964 cr, latest close 04-Dec-2026) the price has more than doubled since Mar-2026 (677) and trades at 38.5x TTM EPS 39.3, ~43x TTM core (ex other income and the one-time tariff gain), 35.6x our normalised FY27E EPS 42.4, 35.3x/28.0x consensus FY27/FY28 (42.71/53.99, Yahoo, 8 analysts); own FY-end P/E median FY15-FY26 13.8x (FY23 6.0x, FY25-FY26 22-24x). Our read: no claimable mispricing; the price already pays for the growth record. (1) The growth is real and promises on revenue/capacity were kept (ledger 5/5 resolved), but at a 12.5% CoE a 13%-growth, ~20% ROIIC, 7.5% NOPAT-margin business is worth ~13x year-5 EPS (base DCF Rs 618); the 5-year multiple needs the exit P/E to stay >= 22x; (2) earnings quality: H1 FY27 CFO Rs 4.87 cr vs Rs 273 cr a year earlier as receivables doubled (407 -> 795) on 'deferment of factoring'; the factored amount is not disclosed; (3) ~all revenue and ~90% of PAT sit in subsidiaries audited by other auditors (Deloitte HK, KPMG-member firm in Bangladesh) - the group auditor S.R. Dinodia relies on them; (4) taxes ~12% may rise under Pillar 2 as revenue passes ~EUR 750m; (5) Guatemala breakeven promised five times, missed three. For the other side: ROCE ~20%, net debt small, ICRA A+ (upgraded Jan-2026), customers diversifying from China/Bangladesh, India-UK FTA live and EU FTA expected, US tariff on India cut from 50% to 18%. Departure from the outside view: raw P(blow-up) 4% < class 15% (balance sheet not the risk); raw P(>=3x) 3% << class 21% because a 3x from 38x needs both bull-case EPS (~107 by year 5) and a 30x exit. Default w=0.5. Checked by paper calls thesis:paper-call:PGIL:*. Open soft flags: 4. P(≥3x) 3% vs base 21%; P(≤0.5x) 28% vs base 11.3%; EV 5-yr multiple 1.02x vs hurdle 1.76x. Review 2027-06-30.",
+  "tickers": [
+   "PGIL"
+  ],
+  "tags": [
+   "decision-card",
+   "stage-6",
+   "india"
+  ],
+  "date": "2026-12-04",
+  "data": {
+   "gates": [
+    {
+     "gate": "Stage 2 hard filters",
+     "result": "passed (7 rules)",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 PEAD avoid flag",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 survival cap",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 4 soft flags",
+     "result": "4 open, variant view written",
+     "blocks": false
+    },
+    {
+     "gate": "Tail anchoring (v1.4 warning)",
+     "result": "anchoring lowered documented tails — check evidence note: P(≤0.5x)",
+     "blocks": false
+    },
+    {
+     "gate": "Expected value vs hurdle",
+     "result": "EV 1.14x anchored (raw 1.02x) vs hurdle 1.76x → below hurdle → size 0",
+     "blocks": true
+    }
+   ],
+   "size_after_gates": 0.0,
+   "survival_cap": {
+    "status": "clear",
+    "triggered": false,
+    "blocks": false,
+    "mode": null,
+    "cap_size": null,
+    "reasons": [],
+    "already_owned": false
+   },
+   "anchor_weight": 0.5,
+   "ev_mult5_raw": 1.019179686284911,
+   "ev_mult5_anchored": 1.14276949041757,
+   "p_blowup_anchored": 0.09685,
+   "p_le_half_anchored": 0.19436317917117302,
+   "anchor_lowered_tails": [
+    "P(≤0.5x)"
+   ],
+   "rule_size": 0.0,
+   "kelly_f_star": 0.0,
+   "open_soft_flags": 4,
+   "review_date": "2027-06-30",
+   "kill_criteria": [
+    {
+     "if": "FY27 consolidated CFO below 50% of attributable PAT (factoring 'deferment' not reversed)",
+     "measure": "AR FY27 cash-flow statement",
+     "by": "2027-07-31"
+    },
+    {
+     "if": "Statutory auditor resigns, a component auditor of Pearl Global HK or Norp Knit resigns, or a modified opinion",
+     "measure": "Reg-30; AR",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "Loss of a top-3 customer or a customer share above 25% disclosed",
+     "measure": "AR concentration note; calls",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "New capital to Guatemala above Rs 50 cr after FY27 without breakeven",
+     "measure": "AR related-party / investment note; Reg-30",
+     "by": "2028-03-31"
+    }
+   ],
+   "override_log": [
+    {
+     "date": "2026-12-04",
+     "flag": "Survival cap core-asset threat (v1.4)",
+     "decision": "not set",
+     "why": "L40: no licence/lease/administered price is a core asset; tariffs and FTAs are demand/cost factors."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "Both-flags balance-sheet question (L39 addendum)",
+     "decision": "not triggered",
+     "why": "Pledge 0%. ICR FY26 3.52x (solvency_screen, FY); TTM EBIT (OP 576 + OI 33 - D&A 97 = 512) / interest 104 = 4.9x."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "L44 core EPS",
+     "decision": "done",
+     "why": "TTM reported 39.3 (38.5x); TTM core ~35.3 ex other income and ex ~10 cr one-time tariff gain (42.8x); normalised FY27E 42.4 (35.6x)."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "L68 basis check",
+     "decision": "both normalised",
+     "why": "nopat_margin_basis and base.eps_basis both 'normalised' (FY27E revenue 6,300, EBITDA 10.0%); no basis warning."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "L61 order",
+     "decision": "broken (deviation)",
+     "why": "Pi down; agy did not read first; no agy job queued; cloud-only dive."
+    },
+    {
+     "date": "2026-12-04",
+     "flag": "Credibility",
+     "decision": "descriptive only (L71)",
+     "why": "0.50 strict (n=12), absolute, no peer median: not used as a signal."
+    }
+   ],
+   "paper_calls": [
+    "thesis:paper-call:PGIL:card-2026-12-04-5y-ge3x",
+    "thesis:paper-call:PGIL:card-2026-12-04-5y-le0p5x",
+    "thesis:paper-call:PGIL:card-2026-12-04-5y-blowup"
+   ],
+   "practice": false
+  },
+  "sources": [
+   "research_notes/Deep dives/PGIL_live.md",
+   "NSE PGIL annual report FY2025-26 (AR_29444, filed 25-Jun-2026) and FY2024-25",
+   "NSE/BSE 532808 Q2 FY27 results, press release and investor presentation (05-Nov-2026); FY26 press release and investor presentation (14-May-2026); earnings-call transcripts Aug-2022..Nov-2026 (20 files)",
+   "https://www.screener.in/company/PGIL/consolidated/ (04/05-Dec-2026)",
+   "NSE bhavcopy 04-Dec-2026; Yahoo v8 chart PGIL.NS (12y daily) and ^CRSLDX; Yahoo quoteSummary 06-Dec-2026"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "thesis:paper-call:PGIL:card-2026-12-04-5y-ge3x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:PGIL:card-2026-12-04-5y-le0p5x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:PGIL:card-2026-12-04-5y-blowup",
+    "rel": "about"
+   }
+  ]
+ }
+]

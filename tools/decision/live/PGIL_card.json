@@ -1,0 +1,75 @@
+# LIVE deep dive #14 (method test; random draw, seed 20261223, "Textiles" frame in the Rs 1,000-20,000 cr band; walk #1, 0 skips). See research_notes/Deep dives/PGIL_live.md. L9/L21: no buy/sell verdict; the card's paper calls are LIVE. Card v1.5 (code unchanged; run without --with-worksheet). DEVIATION: Pi down; agy did not read first; L61 order broken for dd14; no agy job queued. Credibility is descriptive only (L71): absolute, no peer median.
+{
+ "worksheet": "../../valuation/live/PGIL.json",
+ "decision_date": "2026-12-04", "practice": false, "analyst": "Claude",
+ "deep_dive": "research_notes/Deep dives/PGIL_live.md",
+ "thesis": "Method-test thesis: Pearl Global Industries (PGIL) is a multi-country apparel maker for US/UK/EU brands (factories in India, Bangladesh, Vietnam, Indonesia, Guatemala; ~101 mn pieces capacity, 78.1 mn shipped in FY26). FY26 consolidated revenue Rs 5,024.60 cr, EBITDA 463.9 (9.2%; 'adjusted' 10.3%), PAT 270.03, attributable 277.65, EPS 30.17 post-bonus (AR26). ~90.8% of profit comes through Pearl Global (HK) and its Bangladesh/Vietnam/Indonesia units (AR26 Note 49), taxed ~12-13%. Revenue grew 1,491 (FY21) -> 5,025 (FY26); H1 FY27 revenue 3,329.79 (+31.1%), attributable PAT 226.29 (Q2 FY27 results). 90% of revenue from 11 customers; US ~half.",
+ "variant_view": "Market: at Rs 1,509.40 (mcap Rs 13,964 cr, latest close 04-Dec-2026) the price has more than doubled since Mar-2026 (677) and trades at 38.5x TTM EPS 39.3, ~43x TTM core (ex other income and the one-time tariff gain), 35.6x our normalised FY27E EPS 42.4, 35.3x/28.0x consensus FY27/FY28 (42.71/53.99, Yahoo, 8 analysts); own FY-end P/E median FY15-FY26 13.8x (FY23 6.0x, FY25-FY26 22-24x). Our read: no claimable mispricing; the price already pays for the growth record. (1) The growth is real and promises on revenue/capacity were kept (ledger 5/5 resolved), but at a 12.5% CoE a 13%-growth, ~20% ROIIC, 7.5% NOPAT-margin business is worth ~13x year-5 EPS (base DCF Rs 618); the 5-year multiple needs the exit P/E to stay >= 22x; (2) earnings quality: H1 FY27 CFO Rs 4.87 cr vs Rs 273 cr a year earlier as receivables doubled (407 -> 795) on 'deferment of factoring'; the factored amount is not disclosed; (3) ~all revenue and ~90% of PAT sit in subsidiaries audited by other auditors (Deloitte HK, KPMG-member firm in Bangladesh) - the group auditor S.R. Dinodia relies on them; (4) taxes ~12% may rise under Pillar 2 as revenue passes ~EUR 750m; (5) Guatemala breakeven promised five times, missed three. For the other side: ROCE ~20%, net debt small, ICRA A+ (upgraded Jan-2026), customers diversifying from China/Bangladesh, India-UK FTA live and EU FTA expected, US tariff on India cut from 50% to 18%. Departure from the outside view: raw P(blow-up) 4% < class 15% (balance sheet not the risk); raw P(>=3x) 3% << class 21% because a 3x from 38x needs both bull-case EPS (~107 by year 5) and a 30x exit. Default w=0.5. Checked by paper calls thesis:paper-call:PGIL:*.",
+ "stage2": {
+  "source": "S2 checklist in research_notes/Deep dives/PGIL_live.md section 1 (FY26 AR filed 25-Jun-2026 and FY25 AR, via NSE; NSE announcements 2022-2026 incl. board outcomes, voting results, postal ballots, NSE clarification Mar-2025; Q2 FY27 results 05-Nov-2026; solvency_screen (selection, 05-Dec-2026); SHP XBRL Sep-2026 encumbrance flags; votes.py). NSE reached only via the repo's own nse_fetch.py / fein_common.py, unchanged.",
+  "hard": [
+   {"rule": "H1a fake-cash signal", "status": "pass", "evidence": "Cash 550 + current investments 103.5 vs borrowings 958 at Sep-2026 (Q2 FY27 results); interest 104 TTM vs other income 33 (screener) - cash and debt are both working-capital tools of an exporter; no large idle cash beside large debt at a low yield"},
+   {"rule": "H1b economics implausible", "status": "pass", "evidence": "EBITDA 5-6% (FY15-FY21) -> 9-10% (FY23-FY26), ROCE 19-22% (screener) - in line with a scaled multi-country garment maker; gross margin and realisation ~Rs 700-750/piece (TR Aug-2026 p.9)"},
+   {"rule": "H1c profits unverifiable by outsiders", "status": "pass", "evidence": "Group auditor S.R. Dinodia & Co. LLP relies on other auditors for 8 subsidiaries (assets 2,523.97, revenue 5,026.54 before eliminations, PAT 244.6; AR26 consolidated audit report). The material ones are audited by Deloitte Touche Tohmatsu (Pearl Global HK, since Jul-2024) and Rahman Rahman Huq, a KPMG member firm (Norp Knit Bangladesh) (AR26 corporate governance report item n). Pass, with a soft flag"},
+   {"rule": "H2 auditor exit / qualified opinion", "status": "pass", "evidence": "FY26 opinions unmodified (standalone and consolidated); KAM revenue recognition; audit-trail (Rule 11(g)) exceptions noted. 'Change in auditors' filing = secretarial auditor (RSM), not statutory"},
+   {"rule": "H3 rating 'issuer not cooperating'", "status": "pass", "evidence": "ICRA upgraded to A+ (long-term) / A1+ (short-term) on 28-Jan-2026 (NSE Reg-30)"},
+   {"rule": "H4 SME/Telegram pump", "status": "pass", "evidence": "Main board; 6-month median ADV ~Rs 15.8 cr [YH]; 8 analysts (Yahoo); price doubled in 2026 on reported earnings growth"},
+   {"rule": "H5 related-party cash leakage to promoter entities", "status": "pass", "evidence": "Small vs PAT 278: Shifalli Seth (promoter, NED) employed by Pearl Global USA up to Rs 1.50 cr/yr (postal ballot Mar-2025, 30.6% non-promoter dissent); KMP short-term pay consolidated 15.45 vs standalone 4.99 (AR26) - ~10.5 cr paid by subsidiaries, per person not disclosed; consolidated RPT note omits amounts under a '<1% of revenue' statement. Soft flag"}
+  ],
+  "graded": [
+   {"rule": "G1 promoter pledge > 25% (v3: >50% strong red)", "status": "clear", "evidence": "NSE pledge API empty; SHP XBRL 30-Sep-2026 encumbrance flags false; promoter 59.91%"},
+   {"rule": "G2 accounting-trouble events in 5 years", "status": "watch", "evidence": "No restatement. NSE clarification sought Mar-2025 (Q3 FY25 results not in Schedule III format; company reply 05-Mar-2025); stock-exchange penalty Rs 42,000 in FY25 (AR26 CG report); audit-trail exceptions"},
+   {"rule": "G3 dilution", "status": "clear", "evidence": "QIP Rs 149.50 cr in FY25 (~3% of equity at the time); ESOP allotments small (1.3 lakh shares in Oct/Nov-2026); 1:1 bonus Sep-2026 (non-dilutive)"},
+   {"rule": "G4 solvency set (S1/S5 India)", "status": "clear", "evidence": "solvency_screen FY26: not red, 0 flags; ICR 3.52x (selection log)"},
+   {"rule": "Q CFO/PAT 5y (question)", "status": "watch", "evidence": "CFO/PAT FY22-FY26 (screener): -1.3x, 2.4x, 2.1x, 0.76x, 1.47x; H1 FY27 CFO 4.87 vs attributable PAT 226 (receivables +388)"},
+   {"rule": "Q negative FCF (question)", "status": "watch", "evidence": "FCF negative in FY17, FY20, FY22; FY15-FY26 FCF sum 703 vs PAT sum ~1,125 (62%, screener)"},
+   {"rule": "Q other-income share", "status": "clear", "evidence": "Other income 37.13 vs PBT 310.53 FY26 (12%)"}
+  ]
+ },
+ "stage3": {
+  "pead": {"applicable": true, "quintile": 5, "event_date": "2026-11-05", "note": "Q2 FY27 SUE +3.32 -> quintile 5 (live_tracker.sue_for on eps_history.csv; selection log). Not in the avoid window."},
+  "credibility": {"score": 0.50, "peer_median": null, "n": 12, "category": "hand promise ledger (research_notes/Deep dives/PGIL_promises/, 24 rows from 13 call transcripts Aug-2022..Nov-2026 + FY26 investor presentation; page-tagged)", "note": "Resolved 12: delivered 6, partly 3, missed 3 -> 0.50 strict (0.63 with partly as half). Revenue/capacity 5 of 5 kept; margin targets met only on an 'adjusted' basis and late; Guatemala breakeven 0 of 3 (five dates given). Descriptive only (L71)."},
+  "detectors": [
+   {"name": "Cash conversion collapse", "date": "2026-11-05", "detail": "H1 FY27 consolidated CFO Rs 4.87 cr vs 273 a year earlier; receivables 407 -> 795, inventory 882 -> 1,056; borrowings 687 -> 958; management: 'deferment of factoring' and late shipments, to normalise in Q3-Q4 (TR Nov-2026 p.3, p.8)", "severity": "med"},
+   {"name": "Promoter family pay through subsidiaries after dissent", "date": "2025-03-21", "detail": "Postal ballot: Shifalli Seth as Head-Design at Pearl Global USA up to Rs 1.50 cr/yr, 30.62% against net of promoter votes (institutions 37.05%); AGM 2025 re-appointment 33.98%; Deepak Seth beyond 75: 21.63%", "severity": "low"},
+   {"name": "Promoter selling", "date": "2026-03-31", "detail": "Promoter holding 66.18% (Mar-2024) -> 61.16% (Mar-2026) -> 59.91% (Sep-2026), incl. QIP dilution and Deepak Seth's sale of 6.25 lakh pre-bonus shares in FY26 (AR26)", "severity": "low"},
+   {"name": "Board turnover", "date": "2026-06-06", "detail": "Independent directors left Dec-2024, Mar-2025, Jun-2026; whole-time director Shailesh Kumar resigned Jun-2026 (NSE Reg-30)", "severity": "low"},
+   {"name": "MD pay jump", "date": "2026-06-25", "detail": "MD Pallab Banerjee FY26 Rs 999.97 lakh (+55.4%), 478.92x the median employee (AR26)", "severity": "low"}
+  ]
+ },
+ "stage4": {
+  "soft_flags": [
+   {"flag": "Valuation: 38.5x TTM / 35.6x normalised FY27E vs own FY-end median 13.8x; price doubled since Mar-2026 on ~30% EPS growth", "status": "open", "changes_mind": "EPS >= 60 in FY28 (bull path) with CFO >= PAT", "review": "2028-05-31"},
+   {"flag": "Cash conversion and undisclosed factoring: H1 FY27 CFO 4.87; derecognised receivables not disclosed", "status": "open", "changes_mind": "FY27 CFO >= 300 cr and receivables <= 40 days at Mar-2027, or factoring disclosed", "review": "2027-06-30"},
+   {"flag": "Component-auditor reliance: ~all revenue and ~90% of PAT audited by other auditors (Deloitte HK, KPMG-member Bangladesh); group auditor S.R. Dinodia appointed over 27.04% non-promoter dissent (AGM 2022)", "status": "watch", "changes_mind": "-", "review": "2027-09-30"},
+   {"flag": "Customer and country concentration: 11 customers ~90% of revenue; US ~half; Bangladesh ~half of capacity (unrest Nov-2026; wage revision due Dec-2026)", "status": "open", "changes_mind": "-", "review": "2027-11-30"},
+   {"flag": "Tax rate ~12% may rise (Pillar-2 15% minimum once group revenue > EUR 750m)", "status": "watch", "changes_mind": "-", "review": "2028-08-31"},
+   {"flag": "Guatemala: five breakeven dates, three missed; net assets -101.7 cr (AR26)", "status": "open", "changes_mind": "Guatemala PBT >= 0 for FY27", "review": "2027-08-31"},
+   {"flag": "Promoter family pay via subsidiaries after 30-34% non-promoter dissent", "status": "watch", "changes_mind": "-", "review": "2027-09-30"}
+  ],
+  "override_log": [
+   {"date": "2026-12-04", "flag": "Survival cap core-asset threat (v1.4)", "decision": "not set", "why": "L40: no licence/lease/administered price is a core asset; tariffs and FTAs are demand/cost factors."},
+   {"date": "2026-12-04", "flag": "Both-flags balance-sheet question (L39 addendum)", "decision": "not triggered", "why": "Pledge 0%. ICR FY26 3.52x (solvency_screen, FY); TTM EBIT (OP 576 + OI 33 - D&A 97 = 512) / interest 104 = 4.9x."},
+   {"date": "2026-12-04", "flag": "L44 core EPS", "decision": "done", "why": "TTM reported 39.3 (38.5x); TTM core ~35.3 ex other income and ex ~10 cr one-time tariff gain (42.8x); normalised FY27E 42.4 (35.6x)."},
+   {"date": "2026-12-04", "flag": "L68 basis check", "decision": "both normalised", "why": "nopat_margin_basis and base.eps_basis both 'normalised' (FY27E revenue 6,300, EBITDA 10.0%); no basis warning."},
+   {"date": "2026-12-04", "flag": "L61 order", "decision": "broken (deviation)", "why": "Pi down; agy did not read first; no agy job queued; cloud-only dive."},
+   {"date": "2026-12-04", "flag": "Credibility", "decision": "descriptive only (L71)", "why": "0.50 strict (n=12), absolute, no peer median: not used as a signal."}
+  ]
+ },
+ "survival": {"pledge_pct_of_promoter": 0.0, "interest_cover": 3.52, "already_owned": false, "is_financial": false, "as_of": "2026-12-04", "source": "SHP XBRL 30-Sep-2026 (encumbrance flags false; NSE pledge API empty); solvency_screen FY26 consolidated ICR 3.52x (selection)", "note": "Period stated (L64): FY26 3.52x; TTM ~4.9x. Net debt ~Rs 100 cr (Mar/Sep average). Promoter personal guarantees on borrowings.", "core_asset_threat": null},
+ "tail_anchor": {"base_weight": 0.5, "evidence": "Default weight. Raw P(blow-up) 4% < class 15% (small net debt, A+ rating, 0% pledge) and raw P(>=3x) 3% << class 21% (starting multiple 38x); departures argued in the worksheet notes but not documented well enough for w below 0.5."},
+ "base_rate_class": "india_nonfin_1000_20000cr_5y",
+ "sizing": {"tier": "satellite", "kelly_fraction": 0.25, "max_pct_at_cost": null, "portfolio_value": 1.0, "adv_value": 15.8, "adv_pct": 0.1, "days_to_exit": 5},
+ "kill_criteria": [
+  {"if": "FY27 consolidated CFO below 50% of attributable PAT (factoring 'deferment' not reversed)", "measure": "AR FY27 cash-flow statement", "by": "2027-07-31"},
+  {"if": "Statutory auditor resigns, a component auditor of Pearl Global HK or Norp Knit resigns, or a modified opinion", "measure": "Reg-30; AR", "by": "2028-03-31"},
+  {"if": "Loss of a top-3 customer or a customer share above 25% disclosed", "measure": "AR concentration note; calls", "by": "2028-03-31"},
+  {"if": "New capital to Guatemala above Rs 50 cr after FY27 without breakeven", "measure": "AR related-party / investment note; Reg-30", "by": "2028-03-31"}
+ ],
+ "pre_mortem": [
+  "The multiple came home: EPS grew ~12% a year to ~75 by FY31 as guided, but the market paid 18-20x for a cyclical garment exporter again (its own 2015-2024 range) - the stock returned ~1x in five years from 38x.",
+  "Working capital and tax ate the growth: factoring was cut back as rates rose, receivable days stayed at 45-50, the Bangladesh backward-integration capex (Rs 350-375 cr) earned single-digit returns, and the effective tax rose from ~12% to ~16-17% under Pillar 2 - EPS flat for two years.",
+  "A shock in the concentrated base: a US tariff reversal or a top-3 customer moved volume to another country, and Bangladesh (half the capacity) had another political or wage shock."
+ ],
+ "review_date": "2027-06-30"
+}
