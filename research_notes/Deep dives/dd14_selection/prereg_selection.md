@@ -1,0 +1,82 @@
+# Live deep dive #14 — selection rules, written 2026-12-06 ~17:46 UTC (23:16 IST) BEFORE the frame was built or any candidate name/ratio was seen
+
+(This folder is renamed to `<TICKER>_selection/` after the draw; the text above the "Frame and walk log" heading is not edited
+after it was written. Its sha256 is recorded in the walk log below that heading.) Stage 4 (deep dive), step 1 of 2. Template:
+SYMPHONY_selection/prereg_selection.md (dd13), same rules with a new seed, Consumer Durables (SYMPHONY) added to the covered sectors
+and SYMPHONY to the exclusions, and 05-Dec-2026 added to the front of the bhavcopy date list. Unlocks: step 2 (the full dive:
+write-up, worksheet, card, promise ledger, dated calls) and the 14th live card for the stage-7 scoreboard.
+
+Task rule (from caller, 06-Dec-2026): the Pi is down; the whole dive is done in the cloud. New seed 20261223; sector set = map sectors
+not yet dived live (Consumer Durables now excluded too); same band/frame rules; frame = the latest NSE bhavcopy close available from
+the cloud (05-Dec, then 04-Dec back to 01-Dec). **No workaround of any NSE block** (an earlier cookie workaround was denied by the
+permission system): only the repo's own tools/nse_fetch.py, tools/bse_fetch.py and tools/detectors code as they are. Universe =
+research_notes/Backtests/india_pead_live/universe.csv joined to industry_map.csv; India; mcap Rs 1,000-20,000 cr. Need >= 1 annual
+report and >= 2 earnings-call transcripts.
+
+Seen before writing (disclosed): SYMPHONY_selection/prereg_selection.md in full (incl. its walk log: Consumer Durables order WEL,
+SYMPHONY, TTKPRESTIG, CROMPTON, STOVEKRAFT, LAOPALA ...); the first ~1,500 characters of SYMPHONY_selection/selection_order.json (the
+13-sector list, its `excluded_present` list and the first ~33 alphabetical Consumer Durables eligible symbols — that sector is now
+excluded). I did NOT read that file's seed-20261216 rule-7 queue for the other 12 sectors. Earlier selection_order files (dd12) list
+seed-20261209 queues whose first lines a previous session read (MASTEK, SAKSOFT, DBCORP, IMFA, GIPCL, CESC, ...); I have not opened
+them this session. The seed-20261223 order cannot be inferred from any of these. memory/lessons.md and memory/next_steps.md (tail)
+mention names in some candidate sectors only as news/screen items (e.g. SEPC, ORIENTPPR); no mcaps, ratios, PEAD values or filings of
+any candidate were looked at. industry_map row of SYMPHONY only.
+
+## Operational definitions (fixed now)
+1. **Sector set (mechanical, not hand-picked).** S = sorted(set of non-empty stripped industry_map `sector` values) MINUS the
+   sectors of the prior India live subjects as the map records them: Capital Goods (SUNFLAG, HARSHA), Automobile and Auto
+   Components (AUTOAXLES), Healthcare (INDRAMEDCO, VIYASH), Financial Services (UTKARSHBNK), Chemicals (SHK), Fast Moving Consumer
+   Goods (UTTAMSUGAR), Construction Materials (INDIACEM), "Oil, Gas & Consumable Fuels" (CHENNPETRO), Forest Materials (JKPAPER),
+   **Consumer Durables (SYMPHONY)**. Values whose map rows are all Financial Services by `macro` are also dropped. Expected: 12
+   sectors. Sector choice = `random.Random(20261223).choice(S)`. If the chosen sector has < 5 eligible names after rules 2-4, add the
+   next sector in S (wrapping) until >= 5; log it.
+2. **Latest bhavcopy close.** Fetch NSE `products/content/sec_bhavdata_full_DDMMYYYY.csv` from nsearchives.nseindia.com with the repo's
+   tools/detectors/fein_common.http_get (as_text) for 05-Dec-2026, then 04-Dec, 03-Dec, 02-Dec, 01-Dec; first file with > 500 data
+   rows wins. **Frame close date = the DATE1 column** (L42), not the file name. Series EQ/BE/BZ, CLOSE_PRICE. Mcap = universe.csv
+   shares x close / 1e7 (Rs cr); keep 1,000 <= mcap <= 20,000. Unpriced symbols dropped (counted). If NSE refuses the cloud for all
+   five, STOP and report (no other price source for the frame; no workaround).
+3. **Sector join.** Keep rows whose industry_map `sector` (stripped) equals the chosen value exactly. In-band symbols absent from the
+   map are dropped (counted).
+4. **Exclusions.** Any `sector` or `macro` = `Financial Services`. Prior live subjects SUNFLAG, AUTOAXLES, INDRAMEDCO, UTKARSHBNK,
+   HARSHA, SHK, UTTAMSUGAR, VIYASH, INDIACEM, CHENNPETRO, JKPAPER, **SYMPHONY**; practice/dry-run CUMMINSIND, VMM, FEDERALBNK, FIVE;
+   promise forward-test cohort 1 (JASH, KIRLOSBROS, RISHABH, ANUP, NEOGEN, GALAXYSURF, YASHO, TATVA, KRSNAA, ORCHPHARMA, SYNGENE,
+   SHILPAMED) and cohort 2 (SUPRAJIT, GREENLAM, LANDMARK, SFL, RATEGAIN, INTELLECT); promise-pilot ledger names KPIL, SKIPPER, KEC,
+   UNIPARTS, SANSERA, SONACOMS, HAPPYFORGE, ENDURANCE, PERSISTENT, COFORGE, MPHASIS, KPITTECH; GULFPETRO, REPRO (c2 exclusion list).
+5. **Draw.** Eligible list (all sectors added under rule 1 or rule 7, pooled) sorted alphabetically by symbol; order = copy; a FRESH
+   `random.Random(20261223).shuffle(order)` (separate instance from rule 1). Walk in that order.
+6. **Skip checks per walked name; any failure = skip (logged with reason). Checks may be run cheapest-first; since any failure is a
+   skip, the order of checks does not change the subject:**
+   a. **scoreability:** listed entity not scheduled to cease to exist before 2027-11-30 (no sanctioned/pending scheme that dissolves
+      it, no open offer + delisting, no NCLT/IBC admission; a scheme where it survives as transferee is not a skip). Check = NSE
+      announcements API (24 months) via tools/nse_fetch.py, else BSE announcements (tools/bse_fetch.py / api.bseindia.com); plus a
+      Q2 FY27 result in eps_history.csv or an NSE/BSE filing. Also: >= 1 annual report and >= 2 earnings-call transcripts (not AGM
+      transcripts) listed on NSE (tools/nse_fetch.py annual_reports / transcripts).
+      **NSE-unreachable fallback (fixed in dd13, kept):** if tools/nse_fetch.py gets 403/HTML for a name after its own retries, count
+      earnings-call transcripts from (i) BSE announcements (all available history) and (ii) the company website's investor section.
+      Documents **pass** if either source shows >= 2 earnings-call transcripts and >= 1 AR. Documents **fail (skip)** only if BOTH
+      sources were reachable and BOTH show < 2 (two independent zeros; a BSE zero alone never skips). If the website is unreachable
+      or has no investor document list, the check is **"unverified"**: the name is NOT skipped on documents (it can still be skipped
+      on b-e), and the unverified status is carried into the dive as a deviation.
+   b. **governance / fraud flags (v3 hard):** forensic audit; SEBI/ED/SFIO action naming the company/promoters for fraud in the last
+      5 years or still unresolved and post-dating the current promoter; search & seizure with unexplained outcome; rating default or
+      INC in the last 2 years; qualified/adverse opinion or mid-term statutory-auditor resignation in the last 2 FYs. Check =
+      announcements subjects/text (NSE or BSE) + memdb; anything not visible from the cloud is "to confirm in the dive" (does not stop
+      the walk; if the dive finds a hard failure before any call is dated, the next name in the order is taken and the switch logged).
+   c. **pledge:** promoter pledge <= 50% of promoter holding (NSE pledge API; if NSE unreachable: BSE shareholding pattern
+      (encumbrance / pledged columns) for the latest quarter; if neither: "unverified", same rule as b).
+   d. **PEAD avoid window:** latest SUE quintile 1-2 (live_tracker.sue_for on eps_history.csv + sue_cutpoints.json, files in
+      research_notes/Backtests/india_pead_live/) with the event within 63 trading days before the frame close. No EPS history -> skip
+      ("unchecked").
+   e. **solvency:** tools/detectors/solvency_screen.py India grade not red (if screener.in is blocked: "unverified", same rule as b).
+   The first name passing a-e (with any "unverified"/"to confirm" items listed) is the subject. Names after it are not checked.
+   If the subject is the merged entity of a > 50%-of-revenue scheme in the last 2 years, it is NOT skipped; own history/PEAD are
+   marked "not comparable" in the dive (L53).
+7. **EXHAUSTION rule (L64).** If every name in the order is skipped, add the next sector in S after the last sector used (wrapping;
+   skipping sectors already used), build its eligible list under rules 2-4, shuffle it with a fresh `random.Random(20261223)`, and walk
+   it the same way, appended after the walked names. Repeat until a subject is found or all sectors in S are used; if all are used,
+   stop and report (no hand pick).
+8. **Dive deviations fixed in advance (caller):** Pi down -> agy does not read first; L61 order broken; no agy job queued for dd14.
+   Starting price for every dated call = the latest available close on the day the calls are written (two sources). Card v1.5 is
+   run as coded (frozen), without --with-worksheet. L72/L74: contested approvals are a reading-habit note, not a score.
+
+## Frame and walk log
