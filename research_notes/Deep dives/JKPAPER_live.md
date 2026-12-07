@@ -282,9 +282,31 @@ arrived; it is a **provisional cross-check only** and is not used in the card.
 **Provisional count 6/9 = 0.67 (under-powered, n = 9 < 10, L49) — superseded by the full ledger above (0.43, n=69).** Pattern: direction and financial policy met; **dates and projected margins missed** (the scheme's FY26
 EBITDA projection, made in Dec-2024 with 9 months of FY25 known, was 18% too high — and it is the projection the swap valuation rested on).
 
-## 9. agy comparison (L61 scoring) — NOT DONE (deviation)
-agy did not read first (Pi down 04/05-Dec). When `second-opinion-jkpaper-2026-12` and `promises-jkpaper-2026-12` finish, score them as a **non-blind second
-opinion**: agy's points vs this file (agreed / disputed / new-to-us), its P(3x) vs ours (recorded below before any agy output exists), and its ledger vs §8.
+## 9. agy comparison (L61 scoring) — first pass 07-Dec-2026 (NON-BLIND)
+agy did not read first (Pi down 04/05-Dec), so `second-opinion-jkpaper-2026-12` (Gemini 4 Neon High, 12.7 min; AR FY26 + 4 calls 2022–24) ran after this
+file was public and is scored as a **non-blind** second opinion. Output: `research_notes/Antigravity/queue/second-opinion-jkpaper-2026-12/second_opinion.md`.
+
+**P(3x in 5 yrs): agy 11% vs ours 2%, base 21.3%.** Both move down; agy needs FY31 PAT Rs 1,285–1,605 cr (above the FY23 peak) and still gives 11%,
+which reads as anchoring on the base rate rather than on its own arithmetic. We keep 2%.
+
+| agy point | vs this file |
+|---|---|
+| Earnings collapse despite record volume; ROCE 5.9% | agreed (§3–4) |
+| Wood-cost / import pincer; MIP cut imports | agreed |
+| Packaging/vet/defence M&A dilutes returns; goodwill + intangibles Rs 897 cr | agreed in substance; goodwill figure new to us — unverified |
+| ETVL scheme dilution 7.03%, "no exchange ratio disclosed in the AR" | **disputed in part**: the ratio and BDO valuation are in the scheme notice (§6.1); agy only had the AR |
+| CMD pay Rs 33.30 cr, NRC membership, re-appointment terms | agreed (§6.3, 48.2% vote) |
+| Audit-trail exception incl. shared privileged credential | agreed; "shared credential" detail new — unverified |
+| Sirpur holds B&A shares (Rs 42.87 cr) | agreed (§6.5) |
+| Loan to body corporate 133 standalone / 183 consol, unnamed | agreed (§6.5, open) |
+| **NEW: "excess provision written back" Rs 85.43 cr consol (FY25 80.00) inside other operating revenue, ~23% of PBT** | new to us — **unverified**, sent to Pi (`cloud-20261207-2139-2`) |
+| **NEW: CARO vii(b) disputed income tax Rs 157.03 cr vs contingent liabilities 23.44 with income tax unquantified** | new to us; our §6.5 "0.4% of net worth" omits it — **unverified**, sent to Pi |
+| Plantation 90,239 acres vs MD&A 87,840 cumulative | new, immaterial |
+
+**Effect on the card:** none while unverified, and the card is frozen (v1.5) until after the season. If both NEW items verify: the write-back is recurring
+(80 → 85), so it is a quality-of-earnings question (is it a standing over-accrual of rebates?), not a one-off; our normalised EPS 30 does not depend on it
+being removed or kept. The tax dispute is ~2.8% of net worth — a soft flag, not a kill.
+Promise ledger comparison (`promises-jkpaper-2026-12`): pending.
 
 ## 10. Valuation, card and forward calls (L8)
 **Worksheet** (`tools/valuation/live/JKPAPER_worksheet.md`, **v1.4**; normalised start EPS 30, NOPAT 9.4%; `eps_path` years 1–2 = 24/28 base, 18/17 bear, 28/36 bull;
