@@ -77,3 +77,37 @@ looked at for selection. The seed-20261230 order cannot be inferred from any of 
    Card v1.5 is run as coded (frozen), without --with-worksheet. L72/L74: contested approvals are a reading-habit note, not a score.
 
 ## Frame and walk log
+(appended 2026-12-07 ~19:25 UTC, after the frame, the draw and the checks; folder renamed dd15_selection -> BBOX_selection)
+Prereg text above, up to and including the "## Frame and walk log" heading: sha256 f85de54b636123b21aa2dbf5be1b15a23e202d4e4b0fd26aafbde64a943d1ec2
+(committed and pushed as e9e61b0 at 18:50:34 UTC BEFORE the frame was built; hash re-checked before this append). Draw script: session scratchpad
+`dd15/scripts/draw.py` (= dd14's with seed, covered sectors, exclusions and date list changed as the rules say; full output in selection_order.json,
+incl. the unused rule-7 queue for the other 10 sectors).
+**Sector set (rule 1):** 11 sectors: Construction, Consumer Services, Diversified, Information Technology, "Media, Entertainment & Publication",
+Metals & Mining, Power, Realty, Services, Telecommunication, Utilities. random.Random(20261230).choice -> **Information Technology**. 36 eligible (>= 5).
+**Bhavcopy (rule 2):** `sec_bhavdata_full_07122026.csv` fetched from the cloud (3,592 rows); DATE1 = 07-Dec-2026 -> **frame close = 07-Dec-2026**.
+1,547 universe symbols, 1 unpriced; **811** in band; 0 in-band names missing from the map; 36 excluded names present (none in IT except the listed
+cohort names KPITTECH, INTELLECT, RATEGAIN).
+Fresh random.Random(20261230).shuffle -> order starts: BBOX, SONATSOFTW, ACCELYA, LATENTVIEW, INFOBEAN, AURIONPRO, SAKSOFT, NINSYS, 63MOONS, SUBEXLTD ...
+**NSE access:** tools/nse_fetch.py (unchanged) answered from the cloud on 07-Dec-2026 ~19:15 UTC; no fallback or workaround needed. Raw output in nse_checks/.
+
+| # | Symbol | Mcap Rs cr | Result | Reason |
+|---|---|---|---|---|
+| 1 | **BBOX** (Black Box Ltd; map: Information Technology) | 18,589 by rule 2 (universe shares x close Rs 1,046.65, 07-Dec-2026; eps_history shares 177.6m agree) | **SUBJECT** | see below |
+
+BBOX checks: **a** pass - 201 NSE announcements 07-Dec-2024 -> 07-Dec-2026: no scheme, merger, delisting, open offer or NCLT/IBC item. Q2 FY27 in
+eps_history (event 13-Nov-2026). **18 ARs on NSE (latest FY2025-26)**; **18 transcript filings** (latest 19-Nov-2026, then 20-Aug-2026, 07-Jun-2026, 19-Feb-2026 ...).
+**b** pass - no forensic audit, SEBI/ED/SFIO, search, default or INC item. "Change in Auditors" 27-May-2025 = re-appointment of the **internal** auditor;
+16-Jan-2026 statutory auditor's firm converted into an LLP (not a resignation). Credit rating: CRISIL **upgrade** BBB/Positive -> BBB+/Stable (18-Mar-2025),
+outlook revised to BBB+/**Positive** (17-Jun-2026). Soft items for the dive: "Violation of Code of Conduct under SEBI PIT" report (22-May-2026); director/KMP
+resignations (09-Jul-2026, two filings); volume-spurt queries (Apr/May-2026); promoter Essar Telecom Reg 31(4) disclosures (Apr-2025, Apr-2026).
+Audit opinions FY25/FY26 to read in the dive.
+**c** pass - NSE pledge API returned 0 rows (promoter encumbrance to confirm in the SHP in the dive).
+**d** pass - Q2 FY27 SUE **+1.53** (consolidated, 8 prior changes; Yahoo 5:1 split of May-2022 is before the SUE window) -> quintile 5. Q1 FY27 +0.66 (Q4),
+Q4 FY26 +0.39 (Q3).
+**e** pass - solvency_screen 06-Dec-2026 (FY26 consolidated): grade blank (not red); 1 soft flag "dividends 17 > FCF 12 while debt ...".
+**Skips: 0.** Subject = first name walked.
+Seen before the draw, disclosed now: BBOX was one of the 20 random names in the MF-selling SHP pilot (07-Dec): its MF stake rows (0.03% Sep-2018, 0.01%
+Mar-2021, a non-quarter-end SHP 18-Mar-2026) were in pilot output I printed; no prices, ratios or filings of BBOX were read before the draw.
+**agy first (rule 8):** jobs `second-opinion-bbox-2026-12` (priority 70, blind) and `promises-bbox-2026-12` (68, blind) queued 07-Dec ~19:30 UTC; Gemini
+5-h pool resets 08-Dec 01:49 IST (20:19 UTC). Claude does not read BBOX's ARs/transcripts until the second opinion lands or 24 h pass.
+Unverified items: none at selection.
