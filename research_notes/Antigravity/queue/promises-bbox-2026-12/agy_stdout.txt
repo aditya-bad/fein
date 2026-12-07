@@ -1,0 +1,22 @@
+Extracted **199 forward-looking, measurable management promises** (including formal guidance, targets, dated milestones, capacity/hiring plans, capex, margins, debt, acquisitions, launches/partnerships, **31 reaffirmations/back-references**, and **16 measurable base comparisons**) across all **8 Black Box Limited transcripts** (`docs/BBOX_TR_2025-02-14.txt` through `docs/BBOX_TR_2026-11-19.txt`), with `publicly_reported` verified against the FY26 Annual Report ([BBOX_AR_2026-08-24.txt](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/docs/BBOX_AR_2026-08-24.txt)).
+
+### Output Files
+- **[promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/promises.jsonl)** — 199 single-line JSON objects with exact schema (`call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source`, `publicly_reported`).
+  - **Source split:** 186 `management` / 13 `analyst`
+  - **Publicly reported split:** 120 `yes` / 79 `no`
+- **[summary.md](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/summary.md)** — Per-call promise counts, the 3 most important promises per transcript with verbatim quotes and page/line citations, key reaffirmations/base comparisons/analyst-sourced targets, and cross-call tracking of major guidance revisions (FY26 guidance cut vs. FY26 actuals, `$2B` deadline shift from FY29 to FY30, `10%` EBITDA margin slip from Q4 FY26 exit to Q4 FY27 exit, and severance/exceptional items extension into FY27).
+
+### Per-Call Promise Counts
+| Call Date | Transcript | Promises | Mgmt / Analyst | Publicly Reported (Yes / No) |
+|---|---|---:|---:|---:|
+| 2025-02-12 | [BBOX_TR_2025-02-14.txt](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/docs/BBOX_TR_2025-02-14.txt) | 30 | 27 / 3 | 19 / 11 |
+| 2025-05-28 | [BBOX_TR_2025-06-02.txt](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/docs/BBOX_TR_2025-06-02.txt) | 24 | 22 / 2 | 12 / 12 |
+| 2025-08-14 | [BBOX_TR_2025-08-21.txt](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/docs/BBOX_TR_2025-08-21.txt) | 17 | 17 / 0 | 11 / 6 |
+| 2025-11-13 | [BBOX_TR_2025-11-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/docs/BBOX_TR_2025-11-18.txt) | 27 | 26 / 1 | 13 / 14 |
+| 2026-02-12 | [BBOX_TR_2026-02-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/docs/BBOX_TR_2026-02-19.txt) | 29 | 27 / 2 | 18 / 11 |
+| 2026-06-01 | [BBOX_TR_2026-06-07.txt](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/docs/BBOX_TR_2026-06-07.txt) | 27 | 27 / 0 | 15 / 12 |
+| 2026-08-13 | [BBOX_TR_2026-08-20.txt](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/docs/BBOX_TR_2026-08-20.txt) | 21 | 20 / 1 | 16 / 5 |
+| 2026-11-14 | [BBOX_TR_2026-11-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j01239afff0/docs/BBOX_TR_2026-11-19.txt) | 24 | 20 / 4 | 16 / 8 |
+| **Total** | **8 Transcripts** | **199** | **186 / 13** | **120 / 79** |
+
+--stderr--
