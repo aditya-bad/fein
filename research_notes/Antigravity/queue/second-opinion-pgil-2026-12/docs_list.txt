@@ -1,0 +1,5 @@
+docs/PGIL_AR_2026-06-25.txt
+docs/PGIL_TR_2026-05-20.txt
+docs/PGIL_TR_2026-08-13.txt
+docs/PGIL_TR_2026-10-01.txt
+docs/PGIL_TR_2026-11-16.txt
