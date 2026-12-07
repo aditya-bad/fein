@@ -1,0 +1,36 @@
+{
+ "id": "promises-galaxysurf-2026-11",
+ "status": "done",
+ "started": "2026-12-07T22:17:53",
+ "finished": "2026-12-07T22:30:19",
+ "minutes": 11.7,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 8,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "promises.jsonl",
+  "summary.md"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 82,
+  "Gemini Models | Five Hour": 29,
+  "Claude and GPT models | Weekly": 100,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 80,
+  "Gemini Models | Five Hour": 21,
+  "Claude and GPT models | Weekly": 100,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 2,
+  "Gemini Models | Five Hour": 8,
+  "Claude and GPT models | Weekly": 0,
+  "Claude and GPT models | Five Hour": 0
+ }
+}

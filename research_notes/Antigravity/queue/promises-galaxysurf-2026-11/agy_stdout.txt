@@ -1,0 +1,19 @@
+Extracted **104** forward-looking, measurable management promises, reaffirmed/deferred guidances, and measurable-base comparisons across all 8 Galaxy Surfactants transcripts and wrote both output files in the workspace:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/promises.jsonl) — 104 JSONL records (one per promise) containing `call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line` (file + `=== PAGE n ===` + line range), `number_source` (`management`: 79, `analyst`: 25), and `publicly_reported` (`yes`: 69, `no`: 35).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/summary.md) — Per-call counts, the 3 most important promises per call with page/line citations, cross-call guidance evolution, and items explicitly `not in the documents` (forward debt/leverage targets, Mexico EPC contract financials, and segment-level margins).
+
+### Per-Call Promise Counts
+| Call Date | Event | Transcript | Promises |
+|---|---|---|---:|
+| 2025-02-11 | Q3 & 9M FY25 | [GALAXYSURF_TR_2025-02-18.txt](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/docs/GALAXYSURF_TR_2025-02-18.txt) | 13 |
+| 2025-05-19 | Q4 & FY25 | [GALAXYSURF_TR_2025-05-26.txt](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/docs/GALAXYSURF_TR_2025-05-26.txt) | 11 |
+| 2025-06-13 | Capital Market Day 2025 | [GALAXYSURF_TR_2025-06-19.txt](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/docs/GALAXYSURF_TR_2025-06-19.txt) | 26 |
+| 2025-08-14 | Q1 FY26 | [GALAXYSURF_TR_2025-08-19.txt](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/docs/GALAXYSURF_TR_2025-08-19.txt) | 8 |
+| 2025-11-13 | Q2 & H1 FY26 | [GALAXYSURF_TR_2025-11-19.txt](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/docs/GALAXYSURF_TR_2025-11-19.txt) | 8 |
+| 2026-02-16 | Q3 & 9M FY26 | [GALAXYSURF_TR_2026-02-23.txt](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/docs/GALAXYSURF_TR_2026-02-23.txt) | 11 |
+| 2026-05-15 | Q4 & FY26 | [GALAXYSURF_TR_2026-05-21.txt](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/docs/GALAXYSURF_TR_2026-05-21.txt) | 14 |
+| 2026-08-14 | Q1 FY27 | [GALAXYSURF_TR_2026-08-20.txt](file:///home/aditya/Desktop/money/agy-work/q/jc9a5d78d27/docs/GALAXYSURF_TR_2026-08-20.txt) | 13 |
+| **Total** | | | **104** |
+
+--stderr--
