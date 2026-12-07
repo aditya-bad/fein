@@ -1,0 +1,24 @@
+I have finished reading all four 2025 transcripts (`EICHERMOT_TR_2025-02-15.txt` through `EICHERMOT_TR_2025-11-19.txt`) and am now reading the four 2026 transcripts.
+I have finished reading all four 2026 transcripts (`EICHERMOT_TR_2026-02-16.txt` through `EICHERMOT_TR_2026-11-17.txt`) and am now compiling the verified forward-looking promises and guidance items into `promises.jsonl`.
+I have compiled and verified all 85 forward-looking promises and guidance items in `promises.jsonl`. Next, I am writing `summary.md` with per-call promise counts, the top 3 promises for each transcript, and a summary of reaffirmed guidance and measurable-base comparisons.
+I have completed `summary.md` and validated all 85 entries in `promises.jsonl`.
+I have extracted every forward-looking, measurable management promise, reaffirmed guidance item, `"won't guide, but expect..."` directional statement, and measurable-base comparison from all 8 Eicher Motors Limited earnings transcripts and written the requested outputs in this folder:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/promises.jsonl) — **85 JSONL records** (one per promise) with all 10 required fields (`call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source`, `publicly_reported`).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/summary.md) — Per-call promise counts, the 3 most important promises for each transcript (with exact `=== PAGE n ===` and line references), reaffirmed/measurable-base comparisons, and cross-call tracking of major commitments.
+
+### Per-Call Counts Summary
+
+| Call Date | Quarter | Transcript | Promises | Management / Analyst | Publicly Reported (Yes / No) |
+|-----------|---------|------------|----------|----------------------|------------------------------|
+| 2025-02-10 | Q3 FY25 | [EICHERMOT_TR_2025-02-15.txt](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/docs/EICHERMOT_TR_2025-02-15.txt) | 12 | 12 / 0 | 6 / 6 |
+| 2025-05-14 | Q4 & FY25 | [EICHERMOT_TR_2025-05-20.txt](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/docs/EICHERMOT_TR_2025-05-20.txt) | 10 | 8 / 2 | 9 / 1 |
+| 2025-07-31 | Q1 FY26 | [EICHERMOT_TR_2025-08-06.txt](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/docs/EICHERMOT_TR_2025-08-06.txt) | 6 | 4 / 2 | 3 / 3 |
+| 2025-11-13 | Q2 FY26 | [EICHERMOT_TR_2025-11-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/docs/EICHERMOT_TR_2025-11-19.txt) | 6 | 5 / 1 | 4 / 2 |
+| 2026-02-10 | Q3 FY26 | [EICHERMOT_TR_2026-02-16.txt](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/docs/EICHERMOT_TR_2026-02-16.txt) | 15 | 12 / 3 | 8 / 7 |
+| 2026-05-22 | Q4 & FY26 | [EICHERMOT_TR_2026-05-26.txt](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/docs/EICHERMOT_TR_2026-05-26.txt) | 13 | 13 / 0 | 10 / 3 |
+| 2026-07-29 | Q1 FY27 | [EICHERMOT_TR_2026-08-04.txt](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/docs/EICHERMOT_TR_2026-08-04.txt) | 11 | 11 / 0 | 5 / 6 |
+| 2026-11-13 | Q2 FY27 | [EICHERMOT_TR_2026-11-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j59bc324e03/docs/EICHERMOT_TR_2026-11-17.txt) | 12 | 11 / 1 | 6 / 6 |
+| **Total** | | **8 transcripts** | **85** | **76 / 9** | **51 / 34** |
+
+--stderr--
