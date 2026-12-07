@@ -1,6 +1,0 @@
-docs/BBOX_AR_2025-08-25.txt
-docs/BBOX_AR_2026-08-24.txt
-docs/BBOX_TR_2026-02-19.txt
-docs/BBOX_TR_2026-06-07.txt
-docs/BBOX_TR_2026-08-20.txt
-docs/BBOX_TR_2026-11-19.txt

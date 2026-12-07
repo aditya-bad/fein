@@ -603,3 +603,8 @@ categories → 35 resolutions / 25 meetings / 20 cos. Primary FY2018 cohort (9 f
 rows, CI across 0); director-appointment dissent shows nothing either. 19 flags checked against source, 0 wrong; 14 rest on XBRL identities only.
 **Rules:** no card soft flag; keep L72 as a reading habit in dives (what does the approval enable, is it used within 12 months), not a score.
 Most flags are pay resolutions; the SYMPHONY-type "limit raised then used" case is too rare in 129 companies to test.
+
+- **L75 (07-Dec-2026): never run tools/agyq/run_queue.py from the cloud, not even with --help.** It has no --help; any unknown argument runs the
+  next job. A cloud call took the new BBOX second-opinion job, failed ("agy" not installed here) and pushed a terminal failed:error record that
+  would have blocked the Pi from running it. Fixed by removing the record (commit after bbff732). Inspect it with `sed`/`grep` on the source or
+  `--list`/`--dry-run` only, and only on the Pi.
