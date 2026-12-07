@@ -158,13 +158,13 @@ even when its arithmetic says much lower). We keep 3%.
 | Component auditors cover ~90% of PAT | agreed; our reading (CG report names the material-subsidiary auditors) is more complete |
 | Subsidiary-paid KMP pay ~₹10.5 cr; promoter-family office of profit | agreed (H5) |
 | Bangladesh riots Nov-2026, 3-year wage cycle; 40% hike = −300–350 bp | agreed in substance (wage risk §5); margin sensitivity figure new — analyst's number, mgmt "acknowledged" |
-| **NEW: FY26 consolidated CFO ₹398 cr includes an ₹85.77 cr non-cash FCTR add-back** | new to us — unverified; if true, FY26 CFO/PAT 1.47x → ~1.16x. Sent to Pi |
-| **NEW: standalone India: operating PBT before other income ~₹1.3 cr; 98% of standalone PBT is other income (₹42.7 cr dividends from subs)** | new framing; consistent with §3 (profit offshore) — unverified figures |
-| **NEW: database-level audit trail disabled (holding + 1 Indian sub); 1 sub keeps manual books; MD on the Audit Committee; MD incentive criteria blank** | new to us — unverified. Sent to Pi |
-| Gogreen (Bihar) PBT −₹24.0 cr, net worth −₹13.0 cr, ₹34.9 cr parent loans | we had −17.9 PAT; the loan and negative net worth are new — unverified |
+| **NEW: FY26 consolidated CFO ₹398 cr includes an ₹85.77 cr non-cash FCTR add-back** | new to us — **VERIFIED 07-Dec** (Pi `pi_verify.md`: FCTR 8,577.43 lakh inside operating profit before WC changes, AR p.274). Ex-FCTR CFO ≈ ₹312.6 cr → FY26 CFO/PAT 1.47x → ~1.16x |
+| **NEW: standalone India: operating PBT before other income ~₹1.3 cr; 98% of standalone PBT is other income (₹42.7 cr dividends from subs)** | new framing; consistent with §3 — **VERIFIED** (other income 77.64 of PBT 78.95; subsidiary dividends 42.73 = ~54% of standalone PBT) |
+| **NEW: database-level audit trail disabled (holding + 1 Indian sub); 1 sub keeps manual books; MD on the Audit Committee; MD incentive criteria blank** | new to us — **VERIFIED** (audit trail: holding + 1 Indian sub, subs unnamed; MD Pallab Banerjee on the Audit Committee since 06-Feb-2026 — our verify prompt wrongly named Pulkit Seth as MD; agy did not) |
+| Gogreen (Bihar) PBT −₹24.0 cr, net worth −₹13.0 cr, ₹34.9 cr parent loans | we had −17.9 PAT; the loan (7.25%) and negative net worth are new — **VERIFIED** (AOC-1) |
 
-**Effect on the card:** none (frozen v1.5 until after the season). If the FCTR add-back verifies, FY26 cash conversion is weaker than our Q
-row shows; the open call `fy27-cfo-200cr-plus` is unaffected by definition (reported CFO).
+**Effect on the card:** none (frozen v1.5 until after the season). The FCTR add-back verified, so FY26 cash conversion is weaker than our Q
+row shows (post-season: compute CFO ex-FCTR in the Q row; soft flags +2: FCTR, audit trail/MD on AC); the open call `fy27-cfo-200cr-plus` is unaffected by definition (reported CFO).
 
 
 ## 10. Valuation, card and forward calls (L8)
