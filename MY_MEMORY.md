@@ -210,6 +210,17 @@ Nothing on the Pi accepts incoming connections, passwords stay only on the Pi, a
 - **Solvency screen** (weekly, run in the cloud): same 66 red names. SEPC's lenders declared its loans bad on 04-Dec — the screen
   missed it (its year-end numbers looked fine). Logged as a miss.
 
+## 5j. 7 Dec 2026 (plain language)
+- **Live dive #15: BBOX** — card size 0, 9 paper calls added. This week's "1 dive" target is met.
+- **Antigravity as a second reader works for finding facts, not for odds.** On JKPAPER, PGIL and BBOX, every new fact it flagged
+  checked out when we verified it, but its "chance of 3x" mostly repeats the base rate. We use it to find things, not to score.
+- **Promise extraction by Antigravity:** it found 19/20 (ENDURANCE) and 19/19 (HAPPYFORGE) of the promises we had picked out by
+  hand, but it lists about 10–15x more items, so we still filter for what matters.
+- **Gemini web app (your separate limit):** we use it by hand — Claude writes a prompt pack, you paste it in (Deep Research for
+  open-ended digging). No automation of the web app.
+- **Fund-selling test (#22)** is pre-registered and frozen; it waits for the Pi to finish downloading shareholding data (~1–1.5 days).
+- **New rule L75:** the cloud session must never run the Antigravity queue script (it ran one job by mistake today; undone).
+
 ## 6. Our rules
 
 1. No F&O, no day trading, no borrowed money that could force us to sell.
