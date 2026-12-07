@@ -1,0 +1,13 @@
+Completed the transcription of all 13 rows from [resolutions.csv](file:///home/aditya/Desktop/money/agy-work/q/j75804d4f54/resolutions.csv) and wrote the outputs to:
+
+- [transcription.csv](file:///home/aditya/Desktop/money/agy-work/q/j75804d4f54/transcription.csv) — full category-level transcriptions (`promoter`, `public-institutions`, `public-non-institutions`, `total`) plus `non-promoter (derived)` lines with formula inputs and OCR notes.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j75804d4f54/summary.md) — model/reasoning header, row-by-row status (`found` / `partial` / `not found`, doc + page), and a complete table of all `low`-confidence and `illegible` cells.
+
+### Highlights
+- **Found (6 rows):** Rows 1 (Eros International Media, Res 4 — 180° upside-down OCR on pp. 7 & 15, fully decoded and cross-verified), 2 & 3 (Hindustan Construction Company, Res 2 & 3), 5 (Welspun Corp, Res 2), 7 (Ramkrishna Forgings, Res 6 — clean digital text), and 11 (Texmaco Rail & Engineering, 2021-03-25 Res 1 — resolution not passed).
+- **Partial (4 rows):**
+  - Row 4 (Lanco Infratech, Res 8): 180° upside-down OCR on p. 6 reconciled with right-side-up Scrutinizer's Report on p. 12; `public-non-institutions` `pct_against_of_polled` is `illegible` (raw OCR `au`), and Lanco's filing printed votes polled in the `shares_held` column.
+  - Rows 8, 9, 10 (Texmaco Rail & Engineering, 2020-09-30 Res 8, 10, 11): Consolidated totals (`votes_for`, `votes_against`, percentages, and `abstained`) are clear in the Scrutinizer's Report (pp. 17–19 of `d0beee3e.txt` / duplicate `d4bb10e0.txt`), while Annexure I category tables (pp. 9, 11, 12) are `illegible` due to 90°-rotated garbled OCR.
+- **Not found (3 rows):** Rows 6 (Jindal Poly Films), 12 (Prestige Estates Projects), and 13 (Bajaj Consumer Care) have no filings in `./docs`.
+
+--stderr--
