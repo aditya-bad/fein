@@ -89,6 +89,13 @@ Director-appointment dissent, the commonest heavy-dissent item, shows nothing ei
    for 16 companies Yahoo no longer carries.
 6. **Deviation:** the hand check did not cover *every* flagged resolution against its source: 14/35 rest on XBRL identities only
    (image-only scans not opened here; agy/Pi OCR would close it). No discrepancy in the 21 checked fully or partly.
+   **Closed in part 07-Dec-2026** (agy job `minority-dissent-scancheck-2026-12`, Gemini 4 Neon High, blind transcription of the 13 flagged
+   resolutions still unchecked after excluding pages already checked; Pi OCR of the BSE scans): 7 resolutions transcribed in full —
+   **83/84 vote cells equal ours** (±1 share) and all 7 non-promoter against-% equal ours. The one difference (Lanco 2017 r8, non-institution
+   shares held 222,403 vs ours 2,224,043) is an OCR digit drop on an upside-down scan; it does not enter against-% (96.79 both).
+   Not verifiable (6): Texmaco 30-Sep-2020 r8/r10/r11 (category table illegible in the scan; totals readable only), and Jindal Poly
+   2017-11-07 r5, Prestige 2020-12-11 r1, Bajaj Consumer 2018-07-23 r6 (no BSE attachment). **No discrepancy found; verdict unchanged
+   (NOT ADOPTED).** Comparison: `research_notes/Antigravity/queue/minority-dissent-scancheck-2026-12/` vs `minority_dissent_outputs/resolutions.csv`.
 7. **Deviation:** 2 companies (3 rows) not on BSE → unknown; no NSE vote source in the repo.
 8. Run split across 05–06 Dec by a usage limit; extraction resumed from cache, no code change.
 
