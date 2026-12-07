@@ -1,0 +1,20 @@
+I have finished reading the first two transcripts ([HDFCAMC_TR_2025-01-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2025-01-17.txt) and [HDFCAMC_TR_2025-04-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2025-04-23.txt)) and dispatched three parallel research subagents to read and extract all forward-looking measurable management promises from the remaining six transcripts. I will consolidate, verify, and write `promises.jsonl` and `summary.md` once they report back.
+I have read all eight HDFC AMC earnings call transcripts in full, extracted every forward-looking, measurable management promise (including reaffirmed guidance, extrapolation cautions, dated milestones, and comparisons against a measurable base), and written both requested files in the workspace:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/promises.jsonl) — **61** JSON objects (one per line) using the exact schema `{"call_date", "speaker", "quote", "category", "metric", "target", "deadline", "page_or_line", "number_source", "publicly_reported"}`, with verbatim quotes and exact `PAGE` / line citations.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/summary.md) — Per-call counts, the 3 most important promises per call with page/line citations, cross-call guidance tracking (operating margin corridor, OPEX growth, multi-year ESOP schedule, TER-to-BER transition, and GIFT City/AIF/SIF milestone follow-through), and explicit notation of topics **not in the documents** (debt, capex, numeric branch-opening counts, AUM/revenue growth targets, and buybacks).
+
+### Per-Call Counts
+| Quarter | Call Date | Transcript | Promises | `number_source` (mgmt / analyst) | `publicly_reported` (yes / no) |
+|---|---|---|---:|---:|---:|
+| Q3 FY25 | 2025-01-14 | [HDFCAMC_TR_2025-01-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2025-01-17.txt) | 7 | 6 / 1 | 5 / 2 |
+| Q4 FY25 | 2025-04-17 | [HDFCAMC_TR_2025-04-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2025-04-23.txt) | 7 | 7 / 0 | 6 / 1 |
+| Q1 FY26 | 2025-07-17 | [HDFCAMC_TR_2025-07-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2025-07-22.txt) | 5 | 4 / 1 | 5 / 0 |
+| Q2 FY26 | 2025-10-15 | [HDFCAMC_TR_2025-10-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2025-10-17.txt) | 6 | 6 / 0 | 6 / 0 |
+| Q3 FY26 | 2026-01-14 | [HDFCAMC_TR_2026-01-16.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2026-01-16.txt) | 9 | 9 / 0 | 5 / 4 |
+| Q4 FY26 | 2026-04-16 | [HDFCAMC_TR_2026-04-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2026-04-22.txt) | 9 | 9 / 0 | 6 / 3 |
+| Q1 FY27 | 2026-07-15 | [HDFCAMC_TR_2026-07-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2026-07-17.txt) | 10 | 7 / 3 | 8 / 2 |
+| Q2 FY27 | 2026-10-15 | [HDFCAMC_TR_2026-10-21.txt](file:///home/aditya/Desktop/money/agy-work/q/j16d4b213b3/docs/HDFCAMC_TR_2026-10-21.txt) | 8 | 6 / 2 | 6 / 2 |
+| **Total** | | **8 transcripts** | **61** | **54 / 7** | **47 / 14** |
+
+--stderr--

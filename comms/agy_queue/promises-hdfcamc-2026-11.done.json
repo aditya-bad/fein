@@ -1,0 +1,36 @@
+{
+ "id": "promises-hdfcamc-2026-11",
+ "status": "done",
+ "started": "2026-12-08T03:21:20",
+ "finished": "2026-12-08T03:35:03",
+ "minutes": 13.0,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 8,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "promises.jsonl",
+  "summary.md"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 63,
+  "Gemini Models | Five Hour": 51,
+  "Claude and GPT models | Weekly": 100,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 60,
+  "Gemini Models | Five Hour": 40,
+  "Claude and GPT models | Weekly": 100,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 3,
+  "Gemini Models | Five Hour": 11,
+  "Claude and GPT models | Weekly": 0,
+  "Claude and GPT models | Five Hour": 0
+ }
+}
