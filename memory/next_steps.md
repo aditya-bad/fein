@@ -16,7 +16,7 @@ Last updated: 2026-11-24
 - Live dive #14 PGIL DONE (cloud-only; Pi down, no agy job). Card size 0 (EV 1.14x anchored vs 1.76x; 14/14 size 0); P(3x) 3% vs 21.3%; 6 dated calls + 3 card calls in specs.json. First resolution: Q3 FY27 PAT ≥ 100 cr from 20-Feb-2027; FY27 CFO ≥ 200 cr (Jul-2027) is the earnings-quality test. Open: run news.py for PGIL; watchlist row if the user wants it; FY27 AR (factored amount, component auditors, KMP pay by subsidiaries).
 
 ## In flight (04-Dec-2026)
-- Live dive #12 JKPAPER DONE (cloud-only). When the Pi is back: let `second-opinion-jkpaper-2026-12` + `promises-jkpaper-2026-12` finish, then score them in JKPAPER_live.md §9 as a **non-blind** second opinion (agy P(3x) vs ours 2%); retry `consensus.py JKPAPER.NS` on the Pi; open items in §12 (CCPS 2018 terms, Rs 133 cr loan counterparty, MIP date).
+- ~~Live dive #12 JKPAPER DONE (cloud-only). When the Pi is back: let `second-opinion-jkpaper-2026-12` + `promises-jkpaper-2026-12` finish, then score them in JKPAPER_live.md §9 as a **non-blind** second opinion (agy P(3x) vs ours 2%); retry `consensus.py JKPAPER.NS` on the Pi; open items in §12 (CCPS 2018 terms, Rs 133 cr loan counterparty, MIP date).~~ (07-Dec: agy second opinion + promises scored, 2 flags verified; still open: consensus.py on Pi, §12 items)
 
 ## In flight (25-Nov-2026)
 - ~~Lender base rates + bank.py CET1 book~~ DONE 25-Nov (card v1.5, bank.py v1.2).
@@ -99,5 +99,6 @@ User only for approvals; Claude reports progress as edge questions answered and 
 
 - 05-Dec-2026: worksheet v1.4.1 fixed the <=0 multiple crash (L73). **Post-season card patch set:** decision_card anchor_outcomes/_outcomes_tagged must handle <=0 scenario multiples (crash seen in the card-strictness rerun); until then, model trough/turnaround bear cases via blow-up probability, not negative EPS.
 - 06-Dec-2026: minority-dissent test DONE → NOT ADOPTED (L74). Optional only: send the 14 unchecked flagged scans + 60 "unknown" meetings to agy/Pi OCR to close the hand-check gap (would not change the verdict unless many unknown FY18 meetings turn out flagged); keep the L72 dive habit.
+- **MF-selling #22 (07-Dec):** prereg FROZEN; Pi bulk SHP fetch running → when shp_run.csv lands: prices (Yahoo split-adjusted + split factors), events, analysis per prereg. Also pending agy: second-opinion-pgil-2026-12.
 - 06-Dec-2026 (cloud Sunday run): solvency screen re-run, same 66 red as 29-Nov. **SEPC (NPA 04-Dec) was a screen MISS, not a coverage gap** — S2b+S3 only, CFO −263 cr; India S5 excludes S3. **Post-season:** (a) relabel solvency md "S5 ≥2 of S1-S4" (India S5 = S1/S2/S4); (b) count S3+negative-CFO misses before considering any S3 change. ORIENTPPR rationale read (CARE A→A−, operating losses FY26+H1 FY27) → supports JKPAPER normalised EPS.
 - 06-Dec-2026: **card v1.6/v1.6b/v1.6c readiness test → READY** (`research_notes/Decision audits/card_v16_readiness_test.md`). On 20-Jan apply tools/decision/patches v1.6 → v1.6b → v1.6c in order (supersedes the "post-season card patch set: handle <=0 multiples" item above — that is v1.6c). Season review: SHK closest to opening (1.69x vs 1.76x under v1.6c).
