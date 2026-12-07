@@ -148,3 +148,10 @@ rank "top" only on one promise each (N=1; no adjustment applied).
    company-cluster bootstrap 10,000× with `random.Random(20261210)`, 90% CI; report PASS / FAIL / INCONCLUSIVE, the tercile hit rates,
    `probability_raw_unshrunk` (exploratory) and the pooled result with the Nov-22 credibility calls.
 3. Do not edit any call, threshold or probability after 25-Nov-2026; voids only per prereg §5.
+
+## agy ledger draft: GALAXYSURF (07-Dec-2026)
+`research_notes/Antigravity/queue/promises-galaxysurf-2026-11/` (Gemini 4 Neon High, 8 transcripts Feb-2025 → Aug-2026, 104 items). It contains
+the guidance both open GALAXYSURF calls rest on: FY27 volume 6–8% (Aug-2026 call, "maintain our volume guidance at 6% to 8% for the full-year
+FY26-27") and FY27 EBITDA/MT ₹24,000–25,000 (Aug-2026; with ₹21,000–22,000 for the next 3 quarters — note this nuance when resolving the
+≥₹22,800 call), plus the FY26 guidance in `past` (volume ~8% → lower end ~6%; EBITDA/MT ₹20,500–21,500). Use it as the source list at
+resolution (Jun-2027); quotes still to be checked against the transcript before scoring.
