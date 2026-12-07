@@ -306,7 +306,10 @@ which reads as anchoring on the base rate rather than on its own arithmetic. We 
 **Effect on the card:** none while unverified, and the card is frozen (v1.5) until after the season. If both NEW items verify: the write-back is recurring
 (80 → 85), so it is a quality-of-earnings question (is it a standing over-accrual of rebates?), not a one-off; our normalised EPS 30 does not depend on it
 being removed or kept. The tax dispute is ~2.8% of net worth — a soft flag, not a kill.
-Promise ledger comparison (`promises-jkpaper-2026-12`): pending.
+Promise ledger comparison (`promises-jkpaper-2026-12`, 07-Dec, NON-BLIND): agy extracted 61 items from the 4 calls it had (May-22, Aug-22,
+May-23, May-24). Of our §8 ledger rows dated on those calls (35 of 76), agy has **33 by quote overlap ≥0.5, 34 counting JKP-37**, whose net-debt
+promise agy quotes from the same answer. Missed: JKP-67 ("at an appropriate time … expand our footprint in packaging"), undated, which the prompt
+told agy to skip as vague. The other 41 rows are from calls (2017–21) that were not in agy's docs.
 
 ## 10. Valuation, card and forward calls (L8)
 **Worksheet** (`tools/valuation/live/JKPAPER_worksheet.md`, **v1.4**; normalised start EPS 30, NOPAT 9.4%; `eps_path` years 1–2 = 24/28 base, 18/17 bear, 28/36 bull;
