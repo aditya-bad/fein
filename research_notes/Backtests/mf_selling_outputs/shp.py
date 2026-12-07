@@ -1,7 +1,7 @@
 """MF-selling test (backlog #22): fetch + parse NSE shareholding-pattern XBRL -> MF stake per company-quarter.
-Usage: python3 shp.py pilot [--n 20] [--seed 20261207]      (step 0 of mf_selling_prereg_DRAFT.md)
+Usage: python3 shp.py pilot [--n 20] [--seed 20261207]      (step 0 of mf_selling_prereg.md)
        python3 shp.py run [--symbols A,B] [--limit N]         (bulk; resumable via cache)
-Cache: $FEIN_DATA/shp/<SYM>/list.json + <file>.xml. Output CSV: shp_<mode>.csv in this folder.
+Cache: $FEIN_DATA/shp/<SYM>/list.json + <file>.xml. Output CSV: $FEIN_DATA/shp_<mode>.csv (outside the repo, so git operations cannot replace it mid-run; copy it here when done).
 Only tools/nse_fetch.py (repo's own NSE access, plain UA) and plain curl to nsearchives; no workaround of any block."""
 import argparse, csv, json, os, random, re, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -64,7 +64,7 @@ def parse(x):
     return mf, tot, pct
 
 
-def company(sym, start="2016-12-31"):
+def company(sym, start="2018-03-31"):   # NSE XBRL starts Mar-2018 (prereg)
     rows = []
     for r in _list(sym):
         try:
@@ -93,7 +93,7 @@ def main():
         syms = random.Random(o.seed).sample(sorted(syms), o.n)
     if o.limit:
         syms = syms[:o.limit]
-    out = os.path.join(HERE, "shp_%s.csv" % o.mode)
+    out = os.path.join(os.path.dirname(CACHE), "shp_%s.csv" % o.mode)
     done = set()
     if o.mode == "run" and os.path.exists(out):
         done = {r["sym"] for r in csv.DictReader(open(out))}

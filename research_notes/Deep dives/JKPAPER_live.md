@@ -299,13 +299,14 @@ which reads as anchoring on the base rate rather than on its own arithmetic. We 
 | Audit-trail exception incl. shared privileged credential | agreed; "shared credential" detail new — unverified |
 | Sirpur holds B&A shares (Rs 42.87 cr) | agreed (§6.5) |
 | Loan to body corporate 133 standalone / 183 consol, unnamed | agreed (§6.5, open) |
-| **NEW: "excess provision written back" Rs 85.43 cr consol (FY25 80.00) inside other operating revenue, ~23% of PBT** | new to us — **unverified**, sent to Pi (`cloud-20261207-2139-2`) |
-| **NEW: CARO vii(b) disputed income tax Rs 157.03 cr vs contingent liabilities 23.44 with income tax unquantified** | new to us; our §6.5 "0.4% of net worth" omits it — **unverified**, sent to Pi |
+| **NEW: "excess provision written back" Rs 85.43 cr consol (FY25 80.00) inside other operating revenue, ~23% of PBT** | new to us — **VERIFIED 07-Dec** (Pi, `pi_verify.md`: Std Note 28 p.179 77.41/80.00, Consol Note 30 p.253 85.43/80.00; the AR never says which provisions) |
+| **NEW: CARO vii(b) disputed income tax Rs 157.03 cr vs contingent liabilities 23.44 with income tax unquantified** | new to us; our §6.5 "0.4% of net worth" omits it — **VERIFIED 07-Dec** (CARO p.146: 65.56 AY20-21 ITAT + 91.47 AY23-24 CIT(A); Note 36 p.182 lists only 23.44 with income tax unquantified) |
 | Plantation 90,239 acres vs MD&A 87,840 cumulative | new, immaterial |
 
-**Effect on the card:** none while unverified, and the card is frozen (v1.5) until after the season. If both NEW items verify: the write-back is recurring
+Loan to body corporate also verified: 133.00 std / 183.00 consol, "general business purpose", borrower and rate never named; the extra 50 cr consolidated is unexplained.
+**Effect on the card:** none — the card is frozen (v1.5) until after the season. Both NEW items verified: the write-back is recurring
 (80 → 85), so it is a quality-of-earnings question (is it a standing over-accrual of rebates?), not a one-off; our normalised EPS 30 does not depend on it
-being removed or kept. The tax dispute is ~2.8% of net worth — a soft flag, not a kill.
+being removed or kept. The tax dispute is ~2.8% of net worth — a soft flag, not a kill. Both go on the post-season soft-flag list (8 → 10 soft flags).
 Promise ledger comparison (`promises-jkpaper-2026-12`, 07-Dec, NON-BLIND): agy extracted 61 items from the 4 calls it had (May-22, Aug-22,
 May-23, May-24). Of our §8 ledger rows dated on those calls (35 of 76), agy has **33 by quote overlap ≥0.5, 34 counting JKP-37**, whose net-debt
 promise agy quotes from the same answer. Missed: JKP-67 ("at an appropriate time … expand our footprint in packaging"), undated, which the prompt

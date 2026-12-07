@@ -1,6 +1,6 @@
-# DRAFT pre-registration — does heavy mutual-fund selling in a small/mid cap predict further falls (or a rebound)?
+# Pre-registration — does heavy mutual-fund selling in a small/mid cap predict further falls (or a rebound)?
 
-Status: **DRAFT** (06/07-Dec-2026). Freezes after the data pilot (step 0) and BEFORE any return is computed.
+Status: **FROZEN 07-Dec-2026** after step 0 passed (below). Drafted 06/07-Dec. No return, price or event count has been computed.
 Stage 3 (signals) → if adopted, feeds stage 4 (what to read in a dive) and the card's "look harder" list. Edge question from
 memory/next_steps.md priority queue #6 ("heavy fund selling in small stock → further falls?").
 
@@ -20,11 +20,20 @@ MF spelled 'MutualFundsOrUti'); parser handles both (shp.py). Report: share of q
 hand-check 10 values against the HTML SHP page. **Freeze only if ≥ 90% of quarters parse and 10/10 hand-checks match.**
 Bulk fetch: Pi job (public NSE/BSE data, standing approval), polite pacing; cloud only if the Pi is down.
 
-## Definitions (to be frozen after step 0; written now)
+**Step 0 result (07-Dec, `mf_selling_outputs/pilot_result.md`): PASS.** Parse 608/618 quarters ≥ Mar-2018 = 98.4% (7 quarters have no
+XBRL link, 3 parse failures). 10/10 hand-checks match (Pi, `hand_check_rows.csv`): 8 against BSE's own SHP filings (independent copy),
+2 NSE-only companies (AJOONI, BOHRAIND, MF = 0) re-read from the NSE XBRL (parsing check only, not independent). Extra checks: computed
+MF % = the filing's reported MF % in 576/576; parsed promoter % = NSE's list field in 638/639.
+
+## Definitions (frozen 07-Dec-2026)
 - **Universe:** research_notes/Backtests/india_pead_live/universe.csv (1,547 currently listed names), non-financial and
   financial both included (sector reported). **Survivorship caveat:** names delisted before 2026 are missing; stated as a
   limit, both arms are affected alike in that respect only.
-- **Band at each quarter end Q:** mcap = SHP total shares × NSE close on Q (bhavcopy or Yahoo `.NS`), Rs 1,000–20,000 cr.
+- **Band at each quarter end Q:** mcap = SHP total shares(Q) × raw close on the last trading day ≤ Q, Rs 1,000–20,000 cr. Raw close =
+  Yahoo `.NS` split-adjusted Close × the product of split/bonus ratios dated after Q (yfinance `splits`), fixed at freeze so the band does
+  not depend on later corporate actions.
+- **Prices for returns:** Yahoo `.NS` split-adjusted Close (price return, no dividends — same basis as the ^CRSLDX price index).
+  A company with no Yahoo history for the window is dropped from both arms and counted.
 - **Quarters:** SHP for Q = Mar-2018 … Dec-2025 (so 12-month outcomes complete by 2026-12). NSE XBRL starts Mar-2018
   (earlier rows have no XBRL link — found in the PGIL probe 07-Dec); first change d needs Q−1, so events start Jun-2018.
 - **MF stake** m(Q) = MF shares / total shares (%). Change d = m(Q) − m(Q−1), in pp.
