@@ -1,0 +1,31 @@
+I have launched parallel extraction across all eight earnings call transcripts to catalog every forward-looking, measurable management promise (including reaffirmed guidance, comparative statements, and analyst-sourced numbers). I will synthesize, verify, and write `promises.jsonl` and `summary.md` once all extractions complete.
+Received the Q3 FY26 (`2026-02-12`) extraction; waiting for the remaining seven transcripts to finish before verifying and writing the output files.
+Received the Q4 FY26 (`2026-05-22`) extraction; waiting for the remaining six transcripts.
+Received the Q2 FY27 (`2026-11-06`) extraction; waiting for the remaining five transcripts.
+Received the Q1 FY26 (`2025-08-12`) extraction; waiting for the remaining four transcripts.
+Received extractions for Q4 FY25 (`2025-05-20`), Q2 FY26 (`2025-11-07`), and Q1 FY27 (`2026-08-07`). Waiting for the final transcript (Novelis Q2 FY26, `2025-11-04`) to finish before verifying and generating the output files.
+Extracted **369** forward-looking, measurable management promises (including reaffirmed guidance, relative comparisons against measurable bases, and analyst-initiated numbers confirmed by management) across all 8 earnings call transcripts.
+
+### Output Files
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/promises.jsonl) — 369 single-line JSON objects with all required fields (`call_date`, `speaker`, `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source`, `publicly_reported`), ordered chronologically.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/summary.md) — Per-call promise counts, the 3 most important promises per call with page/line citations, category/source/reporting breakdowns, and a cross-call guidance evolution table.
+
+### Summary Counts by Call
+
+| Call Date | Transcript File | Call | Promises |
+|-----------|-----------------|------|---------:|
+| 2025-05-20 | [HINDALCO_TR_2025-05-26.txt](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/docs/HINDALCO_TR_2025-05-26.txt) | Hindalco Q4 FY25 | 46 |
+| 2025-08-12 | [HINDALCO_TR_2025-08-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/docs/HINDALCO_TR_2025-08-18.txt) | Hindalco Q1 FY26 | 51 |
+| 2025-11-04 | [HINDALCO_TR_2025-11-06.txt](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/docs/HINDALCO_TR_2025-11-06.txt) | Novelis Inc. Q2 FY26 | 41 |
+| 2025-11-07 | [HINDALCO_TR_2025-11-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/docs/HINDALCO_TR_2025-11-13.txt) | Hindalco Q2 FY26 | 45 |
+| 2026-02-12 | [HINDALCO_TR_2026-02-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/docs/HINDALCO_TR_2026-02-18.txt) | Hindalco Q3 FY26 | 48 |
+| 2026-05-22 | [HINDALCO_TR_2026-05-26.txt](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/docs/HINDALCO_TR_2026-05-26.txt) | Hindalco Q4 FY26 | 44 |
+| 2026-08-07 | [HINDALCO_TR_2026-08-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/docs/HINDALCO_TR_2026-08-13.txt) | Hindalco Q1 FY27 | 42 |
+| 2026-11-06 | [HINDALCO_TR_2026-11-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j3064b66687/docs/HINDALCO_TR_2026-11-12.txt) | Hindalco Q2 FY27 | 52 |
+| **Total** | | **8 Calls** | **369** |
+
+- **Number source:** 329 `management`, 40 `analyst`
+- **Publicly reported:** 284 `yes`, 85 `no`
+- **Categories:** 73 `dated_milestone`, 61 `guidance`, 57 `reaffirmed_guidance`, 55 `relative_comparison`, 33 `targets`, 29 `capacity`, 27 `capex`, 22 `debt`, 9 `margins`, 3 `launches`
+
+--stderr--
