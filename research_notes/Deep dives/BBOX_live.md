@@ -145,8 +145,47 @@ Ledger: `BBOX_promises/promises.csv` (25 rows, 10 transcripts + Q2 FY27 press re
 - EBITDA in rupees 2/3 (met while revenue fell, via cost cuts); PAT 1/2; late-year revisions, backlog estimate and tax rate 3/3; margin %/severance "to normalize" 0/2.
 - **agy promise ledger (`promises-bbox-2026-12`, Gemini 4 Neon High, 14.6 min, blind) — recall check:** agy was given only the 8 transcripts from Feb-2025 to Nov-2026 and extracted **199** statements. Of my 16 rows dated inside that window (PB-10…PB-25) it captured **16/16** (my 9 earlier rows, 2022-2024, were outside its documents). It found items I did not log, notably "next year's end, the exit margin should be upward of 10% for sure" (Sanjeev Verma, `[TR Jun-25 p.13]`, **verified in the transcript text**) — Q4 FY26 OPM was 9.7% [SCR], so another margin miss — and the FY25 revised revenue range 5,925-6,000 (met: 5,967). These are **not** added to the frozen card's score (it stays 0.43, n=14); with them it would be 7/16 = 0.44. agy over-extracts (199 rows incl. sub-targets, analyst-sourced items and repeats), so precision is lower than its recall.
 
-## 9. agy comparison (L61 scoring): BLIND second opinion
-*(written after §10 was committed; see below)*
+## 9. agy comparison (L61 scoring): BLIND second opinion, scored 07-Dec-2026
+`second-opinion-bbox-2026-12-v2` (Gemini 4 Neon High per MODEL.txt, 17.7 min; the output self-reports "effort 0.50 (Medium)" again — trust
+MODEL.txt). Docs: FY25 + FY26 ARs and 4 transcripts (Feb-2026 → Nov-2026). Output: `research_notes/Antigravity/queue/second-opinion-bbox-2026-12-v2/second_opinion.md`.
+Opened only **after** commits c849988 (write-up, my P(3x) 5%) and 2c4f894 (worksheet, card, calls). Every "new to us" item below was checked by me in the AR/transcript text (scratch copies of the NSE PDFs).
+
+**P(3x in 5 yrs): agy 6% (range 5-8%) vs ours 5% (pre-written; worksheet 5.2%), base 21%.** This time agy's number matches its own arithmetic
+(management's FY30 best case → ~₹1,350 cr FY31 PAT → 25-30x = 27-40% short of 3x before dilution). Close agreement; no change.
+
+| agy point | vs this file |
+|---|---|
+| Revenue flat FY23-FY26, H1 FY27 inflection on AI data-centre orders + 2S; backlog US$504m → 792m → 1,044m | agreed (§2-3) |
+| Tax 3.3% / 9.0% on DTA reversals 59.00 / 72.47; normalises to 18-20%; unrecognised pool 104.01 | agreed (§3) |
+| Severance/lease foreclosure as "exceptional" every year; CFO: "another two or three quarters in FY27" | agreed (§3; PB-07). **Overstated** by agy: "every year since FY16" rests on a provision note about BBX's own restructuring in FY2016, before the 2019 acquisition `[AR26 note 20(c)]` |
+| OCF FY24-FY26 125.79 vs EBITDA 1,529; securitisation US$105m to Sep-2028; retained securitisation receivable 341.74; charges 77.78 | agreed (§3, "the key line") |
+| Valuation 85.5x FY26 PAT / 57-62x FY27E guidance | agreed (we use TTM 76.5x and normalised 63x — basis, not dispute) |
+| ₹6,000 cr inorganic plan; D/E may go to 1:1 | agreed (§2, §4) |
+| Promise check: FY26 PAT 217.52 vs revised 220-230 "MISSED"; backlog 792 vs "cross $800m" "narrowly missed" | **disputed on rule only** — our ledger counts within ±5% as delivered (PB-14, PB-15); agy is stricter |
+| US = 65% of FY26 revenue | **disputed (minor):** 3,966.21 / 6,451.35 gross = 61.5% (62.7% of net revenue) `[AR26 p.388]`; the AR's map says 65% "North America" (incl. Canada) |
+| **NEW: one customer = ₹1,143.86 cr (US$129.46m) = 18.1% of FY26 revenue, named in FY25 as Bank of America** | new to us — **VERIFIED** (`[AR26 note 37]`; AR25 note 37 names "a single external customer, Bank of America", ₹1,123.83 cr FY25, ₹1,091.26 cr FY24) |
+| **NEW: FY26 growth all from hardware resale** — stock-in-trade revenue 2,116.02 → 2,667.06 (+26%), sale of services 3,830.01 → 3,622.97 (−5.4%) | new to us — **VERIFIED** `[AR26 note 24]` (FY25 comparatives restated by ±136.05 without a footnote — not checked) |
+| **NEW: US revenue down two years** — 4,701.49 (FY24) → 4,187.56 → 3,966.21 | new to us — **VERIFIED** (AR25/AR26 note 37) |
+| **NEW: entity profits** — Norstan Communications (US) PBT 363.02, tax **0.05**; Black Box Corporation (US holding) loss (446.75), net worth (3,598); **Black Box Network Services Singapore PBT 163.94, tax 0.00** (FY25 8.16), = 75.37% of group PAT; its auditor MGI N Rajan Associates | new to us — **VERIFIED** (AOC-1 / note 57, AR26 PDF p.219-226; CG report p.150). Reading: the ~0 tax sits in two entities; the Singapore jump (rev 243 → 558, PBT ×20) is unexplained in the AR |
+| **NEW: credit terms widened** — receivables "generally settled in 45 to 90 days" (AR25) → "45 to 150 days" (AR26); payables 45-60 → 45-150; ECL allowance **135.05 → 98.94** while receivables doubled | new to us — **VERIFIED** `[AR26 notes 13, 23, 40]` |
+| **NEW: supplier finance ₹96.23 cr** (vendor bill discounting) in other financial liabilities, terms **110-411 days** | new to us — **VERIFIED** `[AR26 note 18(a)]` |
+| **NEW: cash-flow statement adds the whole FCTR (+90.16) to cash**: 213.76 + 223.69 + 90.16 = 527.61 | new to us — **VERIFIED** `[AR26 PDF p.175]`. Same family as PGIL's FCTR add-back (dd14): the operating/investing/financing lines are not cleanly translated, so FY26 CFO 83.95 has an unknown FX error |
+| **NEW: Ethics & Compliance Committee dissolved 26-May-2026** ("scope overlaps the Audit Committee") | new to us — **VERIFIED** `[AR26 CG report p.139]` |
+| **NEW: AGM 2026 raised authorised capital to 47,50,00,000 shares** (from 22.5 cr; issued 17.76 cr) | new to us — **VERIFIED** `[AR26 AGM notice p.93]`; with the ₹2,500 cr EGM approval, room for large dilution |
+| **NEW: MSKA non-audit fees 3.51 cr (FY26) vs audit 2.06 cr**; FY25 NSE and BSE fines ₹2,59,600 each (44 days without enough independent directors) | new to us — **VERIFIED** (CG report fee table p.151; AR25 secretarial audit) |
+| **NEW: other expenses** — miscellaneous 91.26 (FY25) / 82.15 (FY26) unexplained; inventory impairment 105.72 (FY25 54.59) | new to us — **VERIFIED** `[AR26 notes 12, 31]` |
+| **NEW: TPS segment EBIT (45.26) / (32.72) / (15.84) FY24-FY26 vs "So, we are profitable" (TPS head, CMD)** | new to us — **VERIFIED** (note 37 p.404; `[TR Jun-26 p.25]`) |
+| **NEW: CFO accepted an analyst's "36% OCF/EBITDA for H1 FY27 and FY26"** ("This ratio of 35%-36% what you are seeing…") vs audited FY26 83.95 / ~570 = 14.7% | new to us — **VERIFIED** `[TR Nov-26 p.10-11]` (the analyst's basis is unknown; the CFO did not correct it) |
+| **NEW: Q2 FY27 transcript lists Deepak Bansal only as "Global Chief Financial Officer"** (no ED) | **VERIFIED** `[TR Nov-26 p.2]`; no Reg-30 resignation seen in our announcement list — open item |
+| **NEW: GCC "double its workforce to 1,000" (AR25) vs 600 (AR26)**; US data-centre hiring 2,100 → ~1,000 in 9 months; 2S closed after the "by end of FY26" date | new promise rows — GCC **VERIFIED**; the others noted, not re-checked |
+| Smaller items (tax-reconciliation sign, CARO income-tax dues 31.20 vs note 6.80, subsidiary counts 74/77, FY25 P&L vs SOCIE 0.48, ID meeting timing, director attendance, DMCC buyer unnamed, issue costs 13.65) | not verified (presentational/minor); left in agy's file |
+
+**What agy added that matters:** (1) **customer concentration** — 18% of revenue from one bank, in the segment that is *not* the data-centre story; (2) the
+**services business is shrinking** under the data-centre headline; (3) the **zero-tax profit is booked in Singapore and a US operating entity**, a
+structure question for the tax-normalisation path; (4) **looser credit terms + lower ECL + supplier finance + securitisation** — four working-capital
+levers, all disclosed but scattered; (5) the **FCTR cash reconciliation** (second dive running). None changes the frozen card (EV-gated at 1.09x).
+Post-season notes for the card: soft flags +3 (customer concentration, working-capital levers, Ethics committee/authorised capital); the open call
+`fy27-cfo-250cr-plus` is unaffected by definition (reported CFO).
 
 ## 10. Valuation, card and forward calls (L8)
 **My P(3x in 5 yrs), written 07-Dec-2026 ~21:40 UTC BEFORE agy's second_opinion.md or facts.csv was opened and BEFORE the worksheet was run: 5%.**
@@ -192,13 +231,16 @@ Open idea not turned into a call (kept to 9): whether any of the ₹2,500 cr app
 - **Off-balance-sheet receivables:** for the second dive running (PGIL factoring, BBOX securitisation) reported CFO depends on how much of the receivables book was sold, and the amount outstanding is not disclosed. Two companies → still a habit, not a lesson: when a company says it sells receivables, read the CFO trend across years and the finance-cost line for "other borrowing costs".
 - **Subsidiary-paid KMP pay** again (PGIL ~10.5 cr, BBOX 16.39 cr, not split by person) — an Indian holding of offshore operations can report "nil" ED pay at the listed company.
 - **Promise ledger vs agy:** agy's blind ledger recalled 16/16 of my in-window rows and found a missed margin promise I had not logged — evidence for L61 (agy reads first).
+- **agy's blind second opinion was the better reader on the notes** (customer concentration, entity-wise tax, credit-term change, supplier finance, FCTR in the cash reconciliation) — 17 new items verified, 1 overstated, 2 disputed (rule/minor). Its P(3x) matched ours (6% vs 5%). Second dive in a row where the whole FCTR is pushed through the cash-flow statement (PGIL: inside CFO; BBOX: in the cash reconciliation) → added to `insight:nol-tax-and-undisclosed-securitisation` as a check; two companies, still not a lesson.
 
 ## 12. Open items
 - Run `tools/news/news.py --tickers BBOX` (not run); look for the cause of the +15% on 07-Dec-2026.
 - Consensus: retry `tools/valuation/consensus.py` when Yahoo answers (blocked 07-Dec; not worked around).
 - Q3 FY27 results (~Feb-2027): receivables + contract assets, CFO, severance, tax rate, backlog.
 - FY27 AR (~Aug-2027): securitised amount (if disclosed), tax note (DTA pool left), 2S PPA/goodwill, KMP pay paid by subsidiaries.
-- Use of the ₹2,500 cr fund-raise approval (price, size).
+- Use of the ₹2,500 cr fund-raise approval (price, size); authorised capital now 47.5 cr shares.
+- Deepak Bansal shown only as "Global CFO" on the Nov-2026 transcript — check for an ED cessation filing.
+- Singapore entity's 0-tax PBT 163.94 (×20 YoY) and the Bank of America share in FY27 (AR FY27).
 - agy promise rows not in my ledger (FY26 exit margin >10%, missed) — add to the ledger at the next update; the card's frozen credibility stays 0.43.
 
 ## Sources
