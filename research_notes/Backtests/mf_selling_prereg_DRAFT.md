@@ -1,0 +1,50 @@
+# DRAFT pre-registration — does heavy mutual-fund selling in a small/mid cap predict further falls (or a rebound)?
+
+Status: **DRAFT** (06/07-Dec-2026). Freezes after the data pilot (step 0) and BEFORE any return is computed.
+Stage 3 (signals) → if adopted, feeds stage 4 (what to read in a dive) and the card's "look harder" list. Edge question from
+memory/next_steps.md priority queue #6 ("heavy fund selling in small stock → further falls?").
+
+**Why this could be an edge:** Indian MF holdings are public quarterly (shareholding pattern, Reg 31), but few people track
+the *change* systematically in the Rs 1,000–20,000 cr band. Two competing stories, both from the literature:
+(i) informed selling / slow diffusion → further underperformance; (ii) flow-driven fire sales (Coval–Stafford 2007) → the
+price overshoots, then rebounds. We test both directions, two-sided, and say which (if either) holds.
+
+Seen before writing: NSE `corporate-share-holdings-master` returns ~46 quarterly SHP rows per company with XBRL links (PGIL
+probe, 07-Dec); BSE `shareholding` list works too. No holding or return numbers have been computed. Literature summaries in
+memdb (inattention premium, fund-size handicap). Nothing else.
+
+## Step 0 — data pilot (before freezing)
+20 random universe names (seed 20261207): fetch SHP XBRL per quarter, parse the "Mutual Funds" row (Institutions — Domestic)
+as % of total shares, and total shares. Report: share of quarters parsed, any format breaks (pre-2018 XBRL schema), and
+hand-check 10 values against the HTML SHP page. **Freeze only if ≥ 90% of quarters parse and 10/10 hand-checks match.**
+Bulk fetch: Pi job (public NSE/BSE data, standing approval), polite pacing; cloud only if the Pi is down.
+
+## Definitions (to be frozen after step 0; written now)
+- **Universe:** research_notes/Backtests/india_pead_live/universe.csv (1,547 currently listed names), non-financial and
+  financial both included (sector reported). **Survivorship caveat:** names delisted before 2026 are missing; stated as a
+  limit, both arms are affected alike in that respect only.
+- **Band at each quarter end Q:** mcap = SHP total shares × NSE close on Q (bhavcopy or Yahoo `.NS`), Rs 1,000–20,000 cr.
+- **Quarters:** SHP for Q = Mar-2017 … Dec-2025 (so 12-month outcomes complete by 2026-12).
+- **MF stake** m(Q) = MF shares / total shares (%). Change d = m(Q) − m(Q−1), in pp.
+- **Event (primary, "heavy selling"):** d ≤ −2.0 pp AND m(Q−1) ≥ 3.0%. One event per company-quarter.
+  Event date E = the SHP broadcast date for Q (when the market can see it), not Q itself.
+- **Mirror arm ("heavy buying"):** d ≥ +2.0 pp (reported, same rules).
+- **Controls:** all other in-band company-quarters with m(Q−1) ≥ 3.0% and |d| < 0.5 pp, same quarter Q.
+- **Outcome:** price return from close on E+1 trading day to +126 (6 m, secondary) and +252 trading days (12 m, primary),
+  minus the Nifty 500 (^CRSLDX, price index — both arms equally) over the same window. Delisted inside the window: last price.
+- **Estimate:** mean excess(event) − mean excess(same-quarter controls), averaged over quarters (equal weight per event).
+  95% CI by company-cluster bootstrap, 10,000 draws, seed 20261207.
+
+## Decision rule (two-sided; fixed now)
+- **"Selling → further falls" ADOPTED as a stage-3 caution flag** if the 12-m difference ≤ −5 pp with the CI below 0, AND the
+  6-m difference is negative, AND the point estimate is negative in both halves (E in 2017–2020 and 2021–2025).
+- **"Selling → rebound" ADOPTED as a stage-3 opportunity flag** if the 12-m difference ≥ +5 pp with the CI above 0, AND the 6-m
+  difference is positive, AND positive in both halves.
+- Momentum check (secondary, decides the label, not the verdict): repeat within terciles of the stock's own excess return over
+  the 6 months before E. If the effect is gone within terciles → label "momentum, not flows" and do NOT adopt.
+- Otherwise: NOT ADOPTED.
+- Reported, not gated: the buying arm; thresholds −1.5 / −3.0 pp; MF stake ≥ 5%; size terciles; sector.
+
+## What it unlocks
+If adopted: a dive reads the MF stake history and who sold (monthly AMFI portfolios) before forming a view; the card gets a
+"look harder" note (no size change before the season). If not adopted: one more public-data idea retired (L-number).
