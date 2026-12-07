@@ -1,0 +1,6 @@
+I have completed the independent review of all six Black Box Limited documents (`docs/BBOX_AR_2025-08-25.txt`, `docs/BBOX_AR_2026-08-24.txt`, and the four NSE transcripts through November 19, 2026) and written both deliverables in this workspace:
+
+- [second_opinion.md](file:///home/aditya/Desktop/money/agy-work/q/j2bd55bbc8a/second_opinion.md) — Full skeptical long-term investor memo covering all 8 required sections, including the 5-year tripling math and probability (**6%** vs. the **21%** base rate), full SWEEP `(a)`–`(k)` with page/note citations, 16 flagged internal/cross-document contradictions, governance/accounting red flags, a 15-item Promise Check, 3 management questions, and post-annual-report / post-balance-sheet events.
+- [facts.csv](file:///home/aditya/Desktop/money/agy-work/q/j2bd55bbc8a/facts.csv) — 130 structured, page-cited facts (`claim,value,unit,period,page,document`) extracted directly from the six documents.
+
+--stderr--
