@@ -59,3 +59,9 @@ MF % = the filing's reported MF % in 576/576; parsed promoter % = NSE's list fie
 ## What it unlocks
 If adopted: a dive reads the MF stake history and who sold (monthly AMFI portfolios) before forming a view; the card gets a
 "look harder" note (no size change before the season). If not adopted: one more public-data idea retired (L-number).
+
+## Amendment 1 (07-Dec-2026, after freeze, BEFORE any price, return or event count was computed)
+Found while writing the price fetcher: the price data ends 27-Nov-2026 (the shared Yahoo call's fixed end date), and an event from a late
+SHP (e.g. Dec-2025, broadcast ~Jan-2026) has no complete +252-day window. Rule: an event enters an outcome horizon only if that whole
+window (E+1 … E+126 or E+252 trading days) lies on or before the last price date; otherwise it is excluded from that horizon and counted
+in the report. Same rule for controls. The halves split is unchanged. Price fetcher: `mf_selling_outputs/prices.py` (fetch only).
