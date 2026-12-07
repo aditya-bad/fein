@@ -1,0 +1,17 @@
+Extracted all forward-looking, measurable management promises (including guidance, dated milestones, reaffirmed/referred-back targets, and comparisons against measurable bases) across all four JK Paper Limited earnings call transcripts and verified public reporting status against the FY 2025-26 Annual Report ([JKPAPER_AR_2026-08-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j9d7b3b5fad/docs/JKPAPER_AR_2026-08-12.txt)).
+
+### Output Files
+Both files begin with the required header line `NON-BLIND RUN: FEIN dive #12 was public before this run`:
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j9d7b3b5fad/promises.jsonl) — 61 verbatim, structured JSON objects with `call_date`, `speaker`, `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source`, and `publicly_reported`.
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j9d7b3b5fad/summary.md) — Per-call promise counts, top 3 most important promises per call, cross-call reaffirmations/slips, analyst-prompted numbers, and public-reporting verification notes.
+
+### Summary Counts
+| Call Date | Quarter | Source Transcript | Promises | Management / Analyst | Publicly Reported (Yes / No) |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| 2022-05-18 | Q4 FY22 | [JKPAPER_TR_2022-05-24.txt](file:///home/aditya/Desktop/money/agy-work/q/j9d7b3b5fad/docs/JKPAPER_TR_2022-05-24.txt) | 15 | 15 / 0 | 9 / 6 |
+| 2022-08-02 | Q1 FY23 | [JKPAPER_TR_2022-08-06.txt](file:///home/aditya/Desktop/money/agy-work/q/j9d7b3b5fad/docs/JKPAPER_TR_2022-08-06.txt) | 16 | 14 / 2 | 10 / 6 |
+| 2023-05-19 | Q4 FY23 | [JKPAPER_TR_2023-05-24.txt](file:///home/aditya/Desktop/money/agy-work/q/j9d7b3b5fad/docs/JKPAPER_TR_2023-05-24.txt) | 15 | 14 / 1 | 7 / 8 |
+| 2024-05-21 | Q4 FY24 | [JKPAPER_TR_2024-05-27.txt](file:///home/aditya/Desktop/money/agy-work/q/j9d7b3b5fad/docs/JKPAPER_TR_2024-05-27.txt) | 15 | 15 / 0 | 8 / 7 |
+| **Total** | **4 Calls** | — | **61** | **58 / 3** | **34 / 27** |
+
+--stderr--
