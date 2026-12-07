@@ -1,0 +1,22 @@
+I have finished reading the first four transcripts (October 2024 through August 2025). Next, I will read the remaining four transcripts (November 2025 through November 2026) before extracting and validating all management promises.
+I have finished reading all eight transcripts through November 2026. Next, I will compile and write all extracted management promises, guidance reaffirmations, and measurable base comparisons into `promises.jsonl`, then validate the file before generating `summary.md`.
+I have written and verified all 178 extracted promises in `promises.jsonl`. Next, I will standardize one `publicly_reported` flag for consistency and write `summary.md` with per-call counts, the top 3 promises per call, and cross-call guidance tracking.
+Extracted all forward-looking, measurable management promises, guidance reaffirmations, and measurable base comparisons from all eight Genus Power Infrastructures Limited earnings call transcripts and wrote the outputs to:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/promises.jsonl) — **178** JSONL records (one object per promise/reaffirmation/base comparison) with `call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source` (`169` management / `9` analyst), and `publicly_reported` (`97` yes / `81` no).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/summary.md) — Per-call promise counts, the top 3 most important promises per call with verbatim quotes and `=== PAGE n ===` / line citations, and a cross-call guidance evolution tracker.
+
+### Per-Call Counts
+| Call Date | Quarter | Transcript | Promises |
+|---|---|---|---:|
+| 2024-10-30 | Q2 FY25 | [GENUSPOWER_TR_2024-11-06.txt](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/docs/GENUSPOWER_TR_2024-11-06.txt) | 24 |
+| 2025-02-14 | Q3 FY25 | [GENUSPOWER_TR_2025-02-21.txt](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/docs/GENUSPOWER_TR_2025-02-21.txt) | 19 |
+| 2025-06-02 | Q4 & FY25 | [GENUSPOWER_TR_2025-06-06.txt](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/docs/GENUSPOWER_TR_2025-06-06.txt) | 26 |
+| 2025-08-11 | Q1 FY26 | [GENUSPOWER_TR_2025-08-19.txt](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/docs/GENUSPOWER_TR_2025-08-19.txt) | 20 |
+| 2025-11-07 | Q2 & H1 FY26 | [GENUSPOWER_TR_2025-11-14.txt](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/docs/GENUSPOWER_TR_2025-11-14.txt) | 20 |
+| 2026-02-11 | Q3 & 9M FY26 | [GENUSPOWER_TR_2026-02-18.txt](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/docs/GENUSPOWER_TR_2026-02-18.txt) | 21 |
+| 2026-05-19 | Q4 & FY26 | [GENUSPOWER_TR_2026-05-26.txt](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/docs/GENUSPOWER_TR_2026-05-26.txt) | 21 |
+| 2026-11-19 | Q2 & H1 FY27 | [GENUSPOWER_TR_2026-11-24.txt](file:///home/aditya/Desktop/money/agy-work/q/jca02c8eb81/docs/GENUSPOWER_TR_2026-11-24.txt) | 27 |
+| **Total** | | **8 transcripts** *(Q1 FY27 not in the documents)* | **178** |
+
+--stderr--
