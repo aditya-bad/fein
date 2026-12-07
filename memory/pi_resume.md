@@ -9,7 +9,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - agy queue: `comms/agy_queue/*.json` (pending), `*.done.json` (finished: lane, model, status). Results:
   `research_notes/Antigravity/queue/<id>/`. Runner: `tools/agyq/run_queue.py` (skips jobs while Gemini is exhausted; a
   limit hit leaves the job pending). Quota: `python3 tools/agyq/quota.py`.
-- Mailbox (USER: session only, NO systemd): a session Monitor runs `tools/comms/watch.sh pi 300` under Monitor; on NEW: pull, ack, do, reply, done, sync (comms/README.md).
+- Mailbox (USER: session only, NO systemd): a session Monitor runs `tools/comms/watch.sh pi 120` under Monitor; on NEW: pull, ack, do, reply, done, sync (comms/README.md).
 - After a restart: (1) `git pull`; (2) `systemctl --user list-timers 'fein-*'` (re-run `deploy/pi/install.sh --no-sudo` if
   timers are missing; that re-creates fein-agyq-fb too, so disable it again: `systemctl --user disable --now fein-agyq-fb.timer`);
   (3) `python3 tools/comms/comms.py inbox --me pi`; (4) `python3 tools/agyq/run_queue.py --list`; (5) read the Log below.
@@ -24,6 +24,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-12-07 21:1x IST: Pi back after ~3 days down. cloud-20261207-2052-1 acked. Timers OK (fein-agyq ON, running a job; fein-agyq-fb DISABLED). Healthcheck: 4 FAIL = stale (solvency/agyq last-run age from downtime) + git-sync boot race (ref lock vs watch.sh fetch; transient). Boot catch-up of fein-solvency STOPPED by me (cloud ran it 06-Dec, 66 red; don't redo). Gemini 5-h 94% / weekly 99% (resets Mon 14-Dec 20:49). Backfill: collect default window is only 1 day -> ran `collect.py --from 2026-12-05 --to 2026-12-06` + `detect.py --from 2026-12-04` (20 new alerts). Queue: JKPAPER second-opinion (65) + promises (64) marked NON-blind; NEW minority-dissent-scancheck-2026-12 (63, inputs pre-placed by research_notes/Backtests/minority_dissent_outputs/agy_check_prep.py, blind, 13 resolutions); NEW second-opinion-pgil-2026-12 (62, blind). ORIENTPPR: BSE filing 03-Dec has only the one-line reason, no rationale link -> skipped (cloud already read it). Listener: session Monitor only (user re-confirmed 07-Dec: never systemd).
 - 2026-12-03 02:5x IST: per user, mailbox listener is SESSION ONLY: fein-mailbox timer + waiter hooks removed; a SessionStart hook tells Claude to start Monitor `tools/comms/watch.sh pi 120` and re-arm it on every expiry.
 - 2026-12-03 02:38 IST: fein-agyq.timer RESUMED (user confirmed in Pi session; cloud-20261203-0227-2). Infra FROZEN (L66): no new features, only keep jobs running + fix breakages. Mailbox: fein-mailbox timer + Claude hooks (SessionStart/Stop asyncRewake -> tools/comms/session_waiter.sh) wake the session on new messages.
 - 2026-12-03 01:45 IST: Hydrogen test DONE (14 runs, results pushed a9f4d40, replied). fein-agyq.timer still PAUSED per user; do not restart without the user. Gemini 5-h 59% (resets 04:42), weekly 75%.

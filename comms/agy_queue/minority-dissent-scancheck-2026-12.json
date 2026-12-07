@@ -1,0 +1,15 @@
+{
+ "id": "minority-dissent-scancheck-2026-12",
+ "title": "Minority-dissent scan check: blind transcription of non-promoter for/against/turnout from BSE vote PDFs (13 resolutions, inputs pre-placed + OCR)",
+ "priority": 63,
+ "lane": "gemini",
+ "blind": true,
+ "prompt": "You are transcribing shareholder vote results from BSE filings (scrutinizer reports / voting results under SEBI LODR Reg. 44) of Indian listed companies, 2017-2021. resolutions.csv in this folder lists the resolutions to transcribe (company, BSE scrip code, meeting date, resolution number and text) and which text files under ./docs hold that meeting's vote-result filings. Many pages are OCR of scans (marked [OCR]) - OCR errors are possible; read digits carefully.\nFor EACH row of resolutions.csv, find that resolution's vote table and copy the numbers exactly as printed. Write transcription.csv with columns: row, company, meeting_date, res_no, category (promoter / public-institutions / public-non-institutions / total, one line per category shown), shares_held, votes_polled, pct_polled, votes_for, votes_against, pct_for_of_polled, pct_against_of_polled, invalid_or_abstain, doc, page, ocr (yes/no), confidence (high/medium/low), note.\nAlso add a derived line per resolution with category 'non-promoter (derived)': non-promoter for = institutions for + non-institutions for; against likewise; turnout = (institutions polled + non-institutions polled) / (institutions held + non-institutions held). Show the formula inputs in note.\nRules: copy, don't compute, except the derived line. If a number is illegible write 'illegible' and quote what you see in note. If the resolution's table is not in the documents write one line with note 'not in the documents' and the files/pages you searched. If the resolution number in the filing differs from resolutions.csv, match by resolution text and say so in note. Do not guess; do not use outside knowledge.\nAlso write summary.md: one line per row (found / partial / not found, doc + page), a list of every low-confidence or illegible cell, and at the top the model name and reasoning effort you ran with.",
+ "outputs": [
+  "*.md",
+  "*.csv"
+ ],
+ "timeout_min": 110,
+ "prepared_by": "research_notes/Backtests/minority_dissent_outputs/agy_check_prep.py",
+ "requested": "cloud-20261207-2052-1 item 3b"
+}

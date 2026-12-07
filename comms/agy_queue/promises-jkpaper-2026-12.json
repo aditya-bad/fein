@@ -1,7 +1,7 @@
 {
  "id": "promises-jkpaper-2026-12",
  "title": "Promise ledger draft for JKPAPER (live dive #12)",
- "priority": 40,
+ "priority": 64,
  "lane": "gemini",
  "fetch": [
   {
@@ -17,11 +17,12 @@
    "keep": 6
   }
  ],
- "prompt": "Extract every forward-looking, measurable management promise (guidance, targets, dated milestones, capacity, capex, margins, debt, launches) from EACH transcript.\nWrite promises.jsonl, one JSON object per promise: {\"call_date\",\"speaker\",\"quote\"(verbatim),\"category\",\"metric\",\"target\",\"deadline\",\"page_or_line\"}.\nSkip vague statements without a number or date. Also write summary.md: per call, count of promises and the 3 most important. ALSO list guidance that management reaffirms or refers back to (\"as we said earlier X\", \"within our target of X\", \"won't guide, but expect Y better than Z\") and comparisons against a measurable base (e.g., H2 margin vs H1). For each item add \"number_source\": \"management\"|\"analyst\" (who first stated the number) and \"publicly_reported\": \"yes\"|\"no\" (is the metric one the company reports).",
+ "prompt": "NOTE FOR THE RECORD: this run is NOT blind - FEIN's own deep dive #12 on JKPAPER was already public in our repo when this ran (you were not given it). Write the line 'NON-BLIND RUN: FEIN dive #12 was public before this run' as the first line of every output file.\n\nExtract every forward-looking, measurable management promise (guidance, targets, dated milestones, capacity, capex, margins, debt, launches) from EACH transcript.\nWrite promises.jsonl, one JSON object per promise: {\"call_date\",\"speaker\",\"quote\"(verbatim),\"category\",\"metric\",\"target\",\"deadline\",\"page_or_line\"}.\nSkip vague statements without a number or date. Also write summary.md: per call, count of promises and the 3 most important. ALSO list guidance that management reaffirms or refers back to (\"as we said earlier X\", \"within our target of X\", \"won't guide, but expect Y better than Z\") and comparisons against a measurable base (e.g., H2 margin vs H1). For each item add \"number_source\": \"management\"|\"analyst\" (who first stated the number) and \"publicly_reported\": \"yes\"|\"no\" (is the metric one the company reports).",
  "outputs": [
   "*.md",
   "*.jsonl"
  ],
  "timeout_min": 90,
- "prompt_version": "v2-2026-12-03 (L67)"
+ "prompt_version": "v2-2026-12-03 (L67)",
+ "blind": false
 }
