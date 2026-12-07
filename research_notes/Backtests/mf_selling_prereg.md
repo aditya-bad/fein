@@ -65,3 +65,18 @@ Found while writing the price fetcher: the price data ends 27-Nov-2026 (the shar
 SHP (e.g. Dec-2025, broadcast ~Jan-2026) has no complete +252-day window. Rule: an event enters an outcome horizon only if that whole
 window (E+1 … E+126 or E+252 trading days) lies on or before the last price date; otherwise it is excluded from that horizon and counted
 in the report. Same rule for controls. The halves split is unchanged. Price fetcher: `mf_selling_outputs/prices.py` (fetch only).
+
+## Amendment 2 (07-Dec-2026, before any SHP bulk data, price return or event count exists; written with the analysis code)
+Gaps found while coding `mf_selling_outputs/analyse.py`; fixed now, blind to all outcomes:
+1. **Halves by quarter Q, not by E:** Q = Jun-2018 … Dec-2021 vs Mar-2022 … Dec-2025 (an E in Jan-2026 belongs to neither half otherwise).
+2. **Which filing:** quarter-end SHPs only (31-Mar/30-Jun/30-Sep/31-Dec; event-date filings such as scheme SHPs are ignored). If a quarter has
+   several rows (original + revised), use the earliest broadcast (what the market saw first) for both m(Q) and E. Q−1 must be the
+   immediately previous quarter-end and parsed, else no d for Q.
+3. **E+1:** the first trading day strictly after the broadcast date (broadcasts are often after market hours).
+4. **Weighting:** estimate = Σ_Q n_events(Q) × [mean excess(events in Q) − mean excess(controls in Q)] / Σ_Q n_events(Q), over quarters with
+   ≥1 event and ≥1 control in that horizon. Bootstrap resamples companies (all their rows in both arms) and recomputes this.
+5. **Momentum check:** own excess return over the 126 trading days ending at E (before E+1); terciles cut on the pooled events + controls of
+   each horizon. "Effect gone within terciles" = the event-weighted mean of the within-tercile differences has the opposite sign to the
+   headline OR is less than half of it in absolute size. Then the label is "momentum, not flows" and the arm is NOT ADOPTED.
+6. **Delisted inside a window:** only when a stock's own price series ends before the last index date; then its last price (the prereg rule).
+   Otherwise Amendment 1 applies.
