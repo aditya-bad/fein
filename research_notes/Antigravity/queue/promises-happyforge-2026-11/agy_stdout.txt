@@ -1,0 +1,20 @@
+Extracted **195** forward-looking, measurable management promises (including reaffirmed guidance, "won't guide, but expect Y better than Z" statements, and comparisons against measurable bases) across all 8 Happy Forgings Limited earnings call transcripts.
+
+### Output Files
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/promises.jsonl) — 195 JSONL records (one per promise) containing `"call_date"`, `"speaker"`, verbatim `"quote"`, `"category"`, `"metric"`, `"target"`, `"deadline"`, `"page_or_line"`, `"number_source"` (`"management"` | `"analyst"`), and `"publicly_reported"` (`"yes"` | `"no"`).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/summary.md) — Per-call counts, the 3 most important promises per call, a cross-call audit of reaffirmed guidance and base comparisons, and notable timeline shifts/discrepancies with exact page and line citations.
+
+### Per-Call Counts Summary
+| Call Date | Quarter | Source Transcript | Total | Management / Analyst | Publicly Reported (`yes` / `no`) |
+|---|---|---|---:|---:|---:|
+| 2025-02-10 | Q3 & 9M FY25 | [HAPPYFORGE_TR_2025-02-14.txt](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/docs/HAPPYFORGE_TR_2025-02-14.txt) | 27 | 25 / 2 | 9 / 18 |
+| 2025-05-19 | Q4 & FY25 | [HAPPYFORGE_TR_2025-05-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/docs/HAPPYFORGE_TR_2025-05-23.txt) | 27 | 24 / 3 | 15 / 12 |
+| 2025-08-11 | Q1 FY26 | [HAPPYFORGE_TR_2025-08-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/docs/HAPPYFORGE_TR_2025-08-18.txt) | 25 | 22 / 3 | 11 / 14 |
+| 2025-11-07 | Q2 & H1 FY26 | [HAPPYFORGE_TR_2025-11-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/docs/HAPPYFORGE_TR_2025-11-13.txt) | 19 | 18 / 1 | 7 / 12 |
+| 2026-02-10 | Q3 & 9M FY26 | [HAPPYFORGE_TR_2026-02-16.txt](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/docs/HAPPYFORGE_TR_2026-02-16.txt) | 19 | 18 / 1 | 10 / 9 |
+| 2026-05-22 | Q4 & FY26 | [HAPPYFORGE_TR_2026-05-28.txt](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/docs/HAPPYFORGE_TR_2026-05-28.txt) | 30 | 30 / 0 | 13 / 17 |
+| 2026-08-05 | Q1 FY27 | [HAPPYFORGE_TR_2026-08-11.txt](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/docs/HAPPYFORGE_TR_2026-08-11.txt) | 16 | 14 / 2 | 8 / 8 |
+| 2026-11-06 | Q2 & H1 FY27 | [HAPPYFORGE_TR_2026-11-13.txt](file:///home/aditya/Desktop/money/agy-work/q/j5e9efca9d4/docs/HAPPYFORGE_TR_2026-11-13.txt) | 32 | 29 / 3 | 17 / 15 |
+| **Total** | **8 Calls** | | **195** | **180 / 15** | **90 / 105** |
+
+--stderr--
