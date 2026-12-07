@@ -1,0 +1,36 @@
+{
+ "id": "second-opinion-jkpaper-2026-12",
+ "status": "done",
+ "started": "2026-12-07T21:21:10",
+ "finished": "2026-12-07T21:35:51",
+ "minutes": 12.7,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 5,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "facts.csv",
+  "second_opinion.md"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 92,
+  "Gemini Models | Five Hour": 67,
+  "Claude and GPT models | Weekly": 100,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 89,
+  "Gemini Models | Five Hour": 56,
+  "Claude and GPT models | Weekly": 100,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 3,
+  "Gemini Models | Five Hour": 11,
+  "Claude and GPT models | Weekly": 0,
+  "Claude and GPT models | Five Hour": 0
+ }
+}
