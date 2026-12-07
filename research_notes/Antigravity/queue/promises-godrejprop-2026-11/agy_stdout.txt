@@ -1,0 +1,20 @@
+Extracted all forward-looking, measurable management promises—including reaffirmed guidance, informal ("won't guide, but expect...") estimates, and measurable-base comparisons—across all 8 Godrej Properties earnings call transcripts.
+
+### Outputs Written
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/promises.jsonl) — **158 JSON objects** (one per line) with exact schema: `call_date`, `speaker`, `quote` (verbatim), `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source` (`management`: 138, `analyst`: 20), and `publicly_reported` (`yes`: 136, `no`: 22).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/summary.md) — Per-call promise counts, the 3 most important promises per call with verbatim quotes and page/line citations, notable reaffirmed guidance / measurable-base comparisons, and a cross-call evolution table.
+
+### Per-Call Counts
+| Call Date | Quarter | Source Transcript | Promises | `management` / `analyst` | `publicly_reported`: `yes` / `no` |
+|---|---|---|---:|---:|---:|
+| 2025-02-04 | Q3 FY25 | [GODREJPROP_TR_2025-02-06.txt](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/docs/GODREJPROP_TR_2025-02-06.txt) | 17 | 14 / 3 | 17 / 0 |
+| 2025-05-02 | Q4 FY25 | [GODREJPROP_TR_2025-05-05.txt](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/docs/GODREJPROP_TR_2025-05-05.txt) | 23 | 19 / 4 | 22 / 1 |
+| 2025-08-01 | Q1 FY26 | [GODREJPROP_TR_2025-08-04.txt](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/docs/GODREJPROP_TR_2025-08-04.txt) | 18 | 16 / 2 | 15 / 3 |
+| 2025-11-06 | Q2 FY26 | [GODREJPROP_TR_2025-11-11.txt](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/docs/GODREJPROP_TR_2025-11-11.txt) | 20 | 16 / 4 | 16 / 4 |
+| 2026-02-05 | Q3 FY26 | [GODREJPROP_TR_2026-02-10.txt](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/docs/GODREJPROP_TR_2026-02-10.txt) | 16 | 16 / 0 | 16 / 0 |
+| 2026-05-04 | Q4 FY26 | [GODREJPROP_TR_2026-05-06.txt](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/docs/GODREJPROP_TR_2026-05-06.txt) | 22 | 19 / 3 | 18 / 4 |
+| 2026-08-04 | Q1 FY27 | [GODREJPROP_TR_2026-08-06.txt](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/docs/GODREJPROP_TR_2026-08-06.txt) | 20 | 18 / 2 | 15 / 5 |
+| 2026-10-23 | Q2 FY27 | [GODREJPROP_TR_2026-10-27.txt](file:///home/aditya/Desktop/money/agy-work/q/j8e8f8a7c29/docs/GODREJPROP_TR_2026-10-27.txt) | 22 | 20 / 2 | 17 / 5 |
+| **Total** | | **8 transcripts** | **158** | **138 / 20** | **136 / 22** |
+
+--stderr--
