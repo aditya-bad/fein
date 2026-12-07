@@ -78,3 +78,9 @@ Probabilities come only from the pre-stated rule in `AUTO_COMPONENTS_peer_compar
 - https://nsearchives.nseindia.in/corporate/9876964720_18082025121524_TranscriptEarningsCall.pdf 
 - https://nsearchives.nseindia.in/corporate/9876964720_28052026180252_TranscriptOfEarningsCall28052026.pdf 
 - https://www.screener.in/company/HAPPYFORGE/consolidated/ 
+
+## agy recall check (07-Dec-2026)
+Gemini 4 Neon High (agy queue job `promises-happyforge-2026-11`, 8 calls Feb-2025…Nov-2026, 195 items, 13.9 min) was compared
+with our hand ledger (19 promises, all on agy's call dates) by quote-word overlap ≥0.5 on the same call date. **Recall 19/19 (100%).**
+As with ENDURANCE (19/20), agy is ~10x more inclusive than our ledger, so its output needs our materiality filter before scoring.
+Two-company pilot recall so far: 38/39. Output: `research_notes/Antigravity/queue/promises-happyforge-2026-11/`.
