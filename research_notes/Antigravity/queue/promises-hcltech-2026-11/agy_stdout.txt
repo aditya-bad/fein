@@ -1,0 +1,20 @@
+Extracted **106** forward-looking, measurable management promises (including formal guidance, targets, dated milestones, capex/capacity/financing commitments, launches, reaffirmed/referred-back guidance, and comparisons against measurable bases) across all 8 HCLTech earnings call transcripts.
+
+### Outputs Written
+- **[promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/promises.jsonl)** — 106 JSONL records, each with verbatim `quote`, `call_date`, `speaker`, `category`, `metric`, `target`, `deadline` (`"not in the documents"` where unstated), `page_or_line` (file, page, and line numbers), `number_source` (`"management"` | `"analyst"`), and `publicly_reported` (`"yes"` | `"no"`).
+- **[summary.md](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/summary.md)** — Per-call counts, the 3 most important promises per call, notable reaffirmations/measurable-base comparisons, and cross-call evolution of EBIT margin targets, restructuring scope, and capital allocation vs. AI data center capex.
+
+### Promise Counts by Call
+| Call Date | Quarter | Transcript | Promises | Management / Analyst | Publicly Reported |
+|---|---|---|---:|---|---:|
+| 2025-01-13 | Q3 FY25 | [HCLTECH_TR_2025-01-15.txt](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/docs/HCLTECH_TR_2025-01-15.txt) | 12 | 10 / 2 | 10 |
+| 2025-04-22 | Q4 FY25 | [HCLTECH_TR_2025-04-25.txt](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/docs/HCLTECH_TR_2025-04-25.txt) | 14 | 14 / 0 | 9 |
+| 2025-07-14 | Q1 FY26 | [HCLTECH_TR_2025-07-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/docs/HCLTECH_TR_2025-07-17.txt) | 17 | 17 / 0 | 11 |
+| 2025-10-13 | Q2 FY26 | [HCLTECH_TR_2025-10-17.txt](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/docs/HCLTECH_TR_2025-10-17.txt) | 14 | 14 / 0 | 11 |
+| 2026-01-12 | Q3 FY26 | [HCLTECH_TR_2026-01-16.txt](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/docs/HCLTECH_TR_2026-01-16.txt) | 10 | 8 / 2 | 8 |
+| 2026-04-21 | Q4 FY26 | [HCLTECH_TR_2026-04-24.txt](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/docs/HCLTECH_TR_2026-04-24.txt) | 15 | 14 / 1 | 10 |
+| 2026-07-13 | Q1 FY27 | [HCLTECH_TR_2026-07-15.txt](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/docs/HCLTECH_TR_2026-07-15.txt) | 12 | 11 / 1 | 9 |
+| 2026-10-12 | Q2 FY27 | [HCLTECH_TR_2026-10-15.txt](file:///home/aditya/Desktop/money/agy-work/q/j3b8cfe7f70/docs/HCLTECH_TR_2026-10-15.txt) | 12 | 12 / 0 | 9 |
+| **Total** | — | — | **106** | **100 / 6** | **77** |
+
+--stderr--
