@@ -1,0 +1,34 @@
+{
+ "id": "second-opinion-bbox-2026-12",
+ "status": "failed:no_output",
+ "started": "2026-12-08T02:01:42",
+ "finished": "2026-12-08T02:05:39",
+ "minutes": 2.2,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --mode accept-edits --print-timeout 110m --settings {\"permissions\":{\"allow\":[\"command(grep)\"]}}",
+ "docs": 6,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 75,
+  "Gemini Models | Five Hour": 100,
+  "Claude and GPT models | Weekly": 100,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 75,
+  "Gemini Models | Five Hour": 98,
+  "Claude and GPT models | Weekly": 100,
+  "Claude and GPT models | Five Hour": 100
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 0,
+  "Gemini Models | Five Hour": 2,
+  "Claude and GPT models | Weekly": 0,
+  "Claude and GPT models | Five Hour": 0
+ }
+}
