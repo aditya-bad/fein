@@ -1,0 +1,20 @@
+Extracted **151** forward-looking, measurable management promises (including reaffirmed/referenced guidance, non-guidance comparative expectations, and measurable-base comparisons) across all eight HDFC Life earnings call transcripts.
+
+### Output Files
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/promises.jsonl) — 151 JSON objects (1 per line) with `"call_date"`, `"speaker"`, verbatim `"quote"`, `"category"`, `"metric"`, `"target"`, `"deadline"`, `"page_or_line"`, `"number_source"` (`144` management / `7` analyst), and `"publicly_reported"` (`129` yes / `22` no).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/summary.md) — Per-call promise counts, top 3 most important promises per call, reaffirmed/referenced guidance, measurable-base comparisons, and cross-call evolution notes with exact `=== PAGE n ===` and line citations.
+
+### Per-Call Counts
+| Call Date | Source Transcript | Period | Promises |
+|---|---|---|---:|
+| 2025-01-15 | [HDFCLIFE_TR_2025-01-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/docs/HDFCLIFE_TR_2025-01-23.txt) | 9M FY25 | 12 |
+| 2025-04-17 | [HDFCLIFE_TR_2025-04-25.txt](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/docs/HDFCLIFE_TR_2025-04-25.txt) | FY25 | 21 |
+| 2025-07-15 | [HDFCLIFE_TR_2025-07-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/docs/HDFCLIFE_TR_2025-07-22.txt) | Q1 FY26 | 22 |
+| 2025-10-15 | [HDFCLIFE_TR_2025-10-24.txt](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/docs/HDFCLIFE_TR_2025-10-24.txt) | H1 FY26 | 23 |
+| 2026-01-15 | [HDFCLIFE_TR_2026-01-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/docs/HDFCLIFE_TR_2026-01-22.txt) | 9M FY26 | 18 |
+| 2026-04-16 | [HDFCLIFE_TR_2026-04-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/docs/HDFCLIFE_TR_2026-04-23.txt) | FY26 | 19 |
+| 2026-07-15 | [HDFCLIFE_TR_2026-07-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/docs/HDFCLIFE_TR_2026-07-22.txt) | Q1 FY27 | 23 |
+| 2026-10-15 | [HDFCLIFE_TR_2026-10-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j6871dcea13/docs/HDFCLIFE_TR_2026-10-23.txt) | H1 FY27 | 13 |
+| **Total** | | | **151** |
+
+--stderr--
