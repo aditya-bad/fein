@@ -4,7 +4,11 @@ PRODID:-//fein//paper-call scoreboard//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:thesis-paper-call-INFY-q3fy27-guidance-midpoint-raised@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Resolve paper call INFY (c/assisted)
@@ -16,7 +20,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-ISRG-fy2026-procedure-growth-14-5-plus@fein-scoreb
  oard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Resolve paper call US-ISRG (a/assisted)
@@ -28,7 +36,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-JPM-initial-fy27-nii-guide-110bn-plus@fein-scorebo
  ard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Resolve paper call US-JPM (c/assisted)
@@ -40,7 +52,11 @@ DESCRIPTION:thesis:paper-call:US-JPM:initial-fy27-nii-guide-110bn-plus | YE
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-PG-q2fy27-organic-sales-3pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Resolve paper call US-PG (a/assisted)
@@ -50,7 +66,11 @@ DESCRIPTION:thesis:paper-call:US-PG:q2fy27-organic-sales-3pct-plus | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-PNC-q4-2026-nii-4250m-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Resolve paper call US-PNC (a/structured)
@@ -61,7 +81,11 @@ DESCRIPTION:thesis:paper-call:US-PNC:q4-2026-nii-4250m-plus | YES if PNC's
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-UNH-2027-initial-eps-guide-22-50@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Resolve paper call US-UNH (c/assisted)
@@ -72,7 +96,11 @@ DESCRIPTION:thesis:paper-call:US-UNH:2027-initial-eps-guide-22-50 | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HDFCAMC-q3fy27-revenue-1200cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Resolve paper call HDFCAMC (a/structured)
@@ -84,7 +112,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ICICIGI-q3fy27-combined-ratio-103-5-or-better@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Resolve paper call ICICIGI (a/assisted)
@@ -95,7 +127,11 @@ DESCRIPTION:thesis:paper-call:ICICIGI:q3fy27-combined-ratio-103-5-or-better
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SBICARD-q3fy27-gnpa-at-or-below-1-90@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Resolve paper call SBICARD (a/assisted)
@@ -106,7 +142,11 @@ DESCRIPTION:thesis:paper-call:SBICARD:q3fy27-gnpa-at-or-below-1-90 | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-GE-fy2026-adj-eps-above-8-10@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Resolve paper call US-GE (a/assisted)
@@ -116,7 +156,11 @@ DESCRIPTION:thesis:paper-call:US-GE:fy2026-adj-eps-above-8-10 | YES if GE A
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-XOM-q4-2026-adj-eps-above-q3@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Resolve paper call US-XOM (a/assisted)
@@ -127,7 +171,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-AMD-q4-2026-revenue-above-top-of-guide@fein-scoreb
  oard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Resolve paper call US-AMD (a/structured)
@@ -136,7 +184,11 @@ DESCRIPTION:thesis:paper-call:US-AMD:q4-2026-revenue-above-top-of-guide | Y
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AFCONS-q3fy27-revenue-yoy-nonnegative@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call AFCONS (a/structured)
@@ -148,7 +200,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ASIANPAINT-q3fy27-standalone-opm-20pct-plus@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call ASIANPAINT (a/structured)
@@ -159,7 +215,11 @@ DESCRIPTION:thesis:paper-call:ASIANPAINT:q3fy27-standalone-opm-20pct-plus |
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUTOAXLES-q3fy27-revenue-675cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call AUTOAXLES (a/structured)
@@ -170,7 +230,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-BSE-q3fy27-revenue-record-above-1566cr@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call BSE (a/structured)
@@ -180,7 +244,11 @@ DESCRIPTION:thesis:paper-call:BSE:q3fy27-revenue-record-above-1566cr | YES
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-COFORGE-q3fy27-eight-large-deals-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call COFORGE (a/assisted)
@@ -191,7 +259,11 @@ DESCRIPTION:thesis:paper-call:COFORGE:q3fy27-eight-large-deals-cred | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-CUMMINSIND-q3fy27-opm-17pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call CUMMINSIND (a/structured)
@@ -201,7 +273,11 @@ DESCRIPTION:thesis:paper-call:CUMMINSIND:q3fy27-opm-17pct-plus | YES if Q3
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-DEEPAKNTR-q3fy27-op-500cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call DEEPAKNTR (a/structured)
@@ -212,7 +288,11 @@ DESCRIPTION:thesis:paper-call:DEEPAKNTR:q3fy27-op-500cr-plus | YES if Deepa
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-EICHERMOT-q3fy27-opm-24pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call EICHERMOT (a/structured)
@@ -225,7 +305,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ENDURANCE-tata-4w-driveshaft-sop-q3fy27-cred@fein-sco
  reboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call ENDURANCE (c/assisted)
@@ -236,7 +320,11 @@ DESCRIPTION:thesis:paper-call:ENDURANCE:tata-4w-driveshaft-sop-q3fy27-cred
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HARSHA-q3fy27-revenue-450cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call HARSHA (a/structured)
@@ -246,7 +334,11 @@ DESCRIPTION:thesis:paper-call:HARSHA:q3fy27-revenue-450cr-plus | YES if con
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HINDUNILVR-q3fy27-opm-22pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call HINDUNILVR (a/structured)
@@ -257,7 +349,11 @@ DESCRIPTION:thesis:paper-call:HINDUNILVR:q3fy27-opm-22pct-plus | YES if HUL
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HONASA-q3fy27-opm-12pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call HONASA (a/structured)
@@ -267,7 +363,11 @@ DESCRIPTION:thesis:paper-call:HONASA:q3fy27-opm-12pct-plus | YES if Q3 FY27
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-q3fy27-revenue-400cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call INDRAMEDCO (a/structured)
@@ -277,7 +377,11 @@ DESCRIPTION:thesis:paper-call:INDRAMEDCO:q3fy27-revenue-400cr-plus | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-KAYNES-q3fy27-revenue-1050cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call KAYNES (a/structured)
@@ -289,7 +393,11 @@ DESCRIPTION:thesis:paper-call:KAYNES:q3fy27-revenue-1050cr-plus | YES if Ka
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-LAURUSLABS-q3fy27-opm-30pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call LAURUSLABS (a/structured)
@@ -300,7 +408,11 @@ DESCRIPTION:thesis:paper-call:LAURUSLABS:q3fy27-opm-30pct-plus | YES if Q3
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-LUPIN-q3fy27-ebitda-margin-24pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call LUPIN (a/assisted)
@@ -312,7 +424,11 @@ DESCRIPTION:thesis:paper-call:LUPIN:q3fy27-ebitda-margin-24pct-plus | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-MPHASIS-q3fy27-dso-below-100-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call MPHASIS (a/assisted)
@@ -324,7 +440,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-NAVINFLUOR-chemours-plant-commissioned-q3fy27@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call NAVINFLUOR (c/assisted)
@@ -337,7 +457,11 @@ DESCRIPTION:thesis:paper-call:NAVINFLUOR:chemours-plant-commissioned-q3fy27
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-POLYCAB-q3fy27-opm-13pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call POLYCAB (a/structured)
@@ -348,7 +472,11 @@ DESCRIPTION:thesis:paper-call:POLYCAB:q3fy27-opm-13pct-plus | YES if Polyca
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHK-q3fy27-revenue-650cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call SHK (a/structured)
@@ -359,7 +487,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SONACOMS-jv1-denso-closed-by-jan27-cred@fein-scoreboa
  rd
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call SONACOMS (c/assisted)
@@ -370,7 +502,11 @@ DESCRIPTION:thesis:paper-call:SONACOMS:jv1-denso-closed-by-jan27-cred | YES
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SONACOMS-q3fy27-opm-23pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call SONACOMS (a/structured)
@@ -380,7 +516,11 @@ DESCRIPTION:thesis:paper-call:SONACOMS:q3fy27-opm-23pct-plus | YES if Q3 FY
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ULTRACEMCO-q3fy27-op-4500cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call ULTRACEMCO (a/structured)
@@ -391,7 +531,11 @@ DESCRIPTION:thesis:paper-call:ULTRACEMCO:q3fy27-op-4500cr-plus | YES if Ult
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UNIPARTS-fire-rebuild-by-dec-2026@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call UNIPARTS (c/assisted)
@@ -401,7 +545,11 @@ DESCRIPTION:thesis:paper-call:UNIPARTS:fire-rebuild-by-dec-2026 | (no writt
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UNIPARTS-q3fy27-rev-in-line-q1@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call UNIPARTS (a/structured)
@@ -412,7 +560,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KO-initial-2027-organic-revenue-guide-6pct-plus@fe
  in-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call US-KO (c/assisted)
@@ -423,7 +575,11 @@ DESCRIPTION:thesis:paper-call:US-KO:initial-2027-organic-revenue-guide-6pct
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-q3fy27-net-profit-positive@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Resolve paper call UTKARSHBNK (a/structured)
@@ -433,7 +589,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:q3fy27-net-profit-positive | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-WMT-fy27-adj-eps-at-or-above-2-89@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Resolve paper call US-WMT (a/assisted)
@@ -443,7 +603,11 @@ DESCRIPTION:thesis:paper-call:US-WMT:fy27-adj-eps-at-or-above-2-89 | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-HIMS-q4-2026-adj-ebitda-80m-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Resolve paper call US-HIMS (a/assisted)
@@ -453,7 +617,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-NVDA-q4fy27-revenue-above-top-of-guide@fein-scoreb
  oard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Resolve paper call US-NVDA (a/structured)
@@ -464,7 +632,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-CHENNPETRO-q3fy27-net-profit-1000cr-plus@fein-scorebo
  ard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call CHENNPETRO (a/structured)
@@ -474,7 +646,11 @@ DESCRIPTION:thesis:paper-call:CHENNPETRO:q3fy27-net-profit-1000cr-plus | YE
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDIACEM-q3fy27-opm-13pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call INDIACEM (a/structured)
@@ -484,7 +660,11 @@ DESCRIPTION:thesis:paper-call:INDIACEM:q3fy27-opm-13pct-plus | YES if the r
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDIACEM-q3fy27-revenue-1200cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call INDIACEM (a/structured)
@@ -495,7 +675,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-JASH-q3fy27-129cr-orders-finalised-pft@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call JASH (c/assisted)
@@ -518,7 +702,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ORCHPHARMA-cefiderocol-plant-commissioned-by-dec26-pf
  t@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call ORCHPHARMA (c/assisted)
@@ -531,7 +719,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SKIPPER-450kt-commissioned-by-q4-start@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call SKIPPER (c/assisted)
@@ -542,7 +734,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUPRAJIT-ev-2w-drum-brake-production-by-dec26-pft2@fe
  in-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call SUPRAJIT (c/assisted)
@@ -565,7 +761,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-TATVA-hybrid-battery-commercial-supply-by-dec26-pft@f
  ein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call TATVA (c/assisted)
@@ -577,7 +777,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-TATVA-two-pharma-products-commercial-by-dec26-pft@fei
  n-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call TATVA (c/assisted)
@@ -589,7 +793,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-AAON-fy2026-sales-growth-72pct-plus@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-AAON (a/structured)
@@ -601,7 +809,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-CRM-initial-fy28-revenue-guide-10pct-plus@fein-sco
  reboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-CRM (c/assisted)
@@ -613,7 +825,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KEX-jones-act-waiver-extended-past-feb27@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-KEX (c/assisted)
@@ -626,7 +842,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-LECO-fy26-adj-op-margin-above-17-6-cred@fein-score
  board
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-LECO (a/assisted)
@@ -637,7 +857,11 @@ DESCRIPTION:thesis:paper-call:US-LECO:fy26-adj-op-margin-above-17-6-cred |
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-LECO-fy26-capex-140-150mn-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-LECO (a/structured)
@@ -649,7 +873,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-LECO-fy26-sales-growth-11pct-plus-cred@fein-scoreb
  oard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-LECO (a/structured)
@@ -661,7 +889,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-MPWR-material-weakness-remediated-fy26-10k@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-MPWR (c/assisted)
@@ -675,7 +907,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-O-initial-2027-affo-guide-midpoint-4-59-plus@fein-
  scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-O (c/assisted)
@@ -686,7 +922,11 @@ DESCRIPTION:thesis:paper-call:US-O:initial-2027-affo-guide-midpoint-4-59-pl
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-SSD-fy26-capex-80-90mn-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-SSD (a/structured)
@@ -696,7 +936,11 @@ DESCRIPTION:thesis:paper-call:US-SSD:fy26-capex-80-90mn-cred | YES if FY202
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-SSD-fy26-op-margin-20pct-plus-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-SSD (a/structured)
@@ -706,7 +950,11 @@ DESCRIPTION:thesis:paper-call:US-SSD:fy26-op-margin-20pct-plus-cred | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-TGT-q4-2026-comps-3pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-TGT (a/assisted)
@@ -717,7 +965,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-WTS-fy26-adj-op-margin-20-3pct-plus-cred@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-WTS (a/assisted)
@@ -729,7 +981,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-WTS-fy26-organic-growth-11pct-plus-cred@fein-score
  board
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-WTS (a/assisted)
@@ -741,7 +997,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-WTS-fy26-reported-sales-growth-17pct-plus-cred@fei
  n-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call US-WTS (a/structured)
@@ -752,7 +1012,11 @@ DESCRIPTION:thesis:paper-call:US-WTS:fy26-reported-sales-growth-17pct-plus-
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-q3fy27-opm-12pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call UTTAMSUGAR (a/structured)
@@ -763,7 +1027,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:q3fy27-opm-12pct-plus | YES if (re
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-q3fy27-revenue-550cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call UTTAMSUGAR (a/structured)
@@ -773,7 +1041,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:q3fy27-revenue-550cr-plus | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-VIYASH-q3fy27-opm-17p5pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call VIYASH (a/structured)
@@ -783,7 +1055,11 @@ DESCRIPTION:thesis:paper-call:VIYASH:q3fy27-opm-17p5pct-plus | YES if (reve
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-VIYASH-q3fy27-revenue-1050cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Resolve paper call VIYASH (a/structured)
@@ -794,7 +1070,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HARSHA-romania-restructuring-disclosed-by-mar27@fein-
  scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call HARSHA (c/assisted)
@@ -807,7 +1087,11 @@ DESCRIPTION:thesis:paper-call:HARSHA:romania-restructuring-disclosed-by-mar
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-md-appointed-by-mar27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call INDRAMEDCO (c/assisted)
@@ -818,7 +1102,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-AOS-fy26-adj-eps-ex-china-3-42-plus-cred@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call US-AOS (a/assisted)
@@ -831,7 +1119,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-AOS-fy26-sales-growth-ex-china-3-5pct-plus-cred@fe
  in-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call US-AOS (a/structured)
@@ -845,7 +1137,11 @@ DESCRIPTION:thesis:paper-call:US-AOS:fy26-sales-growth-ex-china-3-5pct-plus
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-FIVE-fy2026-comps-11pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call US-FIVE (a/assisted)
@@ -855,7 +1151,11 @@ DESCRIPTION:thesis:paper-call:US-FIVE:fy2026-comps-11pct-plus | YES if Five
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KEX-fy2026-capex-220-260mn@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call US-KEX (a/structured)
@@ -866,7 +1166,11 @@ DESCRIPTION:thesis:paper-call:US-KEX:fy2026-capex-220-260mn | YES if FY2026
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KEX-fy2026-eps-7-28-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call US-KEX (a/structured)
@@ -876,7 +1180,11 @@ DESCRIPTION:thesis:paper-call:US-KEX:fy2026-eps-7-28-plus | YES if diluted
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KEX-fy2026-op-margin-14pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call US-KEX (a/structured)
@@ -887,7 +1195,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KEX-fy2026-revenue-growth-9pct-plus@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call US-KEX (a/structured)
@@ -899,7 +1211,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-PAYO-material-weakness-remediated-fy26-10k@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call US-PAYO (c/assisted)
@@ -911,7 +1227,11 @@ DESCRIPTION:thesis:paper-call:US-PAYO:material-weakness-remediated-fy26-10k
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-ULTA-fy2026-eps-at-or-above-29@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resolve paper call US-ULTA (a/structured)
@@ -921,7 +1241,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-PERSISTENT-nagarro-deal-closes-by-mar27@fein-scoreboa
  rd
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Resolve paper call PERSISTENT (c/assisted)
@@ -934,7 +1258,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-TATASTEEL-nl-binding-decarb-agreement-by-mar27@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Resolve paper call TATASTEEL (c/assisted)
@@ -949,7 +1277,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-TVSMOTOR-q4fy27-volume-growth-15pct-plus@fein-scorebo
  ard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Resolve paper call TVSMOTOR (a/assisted)
@@ -961,7 +1293,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-NEE-virginia-scc-approves-dominion-merger-by-mar27
  @fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Resolve paper call US-NEE (c/assisted)
@@ -974,7 +1310,11 @@ DESCRIPTION:thesis:paper-call:US-NEE:virginia-scc-approves-dominion-merger-
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GODREJPROP-fy27-bookings-40000cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Resolve paper call GODREJPROP (a/assisted)
@@ -985,7 +1325,11 @@ DESCRIPTION:thesis:paper-call:GODREJPROP:fy27-bookings-40000cr-plus | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HCLTECH-fy27-cc-growth-above-midpoint@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Resolve paper call HCLTECH (a/assisted)
@@ -996,7 +1340,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDOTECH-promoter-pledge-reduced-by-mar27@fein-scoreb
  oard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Resolve paper call INDOTECH (a/structured)
@@ -1009,7 +1357,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-LANDMARK-mumbai-workshops-merged-by-feb27-pft2@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Resolve paper call LANDMARK (c/assisted)
@@ -1020,7 +1372,11 @@ DESCRIPTION:thesis:paper-call:LANDMARK:mumbai-workshops-merged-by-feb27-pft
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUBANK-fy27-credit-cost-within-90bps@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Resolve paper call AUBANK (d/human)
@@ -1032,7 +1388,11 @@ DESCRIPTION:thesis:paper-call:AUBANK:fy27-credit-cost-within-90bps | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-BAJFINANCE-fy27-aum-growth-26pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Resolve paper call BAJFINANCE (a/assisted)
@@ -1043,7 +1403,11 @@ DESCRIPTION:thesis:paper-call:BAJFINANCE:fy27-aum-growth-26pct-plus | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HDFCLIFE-fy27-vnb-growth-12pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Resolve paper call HDFCLIFE (a/assisted)
@@ -1054,7 +1418,11 @@ DESCRIPTION:thesis:paper-call:HDFCLIFE:fy27-vnb-growth-12pct-plus | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ICICIBANK-q4fy27-nim-above-q3fy27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Resolve paper call ICICIBANK (a/assisted)
@@ -1066,7 +1434,11 @@ DESCRIPTION:thesis:paper-call:ICICIBANK:q4fy27-nim-above-q3fy27 | YES if th
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUTOAXLES-fy27-net-profit-220cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call AUTOAXLES (a/structured)
@@ -1076,7 +1448,11 @@ DESCRIPTION:thesis:paper-call:AUTOAXLES:fy27-net-profit-220cr-plus | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUTOAXLES-fy27-opm-12pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call AUTOAXLES (a/structured)
@@ -1086,7 +1462,11 @@ DESCRIPTION:thesis:paper-call:AUTOAXLES:fy27-opm-12pct-plus | YES if FY27 O
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUTOAXLES-fy27-revenue-2500cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call AUTOAXLES (a/structured)
@@ -1097,7 +1477,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-BAJAJCON-fy27-revenue-growth-17pct-plus@fein-scoreboa
  rd
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call BAJAJCON (a/structured)
@@ -1109,7 +1493,11 @@ DESCRIPTION:thesis:paper-call:BAJAJCON:fy27-revenue-growth-17pct-plus | YES
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-BEL-fy27-order-inflow-25000cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call BEL (a/assisted)
@@ -1120,7 +1508,11 @@ DESCRIPTION:thesis:paper-call:BEL:fy27-order-inflow-25000cr-plus | YES if B
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-COFORGE-fy27-ebit-16pct-plus-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call COFORGE (a/assisted)
@@ -1131,7 +1523,11 @@ DESCRIPTION:thesis:paper-call:COFORGE:fy27-ebit-16pct-plus-cred | YES if Co
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-COFORGE-fy27-ebitda-20-5pct-plus-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call COFORGE (a/assisted)
@@ -1141,7 +1537,11 @@ DESCRIPTION:thesis:paper-call:COFORGE:fy27-ebitda-20-5pct-plus-cred | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HAPPYFORGE-fy27-opm-30pct-plus-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call HAPPYFORGE (a/structured)
@@ -1152,7 +1552,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HAPPYFORGE-fy27-revenue-growth-17pct-plus-cred@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call HAPPYFORGE (a/structured)
@@ -1162,7 +1566,11 @@ DESCRIPTION:thesis:paper-call:HAPPYFORGE:fy27-revenue-growth-17pct-plus-cre
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HARSHA-fy27-net-profit-180cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call HARSHA (a/structured)
@@ -1172,7 +1580,11 @@ DESCRIPTION:thesis:paper-call:HARSHA:fy27-net-profit-180cr-plus | YES if co
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HARSHA-fy27-opm-16pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call HARSHA (a/structured)
@@ -1182,7 +1594,11 @@ DESCRIPTION:thesis:paper-call:HARSHA:fy27-opm-16pct-plus | YES if FY27 cons
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HARSHA-fy27-revenue-1822cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call HARSHA (a/structured)
@@ -1192,7 +1608,11 @@ DESCRIPTION:thesis:paper-call:HARSHA:fy27-revenue-1822cr-plus | YES if cons
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-fy27-net-profit-210cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call INDRAMEDCO (a/structured)
@@ -1202,7 +1622,11 @@ DESCRIPTION:thesis:paper-call:INDRAMEDCO:fy27-net-profit-210cr-plus | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-fy27-opm-18pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call INDRAMEDCO (a/structured)
@@ -1212,7 +1636,11 @@ DESCRIPTION:thesis:paper-call:INDRAMEDCO:fy27-opm-18pct-plus | YES if FY27
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-IOLCP-fy27-opm-14pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call IOLCP (a/structured)
@@ -1224,7 +1652,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-KPITTECH-fy27-ebitda-20-5pct-plus-cred@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call KPITTECH (a/assisted)
@@ -1235,7 +1667,11 @@ DESCRIPTION:thesis:paper-call:KPITTECH:fy27-ebitda-20-5pct-plus-cred | YES
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-KPITTECH-h2fy27-revenue-above-h1-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call KPITTECH (a/structured)
@@ -1248,7 +1684,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-KPITTECH-q4fy27-cc-qoq-growth-positive-cred@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call KPITTECH (a/assisted)
@@ -1259,7 +1699,11 @@ DESCRIPTION:thesis:paper-call:KPITTECH:q4fy27-cc-qoq-growth-positive-cred |
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-MARICO-fy27-ebitda-growth-24pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call MARICO (a/structured)
@@ -1271,7 +1715,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-MPHASIS-fy27-cc-growth-10pct-plus-cred@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call MPHASIS (a/assisted)
@@ -1282,7 +1730,11 @@ DESCRIPTION:thesis:paper-call:MPHASIS:fy27-cc-growth-10pct-plus-cred | YES
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-MPHASIS-fy27-ebit-in-band-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call MPHASIS (a/assisted)
@@ -1293,7 +1745,11 @@ DESCRIPTION:thesis:paper-call:MPHASIS:fy27-ebit-in-band-cred | YES if Mphas
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-NTPC-fy27-re-addition-4-8gw@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call NTPC (d/human)
@@ -1305,7 +1761,11 @@ DESCRIPTION:thesis:paper-call:NTPC:fy27-re-addition-4-8gw | YES if NTPC (gr
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-PERSISTENT-fy27-ebit-16pct-plus-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call PERSISTENT (a/assisted)
@@ -1317,7 +1777,11 @@ DESCRIPTION:thesis:paper-call:PERSISTENT:fy27-ebit-16pct-plus-cred | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SANSERA-fy27-opm-above-fy26-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SANSERA (a/structured)
@@ -1328,7 +1792,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SANSERA-fy27-revenue-growth-17pct-plus-cred@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SANSERA (a/structured)
@@ -1338,7 +1806,11 @@ DESCRIPTION:thesis:paper-call:SANSERA:fy27-revenue-growth-17pct-plus-cred |
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHK-fy27-net-profit-120cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SHK (a/structured)
@@ -1348,7 +1820,11 @@ DESCRIPTION:thesis:paper-call:SHK:fy27-net-profit-120cr-plus | YES if conso
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHK-fy27-opm-13pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SHK (a/structured)
@@ -1359,7 +1835,11 @@ DESCRIPTION:thesis:paper-call:SHK:fy27-opm-13pct-plus | YES if FY27 consoli
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHK-fy27-revenue-2700cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SHK (a/structured)
@@ -1369,7 +1849,11 @@ DESCRIPTION:thesis:paper-call:SHK:fy27-revenue-2700cr-plus | YES if consoli
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHK-vanavate-commissioned-by-mar27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SHK (c/assisted)
@@ -1381,7 +1865,11 @@ DESCRIPTION:thesis:paper-call:SHK:vanavate-commissioned-by-mar27 | YES if a
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SKIPPER-fy27-ebitda-margin-10pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SKIPPER (a/structured)
@@ -1390,7 +1878,11 @@ DESCRIPTION:thesis:paper-call:SKIPPER:fy27-ebitda-margin-10pct-plus | (no w
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SKIPPER-fy27-inflow-7500cr@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SKIPPER (a/assisted)
@@ -1399,7 +1891,11 @@ DESCRIPTION:thesis:paper-call:SKIPPER:fy27-inflow-7500cr | (no written rule
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SKIPPER-fy27-revenue-13pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SKIPPER (a/structured)
@@ -1409,7 +1905,11 @@ DESCRIPTION:thesis:paper-call:SKIPPER:fy27-revenue-13pct-plus | (no written
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SONACOMS-fy27-opm-23pct-plus-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SONACOMS (a/structured)
@@ -1420,7 +1920,11 @@ DESCRIPTION:thesis:paper-call:SONACOMS:fy27-opm-23pct-plus-cred | YES if FY
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUNFLAG-fy27-net-profit-240cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SUNFLAG (a/structured)
@@ -1430,7 +1934,11 @@ DESCRIPTION:thesis:paper-call:SUNFLAG:fy27-net-profit-240cr-plus | YES if F
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUNFLAG-fy27-opm-11pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SUNFLAG (a/structured)
@@ -1441,7 +1949,11 @@ DESCRIPTION:thesis:paper-call:SUNFLAG:fy27-opm-11pct-plus | YES if FY27 con
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUNFLAG-fy27-revenue-4300cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call SUNFLAG (a/structured)
@@ -1454,7 +1966,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-TATAPOWER-fy27-capacity-addition-2-5gw@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call TATAPOWER (d/human)
@@ -1467,7 +1983,11 @@ DESCRIPTION:thesis:paper-call:TATAPOWER:fy27-capacity-addition-2-5gw | YES
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-TRANSRAILL-fy27-order-intake-10000cr@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call TRANSRAILL (a/assisted)
@@ -1478,7 +1998,11 @@ DESCRIPTION:thesis:paper-call:TRANSRAILL:fy27-order-intake-10000cr | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UNIPARTS-fy27-opm-above-20pct-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UNIPARTS (a/structured)
@@ -1488,7 +2012,11 @@ DESCRIPTION:thesis:paper-call:UNIPARTS:fy27-opm-above-20pct-cred | YES if F
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UNIPARTS-fy27-rev-growth-20pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UNIPARTS (a/structured)
@@ -1499,7 +2027,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UNIPARTS-fy27-revenue-growth-24pct-cred@fein-scoreboa
  rd
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UNIPARTS (a/structured)
@@ -1511,7 +2043,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-AAPL-buyback-authorization-100bn-may27@fein-scoreb
  oard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call US-AAPL (c/assisted)
@@ -1522,7 +2058,11 @@ DESCRIPTION:thesis:paper-call:US-AAPL:buyback-authorization-100bn-may27 | Y
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-crar-mar27-16pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UTKARSHBNK (a/assisted)
@@ -1532,7 +2072,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:crar-mar27-16pct-plus | YES if cap
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-fy27-glp-growth-25pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UTKARSHBNK (a/assisted)
@@ -1543,7 +2087,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:fy27-glp-growth-25pct-plus | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-gnpa-mar27-5pct-or-lower@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UTKARSHBNK (a/structured)
@@ -1553,7 +2101,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:gnpa-mar27-5pct-or-lower | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-q4fy27-pat-67cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UTKARSHBNK (a/structured)
@@ -1563,7 +2115,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:q4fy27-pat-67cr-plus | YES if net
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-fy27-net-profit-100cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UTTAMSUGAR (a/structured)
@@ -1573,7 +2129,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:fy27-net-profit-100cr-plus | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-fy27-opm-10pct-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UTTAMSUGAR (a/structured)
@@ -1583,7 +2143,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:fy27-opm-10pct-plus | YES if FY27
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-fy27-revenue-2200cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UTTAMSUGAR (a/structured)
@@ -1593,7 +2157,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:fy27-revenue-2200cr-plus | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-udl-160klpd-by-mar27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call UTTAMSUGAR (c/assisted)
@@ -1604,7 +2172,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:udl-160klpd-by-mar27 | YES only if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-VIYASH-promoter-45pct-plus-mar27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Resolve paper call VIYASH (a/structured)
@@ -1613,7 +2185,11 @@ DESCRIPTION:thesis:paper-call:VIYASH:promoter-45pct-plus-mar27 | YES if NSE
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-DECK-fy27-eps-at-or-above-7-95@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Resolve paper call US-DECK (a/structured)
@@ -1624,7 +2200,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GREENLAM-ap-laminate-lines-commercial-by-mar27-pft2@f
  ein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Resolve paper call GREENLAM (c/assisted)
@@ -1636,7 +2216,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHILPAMED-aflibercept-india-launch-by-mar27-pft@fein-
  scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Resolve paper call SHILPAMED (c/assisted)
@@ -1648,7 +2232,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHILPAMED-nor-udca-global-phase2-start-by-mar27-pft@f
  ein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Resolve paper call SHILPAMED (c/assisted)
@@ -1660,7 +2248,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHILPAMED-peptide-block-commissioned-by-mar27-pft@fei
  n-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Resolve paper call SHILPAMED (c/assisted)
@@ -1671,7 +2263,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHILPAMED-two-biosimilars-human-studies-by-mar27-pft@
  fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Resolve paper call SHILPAMED (c/assisted)
@@ -1681,7 +2277,11 @@ DESCRIPTION:thesis:paper-call:SHILPAMED:two-biosimilars-human-studies-by-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHILPAMED-two-nbe-phase1-by-mar27-pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Resolve paper call SHILPAMED (c/assisted)
@@ -1691,7 +2291,11 @@ DESCRIPTION:thesis:paper-call:SHILPAMED:two-nbe-phase1-by-mar27-pft | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ANUP-fy27-ebitda-114cr-plus-pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call ANUP (a/structured)
@@ -1701,7 +2305,11 @@ DESCRIPTION:thesis:paper-call:ANUP:fy27-ebitda-114cr-plus-pft | YES if FY27
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ANUP-fy27-revenue-798cr-plus-pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call ANUP (a/structured)
@@ -1711,7 +2319,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-CHENNPETRO-fy27-net-profit-5000cr-plus@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call CHENNPETRO (a/structured)
@@ -1722,7 +2334,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-DIXON-vivo-jv-production-starts-q4fy27@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call DIXON (c/assisted)
@@ -1735,7 +2351,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ENDURANCE-chennai-disc-brake-sop-by-mar27-cred@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call ENDURANCE (c/assisted)
@@ -1746,7 +2366,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ENDURANCE-fifth-forging-press-sop-by-mar27-cred@fein-
  scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call ENDURANCE (c/assisted)
@@ -1758,7 +2382,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GREENLAM-fy27-revenue-growth-15p2pct-plus-pft2@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call GREENLAM (a/structured)
@@ -1768,7 +2396,11 @@ DESCRIPTION:thesis:paper-call:GREENLAM:fy27-revenue-growth-15p2pct-plus-pft
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HAPPYFORGE-orders-500cr-by-mar27-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call HAPPYFORGE (a/assisted)
@@ -1780,7 +2412,11 @@ DESCRIPTION:thesis:paper-call:HAPPYFORGE:orders-500cr-by-mar27-cred | YES i
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDIACEM-fy27-net-profit-260cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call INDIACEM (a/structured)
@@ -1791,7 +2427,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INTELLECT-fy27-revenue-growth-11p4pct-plus-pft2@fein-
  scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call INTELLECT (a/structured)
@@ -1802,7 +2442,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INTELLECT-quarterly-cost-base-735cr-or-less-q4fy27-pf
  t2@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call INTELLECT (a/assisted)
@@ -1813,7 +2457,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INTELLECT-quarterly-revenue-900cr-by-q4fy27-pft2@fein
  -scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call INTELLECT (a/assisted)
@@ -1824,7 +2472,11 @@ DESCRIPTION:thesis:paper-call:INTELLECT:quarterly-revenue-900cr-by-q4fy27-p
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-JASH-fy27-pat-100cr-plus-pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call JASH (a/structured)
@@ -1833,7 +2485,11 @@ DESCRIPTION:thesis:paper-call:JASH:fy27-pat-100cr-plus-pft | YES if FY27 co
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-JASH-fy27-revenue-831cr-plus-pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call JASH (a/structured)
@@ -1852,7 +2508,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-KIRLOSBROS-fy27-standalone-revenue-growth-9p5pct-plus
  -pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call KIRLOSBROS (a/structured)
@@ -1862,7 +2522,11 @@ DESCRIPTION:thesis:paper-call:KIRLOSBROS:fy27-standalone-revenue-growth-9p5
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-NEOGEN-fy27-revenue-1100cr-plus-pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call NEOGEN (a/structured)
@@ -1873,7 +2537,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-NEOGEN-fy27-standalone-opm-16p2pct-plus-pft@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call NEOGEN (a/structured)
@@ -1883,7 +2551,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-NEOGEN-fy27-standalone-revenue-1000cr-plus-pft@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call NEOGEN (a/structured)
@@ -1894,7 +2566,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-RATEGAIN-fy27-revenue-2945cr-plus-pft2@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call RATEGAIN (a/structured)
@@ -1904,7 +2580,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SANSERA-defence-facility-operational-by-mar27-cred@fe
  in-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call SANSERA (c/assisted)
@@ -1915,7 +2595,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SANSERA-nichidai-jv-production-by-mar27-cred@fein-sco
  reboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call SANSERA (c/assisted)
@@ -1927,7 +2611,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUPRAJIT-fy27-revenue-growth-9p5pct-plus-pft2@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call SUPRAJIT (a/structured)
@@ -1960,7 +2648,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SYNGENE-fy27-revenue-decline-3p5pct-or-better-pft@fei
  n-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call SYNGENE (a/structured)
@@ -1971,7 +2663,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-TATVA-fy27-revenue-growth-23p75pct-plus-pft@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call TATVA (a/structured)
@@ -1981,7 +2677,11 @@ DESCRIPTION:thesis:paper-call:TATVA:fy27-revenue-growth-23p75pct-plus-pft |
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-YASHO-fy27-opm-20pct-plus-pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Resolve paper call YASHO (a/structured)
@@ -1990,7 +2690,11 @@ DESCRIPTION:thesis:paper-call:YASHO:fy27-opm-20pct-plus-pft | YES if FY27 c
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ANUP-fy27-mabel-revenue-62cr-plus-pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call ANUP (a/assisted)
@@ -2000,7 +2704,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ANUP-opening-order-book-apr27-760cr-plus-pft@fein-sco
  reboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call ANUP (a/assisted)
@@ -2012,7 +2720,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-BHARTIARTL-prepaid-tariff-hike-by-jun27@fein-scoreboa
  rd
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call BHARTIARTL (d/human)
@@ -2026,7 +2738,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ENDURANCE-fy27-driveshaft-revenue-100cr-cred@fein-sco
  reboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call ENDURANCE (a/assisted)
@@ -2038,7 +2754,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GALAXYSURF-fy27-ebitda-per-mt-22800-plus-pft@fein-sco
  reboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call GALAXYSURF (a/assisted)
@@ -2048,7 +2768,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GALAXYSURF-fy27-volume-growth-5p5pct-plus-pft@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call GALAXYSURF (a/assisted)
@@ -2058,7 +2782,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GENUSPOWER-cold-valuation-beats-nifty-to-jun27@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call GENUSPOWER (b/structured)
@@ -2069,7 +2797,11 @@ DESCRIPTION:thesis:paper-call:GENUSPOWER:cold-valuation-beats-nifty-to-jun2
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GOLD-gold-close-4000-plus-2027-06-30@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call  (b/structured)
@@ -2080,7 +2812,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GOLD-gold-close-4000-plus-2027-06-30-v2@fein-scoreboa
  rd
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call  (b/structured)
@@ -2091,7 +2827,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GOLD-gold-touch-3200-or-less-by-2027-06-30@fein-score
  board
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call  (b/structured)
@@ -2102,7 +2842,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GOLD-gold-touch-3200-or-less-by-2027-06-30-v2@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call  (b/structured)
@@ -2114,7 +2858,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GREENLAM-fy27-chipboard-ebitda-breakeven-pft2@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call GREENLAM (a/assisted)
@@ -2125,7 +2873,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GREENLAM-fy27-laminate-revenue-growth-9p5pct-plus-pft
  2@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call GREENLAM (a/assisted)
@@ -2136,7 +2888,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GREENLAM-fy27-net-debt-down-95cr-plus-pft2@fein-score
  board
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call GREENLAM (a/assisted)
@@ -2148,7 +2904,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GREENLAM-fy27-plywood-ebitda-breakeven-pft2@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call GREENLAM (a/assisted)
@@ -2159,7 +2919,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HINDALCO-peak-cycle-cheap-vs-nifty-to-jun27@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call HINDALCO (b/structured)
@@ -2171,7 +2935,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INTELLECT-fy27-gross-margin-55p7pct-plus-pft2@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call INTELLECT (a/assisted)
@@ -2182,7 +2950,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-JASH-fy27-rodney-hunt-usd33mn-plus-pft@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call JASH (a/assisted)
@@ -2193,7 +2965,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-KRSNAA-fy27-cash-based-revenue-380cr-plus-pft@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call KRSNAA (a/assisted)
@@ -2204,7 +2980,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-KRSNAA-fy27-rajasthan-revenue-95cr-plus-pft@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call KRSNAA (a/assisted)
@@ -2214,7 +2994,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-KRSNAA-receivable-days-120-or-less-mar27-pft@fein-sco
  reboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call KRSNAA (a/assisted)
@@ -2225,7 +3009,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-KRSNAA-retail-ebitda-positive-q4fy27-pft@fein-scorebo
  ard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call KRSNAA (c/assisted)
@@ -2235,7 +3023,11 @@ DESCRIPTION:thesis:paper-call:KRSNAA:retail-ebitda-positive-q4fy27-pft | YE
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-LANDMARK-fy27-capex-76cr-plus-pft2@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call LANDMARK (a/assisted)
@@ -2247,7 +3039,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-LANDMARK-q4fy27-new-car-proforma-ebitda-1p2pct-plus-p
  ft2@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call LANDMARK (a/assisted)
@@ -2258,7 +3054,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-NEOGEN-fy27-battery-revenue-285cr-plus-pft@fein-score
  board
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call NEOGEN (a/assisted)
@@ -2269,7 +3069,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-NEOGEN-fy27-working-capital-180-days-or-less-pft@fein
  -scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call NEOGEN (a/assisted)
@@ -2280,7 +3084,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-ORCHPHARMA-fy27-ebitda-margin-11p7pct-plus-pft@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call ORCHPHARMA (a/assisted)
@@ -2292,7 +3100,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-PERSISTENT-q4fy27-organic-revenue-500mn-cred@fein-sco
  reboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call PERSISTENT (a/assisted)
@@ -2306,7 +3118,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-RATEGAIN-fy27-adjusted-ebitda-margin-22p2pct-plus-pft
  2@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call RATEGAIN (a/assisted)
@@ -2317,7 +3133,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-RATEGAIN-fy27-daas-growth-9p5pct-plus-pft2@fein-score
  board
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call RATEGAIN (a/assisted)
@@ -2327,7 +3147,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-RATEGAIN-fy27-organic-growth-11p4pct-plus-pft2@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call RATEGAIN (a/assisted)
@@ -2338,7 +3162,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-RISHABH-fy27-alucast-adj-ebitda-breakeven-pft@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call RISHABH (a/assisted)
@@ -2349,7 +3177,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-RISHABH-fy27-eei-adj-ebitda-133cr-plus-pft@fein-score
  board
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call RISHABH (a/assisted)
@@ -2360,7 +3192,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-RISHABH-fy27-eei-revenue-growth-19pct-plus-pft@fein-s
  coreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call RISHABH (a/assisted)
@@ -2370,7 +3206,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SFL-fy27-ebitda-ex-furlenco-428cr-plus-pft2@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SFL (a/assisted)
@@ -2383,7 +3223,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SFL-fy27-furlenco-ebitda-margin-39p7pct-plus-pft2@fei
  n-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SFL (a/assisted)
@@ -2394,7 +3238,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SFL-fy27-furlenco-revenue-475cr-plus-pft2@fein-scoreb
  oard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SFL (a/assisted)
@@ -2405,7 +3253,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SFL-fy27-net-debt-ex-furlenco-578cr-or-less-pft2@fein
  -scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SFL (a/assisted)
@@ -2417,7 +3269,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SFL-fy27-revenue-ex-furlenco-4085cr-plus-pft2@fein-sc
  oreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SFL (a/assisted)
@@ -2429,7 +3285,11 @@ DESCRIPTION:thesis:paper-call:SFL:fy27-revenue-ex-furlenco-4085cr-plus-pft2
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUPRAJIT-fy27-capex-190cr-plus-pft2@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SUPRAJIT (a/assisted)
@@ -2440,7 +3300,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUPRAJIT-fy27-gcm-ebitda-margin-9p7pct-plus-pft2@fein
  -scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SUPRAJIT (a/assisted)
@@ -2450,7 +3314,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUPRAJIT-fy27-gcm-revenue-growth-9p5pct-plus-pft2@fei
  n-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SUPRAJIT (a/assisted)
@@ -2460,7 +3328,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUPRAJIT-fy27-operational-ebitda-margin-11p7pct-plus-
  pft2@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SUPRAJIT (a/assisted)
@@ -2472,7 +3344,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SYNGENE-fy27-ebitda-margin-ex-fx-23p7pct-plus-pft@fei
  n-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call SYNGENE (a/assisted)
@@ -2483,7 +3359,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-TITAN-cooler-valuation-beats-nifty-to-jun27@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call TITAN (b/structured)
@@ -2495,7 +3375,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-ADBE-cold-valuation-beats-spy-to-jun27@fein-scoreb
  oard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call US-ADBE (b/structured)
@@ -2506,7 +3390,11 @@ DESCRIPTION:thesis:paper-call:US-ADBE:cold-valuation-beats-spy-to-jun27 | Y
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-CAT-dividend-raise-7pct-by-jun27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call US-CAT (c/structured)
@@ -2517,7 +3405,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-COST-hot-valuation-beats-spy-to-jun27@fein-scorebo
  ard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call US-COST (b/structured)
@@ -2528,7 +3420,11 @@ DESCRIPTION:thesis:paper-call:US-COST:hot-valuation-beats-spy-to-jun27 | YE
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-OPTU-chapter11-filing-by-jun27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call US-OPTU (c/structured)
@@ -2542,7 +3438,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-PLTR-hot-valuation-beats-spy-to-jun27@fein-scorebo
  ard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call US-PLTR (b/structured)
@@ -2553,7 +3453,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-SNOW-hot-valuation-beats-spy-to-jun27@fein-scorebo
  ard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call US-SNOW (b/structured)
@@ -2565,7 +3469,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-reverse-merger-effective-by-jun27@fein-sco
  reboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call UTKARSHBNK (c/assisted)
@@ -2576,7 +3484,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:reverse-merger-effective-by-jun27
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-VIYASH-fy27-net-profit-375cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call VIYASH (a/structured)
@@ -2586,7 +3498,11 @@ DESCRIPTION:thesis:paper-call:VIYASH:fy27-net-profit-375cr-plus | YES if co
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-VIYASH-fy27-revenue-4100cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call VIYASH (a/structured)
@@ -2596,7 +3512,11 @@ DESCRIPTION:thesis:paper-call:VIYASH:fy27-revenue-4100cr-plus | YES if cons
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-YASHO-fy27-capex-237cr-plus-pft@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call YASHO (a/assisted)
@@ -2607,7 +3527,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-YASHO-fy27-utilisation-69p7pct-plus-pft@fein-scoreboa
  rd
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Resolve paper call YASHO (a/assisted)
@@ -2616,7 +3540,11 @@ DESCRIPTION:thesis:paper-call:YASHO:fy27-utilisation-69p7pct-plus-pft | YES
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SONACOMS-jv2-closed-by-jun27-cred@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Resolve paper call SONACOMS (c/assisted)
@@ -2628,7 +3556,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-AOS-china-sale-closes-by-jun27-cred@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Resolve paper call US-AOS (c/assisted)
@@ -2640,7 +3572,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUTOAXLES-fy27-technical-fee-le-4p75pct@fein-scoreboa
  rd
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Resolve paper call AUTOAXLES (c/assisted)
@@ -2652,7 +3588,11 @@ DESCRIPTION:thesis:paper-call:AUTOAXLES:fy27-technical-fee-le-4p75pct | YES
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUTOAXLES-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Resolve paper call AUTOAXLES (b/structured)
@@ -2663,7 +3603,11 @@ DESCRIPTION:thesis:paper-call:AUTOAXLES:beats-nifty500-to-sep27 | YES if AU
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HARSHA-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Resolve paper call HARSHA (b/structured)
@@ -2674,7 +3618,11 @@ DESCRIPTION:thesis:paper-call:HARSHA:beats-nifty500-to-sep27 | YES if HARSH
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Resolve paper call INDRAMEDCO (b/structured)
@@ -2684,7 +3632,11 @@ DESCRIPTION:thesis:paper-call:INDRAMEDCO:beats-nifty500-to-sep27 | YES if I
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHK-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Resolve paper call SHK (b/structured)
@@ -2695,7 +3647,11 @@ DESCRIPTION:thesis:paper-call:SHK:beats-nifty500-to-sep27 | YES if SHK's pr
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUNFLAG-bajna-ec-granted-by-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Resolve paper call SUNFLAG (c/assisted)
@@ -2707,7 +3663,11 @@ DESCRIPTION:thesis:paper-call:SUNFLAG:bajna-ec-granted-by-sep27 | YES if a
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUNFLAG-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Resolve paper call SUNFLAG (b/structured)
@@ -2718,7 +3678,11 @@ DESCRIPTION:thesis:paper-call:SUNFLAG:beats-nifty500-to-sep27 | YES if (SUN
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUNFLAG-lmel-stake-reduced-by-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Resolve paper call SUNFLAG (c/assisted)
@@ -2732,7 +3696,11 @@ DESCRIPTION:thesis:paper-call:SUNFLAG:lmel-stake-reduced-by-sep27 | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KEX-beats-spy-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Resolve paper call US-KEX (b/structured)
@@ -2743,7 +3711,11 @@ DESCRIPTION:thesis:paper-call:US-KEX:beats-spy-to-sep27 | YES if (KEX close
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Resolve paper call UTKARSHBNK (b/structured)
@@ -2753,7 +3725,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:beats-nifty500-to-sep27 | YES if U
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-CHENNPETRO-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Resolve paper call CHENNPETRO (b/structured)
@@ -2764,7 +3740,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-CHENNPETRO-cbrpl-final-approval-by-sep27@fein-scorebo
  ard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Resolve paper call CHENNPETRO (c/assisted)
@@ -2775,7 +3755,11 @@ DESCRIPTION:thesis:paper-call:CHENNPETRO:cbrpl-final-approval-by-sep27 | YE
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDIACEM-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Resolve paper call INDIACEM (b/structured)
@@ -2785,7 +3769,11 @@ DESCRIPTION:thesis:paper-call:INDIACEM:beats-nifty500-to-sep27 | YES if IND
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDIACEM-merger-scheme-by-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Resolve paper call INDIACEM (c/assisted)
@@ -2836,7 +3824,11 @@ DESCRIPTION:thesis:paper-call:SYMPHONY:beats-nifty500-to-sep27 | YES if SYM
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Resolve paper call UTTAMSUGAR (b/structured)
@@ -2846,7 +3838,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:beats-nifty500-to-sep27 | YES if (
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-VIYASH-beats-nifty500-to-sep27@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Resolve paper call VIYASH (b/structured)
@@ -2857,7 +3853,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-handover-or-nonrenewal-by-nov27@fein-score
  board
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Resolve paper call INDRAMEDCO (c/assisted)
@@ -2868,7 +3868,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-lease-renewal-disclosed-by-nov27@fein-scor
  eboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Resolve paper call INDRAMEDCO (c/assisted)
@@ -2880,7 +3884,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-equity-raise-approved-by-nov27@fein-scoreb
  oard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Resolve paper call UTKARSHBNK (c/assisted)
@@ -2891,7 +3899,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:equity-raise-approved-by-nov27 | Y
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GOLD-gold-close-4500-plus-2027-12-31@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Resolve paper call  (b/structured)
@@ -2901,7 +3913,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GOLD-gold-close-4500-plus-2027-12-31-v2@fein-scoreboa
  rd
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Resolve paper call  (b/structured)
@@ -2912,7 +3928,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GOLD-gold-touch-3070-or-less-by-2027-12-31@fein-score
  board
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Resolve paper call  (b/structured)
@@ -2923,7 +3943,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-CHENNPETRO-fy28-net-profit-3000cr-plus@fein-scoreboar
  d
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20280615
 DTEND;VALUE=DATE:20280616
 SUMMARY:Resolve paper call CHENNPETRO (a/structured)
@@ -2933,7 +3957,11 @@ DESCRIPTION:thesis:paper-call:CHENNPETRO:fy28-net-profit-3000cr-plus | YES
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDIACEM-fy28-net-profit-456cr-plus@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20280615
 DTEND;VALUE=DATE:20280616
 SUMMARY:Resolve paper call INDIACEM (a/structured)
@@ -2964,7 +3992,11 @@ DESCRIPTION:thesis:paper-call:SYMPHONY:fy28-net-profit-186cr-plus | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-GOLD-gold-new-record-by-2028-12-31@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
 SUMMARY:Resolve paper call  (b/structured)
@@ -2973,7 +4005,11 @@ DESCRIPTION:thesis:paper-call:GOLD:gold-new-record-by-2028-12-31 | (no writ
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUNFLAG-card-2026-11-23-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311120
 DTEND;VALUE=DATE:20311121
 SUMMARY:Resolve paper call SUNFLAG (d/human)
@@ -2985,7 +4021,11 @@ DESCRIPTION:thesis:paper-call:SUNFLAG:card-2026-11-23-5y-blowup | YES if be
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUNFLAG-card-2026-11-23-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311120
 DTEND;VALUE=DATE:20311121
 SUMMARY:Resolve paper call SUNFLAG (d/human)
@@ -2996,7 +4036,11 @@ DESCRIPTION:thesis:paper-call:SUNFLAG:card-2026-11-23-5y-ge3x | YES if the
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SUNFLAG-card-2026-11-23-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311120
 DTEND;VALUE=DATE:20311121
 SUMMARY:Resolve paper call SUNFLAG (d/human)
@@ -3007,7 +4051,11 @@ DESCRIPTION:thesis:paper-call:SUNFLAG:card-2026-11-23-5y-le0p5x | YES if th
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KEX-card-2026-11-23-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311120
 DTEND;VALUE=DATE:20311121
 SUMMARY:Resolve paper call US-KEX (d/human)
@@ -3019,7 +4067,11 @@ DESCRIPTION:thesis:paper-call:US-KEX:card-2026-11-23-5y-blowup | YES if bet
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KEX-card-2026-11-23-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311120
 DTEND;VALUE=DATE:20311121
 SUMMARY:Resolve paper call US-KEX (d/human)
@@ -3030,7 +4082,11 @@ DESCRIPTION:thesis:paper-call:US-KEX:card-2026-11-23-5y-ge3x | YES if the t
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-US-KEX-card-2026-11-23-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311120
 DTEND;VALUE=DATE:20311121
 SUMMARY:Resolve paper call US-KEX (d/human)
@@ -3041,7 +4097,11 @@ DESCRIPTION:thesis:paper-call:US-KEX:card-2026-11-23-5y-le0p5x | YES if the
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUTOAXLES-card-2026-11-23-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call AUTOAXLES (d/human)
@@ -3053,7 +4113,11 @@ DESCRIPTION:thesis:paper-call:AUTOAXLES:card-2026-11-23-5y-blowup | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUTOAXLES-card-2026-11-23-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call AUTOAXLES (d/human)
@@ -3064,7 +4128,11 @@ DESCRIPTION:thesis:paper-call:AUTOAXLES:card-2026-11-23-5y-ge3x | YES if th
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-AUTOAXLES-card-2026-11-23-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call AUTOAXLES (d/human)
@@ -3075,7 +4143,11 @@ DESCRIPTION:thesis:paper-call:AUTOAXLES:card-2026-11-23-5y-le0p5x | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HARSHA-card-2026-11-25-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call HARSHA (d/human)
@@ -3087,7 +4159,11 @@ DESCRIPTION:thesis:paper-call:HARSHA:card-2026-11-25-5y-blowup | YES if bet
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HARSHA-card-2026-11-25-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call HARSHA (d/human)
@@ -3098,7 +4174,11 @@ DESCRIPTION:thesis:paper-call:HARSHA:card-2026-11-25-5y-ge3x | YES if the t
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-HARSHA-card-2026-11-25-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call HARSHA (d/human)
@@ -3109,7 +4189,11 @@ DESCRIPTION:thesis:paper-call:HARSHA:card-2026-11-25-5y-le0p5x | YES if the
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-card-2026-11-24-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call INDRAMEDCO (d/human)
@@ -3121,7 +4205,11 @@ DESCRIPTION:thesis:paper-call:INDRAMEDCO:card-2026-11-24-5y-blowup | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-card-2026-11-24-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call INDRAMEDCO (d/human)
@@ -3132,7 +4220,11 @@ DESCRIPTION:thesis:paper-call:INDRAMEDCO:card-2026-11-24-5y-ge3x | YES if t
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDRAMEDCO-card-2026-11-24-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call INDRAMEDCO (d/human)
@@ -3143,7 +4235,11 @@ DESCRIPTION:thesis:paper-call:INDRAMEDCO:card-2026-11-24-5y-le0p5x | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHK-card-2026-11-25-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call SHK (d/human)
@@ -3155,7 +4251,11 @@ DESCRIPTION:thesis:paper-call:SHK:card-2026-11-25-5y-blowup | YES if betwee
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHK-card-2026-11-25-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call SHK (d/human)
@@ -3166,7 +4266,11 @@ DESCRIPTION:thesis:paper-call:SHK:card-2026-11-25-5y-ge3x | YES if the tota
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-SHK-card-2026-11-25-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call SHK (d/human)
@@ -3177,7 +4281,11 @@ DESCRIPTION:thesis:paper-call:SHK:card-2026-11-25-5y-le0p5x | YES if the to
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-card-2026-11-24-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call UTKARSHBNK (d/human)
@@ -3189,7 +4297,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:card-2026-11-24-5y-blowup | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-card-2026-11-24-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call UTKARSHBNK (d/human)
@@ -3200,7 +4312,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:card-2026-11-24-5y-ge3x | YES if t
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTKARSHBNK-card-2026-11-24-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call UTKARSHBNK (d/human)
@@ -3211,7 +4327,11 @@ DESCRIPTION:thesis:paper-call:UTKARSHBNK:card-2026-11-24-5y-le0p5x | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-card-2026-11-25-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call UTTAMSUGAR (d/human)
@@ -3223,7 +4343,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:card-2026-11-25-5y-blowup | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-card-2026-11-25-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call UTTAMSUGAR (d/human)
@@ -3234,7 +4358,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:card-2026-11-25-5y-ge3x | YES if t
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-UTTAMSUGAR-card-2026-11-25-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311123
 DTEND;VALUE=DATE:20311124
 SUMMARY:Resolve paper call UTTAMSUGAR (d/human)
@@ -3245,7 +4373,11 @@ DESCRIPTION:thesis:paper-call:UTTAMSUGAR:card-2026-11-25-5y-le0p5x | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-VIYASH-card-2026-11-26-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311125
 DTEND;VALUE=DATE:20311126
 SUMMARY:Resolve paper call VIYASH (d/human)
@@ -3257,7 +4389,11 @@ DESCRIPTION:thesis:paper-call:VIYASH:card-2026-11-26-5y-blowup | YES if bet
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-VIYASH-card-2026-11-26-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311125
 DTEND;VALUE=DATE:20311126
 SUMMARY:Resolve paper call VIYASH (d/human)
@@ -3268,7 +4404,11 @@ DESCRIPTION:thesis:paper-call:VIYASH:card-2026-11-26-5y-ge3x | YES if the t
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-VIYASH-card-2026-11-26-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311125
 DTEND;VALUE=DATE:20311126
 SUMMARY:Resolve paper call VIYASH (d/human)
@@ -3279,7 +4419,11 @@ DESCRIPTION:thesis:paper-call:VIYASH:card-2026-11-26-5y-le0p5x | YES if the
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDIACEM-card-2026-11-29-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311127
 DTEND;VALUE=DATE:20311128
 SUMMARY:Resolve paper call INDIACEM (d/human)
@@ -3291,7 +4435,11 @@ DESCRIPTION:thesis:paper-call:INDIACEM:card-2026-11-29-5y-blowup | YES if b
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDIACEM-card-2026-11-29-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311127
 DTEND;VALUE=DATE:20311128
 SUMMARY:Resolve paper call INDIACEM (d/human)
@@ -3302,7 +4450,11 @@ DESCRIPTION:thesis:paper-call:INDIACEM:card-2026-11-29-5y-ge3x | YES if the
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-INDIACEM-card-2026-11-29-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311127
 DTEND;VALUE=DATE:20311128
 SUMMARY:Resolve paper call INDIACEM (d/human)
@@ -3313,7 +4465,11 @@ DESCRIPTION:thesis:paper-call:INDIACEM:card-2026-11-29-5y-le0p5x | YES if t
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-CHENNPETRO-card-2026-12-03-5y-blowup@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311202
 DTEND;VALUE=DATE:20311203
 SUMMARY:Resolve paper call CHENNPETRO (d/human)
@@ -3325,7 +4481,11 @@ DESCRIPTION:thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-blowup | YES if
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-CHENNPETRO-card-2026-12-03-5y-ge3x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311202
 DTEND;VALUE=DATE:20311203
 SUMMARY:Resolve paper call CHENNPETRO (d/human)
@@ -3336,7 +4496,11 @@ DESCRIPTION:thesis:paper-call:CHENNPETRO:card-2026-12-03-5y-ge3x | YES if t
 END:VEVENT
 BEGIN:VEVENT
 UID:thesis-paper-call-CHENNPETRO-card-2026-12-03-5y-le0p5x@fein-scoreboard
+<<<<<<< Updated upstream
 DTSTAMP:20261206T173829Z
+=======
+DTSTAMP:20261207T151753Z
+>>>>>>> Stashed changes
 DTSTART;VALUE=DATE:20311202
 DTEND;VALUE=DATE:20311203
 SUMMARY:Resolve paper call CHENNPETRO (d/human)
