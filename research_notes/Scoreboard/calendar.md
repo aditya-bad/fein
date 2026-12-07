@@ -1,4 +1,8 @@
+<<<<<<< Updated upstream
 # Paper-call calendar (generated 2026-12-06 by tools/scoreboard/calls.py)
+=======
+# Paper-call calendar (generated 2026-12-07 by tools/scoreboard/calls.py)
+>>>>>>> Stashed changes
 
 Every open call's resolve-by date. `check from` = first day the nightly resolver looks for data (results/filings can arrive before the resolve-by date; events can happen any time in their window). Not recommendations.
 
