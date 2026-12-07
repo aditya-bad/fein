@@ -1,0 +1,27 @@
+I have read the Q3 FY25 transcript ([ENDURANCE_TR_2025-02-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/docs/ENDURANCE_TR_2025-02-18.txt)) to establish the exact format and extraction schema, and dispatched parallel research subagents to exhaustively extract every forward-looking measurable promise, reaffirmed guidance, analyst-prompted figure, and base-period comparison from each of the remaining 7 transcripts. I will consolidate, verify, and write `promises.jsonl` and `summary.md` once all extractions complete.
+Received the exhaustive extraction for Q4 FY26 (`docs/ENDURANCE_TR_2026-05-22.txt`, 49 items). Waiting for the remaining 6 transcript extractions to complete.
+Received the extraction for Q1 FY26 (`docs/ENDURANCE_TR_2025-08-22.txt`, 37 items). Waiting for the remaining 5 transcript extractions to finish.
+Received the extraction for Q3 FY26 (`docs/ENDURANCE_TR_2026-02-19.txt`, 50 items). Waiting for the remaining 4 transcript extractions to complete.
+Received the extraction for Q4 FY25 (`docs/ENDURANCE_TR_2025-05-23.txt`, 47 items). Waiting for the remaining 3 transcript extractions (`Nov 2025`, `Aug 2026`, `Nov 2026`) to finish.
+Received the extractions for Q2 FY26 (`docs/ENDURANCE_TR_2025-11-20.txt`, 50 items) and Q2 FY27 (`docs/ENDURANCE_TR_2026-11-12.txt`, 49 items). Waiting for the final transcript extraction (`docs/ENDURANCE_TR_2026-08-21.txt`) to complete.
+Extracted all **366 forward-looking, measurable management promises** (including reaffirmed/revised prior guidance, analyst-prompted targets adopted by management, and measurable-base comparisons) across all 8 Endurance Technologies Limited earnings call transcripts (Q3 FY25 through Q2 FY27).
+
+### Outputs Written
+- **[promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/promises.jsonl)** — 366 JSON objects (one per line, chronologically ordered), each containing: `call_date`, `speaker`, `quote` (verbatim), `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source` (`management` | `analyst`), and `publicly_reported` (`yes` | `no`).
+- **[summary.md](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/summary.md)** — Per-call counts and the 3 most important promises with verbatim quotes and page/line citations, a cross-call tracking table of revised/slipped promises, and a complete table of all 12 analyst-sourced items.
+
+### Quick Breakdown
+
+| Call Date | Quarter | Source File | Promises | Management / Analyst | Publicly Reported (`yes` / `no`) |
+|---|---|---|---:|---:|---:|
+| 2025-02-13 | Q3 FY25 | [ENDURANCE_TR_2025-02-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/docs/ENDURANCE_TR_2025-02-18.txt) | 29 | 28 / 1 | 14 / 15 |
+| 2025-05-16 | Q4 FY25 | [ENDURANCE_TR_2025-05-23.txt](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/docs/ENDURANCE_TR_2025-05-23.txt) | 47 | 47 / 0 | 22 / 25 |
+| 2025-08-14 | Q1 FY26 | [ENDURANCE_TR_2025-08-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/docs/ENDURANCE_TR_2025-08-22.txt) | 35 | 34 / 1 | 14 / 21 |
+| 2025-11-13 | Q2 FY26 | [ENDURANCE_TR_2025-11-20.txt](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/docs/ENDURANCE_TR_2025-11-20.txt) | 49 | 46 / 3 | 22 / 27 |
+| 2026-02-13 | Q3 FY26 | [ENDURANCE_TR_2026-02-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/docs/ENDURANCE_TR_2026-02-19.txt) | 48 | 46 / 2 | 19 / 29 |
+| 2026-05-15 | Q4 FY26 | [ENDURANCE_TR_2026-05-22.txt](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/docs/ENDURANCE_TR_2026-05-22.txt) | 49 | 49 / 0 | 14 / 35 |
+| 2026-08-14 | Q1 FY27 | [ENDURANCE_TR_2026-08-21.txt](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/docs/ENDURANCE_TR_2026-08-21.txt) | 60 | 58 / 2 | 21 / 39 |
+| 2026-11-04 | Q2 FY27 | [ENDURANCE_TR_2026-11-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j69850f4036/docs/ENDURANCE_TR_2026-11-12.txt) | 49 | 46 / 3 | 23 / 26 |
+| **Total** | **8 Calls** | | **366** | **354 / 12** | **149 / 217** |
+
+--stderr--
