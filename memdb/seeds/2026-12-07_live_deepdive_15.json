@@ -1,0 +1,723 @@
+[
+ {
+  "type": "analysis",
+  "id": "analysis:bbox-live-deepdive-2026-12",
+  "title": "Live deep dive #15: Black Box Ltd (BBOX) - random Information Technology draw, card size 0 (EV 1.09x anchored vs 1.76x)",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "deep-dive",
+   "live",
+   "method-test",
+   "india",
+   "sector-it",
+   "stage-4",
+   "stage-6",
+   "stage-7"
+  ],
+  "date": "2026-12-07",
+  "body": "Selection: seed 20261230 -> Information Technology (36 eligible), walk #1 BBOX, 0 skips (prereg e9e61b0; frame = NSE bhavcopy 07-Dec-2026). agy read first (L61 kept): blind second opinion (v2) and blind promise ledger landed before the write-up; second opinion opened only after scenarios, P(3x), card and calls were committed. Price Rs 1,046.65 (+15% on 07-Dec, no filing), mcap 18,588 cr, 76.5x TTM EPS 13.69, 63x normalised FY27E 16.6 (at ~10% tax), ~85x TTM core at 19% tax; own FY-end P/E median FY21-FY26 35.2x; consensus unavailable (Yahoo error). Business: Essar-controlled (69.95%) holding of the US Black Box Corporation (bought Jan-2019); IT-infrastructure integrator (network, data-centre fit-out, workplace, managed services); USA 61% of FY26 revenue; data centre 17% -> ~30% guided FY27; backlog US$1,044m (+88%). FY26 revenue 6,321.85, PAT 217.52 after exceptional severance 62.85, tax 9.0% on US NOLs (DTA reversal 72.47; pool left 104.01; CFO guides 18-20% after ~2 yrs). Findings: (1) original revenue guidance missed 0/4 (FY24-FY26), credibility 0.43 strict (n=14), US$2bn moved FY29->FY30; (2) recurring 'exceptional' severance every year; (3) CFO/PAT 0.35x FY22-FY26 despite a non-recourse US/UK receivables securitisation (up to US$105m, expires Sep-2028, outstanding not disclosed; charges ~78 cr in finance costs); (4) KMP pay 16.39 cr paid by subsidiaries; RBI FEMA compounding Rs 1.26 cr. Worksheet v1.4.1: base IRR 7.8%, P(>=3x) 5%, P(<=0.5x) 36%, EV 0.99x; card v1.5 size 0 (EV 1.09x anchored vs 1.76x). 6 dated paper calls + 3 card calls. No verdict (L9/L21).",
+  "data": {
+   "card_size": 0,
+   "ev_anchored": 1.09,
+   "ev_raw": 0.99,
+   "hurdle": 1.76,
+   "p_ge3x_model": 0.0517,
+   "p_le0p5x_model": 0.3631,
+   "p_blowup_model": 0.05,
+   "p_ge3x_claude_prewritten": 0.05,
+   "credibility_strict": 0.43,
+   "credibility_n": 14,
+   "price": 1046.65,
+   "price_date": "2026-12-07",
+   "mcap_cr": 18588,
+   "base_irr": 0.078
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md",
+   "research_notes/Deep dives/BBOX_selection/prereg_selection.md",
+   "tools/valuation/live/BBOX_worksheet.md",
+   "tools/decision/live/BBOX_card.md"
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "company",
+  "id": "company:BBOX",
+  "title": "Black Box Ltd (NSE BBOX, BSE 500463; ex-AGC Networks) - global IT-infrastructure integrator, owner of the US Black Box Corporation",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "india",
+   "sector-it",
+   "live"
+  ],
+  "date": "2026-12-07",
+  "body": "Promoter Essar Telecom Ltd 69.95% (Sep-2026), 0% pledged; Ruia family (Anshuman Ruia ED, office of profit in the US subsidiary). WTD & CEO Sanjeev Verma; ED & Global CFO Deepak Bansal. AGC Networks bought Black Box Corporation (US) in Jan-2019 and renamed itself. FY26 revenue 6,321.85 cr (USA 61%, India 7%), company EBITDA ~9%, PAT 217.52, tax 9% on US NOLs; 77 subsidiaries in 35+ countries; ~4,000 India delivery staff. 2S (Brazil) acquired May-2026 for Rs 427 cr. Warrants Rs 386 cr at Rs 417 (2024-26); EGM Jun-2026 approved up to Rs 2,500 cr raise. Auditor MSKA & Associates LLP (no reliance on other auditors). CRISIL BBB+/Positive. US/UK receivables securitisation up to US$105m (to Sep-2028). Live dive #15: analysis:bbox-live-deepdive-2026-12.",
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "analysed_in"
+   }
+  ],
+  "confidence": "verified"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:BBOX:variant-view-2026-12",
+  "title": "BBOX variant view (Dec-2026): the data-centre story is in the price; tax, severance and receivables flatter the earnings",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "variant-view",
+   "live",
+   "india",
+   "sector-it"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "body": "No claimable mispricing. At 76.5x TTM / 63x normalised FY27E (at a borrowed ~10% tax) an 18%->8% growth, 6% NOPAT-margin, 15%-ROIIC integrator is worth ~13x year-5 EPS at a 12.5% CoE (base DCF Rs 260 vs price 1,047); the 5-year multiple needs the exit P/E to stay >= 30x vs DCF-consistent ~13x. Revenue guidance record 0/4. Watch: FY27 CFO vs PAT and the securitised amount, tax rate path (NOL pool 104 cr), severance, hyperscaler order timing, use of the Rs 2,500 cr raise.",
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "insight",
+  "id": "insight:nol-tax-and-undisclosed-securitisation",
+  "title": "When an Indian holding of a turned-around foreign business shows a ~10% tax rate, take core EPS at the normal rate and check whether CFO depends on sold receivables",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "process",
+   "earnings-quality",
+   "india",
+   "tax",
+   "stage-4"
+  ],
+  "date": "2026-12-07",
+  "body": "BBOX's FY25-FY26 tax rate (3.3%, 9.0%; Q2 FY27 0.7%) comes from reversing write-downs of US deferred-tax assets (72.47 cr FY26; pool left 104.01) - management says ~10% for ~2 more years, then 18-20%. At 19% the TTM P/E is 85x, not 76.5x. Same company: a non-recourse US/UK receivables securitisation (up to US$105m) props up CFO, yet CFO/PAT was 0.35x over FY22-FY26; the outstanding sold amount is not disclosed, only the charges inside finance costs ('other borrowing costs' 77.78 cr). With PGIL's factoring (dd14) this is the second dive in a row where reported CFO depends on an undisclosed receivables sale. Reading habit inside L44/S2-Q: (1) read the tax reconciliation for 'reversal of write-down of DTA' and the unrecognised pool; (2) read finance costs for 'other borrowing costs' and the securitisation/factoring note; (3) compare CFO across 5 years, not one. Two companies; not a lesson yet.",
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "derived_from"
+   },
+   {
+    "to": "insight:read-component-auditor-names",
+    "rel": "related"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:BBOX:q3fy27-net-profit-75cr-plus",
+  "title": "Paper call: Black Box (BBOX) Q3 FY27 consolidated net profit >= Rs 75 cr",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #15, company drawn at random (seed 20261230) from Information Technology names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.4 (naive base rate 0.5) that: BBOX Q3 FY27 (Oct-Dec 2026) consolidated net profit, first reported, is >= Rs 75 cr. Our reasoning: Last five quarters 56 / 50 / 65 / 56 / 73 (screener consolidated); H2 seasonally stronger and the backlog is at a record, but exceptional severance (H1 31.41) and higher finance costs (2S loans) continue; Q2 FY27 tax was only 0.7%. Slightly below a coin flip. Naive base: coin flip around the recent run-rate (Q2 FY27 72.68). Resolution: YES if consolidated net profit (profit for the period, after exceptional items) for the quarter ended 31-Dec-2026, first reported, is >= Rs 75 cr. Resolve by 2027-03-15; score with Brier vs the base rate.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-it",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "data": {
+   "probability": 0.4,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #15, Information Technology frame; agy read first, L61 kept)",
+   "made_on": "2026-12-07",
+   "resolve_by": "2027-03-15",
+   "resolution_rule": "YES if consolidated net profit (profit for the period, after exceptional items) for the quarter ended 31-Dec-2026, first reported, is >= Rs 75 cr.",
+   "resolution_source": "BSE/NSE results (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip around the recent run-rate (Q2 FY27 72.68).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 1046.65,
+   "entry_price_note": "latest available close 07-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:BBOX:fy27-net-profit-300cr-plus",
+  "title": "Paper call: Black Box (BBOX) FY27 consolidated net profit >= Rs 300 cr (low end of PAT guidance)",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #15, company drawn at random (seed 20261230) from Information Technology names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.3 (naive base rate 0.5) that: BBOX FY27 consolidated net profit is >= Rs 300 cr (low end of the +38-50% PAT guidance, promise PB-21). Our reasoning: H1 FY27 128.60, so H2 needs >= 171.4 (+50% vs H2 FY26 114.44). Original revenue guidance missed 0/4 FY24-FY26; the profit line was protected in FY24-FY25 by cost cuts but FY26 PAT guidance (+29-39%) became +6%. Tax help (~10%) continues. Naive base: coin flip on whether management meets its own low-end guidance. Resolution: YES if FY27 (year to 31-Mar-2027) consolidated net profit (profit for the year incl. NCI, after exceptional items) is >= Rs 300 cr. Resolve by 2027-06-30; score with Brier vs the base rate.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-it",
+   "method-test",
+   "cat-profit"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "data": {
+   "probability": 0.3,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #15, Information Technology frame; agy read first, L61 kept)",
+   "made_on": "2026-12-07",
+   "resolve_by": "2027-06-30",
+   "resolution_rule": "YES if FY27 (year to 31-Mar-2027) consolidated net profit (profit for the year incl. NCI, after exceptional items) is >= Rs 300 cr.",
+   "resolution_source": "BSE/NSE results (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip on whether management meets its own low-end guidance.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 1046.65,
+   "entry_price_note": "latest available close 07-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:BBOX:fy27-revenue-7776cr-plus",
+  "title": "Paper call: Black Box (BBOX) FY27 consolidated revenue >= Rs 7,776 cr (low end of +23-27% guidance)",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #15, company drawn at random (seed 20261230) from Information Technology names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.45 (naive base rate 0.5) that: BBOX FY27 consolidated revenue from operations is >= Rs 7,776 cr (+23% on FY26 6,321.85; promise PB-20). Our reasoning: H1 FY27 3,654.80; H2 needs >= 4,121 (~2,061/quarter vs 1,936 in Q2). 2S Brazil (from May-2026) and a weaker rupee (~95.5/US$) help; this management misses original revenue guidance (0/4) but meets late-year revisions (3/3). Naive base: coin flip on whether management meets its own low-end guidance. Resolution: YES if FY27 consolidated revenue from operations is >= Rs 7,776 cr (results / screener sales). Resolve by 2027-06-30; score with Brier vs the base rate.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-it",
+   "method-test",
+   "cat-growth"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "data": {
+   "probability": 0.45,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #15, Information Technology frame; agy read first, L61 kept)",
+   "made_on": "2026-12-07",
+   "resolve_by": "2027-06-30",
+   "resolution_rule": "YES if FY27 consolidated revenue from operations is >= Rs 7,776 cr (results / screener sales).",
+   "resolution_source": "BSE/NSE results (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip on whether management meets its own low-end guidance.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 1046.65,
+   "entry_price_note": "latest available close 07-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:BBOX:q4fy27-opm-10pct-plus",
+  "title": "Paper call: Black Box (BBOX) Q4 FY27 consolidated operating margin >= 10.0% (screener basis)",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #15, company drawn at random (seed 20261230) from Information Technology names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.4 (naive base rate 0.5) that: BBOX Q4 FY27 (Jan-Mar 2027) consolidated OPM on screener's basis is >= 10.0% (promise PB-23: 10% EBITDA margin in Q4 FY27). Our reasoning: Screener OPM Q4 FY26 9.7%, Q1 FY27 8.7%, Q2 FY27 9.0%; Q4 is the seasonal high. The same 'exit margin upward of 10% for sure' was promised for FY26 (TR Jun-2025 p.13) and missed. Data-centre mix may lift or dilute margin. Naive base: coin flip on a management margin target. Resolution: YES if screener consolidated OPM % for the quarter ended 31-Mar-2027 (operating profit / sales, rounded to 1 decimal) is >= 10.0. Resolve by 2027-06-30; score with Brier vs the base rate.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-it",
+   "method-test",
+   "cat-margin"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "data": {
+   "probability": 0.4,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #15, Information Technology frame; agy read first, L61 kept)",
+   "made_on": "2026-12-07",
+   "resolve_by": "2027-06-30",
+   "resolution_rule": "YES if screener consolidated OPM % for the quarter ended 31-Mar-2027 (operating profit / sales, rounded to 1 decimal) is >= 10.0.",
+   "resolution_source": "BSE/NSE results (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip on a management margin target.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 1046.65,
+   "entry_price_note": "latest available close 07-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:BBOX:beats-nifty500-to-sep27",
+  "title": "Paper call: Black Box (BBOX) price beats the Nifty 500 from 07-Dec-2026 to 30-Sep-2027",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #15, company drawn at random (seed 20261230) from Information Technology names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.4 (naive base rate 0.5) that: BBOX's price return from the 07-Dec-2026 close (1,046.65) to the last close on or before 30-Sep-2027 beats the Nifty 500 (24,236.90). Our reasoning: 76.5x TTM / 63x normalised FY27E after a 2.3x run in 2026 and +15% on the entry day with no filing; FY27 results and guidance delivery will drive it; tax normalisation and a possible equity raise weigh. Slightly below a coin flip. Naive base: coin flip (relative return over ~10 months). Resolution: YES if BBOX close(last trading day <= 2027-09-30)/1046.65 > Nifty 500 close(same day)/24236.90 (price only). Resolve by 2027-10-15; score with Brier vs the base rate.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-it",
+   "method-test",
+   "cat-price"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "data": {
+   "probability": 0.4,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #15, Information Technology frame; agy read first, L61 kept)",
+   "made_on": "2026-12-07",
+   "resolve_by": "2027-10-15",
+   "resolution_rule": "YES if BBOX close(last trading day <= 2027-09-30)/1046.65 > Nifty 500 close(same day)/24236.90 (price only).",
+   "resolution_source": "Yahoo BBOX.NS and ^CRSLDX closes (NSE)",
+   "base_rate_reasoning": "coin flip (relative return over ~10 months).",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 1046.65,
+   "entry_price_note": "latest available close 07-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:BBOX:fy27-cfo-250cr-plus",
+  "title": "Paper call: Black Box (BBOX) FY27 consolidated cash from operations >= Rs 250 cr",
+  "body": "Deep-dive-generated forward test (NOT a recommendation; not buy/sell). Live deep dive #15, company drawn at random (seed 20261230) from Information Technology names in the Rs 1,000-20,000 cr band (method test, L9/L21). Probability 0.45 (naive base rate 0.5) that: BBOX FY27 consolidated net cash from operating activities is >= Rs 250 cr. Our reasoning: H1 FY27 115.27 (helped by payables/contract liabilities while contract assets +282); FY26 83.95, FY25 -87.61; working capital has swung by Rs 300-600 cr a year; the securitisation line (to Sep-2028) can lift it. Near a coin flip. Naive base: coin flip; FY22-FY26 CFO exceeded 250 in none of 5 years, but revenue is ~25% larger. Resolution: YES if FY27 consolidated net cash from operating activities (results cash-flow statement or AR) is >= Rs 250 cr. Resolve by 2027-08-31; score with Brier vs the base rate.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "paper-call",
+   "deepdive-generated",
+   "live",
+   "india",
+   "sector-it",
+   "method-test",
+   "cat-cash"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "data": {
+   "probability": 0.45,
+   "base_rate_probability": 0.5,
+   "method": "deep-dive protocol v1.5 (live #15, Information Technology frame; agy read first, L61 kept)",
+   "made_on": "2026-12-07",
+   "resolve_by": "2027-08-31",
+   "resolution_rule": "YES if FY27 consolidated net cash from operating activities (results cash-flow statement or AR) is >= Rs 250 cr.",
+   "resolution_source": "BSE/NSE results (consolidated) / screener consolidated",
+   "base_rate_reasoning": "coin flip; FY22-FY26 CFO exceeded 250 in none of 5 years, but revenue is ~25% larger.",
+   "live": true,
+   "practice": false,
+   "outcome": null,
+   "brier": null,
+   "entry_price": 1046.65,
+   "entry_price_note": "latest available close 07-Dec-2026 (NSE bhavcopy + Yahoo + screener)"
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md"
+  ],
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:BBOX:card-2026-12-07-5y-ge3x",
+  "title": "Paper call: Black Box Ltd (Essar group, promoter Essar Telecom Ltd 69.95%; ex-AGC Networks, owner since Jan-2019 of the US Black Box Corporation; global network/data-centre infrastructure integrator, ~66% of revenue from North America) 5-year outcome ≥3.0x from 2026-12-07 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.05 (base rate 0.213, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-07 (entry INR 1,047) to the last close on or before 2031-12-07 is ≥ 3.0. Model: worksheet scenarios bear 35%→0.31x, base 45%→1.13x, bull 15%→2.36x with σ=0.45; reverse DCF base-case IRR 7.8%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.09x anchored (raw 0.99x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "data": {
+   "probability": 0.0517,
+   "base_rate_probability": 0.2129,
+   "anchored_probability": null,
+   "anchor_weight": null,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-07",
+   "resolve_by": "2031-12-07",
+   "entry_date": "2026-12-07",
+   "entry_price": 1046.65,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-07 (entry INR 1,047) to the last close on or before 2031-12-07 is ≥ 3.0.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md",
+   "NSE BBOX annual report FY2025-26 (AR_30571, filed 24-Aug-2026) and FY2024-25 (AR_27658, filed 25-Aug-2025)",
+   "NSE/BSE 500463 Q2 FY27 results with balance sheet and cash flow, press release and investor presentation (13-Nov-2026); FY26 results/press release (26-May-2026); Capital Market Day deck (01-Jun-2026); earnings-call transcripts Aug-2022..Nov-2026 (18 files)",
+   "https://www.screener.in/company/BBOX/consolidated/ (07-Dec-2026)",
+   "NSE bhavcopy 07-Dec-2026; NSE ind_close_all_07122026.csv; Yahoo v8 chart BBOX.NS (10y daily) and ^CRSLDX"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:BBOX:card-2026-12-07-5y-le0p5x",
+  "title": "Paper call: Black Box Ltd (Essar group, promoter Essar Telecom Ltd 69.95%; ex-AGC Networks, owner since Jan-2019 of the US Black Box Corporation; global network/data-centre infrastructure integrator, ~66% of revenue from North America) 5-year outcome ≤0.5x from 2026-12-07 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.36 (base rate 0.113, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple from 2026-12-07 (entry INR 1,047) to the last close on or before 2031-12-07 is ≤ 0.5, or the stock is delisted/suspended below that level. Model: worksheet scenarios bear 35%→0.31x, base 45%→1.13x, bull 15%→2.36x with σ=0.45; reverse DCF base-case IRR 7.8%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.09x anchored (raw 0.99x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "data": {
+   "probability": 0.3631,
+   "base_rate_probability": 0.1127,
+   "anchored_probability": 0.2379,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-07",
+   "resolve_by": "2031-12-07",
+   "entry_date": "2026-12-07",
+   "entry_price": 1046.65,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple from 2026-12-07 (entry INR 1,047) to the last close on or before 2031-12-07 is ≤ 0.5, or the stock is delisted/suspended below that level.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md",
+   "NSE BBOX annual report FY2025-26 (AR_30571, filed 24-Aug-2026) and FY2024-25 (AR_27658, filed 25-Aug-2025)",
+   "NSE/BSE 500463 Q2 FY27 results with balance sheet and cash flow, press release and investor presentation (13-Nov-2026); FY26 results/press release (26-May-2026); Capital Market Day deck (01-Jun-2026); earnings-call transcripts Aug-2022..Nov-2026 (18 files)",
+   "https://www.screener.in/company/BBOX/consolidated/ (07-Dec-2026)",
+   "NSE bhavcopy 07-Dec-2026; NSE ind_close_all_07122026.csv; Yahoo v8 chart BBOX.NS (10y daily) and ^CRSLDX"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:BBOX:card-2026-12-07-5y-blowup",
+  "title": "Paper call: Black Box Ltd (Essar group, promoter Essar Telecom Ltd 69.95%; ex-AGC Networks, owner since Jan-2019 of the US Black Box Corporation; global network/data-centre infrastructure integrator, ~66% of revenue from North America) 5-year outcome blow-up from 2026-12-07 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.05 (base rate 0.154, class india_nonfin_1000_20000cr_5y) that: YES if between 2026-12-07 and 2031-12-07: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples). Model: worksheet scenarios bear 35%→0.31x, base 45%→1.13x, bull 15%→2.36x with σ=0.45; reverse DCF base-case IRR 7.8%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.09x anchored (raw 0.99x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-07",
+  "status": "open",
+  "data": {
+   "probability": 0.05,
+   "base_rate_probability": 0.1537,
+   "anchored_probability": 0.1018,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-07",
+   "resolve_by": "2031-12-07",
+   "entry_date": "2026-12-07",
+   "entry_price": 1046.65,
+   "currency": "INR",
+   "resolution_rule": "YES if between 2026-12-07 and 2031-12-07: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples).",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md",
+   "NSE BBOX annual report FY2025-26 (AR_30571, filed 24-Aug-2026) and FY2024-25 (AR_27658, filed 25-Aug-2025)",
+   "NSE/BSE 500463 Q2 FY27 results with balance sheet and cash flow, press release and investor presentation (13-Nov-2026); FY26 results/press release (26-May-2026); Capital Market Day deck (01-Jun-2026); earnings-call transcripts Aug-2022..Nov-2026 (18 files)",
+   "https://www.screener.in/company/BBOX/consolidated/ (07-Dec-2026)",
+   "NSE bhavcopy 07-Dec-2026; NSE ind_close_all_07122026.csv; Yahoo v8 chart BBOX.NS (10y daily) and ^CRSLDX"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ]
+ },
+ {
+  "type": "decision",
+  "id": "decision:card:BBOX:2026-12-07",
+  "title": "Decision card BBOX 2026-12-07 (paper)",
+  "body": "Decision card v1 for Black Box Ltd (Essar group, promoter Essar Telecom Ltd 69.95%; ex-AGC Networks, owner since Jan-2019 of the US Black Box Corporation; global network/data-centre infrastructure integrator, ~66% of revenue from North America). Rule output: size 0: blocked by Expected value vs hurdle (EV 1.09x anchored (raw 0.99x) vs hurdle 1.76x → below hurdle → size 0). Thesis: Method-test thesis: Black Box Ltd (BBOX; ex-AGC Networks, Essar group 69.95%) owns the US Black Box Corporation (bought out of distress in Jan-2019) and integrates network, data-centre and workplace infrastructure for enterprises and hyperscalers; ~66% of H1 FY27 revenue from North America. FY26 consolidated revenue Rs 6,321.85 cr (+5.9%), PAT 217.52 (after 'exceptional' severance/lease costs 62.85), tax 9.0% on US loss carry-forwards, CFO 83.95 (AR26). H1 FY27 revenue 3,654.80 (+23%, ~+17% ex the May-2026 2S Brazil purchase), PAT 128.60 (+25%), CFO 115.27; order backlog US$1,044m (+88% YoY), led by hyperscale data-centre orders (Q2 FY27 results/IP). FY27 guidance +23-27% revenue, +38-50% PAT. Variant view: Market: at Rs 1,046.65 (mcap Rs 18,588 cr; latest close 07-Dec-2026, +15% on the day with no filing) the price is 2.3x its 30-Mar-2026 close (447) and trades at 76.5x TTM reported EPS 13.69, ~60x TTM before 'exceptional' items, 63x our normalised FY27E EPS 16.6 (on a ~10% tax rate; ~70x at a normal 19%); own FY-end P/E median FY21-FY26 ~35x; no consensus available today (Yahoo error). Our read: no claimable mispricing; the price already pays for the data-centre story. (1) The order backlog is real and growing, but this management missed every original revenue guidance in FY24, FY25 and FY26 (ledger 0/4) and moved the US$2bn goal from FY29 to FY30; (2) earnings quality: the tax rate (~10%) runs on US loss carry-forwards that management says end in ~2 years; 'exceptional' severance recurs every year (FY25 65.69, FY26 62.85, H1 FY27 31.41); CFO was -87.61 (FY25) and 83.95 (FY26) against PAT 205/218 even with a non-recourse US/UK receivables securitisation of up to US$105m whose outstanding amount is not disclosed (charges ~Rs 78 cr/yr in finance costs); (3) at a 12.5% CoE a 18%->8% growth, 6% NOPAT-margin, 15%-ROIIC integrator is worth ~13x year-5 EPS (base DCF Rs 260); the 5-year multiple needs the exit P/E to stay >= 30x. For the other side: hyperscale AI data-centre demand, a record backlog with 24-36 month projects, H1 FY27 on guidance, promoter put in Rs 200 cr at Rs 417 (Mar-2026), CRISIL outlook Positive. Departure from the outside view: raw P(blow-up) 5% < class 15% (balance sheet manageable); raw P(>=3x) 5% << class 21% because a 3x from 63x normalised needs ~40%/yr EPS growth for five years while the tax rate doubles. Default w=0.5. Checked by paper calls thesis:paper-call:BBOX:*. Open soft flags: 5. P(≥3x) 5% vs base 21%; P(≤0.5x) 36% vs base 11.3%; EV 5-yr multiple 0.99x vs hurdle 1.76x. Review 2027-06-30.",
+  "tickers": [
+   "BBOX"
+  ],
+  "tags": [
+   "decision-card",
+   "stage-6",
+   "india"
+  ],
+  "date": "2026-12-07",
+  "data": {
+   "gates": [
+    {
+     "gate": "Stage 2 hard filters",
+     "result": "passed (7 rules)",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 PEAD avoid flag",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 survival cap",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 4 soft flags",
+     "result": "5 open, variant view written",
+     "blocks": false
+    },
+    {
+     "gate": "Tail anchoring (v1.4 warning)",
+     "result": "anchoring lowered documented tails — check evidence note: P(≤0.5x)",
+     "blocks": false
+    },
+    {
+     "gate": "Expected value vs hurdle",
+     "result": "EV 1.09x anchored (raw 0.99x) vs hurdle 1.76x → below hurdle → size 0",
+     "blocks": true
+    }
+   ],
+   "size_after_gates": 0.0,
+   "survival_cap": {
+    "status": "clear",
+    "triggered": false,
+    "blocks": false,
+    "mode": null,
+    "cap_size": null,
+    "reasons": [],
+    "already_owned": false
+   },
+   "anchor_weight": 0.5,
+   "ev_mult5_raw": 0.9850881090862831,
+   "ev_mult5_anchored": 1.085472954561271,
+   "p_blowup_anchored": 0.10185,
+   "p_le_half_anchored": 0.2379228079570186,
+   "anchor_lowered_tails": [
+    "P(≤0.5x)"
+   ],
+   "rule_size": 0.0,
+   "kelly_f_star": 0.0,
+   "open_soft_flags": 5,
+   "review_date": "2027-06-30",
+   "kill_criteria": [
+    {
+     "if": "FY27 consolidated CFO below 50% of PAT, or the securitisation facility cut/not renewed",
+     "measure": "AR FY27 cash-flow statement and note on securitisation",
+     "by": "2027-08-31"
+    },
+    {
+     "if": "FY27 revenue growth below +15% (vs guidance +23-27%) - a fifth original revenue miss",
+     "measure": "FY27 results",
+     "by": "2027-06-15"
+    },
+    {
+     "if": "Statutory auditor resigns, a modified opinion, or a goodwill impairment on 2S Brazil",
+     "measure": "Reg-30; AR",
+     "by": "2028-03-31"
+    },
+    {
+     "if": "Equity raise under the Rs 2,500 cr approval below Rs 900/share",
+     "measure": "Reg-30 allotments",
+     "by": "2027-12-31"
+    }
+   ],
+   "override_log": [
+    {
+     "date": "2026-12-07",
+     "flag": "Survival cap core-asset threat (v1.4)",
+     "decision": "not set",
+     "why": "L40: no licence/lease/administered price is a core asset; the securitisation facility is a financing line, not a licence."
+    },
+    {
+     "date": "2026-12-07",
+     "flag": "Both-flags balance-sheet question (L39 addendum)",
+     "decision": "not triggered",
+     "why": "Pledge 0%. ICR FY26 2.79x (solvency_screen, FY); TTM EBIT (OP 635 - D&A 131 = 504) / finance costs 182 = 2.8x incl. lease interest and securitisation charges."
+    },
+    {
+     "date": "2026-12-07",
+     "flag": "L44 core EPS",
+     "decision": "done",
+     "why": "TTM reported 13.69 (76.5x); TTM before exceptional 17.5 (59.9x) not used because severance recurs; TTM core at 19% tax ~12.3 (85x); normalised FY27E 16.6 (63x)."
+    },
+    {
+     "date": "2026-12-07",
+     "flag": "L68 basis check",
+     "decision": "both normalised; tax basis differs",
+     "why": "nopat_margin 5.5% at a normal 19% tax; base EPS 16.6 at the ~10% NOL-assisted rate management guides for ~2 years (stated in the notes)."
+    },
+    {
+     "date": "2026-12-07",
+     "flag": "L61 order",
+     "decision": "kept",
+     "why": "agy's blind second opinion (v2, Gemini 4 Neon High) landed before the write-up; our P(3x), scenarios and card were written before it was opened."
+    },
+    {
+     "date": "2026-12-07",
+     "flag": "Credibility",
+     "decision": "descriptive only (L71)",
+     "why": "0.43 strict (n=14), absolute, no peer median: not used as a signal."
+    }
+   ],
+   "paper_calls": [
+    "thesis:paper-call:BBOX:card-2026-12-07-5y-ge3x",
+    "thesis:paper-call:BBOX:card-2026-12-07-5y-le0p5x",
+    "thesis:paper-call:BBOX:card-2026-12-07-5y-blowup"
+   ],
+   "practice": false
+  },
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md",
+   "NSE BBOX annual report FY2025-26 (AR_30571, filed 24-Aug-2026) and FY2024-25 (AR_27658, filed 25-Aug-2025)",
+   "NSE/BSE 500463 Q2 FY27 results with balance sheet and cash flow, press release and investor presentation (13-Nov-2026); FY26 results/press release (26-May-2026); Capital Market Day deck (01-Jun-2026); earnings-call transcripts Aug-2022..Nov-2026 (18 files)",
+   "https://www.screener.in/company/BBOX/consolidated/ (07-Dec-2026)",
+   "NSE bhavcopy 07-Dec-2026; NSE ind_close_all_07122026.csv; Yahoo v8 chart BBOX.NS (10y daily) and ^CRSLDX"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "thesis:paper-call:BBOX:card-2026-12-07-5y-ge3x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:BBOX:card-2026-12-07-5y-le0p5x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:BBOX:card-2026-12-07-5y-blowup",
+    "rel": "about"
+   },
+   {
+    "to": "analysis:bbox-live-deepdive-2026-12",
+    "rel": "generated_by"
+   }
+  ]
+ }
+]

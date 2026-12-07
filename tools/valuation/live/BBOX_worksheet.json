@@ -1,0 +1,1031 @@
+{
+ "input": {
+  "company": "Black Box Ltd (Essar group, promoter Essar Telecom Ltd 69.95%; ex-AGC Networks, owner since Jan-2019 of the US Black Box Corporation; global network/data-centre infrastructure integrator, ~66% of revenue from North America)",
+  "ticker": "BBOX",
+  "market": "india",
+  "practice": false,
+  "currency": "INR",
+  "units": "INR cr",
+  "as_of": "2026-12-07",
+  "price": 1046.65,
+  "shares": 17.7599,
+  "net_debt": 560.0,
+  "non_operating_value": 0.0,
+  "other_income_recurring_post_tax": 0.0,
+  "treasury_income_post_tax": 0.0,
+  "nopat_margin": 0.055,
+  "nopat_margin_basis": "normalised",
+  "base": {
+   "fy": "Normalised FY27E (revenue 7,700 vs TTM Sep-2026 7,005; H1 FY27 3,654.80 incl. ~177 from 2S Brazil from May-2026), consolidated, reported-basis EBITDA 9.3%, tax 10% (NOL carry-forwards)",
+   "revenue": 7700.0,
+   "ebitda": 716.0,
+   "ebit": 571.0,
+   "pat": 295.0,
+   "fcf": 100.0,
+   "eps": 16.6,
+   "eps_basis": "normalised",
+   "eps_normalised": 16.6,
+   "eps_forward": null,
+   "pe_trailing": 76.5,
+   "sbc": 0.0,
+   "exceptional_items_cr": 0.0,
+   "other_income_cr": 7.0,
+   "core_eps": 16.29119533330706
+  },
+  "tax_rate": 0.19,
+  "roiic": 0.15,
+  "terminal_roic": 0.15,
+  "incremental_roic_5y": null,
+  "years": 10,
+  "coe": 0.125,
+  "terminal_growth": 0.05,
+  "payout_of_fcf": 0.15,
+  "dispersion": 0.45,
+  "base_case": {
+   "name": "base",
+   "growth": 0.18,
+   "growth_end": 0.08,
+   "margin_end": 0.06,
+   "roiic": 0.15,
+   "exit_pe": 30.0,
+   "eps_path": [
+    23.0,
+    27.0
+   ],
+   "prob": 0.0
+  },
+  "scenarios": [
+   {
+    "name": "bear",
+    "prob": 0.35,
+    "growth": 0.06,
+    "growth_end": 0.05,
+    "margin_end": 0.045,
+    "roiic": 0.1,
+    "exit_pe": 18.0,
+    "eps_path": [
+     16.0,
+     15.0
+    ]
+   },
+   {
+    "name": "base",
+    "prob": 0.45,
+    "growth": 0.18,
+    "growth_end": 0.08,
+    "margin_end": 0.06,
+    "roiic": 0.15,
+    "exit_pe": 30.0,
+    "eps_path": [
+     23.0,
+     27.0
+    ]
+   },
+   {
+    "name": "bull",
+    "prob": 0.15,
+    "growth": 0.28,
+    "growth_end": 0.1,
+    "margin_end": 0.07,
+    "roiic": 0.25,
+    "exit_pe": 40.0,
+    "eps_path": [
+     27.0,
+     34.0
+    ]
+   }
+  ],
+  "blowup": {
+   "prob": 0.05,
+   "multiple": 0.2,
+   "note": "Blow-up (<=0.2x) needs the price at ~Rs 210: ~15x on normalised FY27E EPS ~14-15 at a normal tax rate. The stock traded at Rs 93 (Mar-2023) and Rs 447 (30-Mar-2026, 8 months ago). Raw 5% below the India class 15.4% because the group is not over-levered on its own books (on-balance-sheet net debt ~Rs 600 cr at Sep-2026 vs EBITDA ~650 TTM; 0% pledge; CRISIL BBB+/Positive). Paths that remain: a hyperscaler capex pause after the 2026 order wave (data centre ~20-30% of revenue and most of the backlog growth), the non-recourse US/UK receivables securitisation (up to US$105m, ~Rs 863 cr; expires 30-Sep-2028; amount outstanding not disclosed) being cut or not renewed while working capital is already +Rs 590 cr in FY26, a goodwill write-down (Rs 963 cr, 2S Brazil 568 on a Rs 427 cr purchase), and an Essar-group event (promoter group with a history of debt restructurings; the listed company's own loans are not promoter-guaranteed per the documents read)."
+  },
+  "twin_engine": {
+   "targets": [
+    2,
+    3,
+    5
+   ],
+   "horizon": 5,
+   "exit_pes": null,
+   "hist_eps_cagr": 0.2,
+   "hist_eps_note": "Consolidated reported EPS (screener): FY21 4.80, FY22 4.43, FY23 1.41, FY24 8.19, FY25 12.09, FY26 12.25 (AR26 basic 12.78 after exceptional; 16.47 before). FY21->FY26 ~21%/yr. Pre-FY20 history is AGC Networks before the Black Box Corporation acquisition (Jan-2019) - not comparable (L53). Price Rs 93 (31-Mar-2023) -> Rs 1,046.65: ~11x in 3.7 years, about 8.7x from EPS (1.41 -> 12.25) and the rest from re-rating; Rs 447 (30-Mar-2026) -> 1,046.65 in 8 months on EPS +12% TTM."
+  },
+  "pe_history": [
+   {
+    "date": "FY21",
+    "pe": 53.8
+   },
+   {
+    "date": "FY22",
+    "pe": 34.0
+   },
+   {
+    "date": "FY23",
+    "pe": 66.2
+   },
+   {
+    "date": "FY24",
+    "pe": 27.5
+   },
+   {
+    "date": "FY25",
+    "pe": 29.8
+   },
+   {
+    "date": "FY26",
+    "pe": 36.5
+   }
+  ],
+  "sector_pes": {},
+  "market_pe": {
+   "index": "Nifty 500",
+   "pe": 22.64,
+   "as_of": "2026-12-07 (NSE ind_close_all_07122026.csv)"
+  },
+  "notes": [
+   "Price Rs 1,046.65 = latest available close 07-Dec-2026: NSE bhavcopy sec_bhavdata_full_07122026.csv CLOSE_PRICE (DATE1 07-Dec-2026, selection log) = Yahoo v8 BBOX.NS regularMarketPrice 1046.65 = screener 'Current Price 1,047'. The close jumped +15.0% from 909.95 (04-Dec) with no NSE announcement after 23-Nov-2026. 1-yr high 1,078.20 (04-Jun-2026 close), low 447.15 (30-Mar-2026) [YH]; 1-yr vol 47.3%; 6-month median ADV ~Rs 42.9 cr [YH].",
+   "Shares 17.7599 cr = 177,599,205 at 30-Sep-2026 (Q2 FY27 results note 7) -> mcap Rs 18,588 cr (screener 18,588). 2024 warrants fully converted (92,65,215 at Rs 417, Rs 386.36 cr; promoter Essar Telecom Rs 200 cr). EGM 19-Jun-2026 approved a fresh fund-raise of up to Rs 2,500 cr (~13% of mcap) - not modelled as dilution.",
+   "net_debt 560 [EST] = average on-balance-sheet borrowings less cash of Mar-2026 (826.95 - 539.98 = 287) and Sep-2026 (1,211.05 - 609.65 = 601) ~444, plus ~115 of deferred/earn-out consideration for 2S Brazil (Rs 427.34 cr total, Rs 315.46 cr paid in H1 FY27). Lease liabilities (340) left out (rent is inside EBITDA via Ind AS 116 split: ROU depreciation and lease interest). OFF-balance-sheet: US/UK non-recourse receivables securitisation (AR26 note 50.6), outstanding amount not disclosed; its charges sit in 'other borrowing costs' 77.78 cr - treated as an operating financing cost inside the EPS path, not as debt.",
+   "NORMALISED START (FY27E): revenue 7,700 [EST] (guidance +23-27% on FY26 6,321.85 = 7,776-8,029; H1 3,654.80; 2S Brazil adds ~Rs 350 cr for 11 months; rupee at ~95.5/US$ vs ~88 a year ago adds ~6-8 pp to INR growth for a business ~66% North America) x EBITDA 9.3% (company guidance 9.3-9.4%; H1 9.2%) = 716; D&A 145 (H1 70.49); EBIT 571; recurring 'exceptional' severance + lease foreclosure ~45 (FY25 65.69, FY26 62.85, H1 FY27 31.41) treated as operating -> 526; NOPAT at a normal 19% tax = 426 = 5.5% of revenue. EPS: 571 + other income 7 - finance costs ~205 (H1 97.67; incl. securitisation charges and lease interest) - severance 45 = PBT ~328; tax 10% -> PAT ~295 -> EPS 16.6 (P/E 63x). At a 19% tax EPS would be ~15.0 (70x). Company FY27 PAT guidance +38-50% = Rs 300-326 cr (EPS 16.9-18.4).",
+   "Three EPS views (L44): TTM reported 13.69 (PAT 243.04 = FY26 217.52 - H1 FY26 103.08 + H1 FY27 128.60; 76.5x); TTM before 'exceptional' items 17.5 (PAT + exceptional 67.52, no tax effect per the company's own EPS note; 59.9x) - but the severance line recurs every year (FY23-FY27) so it is not excluded here; TTM core at a normal 19% tax ex FX gain 5.1 = ~12.3 (85x); normalised FY27E 16.6 (63x). Consensus: Yahoo quoteSummary returned an error on 07-Dec-2026 (tools/valuation/consensus.py, also for PGIL.NS) - no analyst count or forward EPS available today (open item).",
+   "Tax: FY26 effective 9.0% (21.62 on PBT 239.14), FY25 3.3% (7.08 on 211.86), H1 FY27 9.7%, Q2 FY27 0.7% (0.60 on 81.28) - because previously written-down US deferred tax assets are being used ('reversal of previous write-down of deferred tax asset' 72.47 in FY26, 59.00 in FY25; AR26 note 33). Unrecognised losses/temporary differences left: 104.01 (FY25 146.74). CFO: ~10% for the next ~two years, then 18-20% (TR Jun-2026 p.42); 15-20% long term (TR Nov-2025 p.10). Worksheet uses 19% for NOPAT.",
+   "eps_path: year 1 (to Dec-2027, mostly FY28) base 23 / bear 16 / bull 27; year 2 (FY29) 27 / 15 / 34. Base FY28 = revenue ~9,100 (+18%), EBITDA 9.8%, D&A 165, finance 215, severance 35, tax 12% -> PAT ~425; FY29 = revenue ~10,500, EBITDA 10%, tax 19% -> ~495. Bear = hyperscaler orders slip (as in FY26, when revenue guidance was cut from 6,750-7,000 to 6,325-6,375), EBITDA ~8.5%, tax rising. Bull = backlog converts on time, EBITDA 10.5-11%, management's US$2bn-by-FY30 path partly met.",
+   "Scenarios (written before outputs; tails started from the India class 21%/11%/15%): bear 35% = growth 6% -> 5%, NOPAT margin 4.5% (EBITDA ~8%), ROIIC 10%, exit 18x (below the Nifty 500 22.6x: a 5-6%-growth integrator); base 45% = growth 18% -> 8%, margin 6.0% (EBITDA ~10%), ROIIC 15%, exit 30x (below own FY21-FY26 FY-end median ~35x); bull 15% = growth 28% -> 10%, margin 7.0% (EBITDA ~11.5%), ROIIC 25%, exit 40x.",
+   "ROIIC base 15% [EST]: screener ROCE 30-31% FY24-FY25, 22% FY26 (asset-light; working capital was negative until FY24: wc days -29 FY22 -> +54 FY26); company 'cumulative ROCE FY23-26 34%' (Capital Market Day Jun-2026). Incremental FY24 -> FY26: EBIT (OP - D&A, before exceptional) 312 -> 441 (+129 pre-tax, ~+105 at 19%) on capital employed up ~Rs 1,000-1,100 cr (equity 481 -> 1,287 incl. Rs 386 cr warrants; net debt up ~200) -> ~10% [EST]. The 2S Brazil purchase (Rs 427 cr for ~US$53m CY24 revenue; goodwill 568) adds capital before profit.",
+   "fcf 100 [EST] normalised = CFO ~300 - capex ~80 - lease payments ~105 (FY26: CFO 83.95, capex 69.06, lease payments 77.28; FY25 CFO -87.61; H1 FY27 CFO 115.27 helped by trade payables/contract liabilities). FY22-FY26 CFO sum (screener) 95+13+129-88+84 = 233 vs PAT sum 73+24+138+205+218 = 658 (35%).",
+   "payout_of_fcf 0.15: dividend Re 1/share (Rs 17.6 cr paid Sep-2026; ~8% of PAT).",
+   "Dispersion 0.45: 1-yr daily-return volatility 47.3% [YH] in a year when the price went 447 -> 1,078 -> 805 -> 1,047.",
+   "pe_history: FY-end close (Yahoo daily, last trading day of March, split-adjusted for the 5:1 split of May-2022) / consolidated EPS (screener, reported). FY21-FY26 only: earlier years are AGC Networks before/around the Black Box Corporation acquisition (L53). Median FY21-FY26 ~35x; today 76.5x TTM reported.",
+   "Consensus (L47): not available today (Yahoo quoteSummary error from the repo's consensus.py, 07-Dec-2026). Not worked around."
+  ],
+  "sources": [
+   "research_notes/Deep dives/BBOX_live.md",
+   "NSE BBOX annual report FY2025-26 (AR_30571, filed 24-Aug-2026) and FY2024-25 (AR_27658, filed 25-Aug-2025)",
+   "NSE/BSE 500463 Q2 FY27 results with balance sheet and cash flow, press release and investor presentation (13-Nov-2026); FY26 results/press release (26-May-2026); Capital Market Day deck (01-Jun-2026); earnings-call transcripts Aug-2022..Nov-2026 (18 files)",
+   "https://www.screener.in/company/BBOX/consolidated/ (07-Dec-2026)",
+   "NSE bhavcopy 07-Dec-2026; NSE ind_close_all_07122026.csv; Yahoo v8 chart BBOX.NS (10y daily) and ^CRSLDX"
+  ],
+  "_warnings": [],
+  "non_operating_growth": null,
+  "hurdle_cagr": 0.12,
+  "cash_tax_rate": null,
+  "cash_tax_rate_end": null,
+  "_inc_roic_method": null,
+  "_nopat_margin_method": "given",
+  "_eps_method": "given",
+  "_core_eps_method": "(PAT 295.0 - (exceptional 0.0 + other income 7.0) x (1 - tax 19%)) / shares"
+ },
+ "snapshot": {
+  "mcap": 18588.399335,
+  "ev": 19148.399335,
+  "pe": 76.5,
+  "ev_ebitda": 26.743574490223462,
+  "p_fcf": 185.88399334999997,
+  "fcf_yield": 0.005379699359681311,
+  "ev_sales": 2.4868051084415583
+ },
+ "base": {
+  "rows": [
+   {
+    "t": 1,
+    "g": 0.18,
+    "revenue": 9086.0,
+    "margin": 0.06458035531958342,
+    "nopat": 586.777108433735,
+    "reinv_rate": 1.2,
+    "fcf": -117.35542168674696,
+    "eps": 23.0,
+    "fcf_normal": -117.35542168674696,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 2,
+    "g": 0.1688888888888889,
+    "revenue": 10620.524444444443,
+    "margin": 0.06485793661207956,
+    "nopat": 688.8253012048192,
+    "reinv_rate": 1.125925925925926,
+    "fcf": -86.74096385542173,
+    "eps": 27.0,
+    "fcf_normal": -86.74096385542173,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 3,
+    "g": 0.15777777777777777,
+    "revenue": 12296.207190123456,
+    "margin": 0.06425069453556961,
+    "nopat": 790.0398521186969,
+    "reinv_rate": 1.0518518518518518,
+    "fcf": -40.96502936911759,
+    "eps": 30.9673236013468,
+    "fcf_normal": -40.96502936911759,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 4,
+    "g": 0.14666666666666667,
+    "revenue": 14099.650911341563,
+    "margin": 0.06364345245905967,
+    "nopat": 897.3504624653041,
+    "reinv_rate": 0.9777777777777779,
+    "fcf": 19.941121388117796,
+    "eps": 35.173595459088666,
+    "fcf_normal": 19.941121388117796,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 5,
+    "g": 0.13555555555555554,
+    "revenue": 16010.936923767862,
+    "margin": 0.06303621038254972,
+    "nopat": 1009.2687883483644,
+    "reinv_rate": 0.9037037037037037,
+    "fcf": 97.18884628539809,
+    "eps": 39.560476709758795,
+    "fcf_normal": 97.18884628539809,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 6,
+    "g": 0.12444444444444444,
+    "revenue": 18003.409074281193,
+    "margin": 0.06242896830603978,
+    "nopat": 1123.9342544989695,
+    "reinv_rate": 0.8296296296296296,
+    "fcf": 191.48509521093558,
+    "eps": 44.055038074812025,
+    "fcf_normal": 191.48509521093558,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 7,
+    "g": 0.11333333333333333,
+    "revenue": 20043.795436033062,
+    "margin": 0.06182172622952983,
+    "nopat": 1239.1420340471354,
+    "reinv_rate": 0.7555555555555555,
+    "fcf": 302.9013861004109,
+    "eps": 48.57085658838831,
+    "fcf_normal": 302.9013861004109,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 8,
+    "g": 0.10222222222222221,
+    "revenue": 22092.716747271996,
+    "margin": 0.06121448415301989,
+    "nopat": 1352.3942592230387,
+    "reinv_rate": 0.6814814814814815,
+    "fcf": 430.7626159006716,
+    "eps": 53.01002291169409,
+    "fcf_normal": 430.7626159006716,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 9,
+    "g": 0.09111111111111111,
+    "revenue": 24105.608717579,
+    "margin": 0.06060724207650994,
+    "nopat": 1460.974462947939,
+    "reinv_rate": 0.6074074074074075,
+    "fcf": 573.5677521203019,
+    "eps": 57.266059232433975,
+    "fcf_normal": 573.5677521203019,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   },
+   {
+    "t": 10,
+    "g": 0.08,
+    "revenue": 26034.057414985324,
+    "margin": 0.06,
+    "nopat": 1562.0434448991193,
+    "reinv_rate": 0.5333333333333333,
+    "fcf": 728.953607619589,
+    "eps": 61.22767694291708,
+    "fcf_normal": 728.953607619589,
+    "excess_cash": 0.0,
+    "capex_step": 0.0
+   }
+  ],
+  "pv_fcf": 683.0959769058375,
+  "pv_tv": 4489.569105748892,
+  "tv_share": 0.8679411935645258,
+  "pv_oi": 0.0,
+  "ev": 5172.665082654729,
+  "equity": 4612.665082654729,
+  "value_ps": 259.7235954399929,
+  "cum_dist_ps_5y": 0.9892789458852462,
+  "value5_ps": 498.84955274374767,
+  "dcf_pe5": 12.609796297542877,
+  "max_reinv_rate": 1.2,
+  "extra5_ps": 0.0
+ },
+ "reverse": {
+  "g_flat_margin": null,
+  "g_base_margin": null,
+  "g_fade_start": null,
+  "m_needed_base_growth": 0.2226861381530762,
+  "implied_coe_base": 0.07838282814025878,
+  "gordon_g_on_fcf": 0.11915535816552614,
+  "path_case": "flat-growth",
+  "path": null
+ },
+ "scenarios": {
+  "scenarios": [
+   {
+    "name": "bear",
+    "prob": 0.35,
+    "growth": 0.06,
+    "growth_end": 0.05,
+    "margin_end": 0.045,
+    "roiic": 0.1,
+    "exit_pe": 18.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 13.122135542246589,
+    "value_ps": 127.04830776433369,
+    "value_vs_price": -0.8786143335744196,
+    "eps5": 17.80539935586756,
+    "eps_cagr5": 0.014118548537110254,
+    "dist_ps_5y": 7.431259446788137,
+    "mult5": 0.3133124233052159,
+    "tv_share": 0.6039911019727287,
+    "nonop5_ps": 0.0,
+    "extra5_ps": 0.0,
+    "path_rows": [
+     {
+      "t": 1,
+      "eps": 16.0,
+      "margin": 0.05001136621959536,
+      "nopat": 408.1927710843373,
+      "fcf_normal": 163.27710843373495,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 163.27710843373495
+     },
+     {
+      "t": 2,
+      "eps": 15.0,
+      "margin": 0.044278163953602914,
+      "nopat": 382.68072289156623,
+      "fcf_normal": 157.32429718875505,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 157.32429718875505
+     },
+     {
+      "t": 3,
+      "eps": 15.898999567676766,
+      "margin": 0.04436839345940255,
+      "nopat": 405.61604318741627,
+      "fcf_normal": 171.26010712357578,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 171.26010712357578
+     },
+     {
+      "t": 4,
+      "eps": 16.83410797524579,
+      "margin": 0.044458622965202185,
+      "nopat": 429.4725739467826,
+      "fcf_normal": 186.10478204360578,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 186.10478204360578
+     },
+     {
+      "t": 5,
+      "eps": 17.80539935586756,
+      "margin": 0.04454885247100182,
+      "nopat": 454.2522064584284,
+      "fcf_normal": 201.88986953707933,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 201.88986953707933
+     },
+     {
+      "t": 6,
+      "eps": 18.812831030382878,
+      "margin": 0.044639081976801456,
+      "nopat": 479.9538518895872,
+      "fcf_normal": 218.64564363858975,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 218.64564363858975
+     },
+     {
+      "t": 7,
+      "eps": 19.856236702395524,
+      "margin": 0.04472931148260109,
+      "nopat": 506.57326767858456,
+      "fcf_normal": 236.40085825000614,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 236.40085825000614
+     },
+     {
+      "t": 8,
+      "eps": 20.935319936285186,
+      "margin": 0.04481954098840073,
+      "nopat": 534.1028911455888,
+      "fcf_normal": 255.18249243622577,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 255.18249243622577
+     },
+     {
+      "t": 9,
+      "eps": 22.04964797879624,
+      "margin": 0.04490977049420036,
+      "nopat": 562.5316818686872,
+      "fcf_normal": 275.01548891358044,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 275.01548891358044
+     },
+     {
+      "t": 10,
+      "eps": 23.198645985792023,
+      "margin": 0.045,
+      "nopat": 591.8449743965615,
+      "fcf_normal": 295.92248719828075,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 295.92248719828075
+     }
+    ]
+   },
+   {
+    "name": "base",
+    "prob": 0.45,
+    "growth": 0.18,
+    "growth_end": 0.08,
+    "margin_end": 0.06,
+    "roiic": 0.15,
+    "exit_pe": 30.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 12.609796297542877,
+    "value_ps": 259.7235954399929,
+    "value_vs_price": -0.7518524860841801,
+    "eps5": 39.560476709758795,
+    "eps_cagr5": 0.18968143823480932,
+    "dist_ps_5y": 0.9892789458852462,
+    "mult5": 1.1348622559964163,
+    "tv_share": 0.8679411935645258,
+    "nonop5_ps": 0.0,
+    "extra5_ps": 0.0,
+    "path_rows": [
+     {
+      "t": 1,
+      "eps": 23.0,
+      "margin": 0.06458035531958342,
+      "nopat": 586.777108433735,
+      "fcf_normal": -117.35542168674696,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": -117.35542168674696
+     },
+     {
+      "t": 2,
+      "eps": 27.0,
+      "margin": 0.06485793661207956,
+      "nopat": 688.8253012048192,
+      "fcf_normal": -86.74096385542173,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": -86.74096385542173
+     },
+     {
+      "t": 3,
+      "eps": 30.9673236013468,
+      "margin": 0.06425069453556961,
+      "nopat": 790.0398521186969,
+      "fcf_normal": -40.96502936911759,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": -40.96502936911759
+     },
+     {
+      "t": 4,
+      "eps": 35.173595459088666,
+      "margin": 0.06364345245905967,
+      "nopat": 897.3504624653041,
+      "fcf_normal": 19.941121388117796,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 19.941121388117796
+     },
+     {
+      "t": 5,
+      "eps": 39.560476709758795,
+      "margin": 0.06303621038254972,
+      "nopat": 1009.2687883483644,
+      "fcf_normal": 97.18884628539809,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 97.18884628539809
+     },
+     {
+      "t": 6,
+      "eps": 44.055038074812025,
+      "margin": 0.06242896830603978,
+      "nopat": 1123.9342544989695,
+      "fcf_normal": 191.48509521093558,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 191.48509521093558
+     },
+     {
+      "t": 7,
+      "eps": 48.57085658838831,
+      "margin": 0.06182172622952983,
+      "nopat": 1239.1420340471354,
+      "fcf_normal": 302.9013861004109,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 302.9013861004109
+     },
+     {
+      "t": 8,
+      "eps": 53.01002291169409,
+      "margin": 0.06121448415301989,
+      "nopat": 1352.3942592230387,
+      "fcf_normal": 430.7626159006716,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 430.7626159006716
+     },
+     {
+      "t": 9,
+      "eps": 57.266059232433975,
+      "margin": 0.06060724207650994,
+      "nopat": 1460.974462947939,
+      "fcf_normal": 573.5677521203019,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 573.5677521203019
+     },
+     {
+      "t": 10,
+      "eps": 61.22767694291708,
+      "margin": 0.06,
+      "nopat": 1562.0434448991193,
+      "fcf_normal": 728.953607619589,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 728.953607619589
+     }
+    ]
+   },
+   {
+    "name": "bull",
+    "prob": 0.15,
+    "growth": 0.28,
+    "growth_end": 0.1,
+    "margin_end": 0.07,
+    "roiic": 0.25,
+    "exit_pe": 40.0,
+    "exit_pe_is_dcf": false,
+    "dcf_pe5": 17.516401551157855,
+    "value_ps": 587.7946869982677,
+    "value_vs_price": -0.4384037768133878,
+    "eps5": 61.77266079883637,
+    "eps_cagr5": 0.30058171552923074,
+    "dist_ps_5y": 4.3562448427097795,
+    "mult5": 2.3649383048738013,
+    "tv_share": 0.7927550975523039,
+    "nonop5_ps": 0.0,
+    "extra5_ps": 0.0,
+    "path_rows": [
+     {
+      "t": 1,
+      "eps": 27.0,
+      "margin": 0.06988893072289155,
+      "nopat": 688.8253012048192,
+      "fcf_normal": -82.65903614457838,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": -82.65903614457838
+     },
+     {
+      "t": 2,
+      "eps": 34.0,
+      "margin": 0.06984784375597629,
+      "nopat": 867.4096385542168,
+      "fcf_normal": -34.696385542168706,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": -34.696385542168706
+     },
+     {
+      "t": 3,
+      "eps": 42.17148014545456,
+      "margin": 0.06986686328647926,
+      "nopat": 1075.8808338313254,
+      "fcf_normal": 43.035233353252934,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 43.035233353252934
+     },
+     {
+      "t": 4,
+      "eps": 51.46321155490909,
+      "margin": 0.06988588281698221,
+      "nopat": 1312.9319333436142,
+      "fcf_normal": 157.55183200123355,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 157.55183200123355
+     },
+     {
+      "t": 5,
+      "eps": 61.77266079883637,
+      "margin": 0.06990490234748518,
+      "nopat": 1575.9470992956144,
+      "fcf_normal": 315.18941985912284,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 315.18941985912284
+     },
+     {
+      "t": 6,
+      "eps": 72.91157192350255,
+      "margin": 0.06992392187798815,
+      "nopat": 1860.1235367230922,
+      "fcf_normal": 520.8345902824659,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 520.8345902824659
+     },
+     {
+      "t": 7,
+      "eps": 84.60042876107872,
+      "margin": 0.06994294140849111,
+      "nopat": 2158.3302156817367,
+      "fcf_normal": 776.998877645425,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 776.998877645425
+     },
+     {
+      "t": 8,
+      "eps": 96.47071486361969,
+      "margin": 0.06996196093899408,
+      "nopat": 2461.165526791743,
+      "fcf_normal": 1082.912831788367,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1082.912831788367
+     },
+     {
+      "t": 9,
+      "eps": 108.07657385236277,
+      "margin": 0.06998098046949704,
+      "nopat": 2757.2547606310623,
+      "fcf_normal": 1433.7724755281524,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1433.7724755281524
+     },
+     {
+      "t": 10,
+      "eps": 118.91654176321867,
+      "margin": 0.07,
+      "nopat": 3033.8045443809096,
+      "fcf_normal": 1820.2827266285458,
+      "excess_cash": 0.0,
+      "capex_step": 0.0,
+      "fcf": 1820.2827266285458
+     }
+    ]
+   }
+  ],
+  "blowup": {
+   "prob": 0.05,
+   "multiple": 0.2,
+   "note": "Blow-up (<=0.2x) needs the price at ~Rs 210: ~15x on normalised FY27E EPS ~14-15 at a normal tax rate. The stock traded at Rs 93 (Mar-2023) and Rs 447 (30-Mar-2026, 8 months ago). Raw 5% below the India class 15.4% because the group is not over-levered on its own books (on-balance-sheet net debt ~Rs 600 cr at Sep-2026 vs EBITDA ~650 TTM; 0% pledge; CRISIL BBB+/Positive). Paths that remain: a hyperscaler capex pause after the 2026 order wave (data centre ~20-30% of revenue and most of the backlog growth), the non-recourse US/UK receivables securitisation (up to US$105m, ~Rs 863 cr; expires 30-Sep-2028; amount outstanding not disclosed) being cut or not renewed while working capital is already +Rs 590 cr in FY26, a goodwill write-down (Rs 963 cr, 2S Brazil 568 on a Rs 427 cr purchase), and an Essar-group event (promoter group with a history of debt restructurings; the listed company's own loans are not promoter-guaranteed per the documents read)."
+  },
+  "pw_value": 259.97822871525375,
+  "pw_vs_price": -0.7516092020109362,
+  "bear_value": 127.04830776433369,
+  "downside_bear": -0.8786143335744196,
+  "p_value_below_price": 1.0,
+  "p_ge_3x": 0.051702369778271945,
+  "p_ge_2x": 0.14358140522472262,
+  "p_ge_5x": 0.0074333705045509565,
+  "p_le_half": 0.36314561591403716,
+  "p_blowup": 0.05,
+  "ev_mult5": 0.9850881090862831,
+  "ev_cagr5": -0.003000328184434964,
+  "median_mult5": 0.8164558723491809,
+  "hurdle_mult5": 1.7623416832000007,
+  "exit_bet": {
+   "own_median": 35.25,
+   "n_hist": 6,
+   "rows": [
+    {
+     "name": "bear",
+     "prob": 0.35,
+     "exit_pe": 18.0,
+     "dcf_pe5": 13.122135542246589,
+     "own_median": 35.25,
+     "mult_stated": 0.3133124233052159,
+     "mult_dcf": 0.23033117391516972,
+     "mult_own": 0.6067659549430273,
+     "stated_vs_dcf": 1.3717279433708922,
+     "stated_vs_own": 0.5106382978723404
+    },
+    {
+     "name": "base",
+     "prob": 0.45,
+     "exit_pe": 30.0,
+     "dcf_pe5": 12.609796297542877,
+     "own_median": 35.25,
+     "mult_stated": 1.1348622559964163,
+     "mult_dcf": 0.47756062837589724,
+     "mult_own": 1.3332977432426147,
+     "stated_vs_dcf": 2.3791026668563826,
+     "stated_vs_own": 0.851063829787234
+    },
+    {
+     "name": "bull",
+     "prob": 0.15,
+     "exit_pe": 40.0,
+     "dcf_pe5": 17.516401551157855,
+     "own_median": 35.25,
+     "mult_stated": 2.3649383048738013,
+     "mult_dcf": 1.037969690229394,
+     "mult_own": 2.08459612860239,
+     "stated_vs_dcf": 2.2835740481957583,
+     "stated_vs_own": 1.1347517730496455
+    }
+   ],
+   "ev_stated": 0.9850881090862831,
+   "ev_dcf": 0.46121364717387225,
+   "ev_own": 1.1350414879795947,
+   "hurdle": 1.7623416832000007
+  }
+ },
+ "twin": {
+  "pe0": 63.05120481927711,
+  "eps0": 16.6,
+  "horizon": 5.0,
+  "exit_pes": [
+   31.5,
+   35.2,
+   47.3,
+   63.1
+  ],
+  "table": [
+   {
+    "target": 2,
+    "cells": [
+     {
+      "exit_pe": 31.5,
+      "eps_cagr": 0.3197223336576682,
+      "rerating_share": -1.001172110064478
+     },
+     {
+      "exit_pe": 35.2,
+      "eps_cagr": 0.2907321994529515,
+      "rerating_share": -0.8409485098144595
+     },
+     {
+      "exit_pe": 47.3,
+      "eps_cagr": 0.21666901766037316,
+      "rerating_share": -0.4146837551123617
+     },
+     {
+      "exit_pe": 63.1,
+      "eps_cagr": 0.14852064251038755,
+      "rerating_share": 0.0011160665307923165
+     }
+    ]
+   },
+   {
+    "target": 3,
+    "cells": [
+     {
+      "exit_pe": 31.5,
+      "eps_cagr": 0.43120161667089163,
+      "rerating_share": -0.631669272685597
+     },
+     {
+      "exit_pe": 35.2,
+      "eps_cagr": 0.3997626344826435,
+      "rerating_share": -0.5305794360635212
+     },
+     {
+      "exit_pe": 47.3,
+      "eps_cagr": 0.31944320454350894,
+      "rerating_share": -0.2616363194231289
+     },
+     {
+      "exit_pe": 63.1,
+      "eps_cagr": 0.24553821544035892,
+      "rerating_share": 0.0007041595812421476
+     }
+    ]
+   },
+   {
+    "target": 5,
+    "cells": [
+     {
+      "exit_pe": 31.5,
+      "eps_cagr": 0.5851507410272203,
+      "rerating_share": -0.43118135840164556
+     },
+     {
+      "exit_pe": 35.2,
+      "eps_cagr": 0.5503299824895342,
+      "rerating_share": -0.3621768097238404
+     },
+     {
+      "exit_pe": 47.3,
+      "eps_cagr": 0.46137088518005975,
+      "rerating_share": -0.17859457234074175
+     },
+     {
+      "exit_pe": 63.1,
+      "eps_cagr": 0.37951620665127894,
+      "rerating_share": 0.00048066369206254745
+     }
+    ]
+   }
+  ],
+  "hist_eps_cagr": 0.2,
+  "hist_eps_note": "Consolidated reported EPS (screener): FY21 4.80, FY22 4.43, FY23 1.41, FY24 8.19, FY25 12.09, FY26 12.25 (AR26 basic 12.78 after exceptional; 16.47 before). FY21->FY26 ~21%/yr. Pre-FY20 history is AGC Networks before the Black Box Corporation acquisition (Jan-2019) - not comparable (L53). Price Rs 93 (31-Mar-2023) -> Rs 1,046.65: ~11x in 3.7 years, about 8.7x from EPS (1.41 -> 12.25) and the rest from re-rating; Rs 447 (30-Mar-2026) -> 1,046.65 in 8 months on EPS +12% TTM."
+ },
+ "temperature": {
+  "pes": {
+   "trailing (given)": 76.5,
+   "normalised EPS": 63.05120481927711,
+   "core EPS (ex exceptional, ex other income)": 64.24635998686621
+  },
+  "n_hist": 6,
+  "own_median": 35.25,
+  "sector_median": null,
+  "sector": {},
+  "rows": [
+   {
+    "basis": "trailing (given)",
+    "pe": 76.5,
+    "vs_own": 2.1702127659574466,
+    "own_band": "VERY HOT",
+    "pctile": 1.0
+   },
+   {
+    "basis": "normalised EPS",
+    "pe": 63.05120481927711,
+    "vs_own": 1.7886866615397763,
+    "own_band": "HOT",
+    "pctile": 0.8333333333333334
+   },
+   {
+    "basis": "core EPS (ex exceptional, ex other income)",
+    "pe": 64.24635998686621,
+    "vs_own": 1.8225917726770555,
+    "own_band": "HOT",
+    "pctile": 0.8333333333333334
+   }
+  ],
+  "core": {
+   "core_eps": 16.29119533330706,
+   "method": "(PAT 295.0 - (exceptional 0.0 + other income 7.0) x (1 - tax 19%)) / shares",
+   "trailing_pe": 76.5,
+   "core_pe": 64.24635998686621,
+   "gap": -0.16017830082527829,
+   "flag": false
+  },
+  "market": {
+   "index": "Nifty 500",
+   "pe": 22.64,
+   "as_of": "2026-12-07 (NSE ind_close_all_07122026.csv)",
+   "note": "expensive: from 22-25x, 3-5 yr returns were poor (MoneyWorks4Me)"
+  }
+ },
+ "sensitivity": {
+  "coe_x_growth": {
+   "rows": [
+    [
+     0.105,
+     [
+      358.8614282377307,
+      389.4810165083443,
+      426.8826306374996,
+      472.049894020911,
+      526.0767288092138
+     ]
+    ],
+    [
+     0.115,
+     [
+      290.2684383216986,
+      307.7079203482978,
+      329.44565824996357,
+      356.059510507441,
+      388.1814559276446
+     ]
+    ],
+    [
+     0.125,
+     [
+      240.39483981312083,
+      248.75199712607497,
+      259.7235954399929,
+      273.61724503656677,
+      290.75806169835624
+     ]
+    ],
+    [
+     0.135,
+     [
+      202.60645146466962,
+      204.48604095476614,
+      207.80094909661136,
+      212.673462662827,
+      219.21892979427207
+     ]
+    ],
+    [
+     0.145,
+     [
+      173.0644919537052,
+      170.21110539587912,
+      167.9489471339062,
+      166.27090302476637,
+      165.1464194860535
+     ]
+    ]
+   ],
+   "cols": [
+    -0.06,
+    -0.03,
+    0.0,
+    0.03,
+    0.06
+   ]
+  },
+  "tg_x_margin": {
+   "rows": [
+    [
+     0.04,
+     [
+      156.46737674936307,
+      203.20958108413026,
+      249.95178541889743,
+      296.6939897536646,
+      343.43619408843176
+     ]
+    ],
+    [
+     0.05,
+     [
+      162.98191676342674,
+      211.35275610170984,
+      259.7235954399929,
+      308.0944347782759,
+      356.4652741165591
+     ]
+    ],
+    [
+     0.060000000000000005,
+     [
+      171.13053872081744,
+      221.5385335484482,
+      271.94652837607896,
+      322.3545232037097,
+      372.76251803134045
+     ]
+    ]
+   ],
+   "cols": [
+    0.039999999999999994,
+    0.049999999999999996,
+    0.06,
+    0.06999999999999999,
+    0.08
+   ]
+  }
+ },
+ "version": "1.4.1 (2026-12-05; non-positive 5-yr multiple = 0x point mass, L73; 1.4 per-year EPS/cash path, capex step-change, basis-mismatch warning; 1.3 cash tax, reinvestment realism, exit-multiple bet; 1.2 non-operating growth; 1.1 bank mode)",
+ "generated": "2026-12-07",
+ "basis_check": {
+  "margin_basis": "normalised",
+  "margin_basis_how": "given",
+  "eps_basis": "normalised",
+  "eps_basis_how": "given",
+  "trailing_margin": 0.060066233766233774,
+  "warnings": []
+ }
+}
