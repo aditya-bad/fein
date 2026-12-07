@@ -15,7 +15,8 @@ memdb (inattention premium, fund-size handicap). Nothing else.
 
 ## Step 0 — data pilot (before freezing)
 20 random universe names (seed 20261207): fetch SHP XBRL per quarter, parse the "Mutual Funds" row (Institutions — Domestic)
-as % of total shares, and total shares. Report: share of quarters parsed, any format breaks (pre-2018 XBRL schema), and
+as % of total shares, and total shares. Two XBRL schemas exist ('<Cat>_ContextI' from 2025, '<Cat>I' before;
+MF spelled 'MutualFundsOrUti'); parser handles both (shp.py). Report: share of quarters parsed, any format breaks (pre-2018 XBRL schema), and
 hand-check 10 values against the HTML SHP page. **Freeze only if ≥ 90% of quarters parse and 10/10 hand-checks match.**
 Bulk fetch: Pi job (public NSE/BSE data, standing approval), polite pacing; cloud only if the Pi is down.
 
@@ -24,7 +25,8 @@ Bulk fetch: Pi job (public NSE/BSE data, standing approval), polite pacing; clou
   financial both included (sector reported). **Survivorship caveat:** names delisted before 2026 are missing; stated as a
   limit, both arms are affected alike in that respect only.
 - **Band at each quarter end Q:** mcap = SHP total shares × NSE close on Q (bhavcopy or Yahoo `.NS`), Rs 1,000–20,000 cr.
-- **Quarters:** SHP for Q = Mar-2017 … Dec-2025 (so 12-month outcomes complete by 2026-12).
+- **Quarters:** SHP for Q = Mar-2018 … Dec-2025 (so 12-month outcomes complete by 2026-12). NSE XBRL starts Mar-2018
+  (earlier rows have no XBRL link — found in the PGIL probe 07-Dec); first change d needs Q−1, so events start Jun-2018.
 - **MF stake** m(Q) = MF shares / total shares (%). Change d = m(Q) − m(Q−1), in pp.
 - **Event (primary, "heavy selling"):** d ≤ −2.0 pp AND m(Q−1) ≥ 3.0%. One event per company-quarter.
   Event date E = the SHP broadcast date for Q (when the market can see it), not Q itself.
@@ -37,7 +39,7 @@ Bulk fetch: Pi job (public NSE/BSE data, standing approval), polite pacing; clou
 
 ## Decision rule (two-sided; fixed now)
 - **"Selling → further falls" ADOPTED as a stage-3 caution flag** if the 12-m difference ≤ −5 pp with the CI below 0, AND the
-  6-m difference is negative, AND the point estimate is negative in both halves (E in 2017–2020 and 2021–2025).
+  6-m difference is negative, AND the point estimate is negative in both halves (E in 2018–2021 and 2022–2025).
 - **"Selling → rebound" ADOPTED as a stage-3 opportunity flag** if the 12-m difference ≥ +5 pp with the CI above 0, AND the 6-m
   difference is positive, AND positive in both halves.
 - Momentum check (secondary, decides the label, not the verdict): repeat within terciles of the stock's own excess return over

@@ -45,14 +45,22 @@ def _val(x, ctx, tag):
 
 
 def parse(x):
-    """-> (mf_shares, total_shares, mf_pct_reported) or Nones. Tries current and older context names."""
-    tot = _val(x, "ShareholdingPattern_ContextI", "NumberOfShares") or _val(x, "ShareholdingPattern_ContextI", "NumberOfFullyPaidUpEquityShares")
-    mf = _val(x, "MutualFundsOrUTI_ContextI", "NumberOfShares")
-    if mf is None:
-        mf = _val(x, "MutualFundsOrUTI_ContextI", "NumberOfFullyPaidUpEquityShares")
-    pct = _val(x, "MutualFundsOrUTI_ContextI", "ShareholdingAsAPercentageOfTotalNumberOfShares")
-    if mf is None and tot is not None and "MutualFundsOrUTI" not in x:
-        mf = 0.0   # category absent = no MF holder (only if the schema parsed at all)
+    """-> (mf_shares, total_shares, mf_pct_reported) or Nones. Two NSE schemas: '<Cat>_ContextI' (2025+) and '<Cat>I' (older,
+    MF spelled 'MutualFundsOrUti')."""
+    def first(ctxs, tags):
+        for c in ctxs:
+            for t in tags:
+                v = _val(x, c, t)
+                if v is not None:
+                    return v
+        return None
+    TOT = ("ShareholdingPattern_ContextI", "ShareholdingPatternI")
+    MF = ("MutualFundsOrUTI_ContextI", "MutualFundsOrUtiI", "MutualFundsOrUTII")
+    tot = first(TOT, ("NumberOfShares", "NumberOfFullyPaidUpEquityShares"))
+    mf = first(MF, ("NumberOfShares", "NumberOfFullyPaidUpEquityShares"))
+    pct = first(MF, ("ShareholdingAsAPercentageOfTotalNumberOfShares",))
+    if mf is None and tot is not None and not re.search(r'context id="MutualFundsOrUt[iI]', x):
+        mf = 0.0   # MF category absent = no MF holder (only if the schema parsed at all)
     return mf, tot, pct
 
 
