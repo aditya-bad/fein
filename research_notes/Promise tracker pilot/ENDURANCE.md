@@ -80,3 +80,10 @@ Probabilities come only from the pre-stated rule in `AUTO_COMPONENTS_peer_compar
 - https://nsearchives.nseindia.in/corporate/ENDURANCE_22052026142524_2026_05_22_-_Transcript_of_EarningsCall.pdf 
 - https://nsearchives.nseindia.in/corporate/ENDURANCE_22082025153100_20250822TranscriptofEarningsConferenceCallon14082025.pdf 
 - https://www.screener.in/company/ENDURANCE/consolidated/ 
+
+## agy recall check (07-Dec-2026)
+Gemini 4 Neon High (agy queue job `promises-endurance-2026-11`, 8 calls, 366 items; 290 in our 6 calls) was compared with our
+hand ledger (20 promises) by quote-word overlap ≥0.5 on the same call date. **Recall 19/20 (95%).** The miss is the 14-Aug-2026
+comparative margin promise ("Q2 … on the Q1 base … should improve the EBITDA margin"), i.e. a comparison-vs-base promise, which
+the prompt asked for explicitly. agy is ~15x more inclusive than our ledger (it keeps customer-level SOPs, ESG, incentives), so its
+output needs our materiality filter before scoring. Output: `research_notes/Antigravity/queue/promises-endurance-2026-11/`.
