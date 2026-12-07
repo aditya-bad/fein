@@ -19,3 +19,7 @@ Jobs: the Pi's scheduled results ran at 20:55 IST (`Pi: scheduled results 2026-1
 
 **Cloud work today (not daily jobs):** MF-selling test pilot passed parsing (98.4%), 10-row hand-check sent to the Pi; agy outputs scored —
 Endurance promise recall 19/20, JKPAPER promises 34/35, JKPAPER second opinion (2 new flags sent to the Pi to verify).
+
+**Addendum (Pi's second scheduled run, later 07-Dec):** 20 more alerts, none on our watchlist or open calls. Notable: **SPICEJET statutory-auditor
+resignation** (on top of the 06-Dec SpiceJet news) and **VGL** auditor resignation + change; **YAJUR** new insolvency; 8 small-cap KMP exits
+(ASIANTILES, CEIGALL, …); large deals at ITALIANE, ENNATURE, SUNREST (SME). No action for our work.
