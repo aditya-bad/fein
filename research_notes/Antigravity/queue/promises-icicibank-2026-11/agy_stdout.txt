@@ -1,0 +1,19 @@
+Extracted **78** forward-looking, measurable management promises, reaffirmed guidance items, dated milestones, and base-anchored comparisons across all **7 unique transcripts** (`docs/ICICIBANK_TR_2026-07-23.txt` appeared twice in the file list and was processed once; each file covers both the Media Conference Call and the Analyst/Investor Earnings Call).
+
+### Outputs Written
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/jf2de8408b8/promises.jsonl) — 78 JSON objects (one per line) with `call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source` (`71` management / `7` analyst), and `publicly_reported` (`61` yes / `17` no).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jf2de8408b8/summary.md) — per-call promise counts, the 3 most important promises per call with page/section/line citations, and a cross-quarter tracker of reaffirmed commitments (NIM, ~50 bps credit cost, ₹1,283 cr agri PSL provision remediation, April 1, 2027 ECL transition, $18B FCNR(B) scheme, opex jaws, dividends, and branch expansion).
+
+### Per-Call Counts
+| Call Date | Quarter | Transcript | Count |
+|---|---|---|---:|
+| 2025-04-19 | Q4 FY2025 | [ICICIBANK_TR_2025-04-25.txt](file:///home/aditya/Desktop/money/agy-work/q/jf2de8408b8/docs/ICICIBANK_TR_2025-04-25.txt) | 11 |
+| 2025-07-19 | Q1 FY2026 | [ICICIBANK_TR_2025-07-24.txt](file:///home/aditya/Desktop/money/agy-work/q/jf2de8408b8/docs/ICICIBANK_TR_2025-07-24.txt) | 10 |
+| 2025-10-18 | Q2 FY2026 | [ICICIBANK_TR_2025-10-24.txt](file:///home/aditya/Desktop/money/agy-work/q/jf2de8408b8/docs/ICICIBANK_TR_2025-10-24.txt) | 11 |
+| 2026-01-17 | Q3 FY2026 | [ICICIBANK_TR_2026-01-22.txt](file:///home/aditya/Desktop/money/agy-work/q/jf2de8408b8/docs/ICICIBANK_TR_2026-01-22.txt) | 15 |
+| 2026-04-18 | Q4 FY2026 | [ICICIBANK_TR_2026-04-24.txt](file:///home/aditya/Desktop/money/agy-work/q/jf2de8408b8/docs/ICICIBANK_TR_2026-04-24.txt) | 9 |
+| 2026-07-18 | Q1 FY2027 | [ICICIBANK_TR_2026-07-23.txt](file:///home/aditya/Desktop/money/agy-work/q/jf2de8408b8/docs/ICICIBANK_TR_2026-07-23.txt) | 11 |
+| 2026-10-17 | Q2 FY2027 | [ICICIBANK_TR_2026-10-23.txt](file:///home/aditya/Desktop/money/agy-work/q/jf2de8408b8/docs/ICICIBANK_TR_2026-10-23.txt) | 11 |
+| **Total** | | | **78** |
+
+--stderr--
