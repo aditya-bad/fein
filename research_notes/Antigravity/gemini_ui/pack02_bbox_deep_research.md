@@ -1,5 +1,9 @@
 # Gemini web-app pack #2 — Black Box (BBOX) second opinion, DEEP RESEARCH mode (web sources allowed)
 
+> **09-Dec-2026 RESULT: STALLED 3 times in Deep Research.** Gemini diagnosed (plausibly) that NSE archive URLs block/tarpit its crawler, and the
+> "base the report on D1-D5" rule made the planner retry forever. **Rule for future Deep Research packs: never anchor on nsearchives/nseindia URLs;
+> use BSE / company-website / screener document links, and let it fall back.** For BBOX, use pack #1 (normal chat, PDFs attached from the phone).
+
 Mode: Deep Research (top model if selectable). Not blind in the strict sense (it reads the web) but told to avoid github.com / "FEIN".
 Compare with pack #1 (normal chat, documents only) and agy `second-opinion-bbox-2026-12`.
 
