@@ -1,0 +1,23 @@
+Finished reading all four 2025 earnings call transcripts (Q3 FY25 through Q2 FY26). Next, I will read the four 2026 earnings call transcripts.
+Finished reading all four 2026 earnings call transcripts (Q3 FY26 through Q2 FY27). Next, I will compile and write all extracted promises, reaffirmed guidance, and measurable-base comparisons into [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/promises.jsonl).
+Compiled and verified 83 measurable management promises, reaffirmed guidance items, and measurable-base comparisons across all 8 transcripts in [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/promises.jsonl). Next, I will write [summary.md](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/summary.md) with per-call counts, the 3 most important promises per call, and cross-call guardrail tracking.
+Extracted **83** forward-looking, measurable management promises, reaffirmed guidance items, and measurable-base comparisons across all 8 ICICI Lombard earnings call transcripts (Q3 FY2025 – Q2 FY2027).
+
+### Output Files
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/promises.jsonl) — 83 JSONL records with exact verbatim quotes, `call_date` (actual call date), `speaker`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source` (`management`: 78, `analyst`: 5), and `publicly_reported` (`yes`: 57, `no`: 26).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/summary.md) — Per-call promise counts, the 3 most important promises per call with page/line citations, cross-call tracking of recurring guardrails, and notes on categories absent from the transcripts (debt targets, company capex guidance, and physical capacity targets are `not in the documents`).
+
+### Per-Call Counts
+| Call Date | Filing File | Period | Promises |
+|---|---|---|---:|
+| 2025-01-17 | [ICICIGI_TR_2025-01-23.txt](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/docs/ICICIGI_TR_2025-01-23.txt) | Q3 & 9M FY2025 | 8 |
+| 2025-04-15 | [ICICIGI_TR_2025-04-21.txt](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/docs/ICICIGI_TR_2025-04-21.txt) | Q4 & FY2025 | 13 |
+| 2025-07-15 | [ICICIGI_TR_2025-07-19.txt](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/docs/ICICIGI_TR_2025-07-19.txt) | Q1 FY2026 | 6 |
+| 2025-10-14 | [ICICIGI_TR_2025-10-20.txt](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/docs/ICICIGI_TR_2025-10-20.txt) | Q2 & H1 FY2026 | 11 |
+| 2026-01-13 | [ICICIGI_TR_2026-01-19.txt](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/docs/ICICIGI_TR_2026-01-19.txt) | Q3 & 9M FY2026 | 10 |
+| 2026-04-15 | [ICICIGI_TR_2026-04-20.txt](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/docs/ICICIGI_TR_2026-04-20.txt) | Q4 & FY2026 | 14 |
+| 2026-07-15 | [ICICIGI_TR_2026-07-20.txt](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/docs/ICICIGI_TR_2026-07-20.txt) | Q1 FY2027 | 8 |
+| 2026-10-14 | [ICICIGI_TR_2026-10-19.txt](file:///home/aditya/Desktop/money/agy-work/q/je666b6e2b1/docs/ICICIGI_TR_2026-10-19.txt) | Q2 & H1 FY2027 | 13 |
+| **Total** | | | **83** |
+
+--stderr--
