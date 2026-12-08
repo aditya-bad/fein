@@ -1,0 +1,27 @@
+I have started reading all eight Hindustan Unilever earnings call transcripts in parallel to extract every forward-looking measurable promise, guidance reaffirmation, and measurable-base comparison. I will consolidate, verify, and write `promises.jsonl` and `summary.md` once all transcripts are processed.
+Received the extraction for the October 28, 2026 call (`HINDUNILVR_TR_2026-11-04.txt`). Waiting for the remaining seven transcripts to finish before consolidating and verifying.
+Received the extraction for the October 23, 2025 call (`HINDUNILVR_TR_2025-10-29.txt`). Waiting for the remaining six transcripts.
+Received the extraction for the February 12, 2026 call (`HINDUNILVR_TR_2026-02-19.txt`). Waiting for the remaining five transcripts.
+Received the extraction for the July 28, 2026 call (`HINDUNILVR_TR_2026-08-04.txt`). Waiting for the remaining four transcripts.
+Received the extraction for the April 30, 2026 call (`HINDUNILVR_TR_2026-05-07.txt`). Waiting for the remaining three transcripts.
+Received the extraction for the January 22, 2025 call (`HINDUNILVR_TR_2025-01-29.txt`). Waiting for the final two transcripts (`HINDUNILVR_TR_2025-04-30.txt` and `HINDUNILVR_TR_2025-08-07.txt`).
+Received the extraction for the July 31, 2025 call (`HINDUNILVR_TR_2025-08-07.txt`). Waiting for the final transcript (`HINDUNILVR_TR_2025-04-30.txt`).
+Extracted every forward-looking, measurable management promise, reaffirmed/referenced guidance item, and comparison against a measurable base across all eight Hindustan Unilever earnings call transcripts and wrote both output files in the workspace root:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/promises.jsonl) — **197** validated JSONL records with exact verbatim quotes, `call_date`, `speaker`, `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line` (`Page X (Lstart-Lend)` matching `=== PAGE X ===`), `number_source` (`management` | `analyst`), and `publicly_reported` (`yes` | `no`).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/summary.md) — per-call counts, top 3 most important promises with verbatim quotes and page/line citations, reaffirmed guidance, measurable-base comparisons, analyst-sourced items, cross-call guidance evolution, and explicit `'not in the documents'` notes for unguided categories (e.g., debt across all 8 calls).
+
+### Per-Call Counts
+| Call Date | Transcript File | Promises | `analyst`-sourced | `publicly_reported` (yes / no) |
+|---|---|---:|---:|---:|
+| 2025-01-22 | [HINDUNILVR_TR_2025-01-29.txt](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/docs/HINDUNILVR_TR_2025-01-29.txt) | 28 | 2 | 15 / 13 |
+| 2025-04-24 | [HINDUNILVR_TR_2025-04-30.txt](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/docs/HINDUNILVR_TR_2025-04-30.txt) | 38 | 3 | 25 / 13 |
+| 2025-07-31 | [HINDUNILVR_TR_2025-08-07.txt](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/docs/HINDUNILVR_TR_2025-08-07.txt) | 30 | 0 | 17 / 13 |
+| 2025-10-23 | [HINDUNILVR_TR_2025-10-29.txt](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/docs/HINDUNILVR_TR_2025-10-29.txt) | 25 | 1 | 18 / 7 |
+| 2026-02-12 | [HINDUNILVR_TR_2026-02-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/docs/HINDUNILVR_TR_2026-02-19.txt) | 27 | 1 | 22 / 5 |
+| 2026-04-30 | [HINDUNILVR_TR_2026-05-07.txt](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/docs/HINDUNILVR_TR_2026-05-07.txt) | 22 | 0 | 18 / 4 |
+| 2026-07-28 | [HINDUNILVR_TR_2026-08-04.txt](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/docs/HINDUNILVR_TR_2026-08-04.txt) | 14 | 1 | 13 / 1 |
+| 2026-10-28 | [HINDUNILVR_TR_2026-11-04.txt](file:///home/aditya/Desktop/money/agy-work/q/j1fb93f84d6/docs/HINDUNILVR_TR_2026-11-04.txt) | 13 | 1 | 8 / 5 |
+| **Total** | **8 transcripts** | **197** | **9** | **136 / 61** |
+
+--stderr--
