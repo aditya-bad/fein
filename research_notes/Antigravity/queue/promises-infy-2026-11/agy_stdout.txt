@@ -1,0 +1,22 @@
+I have launched eight parallel research passes to read each transcript in full and extract every forward-looking, measurable management promise, reaffirmed target, dated milestone, and comparative expectation. I will verify and compile the results once all transcripts have been processed.
+Seven of the eight transcripts have been fully read and processed; I am waiting for the final transcript (`docs/INFY_TR_2026-07-28.txt`) extraction to finish before verifying all entries and generating `promises.jsonl` and `summary.md`.
+I have extracted all forward-looking, measurable management promises, reaffirmed targets, dated milestones, and comparative expectations across all eight transcripts and written both deliverables in the workspace root:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/promises.jsonl) — **258** JSONL records (one per promise), each containing verbatim quotes and all 10 required fields (`call_date`, `speaker`, `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source`, `publicly_reported`).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/summary.md) — per-call promise counts, top 3 most important promises with page/section/line citations, reaffirmed guidance and measurable-base comparisons, analyst-initiated confirmations, a cross-call guidance trajectory table, and explicit `not in the documents` callouts.
+
+### Per-Call Counts Summary
+
+| Call Date | Source Transcript | Total | `management` | `analyst` | `publicly_reported: yes` | `publicly_reported: no` |
+|---|---|---:|---:|---:|---:|---:|
+| 2025-07-23 | [INFY_TR_2025-07-28.txt](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/docs/INFY_TR_2025-07-28.txt) | 27 | 27 | 0 | 18 | 9 |
+| 2025-10-16 | [INFY_TR_2025-10-21.txt](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/docs/INFY_TR_2025-10-21.txt) | 31 | 27 | 4 | 24 | 7 |
+| 2026-01-14 | [INFY_TR_2026-01-19.txt](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/docs/INFY_TR_2026-01-19.txt) | 29 | 27 | 2 | 17 | 12 |
+| 2026-02-17 | [INFY_TR_2026-02-24.txt](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/docs/INFY_TR_2026-02-24.txt) | 10 | 10 | 0 | 4 | 6 |
+| 2026-04-23 | [INFY_TR_2026-04-27.txt](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/docs/INFY_TR_2026-04-27.txt) | 47 | 45 | 2 | 31 | 16 |
+| 2026-06-23 | [INFY_TR_2026-06-30.txt](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/docs/INFY_TR_2026-06-30.txt) | 21 | 21 | 0 | 18 | 3 |
+| 2026-07-23 | [INFY_TR_2026-07-28.txt](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/docs/INFY_TR_2026-07-28.txt) | 46 | 44 | 2 | 22 | 24 |
+| 2026-10-23 | [INFY_TR_2026-10-28.txt](file:///home/aditya/Desktop/money/agy-work/q/jf77edf6148/docs/INFY_TR_2026-10-28.txt) | 47 | 42 | 5 | 18 | 29 |
+| **Total** | **8 Transcripts** | **258** | **243** | **15** | **152** | **106** |
+
+--stderr--

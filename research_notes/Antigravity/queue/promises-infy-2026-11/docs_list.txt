@@ -1,0 +1,8 @@
+docs/INFY_TR_2025-07-28.txt
+docs/INFY_TR_2025-10-21.txt
+docs/INFY_TR_2026-01-19.txt
+docs/INFY_TR_2026-02-24.txt
+docs/INFY_TR_2026-04-27.txt
+docs/INFY_TR_2026-06-30.txt
+docs/INFY_TR_2026-07-28.txt
+docs/INFY_TR_2026-10-28.txt
