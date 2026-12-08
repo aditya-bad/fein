@@ -1,0 +1,8 @@
+docs/HONASA_TR_2025-02-19.txt
+docs/HONASA_TR_2025-05-28.txt
+docs/HONASA_TR_2025-08-20.txt
+docs/HONASA_TR_2025-11-18.txt
+docs/HONASA_TR_2026-02-18.txt
+docs/HONASA_TR_2026-05-28.txt
+docs/HONASA_TR_2026-08-19.txt
+docs/HONASA_TR_2026-11-10.txt

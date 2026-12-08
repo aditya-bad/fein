@@ -1,0 +1,19 @@
+Extracted **106** forward-looking, measurable management promises (including reaffirmed guidance, dated milestones, and measurable-base comparisons) across all 8 Honasa Consumer Limited earnings call transcripts (Q3 FY25 through Q2 FY27), and wrote both output files in the workspace root:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/promises.jsonl) — 106 newline-delimited JSON records containing all required fields (`call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source`, `publicly_reported`).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/summary.md) — Per-call promise counts (with `management` vs. `analyst` and `publicly_reported` breakdowns), the 3 most important promises per call with verbatim quotes and page/line citations, categories absent from the transcripts (`capex`, `capacity`, `debt`, and quantitative forward `dividends`: *not in the documents*), and a cross-call guidance evolution tracker.
+
+### Quick Count Summary
+| Call Date | Quarter | Transcript | Promises | Management / Analyst | Publicly Reported (Yes / No) |
+|---|---|---|---:|---:|---:|
+| 2025-02-12 | Q3 & 9M FY25 | [HONASA_TR_2025-02-19.txt](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/docs/HONASA_TR_2025-02-19.txt) | 14 | 11 / 3 | 10 / 4 |
+| 2025-05-22 | Q4 & FY25 | [HONASA_TR_2025-05-28.txt](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/docs/HONASA_TR_2025-05-28.txt) | 19 | 17 / 2 | 7 / 12 |
+| 2025-08-12 | Q1 FY26 | [HONASA_TR_2025-08-20.txt](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/docs/HONASA_TR_2025-08-20.txt) | 13 | 9 / 4 | 7 / 6 |
+| 2025-11-12 | Q2 & H1 FY26 | [HONASA_TR_2025-11-18.txt](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/docs/HONASA_TR_2025-11-18.txt) | 12 | 9 / 3 | 5 / 7 |
+| 2026-02-12 | Q3 FY26 | [HONASA_TR_2026-02-18.txt](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/docs/HONASA_TR_2026-02-18.txt) | 12 | 10 / 2 | 7 / 5 |
+| 2026-05-21 | Q4 & FY26 | [HONASA_TR_2026-05-28.txt](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/docs/HONASA_TR_2026-05-28.txt) | 12 | 12 / 0 | 8 / 4 |
+| 2026-08-13 | Q1 FY27 | [HONASA_TR_2026-08-19.txt](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/docs/HONASA_TR_2026-08-19.txt) | 17 | 14 / 3 | 10 / 7 |
+| 2026-11-06 | Q2 & H1 FY27 | [HONASA_TR_2026-11-10.txt](file:///home/aditya/Desktop/money/agy-work/q/jac77bcd5be/docs/HONASA_TR_2026-11-10.txt) | 7 | 5 / 2 | 5 / 2 |
+| **Total** | **8 Calls** | — | **106** | **87 / 19** | **59 / 47** |
+
+--stderr--
