@@ -88,6 +88,9 @@ Example queue A B C D E F G H I:
 6. A run that hits a usage limit is never marked done/failed — it stays pending (reserved as above) and is retried after the reset.
    Claude sessions keep a quota watch (`quota.py --watch 600` under Monitor) and re-trigger missing work after a reset.
 Don't add lanes, workers, models or batch sizes without the user's OK.
+**UPDATE 08-Dec-2026 (relayed by the Pi session, msg pi-20261208-1000-4, "per the user"): agy is STOPPED on the Pi.** `fein-agyq.timer`
+is stopped and disabled; pending jobs stay in `comms/agy_queue/` untouched. **Do not queue new agy work.** Bulk reading falls back to Claude
+(sparingly) until the user re-enables agy. The Pi listener and the SHP #22 run continue.
 **UPDATE 29-Nov-2026 (user): Opus fallback SKIPPED.** `fein-agyq-fb.timer` is disabled (overnight test: Opus finished 0 jobs and used
 50% of the weekly Claude/GPT pool in 4 min). The queue runs on **Gemini only, continuously, without asking the user**: when the
 Gemini 5-h limit runs out it waits for the reset and continues. The Pi session also keeps listening to the cloud mailbox and

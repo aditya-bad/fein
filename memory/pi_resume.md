@@ -5,6 +5,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 ## Standing setup (29-Nov-2026)
 - Repo: ~/Desktop/money/fein, branch claude/focused-brahmagupta-g3hraq. Pi pushes with the deploy key.
 - Timers (systemd --user, `systemctl --user list-timers 'fein-*'`): nightly FEIN jobs + **fein-agyq** (Gemini queue, every 15 min).
+  **08-Dec-2026: fein-agyq.timer STOPPED + disabled per the user (agy no longer used on the Pi). Do not re-enable without the user.**
   **fein-agyq-fb is DISABLED** (Opus fallback skipped by the user). Do not re-enable without the user.
 - agy queue: `comms/agy_queue/*.json` (pending), `*.done.json` (finished: lane, model, status). Results:
   `research_notes/Antigravity/queue/<id>/`. Runner: `tools/agyq/run_queue.py` (skips jobs while Gemini is exhausted; a
