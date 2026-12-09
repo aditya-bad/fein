@@ -1,0 +1,582 @@
+{
+ "counts": {
+  "company_quarters_with_d": 39817,
+  "companies": 1544,
+  "no_price": 0,
+  "in_band_mprev3": 10047,
+  "sell_events_d<=-2": 428,
+  "buy_events_d>=2": 576,
+  "controls_|d|<0.5": 5290
+ },
+ "run": "2026-12-09 01:35",
+ "shp_file": "shp_run.csv",
+ "primary_sell_12m": {
+  "est": -0.023721250464006385,
+  "n_events": 411,
+  "n_ev_rows": 411,
+  "n_ct_rows": 5023,
+  "n_companies_ev": 246,
+  "half1": 0.009618889239359754,
+  "half2": -0.058554232243642645,
+  "ci": [
+   -0.08386615109521448,
+   0.038700551570683424
+  ],
+  "momentum": {
+   "tercile_diffs": [
+    -0.07827576949321195,
+    -0.05764873315980734,
+    0.04015117534234813
+   ],
+   "within": -0.029347189709644696,
+   "gone": "False"
+  }
+ },
+ "primary_sell_6m": {
+  "est": -0.024977731402583473,
+  "n_events": 427,
+  "n_ev_rows": 427,
+  "n_ct_rows": 5277,
+  "n_companies_ev": 254,
+  "half1": -0.005460398378549749,
+  "half2": -0.04386547303874512,
+  "ci": [
+   -0.05824594150478079,
+   0.009111853927458736
+  ],
+  "momentum": {
+   "tercile_diffs": [
+    -0.0295089196127919,
+    -0.030102891471719507,
+    -0.022097295663101004
+   ],
+   "within": -0.026895190440790508,
+   "gone": "False"
+  }
+ },
+ "reported": {
+  "buy_12m": {
+   "est": 0.041133804869824736,
+   "n_events": 550,
+   "n_ev_rows": 550,
+   "n_ct_rows": 5023,
+   "n_companies_ev": 282,
+   "half1": 0.07404205498694524,
+   "half2": 0.022768577467352398,
+   "momentum": {
+    "tercile_diffs": [
+     0.07235712355798293,
+     -0.03417982228774238,
+     0.031128034036052916
+    ],
+    "within": 0.023990630293025735,
+    "gone": "False"
+   }
+  },
+  "buy_6m": {
+   "est": 0.007960811284529567,
+   "n_events": 576,
+   "n_ev_rows": 576,
+   "n_ct_rows": 5277,
+   "n_companies_ev": 287,
+   "half1": 0.01397771339255486,
+   "half2": 0.004833292246848876,
+   "momentum": {
+    "tercile_diffs": [
+     -0.0005464735989866082,
+     0.0035172675989387056,
+     -0.0029865151556390072
+    ],
+    "within": -0.00030045235542933266,
+    "gone": "True"
+   }
+  },
+  "sell_-1.5_12m": {
+   "est": -0.014932688179153466,
+   "n_events": 658,
+   "n_ev_rows": 658,
+   "n_ct_rows": 5023,
+   "n_companies_ev": 343,
+   "half1": 0.00887127417683728,
+   "half2": -0.03873665053514422,
+   "momentum": {
+    "tercile_diffs": [
+     -0.07212986094464696,
+     -0.09693853438449081,
+     0.07840045327767785
+    ],
+    "within": -0.01899157518538999,
+    "gone": "False"
+   }
+  },
+  "sell_-3.0_12m": {
+   "est": -0.06546747656475281,
+   "n_events": 188,
+   "n_ev_rows": 188,
+   "n_ct_rows": 5023,
+   "n_companies_ev": 138,
+   "half1": -0.05273773761716692,
+   "half2": -0.08089292493653338,
+   "momentum": {
+    "tercile_diffs": [
+     -0.13518687761823686,
+     -0.1771275774468251,
+     0.027351538438735612
+    ],
+    "within": -0.0782235011083696,
+    "gone": "False"
+   }
+  },
+  "sell_mprev5_12m": {
+   "est": -0.006717914186323997,
+   "n_events": 362,
+   "n_ev_rows": 362,
+   "n_ct_rows": 3960,
+   "n_companies_ev": 217,
+   "half1": 0.029903635197911473,
+   "half2": -0.04672642767545984,
+   "momentum": {
+    "tercile_diffs": [
+     -0.07931266021542913,
+     -0.02966486037419943,
+     0.07629574017591322
+    ],
+    "within": -0.010196676349281895,
+    "gone": "False"
+   }
+  },
+  "sell_size_small_12m": {
+   "est": 0.005903914979890506,
+   "n_events": 109,
+   "n_ev_rows": 109,
+   "n_ct_rows": 1227,
+   "n_companies_ev": 83,
+   "half1": 0.10409445358781808,
+   "half2": -0.15694868563813572,
+   "momentum": {
+    "tercile_diffs": [
+     0.036275675917803264,
+     -0.046701963119147004,
+     0.01529525923432597
+    ],
+    "within": 0.006224118515852806,
+    "gone": "False"
+   }
+  },
+  "sell_size_mid_12m": {
+   "est": -0.053677882395135254,
+   "n_events": 140,
+   "n_ev_rows": 140,
+   "n_ct_rows": 1676,
+   "n_companies_ev": 100,
+   "half1": -0.06667464820280605,
+   "half2": -0.040681116587464455,
+   "momentum": {
+    "tercile_diffs": [
+     -0.01431535957146969,
+     -0.07033863227152955,
+     -0.04279225651582818
+    ],
+    "within": -0.03411375460299743,
+    "gone": "False"
+   }
+  },
+  "sell_size_large_12m": {
+   "est": -0.016368418651159355,
+   "n_events": 162,
+   "n_ev_rows": 162,
+   "n_ct_rows": 2120,
+   "n_companies_ev": 109,
+   "half1": 0.013127820985535698,
+   "half2": -0.03996541036051539,
+   "momentum": {
+    "tercile_diffs": [
+     -0.04461746417632135,
+     -0.03674054711062842,
+     -0.007315536173267486
+    ],
+    "within": -0.027888172511942134,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Automobile and Auto Components_12m": {
+   "est": 0.046249154571808476,
+   "n_events": 27,
+   "n_ev_rows": 27,
+   "n_ct_rows": 430,
+   "n_companies_ev": 15,
+   "half1": 0.030505274766314778,
+   "half2": 0.09123166830179044,
+   "momentum": {
+    "tercile_diffs": [
+     0.0408556687935527,
+     -0.19080955071557307,
+     0.3146064636419599
+    ],
+    "within": 0.06034693719666735,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Capital Goods_12m": {
+   "est": -0.031481924639698115,
+   "n_events": 56,
+   "n_ev_rows": 56,
+   "n_ct_rows": 880,
+   "n_companies_ev": 40,
+   "half1": -0.015864273449654905,
+   "half2": -0.05230545955975572,
+   "momentum": {
+    "tercile_diffs": [
+     -0.1541257533509355,
+     0.09159435143662424,
+     0.14209526854627877
+    ],
+    "within": 0.009957236589500243,
+    "gone": "True"
+   }
+  },
+  "sell_sector_Chemicals_12m": {
+   "est": 0.02893189635634105,
+   "n_events": 30,
+   "n_ev_rows": 30,
+   "n_ct_rows": 417,
+   "n_companies_ev": 19,
+   "half1": 0.18664250363248763,
+   "half2": -0.03865836390486462,
+   "momentum": {
+    "tercile_diffs": [
+     -0.017479245082443726,
+     -0.04100306592120414,
+     0.10465099345255874
+    ],
+    "within": 0.025883958802513162,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Construction_12m": {
+   "est": 0.1572810725763457,
+   "n_events": 29,
+   "n_ev_rows": 29,
+   "n_ct_rows": 321,
+   "n_companies_ev": 13,
+   "half1": 0.23803158129036028,
+   "half2": 0.07076267038275863,
+   "momentum": {
+    "tercile_diffs": [
+     0.16179066325678768,
+     0.3486721814001502,
+     0.10446479198035297
+    ],
+    "within": 0.18713245340296664,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Construction Materials_12m": {
+   "est": -0.05924023875864476,
+   "n_events": 14,
+   "n_ev_rows": 14,
+   "n_ct_rows": 156,
+   "n_companies_ev": 5,
+   "half1": 0.10630601873308873,
+   "half2": -0.2799685820809561,
+   "momentum": {
+    "tercile_diffs": [
+     0.25129793504066,
+     -0.7387664215635237,
+     -0.36449834624619804
+    ],
+    "within": -0.1556066412631874,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Consumer Durables_12m": {
+   "est": -0.07552793812544363,
+   "n_events": 26,
+   "n_ev_rows": 26,
+   "n_ct_rows": 436,
+   "n_companies_ev": 18,
+   "half1": 0.2340284107455759,
+   "half2": -0.18957501402529292,
+   "momentum": {
+    "tercile_diffs": [
+     -0.20646249381407952,
+     -0.2531240508864762,
+     -0.25675803999557145
+    ],
+    "within": -0.23119096046916063,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Consumer Services_12m": {
+   "est": 0.03540186541958698,
+   "n_events": 36,
+   "n_ev_rows": 36,
+   "n_ct_rows": 283,
+   "n_companies_ev": 21,
+   "half1": -0.11728318327937212,
+   "half2": 0.1880869141185461,
+   "momentum": {
+    "tercile_diffs": [
+     0.14180130962563695,
+     0.09214718225563316,
+     0.06048291503428114
+    ],
+    "within": 0.10298627112267006,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Diversified_12m": {
+   "est": null,
+   "n_events": 0,
+   "n_ev_rows": 0,
+   "n_ct_rows": 0,
+   "n_companies_ev": 0,
+   "half1": null,
+   "half2": null
+  },
+  "sell_sector_Fast Moving Consumer Goods_12m": {
+   "est": -0.0857443747562025,
+   "n_events": 20,
+   "n_ev_rows": 20,
+   "n_ct_rows": 306,
+   "n_companies_ev": 14,
+   "half1": -0.06438029896639821,
+   "half2": -0.10322407312967875,
+   "momentum": {
+    "tercile_diffs": [
+     -0.33067566050805175,
+     -0.304365264250325,
+     -0.0047966026151970665
+    ],
+    "within": -0.2250188242628773,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Financial Services_12m": {
+   "est": 0.018217384661980023,
+   "n_events": 59,
+   "n_ev_rows": 59,
+   "n_ct_rows": 403,
+   "n_companies_ev": 31,
+   "half1": -0.04190177727734017,
+   "half2": 0.08946972473821141,
+   "momentum": {
+    "tercile_diffs": [
+     0.06125377878465958,
+     -0.05598190143241942,
+     0.0996742542237467
+    ],
+    "within": 0.043917788599139855,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Forest Materials_12m": {
+   "est": -0.00155953903561649,
+   "n_events": 3,
+   "n_ev_rows": 3,
+   "n_ct_rows": 40,
+   "n_companies_ev": 2,
+   "half1": -0.1832710378802389,
+   "half2": 0.08929621038669472,
+   "momentum": {
+    "tercile_diffs": [
+     null,
+     -0.1832710378802389,
+     0.08929621038669472
+    ],
+    "within": -0.00155953903561649,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Healthcare_12m": {
+   "est": -0.056426875588198255,
+   "n_events": 29,
+   "n_ev_rows": 29,
+   "n_ct_rows": 431,
+   "n_companies_ev": 17,
+   "half1": -0.0539960176466446,
+   "half2": -0.059870591005399244,
+   "momentum": {
+    "tercile_diffs": [
+     -0.2356798240471128,
+     0.006293968285871698,
+     0.03177400912253208
+    ],
+    "within": -0.054077507589089475,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Information Technology_12m": {
+   "est": 0.17442375978477684,
+   "n_events": 12,
+   "n_ev_rows": 12,
+   "n_ct_rows": 139,
+   "n_companies_ev": 9,
+   "half1": 0.40557574031489985,
+   "half2": -0.056728220745346225,
+   "momentum": {
+    "tercile_diffs": [
+     0.3622826336430709,
+     0.47759284394881435,
+     -0.041842189297903586
+    ],
+    "within": 0.1457615219784597,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Media, Entertainment & Publication_12m": {
+   "est": 0.073956607728723,
+   "n_events": 14,
+   "n_ev_rows": 14,
+   "n_ct_rows": 87,
+   "n_companies_ev": 6,
+   "half1": 0.08428405197115212,
+   "half2": 0.06982563003175134,
+   "momentum": {
+    "tercile_diffs": [
+     0.003933177630178031,
+     -0.13680932640440546,
+     0.2187636950964834
+    ],
+    "within": 0.04426723811126127,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Metals & Mining_12m": {
+   "est": -0.14943457818186762,
+   "n_events": 4,
+   "n_ev_rows": 5,
+   "n_ct_rows": 28,
+   "n_companies_ev": 3,
+   "half1": -0.21418363690809827,
+   "half2": 0.044812597996824355,
+   "momentum": {
+    "tercile_diffs": [
+     -0.3423489246388942,
+     null,
+     null
+    ],
+    "within": -0.3423489246388942,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Oil, Gas & Consumable Fuels_12m": {
+   "est": -0.022877882064086003,
+   "n_events": 6,
+   "n_ev_rows": 6,
+   "n_ct_rows": 72,
+   "n_companies_ev": 3,
+   "half1": 0.01697382632538304,
+   "half2": -0.06272959045355507,
+   "momentum": {
+    "tercile_diffs": [
+     -0.0629920497066132,
+     null,
+     0.1914984223024916
+    ],
+    "within": 0.06425318629793919,
+    "gone": "True"
+   }
+  },
+  "sell_sector_Power_12m": {
+   "est": 0.24781714813357325,
+   "n_events": 9,
+   "n_ev_rows": 9,
+   "n_ct_rows": 72,
+   "n_companies_ev": 4,
+   "half1": 0.2765524295237146,
+   "half2": 0.01793489701244233,
+   "momentum": {
+    "tercile_diffs": [
+     0.24023365577873526,
+     null,
+     -0.08725982179719194
+    ],
+    "within": 0.17473496026354982,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Realty_12m": {
+   "est": 0.0014716965842763402,
+   "n_events": 7,
+   "n_ev_rows": 7,
+   "n_ct_rows": 113,
+   "n_companies_ev": 6,
+   "half1": 0.09685269187315422,
+   "half2": -0.07006404988238207,
+   "momentum": {
+    "tercile_diffs": [
+     0.17070310530062596,
+     0.1059006976340997,
+     -0.2662169804322042
+    ],
+    "within": 0.07035860662075469,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Services_12m": {
+   "est": 0.08688762497760885,
+   "n_events": 13,
+   "n_ev_rows": 13,
+   "n_ct_rows": 217,
+   "n_companies_ev": 10,
+   "half1": 0.3617135787979502,
+   "half2": -0.0352572433869873,
+   "momentum": {
+    "tercile_diffs": [
+     0.16973306993796436,
+     -0.1360031000933114,
+     0.15439963468224469
+    ],
+    "within": 0.11444027094930363,
+    "gone": "False"
+   }
+  },
+  "sell_sector_Telecommunication_12m": {
+   "est": 0.06153600150000597,
+   "n_events": 6,
+   "n_ev_rows": 7,
+   "n_ct_rows": 28,
+   "n_companies_ev": 3,
+   "half1": 0.7062873156234563,
+   "half2": -0.5832153126234443,
+   "momentum": {
+    "tercile_diffs": [
+     0.26398256066345827,
+     -0.47776417143071925,
+     -0.6624322627494665
+    ],
+    "within": -0.2920712911722425,
+    "gone": "True"
+   }
+  },
+  "sell_sector_Textiles_12m": {
+   "est": 0.10700526373534858,
+   "n_events": 7,
+   "n_ev_rows": 7,
+   "n_ct_rows": 145,
+   "n_companies_ev": 6,
+   "half1": 0.04742396934238918,
+   "half2": 0.18644698959262776,
+   "momentum": {
+    "tercile_diffs": [
+     -0.5559739128400043,
+     1.0847098627637792,
+     -0.17776349757660212
+    ],
+    "within": -0.05144021970846224,
+    "gone": "True"
+   }
+  },
+  "sell_sector_Utilities_12m": {
+   "est": null,
+   "n_events": 0,
+   "n_ev_rows": 2,
+   "n_ct_rows": 19,
+   "n_companies_ev": 1,
+   "half1": null,
+   "half2": null
+  }
+ },
+ "verdict": "NOT ADOPTED"
+}

@@ -608,3 +608,7 @@ Most flags are pay resolutions; the SYMPHONY-type "limit raised then used" case 
   next job. A cloud call took the new BBOX second-opinion job, failed ("agy" not installed here) and pushed a terminal failed:error record that
   would have blocked the Pi from running it. Fixed by removing the record (commit after bbff732). Inspect it with `sed`/`grep` on the source or
   `--list`/`--dry-run` only, and only on the Pi.
+- **L76 (09-Dec-2026): heavy MF selling is not a usable signal (test #22, NOT ADOPTED).** Pre-registered test on 1,544 NSE
+  companies, 2018–2025: stocks where MFs cut ≥2 pp in a quarter did −2.4 pp vs same-quarter controls over 12 m (CI −8.4…+3.9),
+  halves disagree. The bar was ≤ −5 pp with CI below 0. A stricter −3 pp cut showed −6.5 pp but was one of many reported forks —
+  only a fresh pre-registered test could promote it. Third public-data signal retired (after L74 minority dissent).

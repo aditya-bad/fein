@@ -1,0 +1,10 @@
+{
+ "company_quarters_with_d": 39817,
+ "companies": 1544,
+ "no_price": 0,
+ "in_band_mprev3": 10047,
+ "sell_events_d<=-2": 428,
+ "buy_events_d>=2": 576,
+ "controls_|d|<0.5": 5290
+}
+NOT ADOPTED
