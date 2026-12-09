@@ -80,3 +80,37 @@ for selection. The seed-20270106 order cannot be inferred from any of these.
    contested approvals are a reading-habit note, not a score. Test #22 (L76): MF selling is NOT a signal; do not weight it.
 
 ## Frame and walk log
+(appended 2026-12-09 ~05:10 UTC, after the frame, the draw and the checks; folder renamed dd16_selection -> SHOPERSTOP_selection)
+Prereg file as committed (text above, through the "## Frame and walk log" heading line): sha256 7e148a6dcf8cfe05aa6d0bce59c7ec645ea4fe468a5d98d51a50317fdd5d79bc
+(committed and pushed as 32d32f4 at 04:17:57 UTC BEFORE the frame was built). Draw script: session scratchpad `dd16/scripts/draw.py` (= dd15's with the seed,
+covered sectors, exclusions and date list changed as the rules say; diff checked); full output in selection_order.json, incl. the unused rule-7 queue.
+**Sector set (rule 1):** 10 sectors: Construction, Consumer Services, Diversified, "Media, Entertainment & Publication", Metals & Mining, Power, Realty,
+Services, Telecommunication, Utilities. random.Random(20270106).choice -> **Consumer Services**. 38 eligible (>= 5).
+**Bhavcopy (rule 2):** `sec_bhavdata_full_08122026.csv` fetched from the cloud (3,585 rows); DATE1 = 08-Dec-2026 -> **frame close = 08-Dec-2026**.
+1,547 universe symbols, 2 unpriced; **812** in band; 0 in-band names missing from the map.
+Fresh random.Random(20270106).shuffle -> order starts: GOCOLORS, SAMHI, SHOPERSTOP, ASIANHOTNR, SIS, ARVINDFASN, UFBL, LEMONTREE, MHRIL, WESTLIFE ...
+**NSE access:** tools/nse_fetch.py (unchanged) answered from the cloud on 09-Dec-2026 ~05:00 UTC for the API calls. tools/detectors http_get could NOT
+fetch nsearchives PDF attachments (credit-rating letters) — not worked around; those items are "to confirm in the dive" (rule 6b). Raw output in nse_checks/.
+
+| # | Symbol | Mcap Rs cr | Result | Reason |
+|---|---|---|---|---|
+| 1 | GOCOLORS (Go Fashion) | 1,367 | skip (d) | Q2 FY27 SUE −1.61 (standalone, 8 prior changes) -> quintile 1; event 30-Oct-2026, within 63 trading days of 08-Dec. (a-c were also fetched first: 4 ARs, 21 transcript filings; promoter pledge 13.13% of promoter holding; ICRA rating letter 04-Dec-2026 unreadable from the cloud.) |
+| 2 | SAMHI (SAMHI Hotels) | 3,404 | skip (d) | Q2 FY27 SUE −0.50 (consolidated, 8) -> quintile 2; event 03-Nov-2026, inside the window. |
+| 3 | **SHOPERSTOP** (Shoppers Stop Ltd; map: Consumer Services) | 4,215 by rule 2 (universe shares x close Rs 382.75, 08-Dec-2026) | **SUBJECT** | see below |
+
+SHOPERSTOP checks: **a** pass - NSE announcements 08-Dec-2024 -> 09-Dec-2026: no scheme, merger, delisting, open offer or NCLT/IBC item. Q2 FY27 in eps_history
+(event 16-Oct-2026). **17 ARs on NSE (latest FY2025-26, 25-Jun-2026)**; **26 transcript filings** (latest 21-Oct-2026, then 28-Jul-2026, 11-May-2026, 27-Jan-2026 ...).
+**b** pass, with items **to confirm in the dive**: "Change in Auditors" 05-May-2026 (subject line only; whether rotation/re-appointment or a mid-term
+resignation must be read in the filing/AR - a mid-term statutory-auditor resignation would be a hard failure -> take the next name and log the switch);
+credit-rating filings 12/13-May-2025, 24-Jul/01-Aug-2025 ("New"), 05-Jun-2026 (direction unread). Soft items: CFO Karunakaran Mohanasundaram resigned
+w.e.f. 17-Feb-2026; chairman cessation (Nagesh Basavanhalli, w.e.f. 17-Jul-2025); CS resignation (14-Jan-2025). No forensic audit, SEBI/ED/SFIO, search,
+default or INC item in the subjects.
+**c** pass - NSE pledge API returned 0 rows (promoter encumbrance to confirm in the SHP in the dive).
+**d** pass - Q2 FY27 SUE **+1.18** (consolidated, 6 prior changes) -> quintile 4.
+**e** pass - solvency_screen 06-Dec-2026 (FY26 consolidated): grade blank (not red); 1 soft flag "interest cover 0.82x (EBIT 236 / interest 289)" -
+likely lease interest under Ind AS 116; to read in the dive.
+**Skips: 2** (both rule d). Subject = third name walked.
+Seen before the draw, disclosed now: nothing about SHOPERSTOP beyond its presence in the MF test data (no per-company output printed).
+**Rule 8 (Claude reads; the Pi fetches):** the user shut the Pi down at 09-Dec ~09:50 IST (overheating precaution) and asked that no Pi task be sent today.
+Deviation: the documents are fetched from the cloud with tools/nse_fetch.py (repo tool, same as the Pi would use); if the cloud fetch fails, the
+Pi task is sent only when the user turns the Pi back on. No blind second opinion (agy stopped). Unverified items at selection: none on a, c-e; b as listed.

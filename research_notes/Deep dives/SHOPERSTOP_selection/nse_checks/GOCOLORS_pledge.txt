@@ -1,0 +1,2 @@
+pledge: 1 rows
+{"broadcastDt": "08-Dec-2026 16:31:31", "comName": "Go Fashion (India) Limited", "compBroadcastDate": "30-12-2021", "disclosureFromDate": null, "disclosureToDate": "30-Sep-2026", "nbfcNonPromoShare": "0", "nbfcPromoShare

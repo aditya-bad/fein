@@ -1,0 +1,18 @@
+annual_reports: 17 rows
+2025 - 2026 | 2026-06-25 13:18:17 | New | 12.55 MB | https://nsearchives.nseindia.in/annual_reports/AR_29443_SHOPERSTOP_2025_2026_A_13156619_25062026131817.pdf
+2024 - 2025 | 2025-06-23 17:28:51 | New | None | https://nsearchives.nseindia.in/annual_reports/AR_26588_SHOPERSTOP_2024_2025_A_23062025172851.pdf
+2023 - 2024 | 2024-06-24 00:00:00 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_24172_SHOPERSTOP_2023_2024_2406202412269.pdf
+2022 - 2023 | 2023-06-30 19:00:03 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_22117_SHOPERSTOP_2022_2023_30062023180030_06302023190003.zip
+2021 - 2022 | 2022-07-04 19:00:09 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_20195_SHOPERSTOP_2021_2022_04072022185421_07042022190009.zip
+2020 - 2021 | 2021-07-07 17:00:18 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_18318_SHOPERSTOP_2020_2021_07072021162202_07072021170018.zip
+2019 - 2020 | 2020-07-21 22:00:02 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_16538_SHOPERSTOP_2019_2020_21072020211337_21072020220002.zip
+2018 - 2019 | 2019-07-04 17:47:07 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_14704_SHOPERSTOP_2018_2019_04072019174707_04072019180011.zip
+2017 - 2018 | 2018-08-10 15:24:06 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_12937_SHOPERSTOP_2017_2018_10082018152406.zip
+2016 - 2017 | 2017-07-28 17:50:36 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_10880_SHOPERSTOP_2016_2017_28072017175036.zip
+2015 - 2016 | 2016-08-01 14:30:24 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_9177_SHOPERSTOP_2015_2016_02082016112452.zip
+2014 - 2015 | 2015-07-09 13:03:22 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_6408_SHOPERSTOP_2014_2015_10072015191154.zip
+2013 - 2014 | 2014-07-09 11:47:09 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_3716_SHOPERSTOP_2013_2014_09072014124303.zip
+2012 - 2013 | 2013-08-26 12:18:15 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_1197_SHOPERSTOP_2012_2013_12092013140228.zip
+2011 - 2012 | 2013-10-15 19:00:04 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_2478_SHOPERSTOP_2011_2012_15102013190004.zip
+2010 - 2011 | 2011-07-14 11:05:18 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_SHOPERSTOP_2010_2011_14072011110518.zip
+2009 - 2010 | 2010-08-20 12:00:00 | - | None | https://nsearchives.nseindia.in/annual_reports/AR_SHOPERSTOP_2009_2010_20082010120000.zip

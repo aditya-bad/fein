@@ -1,0 +1,2 @@
+pledge: 1 rows
+{"broadcastDt": "08-Dec-2026 16:30:55", "comName": "Shoppers Stop Limited", "compBroadcastDate": "10-08-2021", "disclosureFromDate": null, "disclosureToDate": null, "nbfcNonPromoShare": "0", "nbfcPromoShare": "0", "noOfP
