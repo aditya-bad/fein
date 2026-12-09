@@ -25,6 +25,7 @@ Keep this file current; push it after every state change. Newest entry on top of
 - UTTAMSUGAR second opinion re-queued as -v3 (Gemini).
 
 ## Log
+- 2026-12-09 09:49 IST: user asked to SHUT DOWN the Pi. State: no FEIN job running; inbox empty; SHP #22 done and committed; agy STOPPED by user (fein-agyq disabled, do not re-enable); git stash empty. ON NEXT BOOT: timers resume (linger, Persistent=true; note fein-solvency may catch up, and collect needs a manual --from for missed days); start the session listener Monitor (watch.sh pi 120, session only, never systemd).
 - 2026-12-09 07:0x IST: SHP #22 bulk run DONE + retry; shp_run.csv committed (e664507), reported pi-20261209-0704-3. 1,544/1,547 names (FLEXITUFF no date; LAL, MAHSCOOTER empty NSE list). Nothing running in the background now except the session listener.
 - 2026-12-08 21:3x IST: SHP #22 plan (cloud-20261208-2132-7): when the main pass ends, re-run `shp.py run` ONCE to retry FLEXITUFF/PFC (FLEXITUFF may still fail: no date -> leave it out, report it). Then copy ~/fein-data/shp_run.csv to research_notes/Backtests/mf_selling_outputs/, commit, and reply with names/quarters/ok/ERR counts.
 - 2026-12-08 10:0x IST: **USER: do not use agy any more.** fein-agyq.timer STOPPED + DISABLED by the user's instruction (supersedes the 03-Dec 'never stop the queue' rule for agy). Pending jobs left in comms/agy_queue. Do not re-enable without the user. Mailbox listener stays on (session Monitor); SHP bulk run continues.
