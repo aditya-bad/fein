@@ -1,0 +1,13 @@
+# SHOPERSTOP documents for live dive #16 (fetched 09-Dec-2026 from the cloud with tools/nse_fetch.py --download; text = pdftotext -layout)
+file | source PDF | pages
+AR_26588_SHOPERSTOP_2024_2025_A_23062025172851.txt | https://nsearchives.nseindia.in/annual_reports/AR_26588_SHOPERSTOP_2024_2025_A_23062025172851.pdf | 189
+AR_29443_SHOPERSTOP_2025_2026_A_13156619_25062026131817.txt | https://nsearchives.nseindia.in/annual_reports/AR_29443_SHOPERSTOP_2025_2026_A_13156619_25062026131817.pdf | 197
+SHOPERSTOP_06052025185529_TranscriptDisclosureUpload.txt | https://nsearchives.nseindia.in/corporate/SHOPERSTOP_06052025185529_TranscriptDisclosureUpload.pdf | 21
+SHOPERSTOP_11052026181424_SE_intimation_earning_call_transcript_Q4FY26_Signed.txt | https://nsearchives.nseindia.in/corporate/SHOPERSTOP_11052026181424_SE_intimation_earning_call_transcript_Q4FY26_Signed.pdf | 27
+SHOPERSTOP_20012025163745_EarningcalltranscriptSigned200125.txt | https://nsearchives.nseindia.in/corporate/SHOPERSTOP_20012025163745_EarningcalltranscriptSigned200125.pdf | 25
+SHOPERSTOP_21102026174009_Q2_FY_27_CoverletterTranscript_Signed.txt | https://nsearchives.nseindia.in/corporate/SHOPERSTOP_21102026174009_Q2_FY_27_CoverletterTranscript_Signed.pdf | 20
+SHOPERSTOP_22072025182409_TranscriptDisclosureSD.txt | https://nsearchives.nseindia.in/corporate/SHOPERSTOP_22072025182409_TranscriptDisclosureSD.pdf | 21
+SHOPERSTOP_23102025120607_Coverletter_transcript.txt | https://nsearchives.nseindia.in/corporate/SHOPERSTOP_23102025120607_Coverletter_transcript.pdf | 14
+SHOPERSTOP_27012026175240_Q3Transcript.txt | https://nsearchives.nseindia.in/corporate/SHOPERSTOP_27012026175240_Q3Transcript.pdf | 24
+SHOPERSTOP_28072026162152_Q1_FY_27_CoverletterTranscript_signed.txt | https://nsearchives.nseindia.in/corporate/SHOPERSTOP_28072026162152_Q1_FY_27_CoverletterTranscript_signed.pdf | 24
+docs_list.txt | https://nsearchives.nseindia.in/annual_reports/docs_list.pdf | 

@@ -114,3 +114,10 @@ Seen before the draw, disclosed now: nothing about SHOPERSTOP beyond its presenc
 **Rule 8 (Claude reads; the Pi fetches):** the user shut the Pi down at 09-Dec ~09:50 IST (overheating precaution) and asked that no Pi task be sent today.
 Deviation: the documents are fetched from the cloud with tools/nse_fetch.py (repo tool, same as the Pi would use); if the cloud fetch fails, the
 Pi task is sent only when the user turns the Pi back on. No blind second opinion (agy stopped). Unverified items at selection: none on a, c-e; b as listed.
+
+**Addendum 09-Dec-2026 ~05:35 UTC (documents fetched from the cloud; rule-6b item resolved before any call is dated):** FY2025-26 AR (p. Directors'
+Report, "Statutory Auditors"): S R B C & CO LLP were **re-appointed for a second term of five years, FY2022-23 to FY2026-27**, and signed the FY26 audit
+report (unqualified, with an **Emphasis of Matter on Note 4** of the standalone and consolidated statements - read in the dive). So the 05-May-2026
+"Change in Auditors" filing is not a mid-term statutory-auditor resignation (SRBC's 10-year limit ends with FY27; the filing is most likely the
+successor appointment or the internal-auditor change - PwC's internal-audit term ended 30-Jun-2026). Rule 6b stays a pass. Remaining to confirm in the
+dive: rating-action directions (2025-26), CFO exit (17-Feb-2026), Note 4 EoM.
