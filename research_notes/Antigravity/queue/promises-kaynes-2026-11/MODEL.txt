@@ -1,0 +1,6 @@
+model: gemini-4-neon-high
+effort: high
+lane: gemini
+status: done
+minutes: 4.5
+agy_cmd: agy --sandbox --model gemini-4-neon-high --conversation 7f69d85f-3cf8-4cc0-ad70-507118583925
