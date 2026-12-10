@@ -1,0 +1,30 @@
+{
+ "id": "promises-kaynes-2026-11",
+ "status": "done",
+ "started": "2026-12-10T23:14:11",
+ "finished": "2026-12-10T23:18:46",
+ "minutes": 4.5,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high --conversation 7f69d85f-3cf8-4cc0-ad70-507118583925",
+ "docs": 8,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "promises.jsonl",
+  "summary.md"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 11,
+  "Gemini Models | Five Hour": 39
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 10,
+  "Gemini Models | Five Hour": 35
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 1,
+  "Gemini Models | Five Hour": 4
+ }
+}

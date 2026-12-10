@@ -1,0 +1,20 @@
+Completed the extraction and verification across all **8** Kaynes Technology conference call transcripts and wrote both requested output files in this workspace:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/promises.jsonl) — **288** valid JSONL records (preserving all 236 existing records from transcripts 1–6 and appending the remaining 52 records from transcripts 7 and 8 without duplicating or rewriting prior lines). Every record includes all 10 required fields (`call_date`, `speaker`, verbatim `quote`, `category`, `metric`, `target`, `deadline`, `page_or_line`, `number_source`, `publicly_reported`).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/summary.md) — Per-call promise counts, the 3 most important promises per call with exact page/line citations, corpus-wide breakdowns, explicit guidance reaffirmations/referrals, measurable-base comparisons, and the cross-call guidance trajectory.
+
+### Verified Per-Call Counts
+
+| Call Date | Transcript File | Promises |
+|---|---|---:|
+| 2025-05-16 | [KAYNES_TR_2025-05-21.txt](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/docs/KAYNES_TR_2025-05-21.txt) | 59 |
+| 2025-07-31 | [KAYNES_TR_2025-08-05.txt](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/docs/KAYNES_TR_2025-08-05.txt) | 48 |
+| 2025-11-05 | [KAYNES_TR_2025-11-08.txt](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/docs/KAYNES_TR_2025-11-08.txt) | 39 |
+| 2025-12-08 | [KAYNES_TR_2025-12-12.txt](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/docs/KAYNES_TR_2025-12-12.txt) | 27 |
+| 2026-02-06 | [KAYNES_TR_2026-02-12.txt](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/docs/KAYNES_TR_2026-02-12.txt) | 37 |
+| 2026-05-14 | [KAYNES_TR_2026-05-19.txt](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/docs/KAYNES_TR_2026-05-19.txt) | 26 |
+| 2026-08-08 | [KAYNES_TR_2026-08-12.txt](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/docs/KAYNES_TR_2026-08-12.txt) | 21 |
+| 2026-11-16 | [KAYNES_TR_2026-11-20.txt](file:///home/aditya/Desktop/money/agy-work/q/jce048da85b/docs/KAYNES_TR_2026-11-20.txt) | 31 |
+| **Total** | **8 transcripts** (`260 management / 28 analyst`; `126 publicly_reported: yes / 162 no`) | **288** |
+
+--stderr--

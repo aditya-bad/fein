@@ -1,0 +1,8 @@
+docs/KAYNES_TR_2025-05-21.txt
+docs/KAYNES_TR_2025-08-05.txt
+docs/KAYNES_TR_2025-11-08.txt
+docs/KAYNES_TR_2025-12-12.txt
+docs/KAYNES_TR_2026-02-12.txt
+docs/KAYNES_TR_2026-05-19.txt
+docs/KAYNES_TR_2026-08-12.txt
+docs/KAYNES_TR_2026-11-20.txt
