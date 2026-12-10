@@ -1,0 +1,11 @@
+{
+ "id": "promises-syngene-2026-11",
+ "status": "blocked-no-docs",
+ "lane": "claude-cloud",
+ "model": "none (no documents)",
+ "note": "11-Dec-2026: NSE filings for SYNGENE contain only links to the company site; cdn.syngeneintl.com returns S3 AccessDenied (403) from both the cloud and the Pi, and the www wp-content link returns a 404 page. Per the no-workaround rule the job is parked; this file stops run_queue.py from wasting a run on it. Re-open only if a public source for the transcripts is found (delete this file).",
+ "finished": "2026-12-10T19:02:36Z",
+ "docs": 0,
+ "files": [],
+ "error": "transcripts not fetchable (403/404)"
+}
