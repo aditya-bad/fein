@@ -330,6 +330,9 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2031-12-07 | 2031-12-08 | `thesis:paper-call:BBOX:card-2026-12-07-5y-blowup` | d | human | 0.05 | 0.1537 |
 | 2031-12-07 | 2031-12-08 | `thesis:paper-call:BBOX:card-2026-12-07-5y-ge3x` | d | human | 0.0517 | 0.2129 |
 | 2031-12-07 | 2031-12-08 | `thesis:paper-call:BBOX:card-2026-12-07-5y-le0p5x` | d | human | 0.3631 | 0.1127 |
+| 2031-12-10 | - | `thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-blowup` | c | needs-spec | 0.03 | 0.1537 |
+| 2031-12-10 | - | `thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-ge3x` | a | needs-spec | 0.0802 | 0.2129 |
+| 2031-12-10 | - | `thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-le0p5x` | a | needs-spec | 0.244 | 0.1127 |
 
 ## Due per month
 
@@ -350,4 +353,4 @@ Every open call's resolve-by date. `check from` = first day the nightly resolver
 | 2028-06 | 5 |
 | 2028-12 | 1 |
 | 2031-11 | 30 |
-| 2031-12 | 15 |
+| 2031-12 | 18 |

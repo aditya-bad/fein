@@ -1,9 +1,12 @@
 # Resolver status (2026-12-10)
 
-Counts: not_due 314, waiting_data 12
+Counts: not_due 314, review 3, waiting_data 12
 
 | Call | Type | State | Check from | Resolve by | Reason |
 |---|---|---|---|---|---|
+| `SHOPERSTOP:card-2026-12-10-5y-blowup` | ?/- | review | - | 2031-12-10 | NO SPEC: add one to tools/scoreboard/specs.json (type c) |
+| `SHOPERSTOP:card-2026-12-10-5y-ge3x` | ?/- | review | - | 2031-12-10 | NO SPEC: add one to tools/scoreboard/specs.json (type a) |
+| `SHOPERSTOP:card-2026-12-10-5y-le0p5x` | ?/- | review | - | 2031-12-10 | NO SPEC: add one to tools/scoreboard/specs.json (type a) |
 | `BHARTIARTL:prepaid-tariff-hike-by-jun27` | d/human | waiting_data | 2026-11-21 | 2027-06-30 | judgment call: 1 docs scanned since 2026-11-21, no match yet |
 | `NAVINFLUOR:chemours-plant-commissioned-q3fy27` | c/assisted | waiting_data | 2026-11-21 | 2027-02-28 | assisted (human confirms): 1 docs scanned since 2026-11-21, no match yet |
 | `PERSISTENT:nagarro-deal-closes-by-mar27` | c/assisted | waiting_data | 2026-11-21 | 2027-04-15 | assisted (human confirms): 7 docs scanned since 2026-11-21, no match yet |

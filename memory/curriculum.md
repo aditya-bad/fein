@@ -56,7 +56,7 @@ companies; written post-mortems on misses. Until then: no idea-pitching (except 
 
 | As of | Resolved | Void | Open | Brier (ours) | Brier (base, paired) | Skill vs base | Log loss ours / base | Next |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | 0 | 0 | 326 | – | – | – | – / – | next check 2026-12-15 (CHENNPETRO); earliest open resolve-by 2027-01-31 |
+| 2026-12-10 | 0 | 0 | 329 | – | – | – | – / – | next check 2026-12-15 (CHENNPETRO); earliest open resolve-by 2027-01-31 |
 <!-- SCOREBOARD:END -->
 
 ## Forward paper calls = main skill engine (L15)
