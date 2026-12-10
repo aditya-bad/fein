@@ -1,0 +1,26 @@
+I have inspected the 8 transcripts and launched parallel extraction across all 8 calls (Q3 FY25 through Q2 FY27). Next, I will review, verify, and consolidate all extracted promises into `promises.jsonl` and `summary.md`.
+Received Q2 FY27 extraction (`708` lines analyzed). Waiting for the remaining 7 transcript extractions to complete.
+Received Q3 FY25 (`1,086` lines) and Q3 FY26 (`824` lines) extractions as well (3 of 8 complete). Waiting for the remaining 5 transcript extractions.
+Received Q1 FY27 (`837` lines) extraction (4 of 8 complete). Waiting for the remaining 4 transcript extractions (Q4 FY25, Q1 FY26, Q2 FY26, Q4 FY26).
+Received Q4 FY26 (`1,031` lines) extraction (5 of 8 complete). Waiting for the remaining 3 transcript extractions (Q4 FY25, Q1 FY26, Q2 FY26).
+Received Q1 FY26 (`932` lines) extraction (6 of 8 complete). Waiting for the final 2 transcript extractions (Q4 FY25 and Q2 FY26).
+Received Q2 FY26 (`926` lines) extraction (7 of 8 complete). Waiting for the final transcript extraction (Q4 FY25).
+Extracted **352** forward-looking, measurable management promises across all 8 Jash Engineering Limited earnings transcripts (Q3 FY25 through Q2 FY27) and wrote both output files in the workspace:
+
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/promises.jsonl) — 352 JSON objects (one per line) with exact verbatim quotes, `call_date`, `speaker`, `category`, `metric`, `target`, `deadline`, `page_or_line` (referenced to `=== PAGE n ===` and exact line numbers), `number_source` (`management`: 310 / `analyst`: 42), and `publicly_reported` (`yes`: 252 / `no`: 100).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/summary.md) — per-call promise counts, the 3 most important promises per call, reaffirmed/referenced guidance and measurable base comparisons, transcript discrepancies/typos, and a cross-call promise evolution tracker (FY25–FY31).
+
+### Per-Call Counts
+| Quarter | Call Date | Transcript | Promises |
+|---|---|---|---:|
+| Q3 FY25 | 2025-02-13 | [JASH_TR_2025-02-19.txt](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/docs/JASH_TR_2025-02-19.txt) | 55 |
+| Q4 FY25 | 2025-05-06 | [JASH_TR_2025-05-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/docs/JASH_TR_2025-05-12.txt) | 63 |
+| Q1 FY26 | 2025-08-08 | [JASH_TR_2025-08-14.txt](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/docs/JASH_TR_2025-08-14.txt) | 42 |
+| Q2 FY26 | 2025-11-14 | [JASH_TR_2025-11-20.txt](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/docs/JASH_TR_2025-11-20.txt) | 42 |
+| Q3 FY26 | 2026-02-16 | [JASH_TR_2026-02-20.txt](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/docs/JASH_TR_2026-02-20.txt) | 45 |
+| Q4 FY26 | 2026-05-27 | [JASH_TR_2026-06-01.txt](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/docs/JASH_TR_2026-06-01.txt) | 38 |
+| Q1 FY27 | 2026-08-12 | [JASH_TR_2026-08-18.txt](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/docs/JASH_TR_2026-08-18.txt) | 35 |
+| Q2 FY27 | 2026-11-04 | [JASH_TR_2026-11-12.txt](file:///home/aditya/Desktop/money/agy-work/q/j73afd2023f/docs/JASH_TR_2026-11-12.txt) | 32 |
+| **Total** | | **8 transcripts** | **352** |
+
+--stderr--

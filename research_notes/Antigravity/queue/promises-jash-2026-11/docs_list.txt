@@ -1,0 +1,8 @@
+docs/JASH_TR_2025-02-19.txt
+docs/JASH_TR_2025-05-12.txt
+docs/JASH_TR_2025-08-14.txt
+docs/JASH_TR_2025-11-20.txt
+docs/JASH_TR_2026-02-20.txt
+docs/JASH_TR_2026-06-01.txt
+docs/JASH_TR_2026-08-18.txt
+docs/JASH_TR_2026-11-12.txt

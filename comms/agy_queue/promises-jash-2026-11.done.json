@@ -1,0 +1,30 @@
+{
+ "id": "promises-jash-2026-11",
+ "status": "done",
+ "started": "2026-12-10T22:37:21",
+ "finished": "2026-12-10T22:55:36",
+ "minutes": 18.1,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high",
+ "docs": 8,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "promises.jsonl",
+  "summary.md"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 26,
+  "Gemini Models | Five Hour": 100
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 18,
+  "Gemini Models | Five Hour": 69
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 8,
+  "Gemini Models | Five Hour": 31
+ }
+}
