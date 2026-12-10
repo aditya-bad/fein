@@ -1,0 +1,9 @@
+{
+ "id": "promises-mphasis-2026-11",
+ "status": "claimed",
+ "lane": "claude-cloud",
+ "model": "Claude (cloud session, one subagent at a time)",
+ "note": "User request 10-Dec-2026 evening (ONE-OFF): cloud takes 3 more jobs, chosen as the pending companies with the most open calls (NEOGEN, SHILPAMED, MPHASIS); done sequentially. This file exists so run_queue.py skips the job. Status becomes 'done' with files when the cloud finishes.",
+ "claimed": "2026-12-10T17:35:32Z",
+ "error": ""
+}
