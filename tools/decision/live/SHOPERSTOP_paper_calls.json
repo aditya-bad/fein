@@ -1,0 +1,289 @@
+[
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-ge3x",
+  "title": "Paper call: Shoppers Stop Ltd (K Raheja Corp group; promoters 66.01% at Sep-2026; department stores (Shoppers Stop, HomeStop), INTUNE value fashion, SS Beauty retail and Global SS Beauty Brands distribution) 5-year outcome ≥3.0x from 2026-12-10 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.08 (base rate 0.213, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-10 (entry INR 410.75) to the last close on or before 2031-12-10 is ≥ 3.0. Model: worksheet scenarios bear 40%→0.48x, base 45%→1.54x, bull 12%→2.96x with σ=0.40; reverse DCF base-case IRR 7.8%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.47x anchored (raw 1.25x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "SHOPERSTOP"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-10",
+  "status": "open",
+  "data": {
+   "probability": 0.0802,
+   "base_rate_probability": 0.2129,
+   "anchored_probability": null,
+   "anchor_weight": null,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-10",
+   "resolve_by": "2031-12-10",
+   "entry_date": "2026-12-10",
+   "entry_price": 410.75,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple (adjusted close incl. dividends reinvested, splits/bonuses adjusted) from 2026-12-10 (entry INR 410.75) to the last close on or before 2031-12-10 is ≥ 3.0.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/SHOPERSTOP_live.md",
+   "NSE SHOPERSTOP annual report FY2025-26 (AR_29443, filed 25-Jun-2026) and FY2024-25 (AR_26588, filed 23-Jun-2025)",
+   "NSE earnings-call transcripts Jan-2025..Oct-2026 (8 files) and Reg-30 filings Dec-2024..Dec-2026 (236 rows; rating, GSSBB investment, auditor, Pahadi, board outcome 05-May-2026 PDFs read)",
+   "https://www.screener.in/company/SHOPERSTOP/consolidated/ (10-Dec-2026)",
+   "Yahoo v8 chart SHOPERSTOP.NS (10y daily); NSE ind_close_all_10122026.csv"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-le0p5x",
+  "title": "Paper call: Shoppers Stop Ltd (K Raheja Corp group; promoters 66.01% at Sep-2026; department stores (Shoppers Stop, HomeStop), INTUNE value fashion, SS Beauty retail and Global SS Beauty Brands distribution) 5-year outcome ≤0.5x from 2026-12-10 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.24 (base rate 0.113, class india_nonfin_1000_20000cr_5y) that: YES if the total-return multiple from 2026-12-10 (entry INR 410.75) to the last close on or before 2031-12-10 is ≤ 0.5, or the stock is delisted/suspended below that level. Model: worksheet scenarios bear 40%→0.48x, base 45%→1.54x, bull 12%→2.96x with σ=0.40; reverse DCF base-case IRR 7.8%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.47x anchored (raw 1.25x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "SHOPERSTOP"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-10",
+  "status": "open",
+  "data": {
+   "probability": 0.244,
+   "base_rate_probability": 0.1127,
+   "anchored_probability": 0.1784,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-10",
+   "resolve_by": "2031-12-10",
+   "entry_date": "2026-12-10",
+   "entry_price": 410.75,
+   "currency": "INR",
+   "resolution_rule": "YES if the total-return multiple from 2026-12-10 (entry INR 410.75) to the last close on or before 2031-12-10 is ≤ 0.5, or the stock is delisted/suspended below that level.",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/SHOPERSTOP_live.md",
+   "NSE SHOPERSTOP annual report FY2025-26 (AR_29443, filed 25-Jun-2026) and FY2024-25 (AR_26588, filed 23-Jun-2025)",
+   "NSE earnings-call transcripts Jan-2025..Oct-2026 (8 files) and Reg-30 filings Dec-2024..Dec-2026 (236 rows; rating, GSSBB investment, auditor, Pahadi, board outcome 05-May-2026 PDFs read)",
+   "https://www.screener.in/company/SHOPERSTOP/consolidated/ (10-Dec-2026)",
+   "Yahoo v8 chart SHOPERSTOP.NS (10y daily); NSE ind_close_all_10122026.csv"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "thesis",
+  "id": "thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-blowup",
+  "title": "Paper call: Shoppers Stop Ltd (K Raheja Corp group; promoters 66.01% at Sep-2026; department stores (Shoppers Stop, HomeStop), INTUNE value fashion, SS Beauty retail and Global SS Beauty Brands distribution) 5-year outcome blow-up from 2026-12-10 (decision card v1)",
+  "body": "Forward test of the decision-card method (NOT a recommendation; not buy/sell). Probability 0.03 (base rate 0.154, class india_nonfin_1000_20000cr_5y) that: YES if between 2026-12-10 and 2031-12-10: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples). Model: worksheet scenarios bear 40%→0.48x, base 45%→1.54x, bull 12%→2.96x with σ=0.40; reverse DCF base-case IRR 7.8%; card rule output: size 0: blocked by Expected value vs hurdle (EV 1.47x anchored (raw 1.25x) vs hurdle 1.76x → below hurdle → size 0). Score with Brier vs the base rate.",
+  "tickers": [
+   "SHOPERSTOP"
+  ],
+  "tags": [
+   "paper-call",
+   "method-test",
+   "decision-card",
+   "stage-6",
+   "valuation",
+   "india"
+  ],
+  "date": "2026-12-10",
+  "status": "open",
+  "data": {
+   "probability": 0.03,
+   "base_rate_probability": 0.1537,
+   "anchored_probability": 0.0919,
+   "anchor_weight": 0.5,
+   "base_rate_reasoning": "India non-financial, mcap Rs 1,000-20,000 cr at T, 5 yrs from 30-Sep-2016 and 30-Sep-2018 (survivorship-free, dead firms included, stratum-weighted). n=208 company-snapshots (54 distress-census D, 153 live L at weight 5.63, 1 delisted-other X at 4.26); 95% CIs (company bootstrap within stratum): P(>=3x) 14.1-28.7%, P(<=0.5x) 7.0-16.1%, P(blow-up) 10.2-21.4%. Two start dates only, and they disagree (2016: >=3x 16%, blow-up 21%; 2018: 26%, 10%). Price return only (no dividends, ~1%/yr). Blow-up = close <=0.2x the close at T, liquidation or compulsory delisting (no fraud field). Remaining survivorship leak toward FEWER failures (IBBI firms renamed/merged and 221 IBBI rows without identifiers missing; voluntary/merger delistings X under-covered). A survivors-only sample from the same frame says P(<=0.5x) 7% instead of 11%.",
+   "method": "decision-card-v1",
+   "card_version": "1.5",
+   "made_on": "2026-12-10",
+   "resolve_by": "2031-12-10",
+   "entry_date": "2026-12-10",
+   "entry_price": 410.75,
+   "currency": "INR",
+   "resolution_rule": "YES if between 2026-12-10 and 2031-12-10: Close falls >= 80% below the entry price at any point within the horizon, OR delisting/insolvency/suspension, OR a regulator or auditor finding of fraud or misstatement. No class above can measure this yet (survivor samples).",
+   "resolution_source": "NSE/BSE or exchange adjusted closes (Yahoo adj close / Kite), corporate actions",
+   "practice": false,
+   "outcome": null,
+   "brier": null
+  },
+  "sources": [
+   "research_notes/Deep dives/SHOPERSTOP_live.md",
+   "NSE SHOPERSTOP annual report FY2025-26 (AR_29443, filed 25-Jun-2026) and FY2024-25 (AR_26588, filed 23-Jun-2025)",
+   "NSE earnings-call transcripts Jan-2025..Oct-2026 (8 files) and Reg-30 filings Dec-2024..Dec-2026 (236 rows; rating, GSSBB investment, auditor, Pahadi, board outcome 05-May-2026 PDFs read)",
+   "https://www.screener.in/company/SHOPERSTOP/consolidated/ (10-Dec-2026)",
+   "Yahoo v8 chart SHOPERSTOP.NS (10y daily); NSE ind_close_all_10122026.csv"
+  ],
+  "confidence": "single-source"
+ },
+ {
+  "type": "decision",
+  "id": "decision:card:SHOPERSTOP:2026-12-10",
+  "title": "Decision card SHOPERSTOP 2026-12-10 (paper)",
+  "body": "Decision card v1 for Shoppers Stop Ltd (K Raheja Corp group; promoters 66.01% at Sep-2026; department stores (Shoppers Stop, HomeStop), INTUNE value fashion, SS Beauty retail and Global SS Beauty Brands distribution). Rule output: size 0: blocked by Expected value vs hurdle (EV 1.47x anchored (raw 1.25x) vs hurdle 1.76x → below hurdle → size 0). Thesis: Method-test thesis: Shoppers Stop Ltd (SHOPERSTOP; K Raheja Corp group 66.0%) runs 113 department stores (4.5m sq ft incl. 84 INTUNE value-fashion stores, 66 beauty stores, 12 HomeStop, 13 airport) plus a fast-growing beauty-brand distributor (Global SS Beauty Brands, FY26 revenue ~Rs 380 cr, +73%). FY26 consolidated revenue Rs 5,043.32 cr (+9.0%), Ind AS PAT -36.09 after an exceptional labour-code charge 18.99; PRE-Ind AS 116 (rent as a cost) EBITDA only ~161 (3.2%) and PBT ~-1 [EST from AR26 note 26]. H1 FY27 revenue +~10%, Q2 FY27 PAT +3.11 (Ind AS). The business is cash-generative only because suppliers fund the inventory (payables 2,456 vs inventory 2,100) and landlords fund the stores (lease liabilities 3,081). Variant view: Market: at Rs 410.75 (mcap Rs 4,523 cr; close 10-Dec-2026) the stock is priced on Ind AS EBITDA (~786 TTM, ~6x EV/Ind AS EBITDA) and on the 'Shoppers Stop 2.0' premiumisation story (premium mix 73%, ATV +9%, beauty distribution +59%, debt-free by Mar-2027). Our read: no claimable mispricing; on economic (pre-Ind AS) earnings the stock is at ~94x our normalised FY27E EPS 4.36 and ~21x EV/pre-Ind AS EBITDA, so the price already assumes the margin roughly doubles. (1) The margin is the whole case: pre-Ind AS EBITDA was 3.9% (FY25) and 3.2% (FY26) against management's repeated 'mid-to-high single digit' aim; (2) the promise ledger splits cleanly - balance-sheet promises kept 3/3 (debt cut, net debt Rs 150-160 cr, LFL mid-single digit), growth/margin/INTUNE promises missed 0/6 (INTUNE breakeven moved FY26 -> FY28; INTUNE stores 40-60 guided vs 14 opened; renovations ~10 vs 3; Q3 FY26 'double-digit growth' vs +2.6%; GSSBB FY25 240-250 vs ~220); (3) normalised 10-year EPS is ~0 and the price CAGR over 10 years is 4%. For the other side: 4.7% department-store LFL in FY26 (decade high ex-Covid), mid-teens festive LFL in Oct-2026, store openings raised 9 -> 12, beauty distribution compounding ~50%/yr, CRISIL A+/Stable, K Raheja as promoter and landlord partner, debt-free target Mar-2027, small float (ADV ~Rs 1.6 cr). Departure from the outside view: raw P(blow-up) 3% < class (low on-book debt, A+ rating, supplier-funded inventory, strong promoter) and raw P(>=3x) ~8% < class because a 3x from 94x normalised needs ~32%/yr EPS growth AND a 70x exit. Default w=0.5. Checked by paper calls thesis:paper-call:SHOPERSTOP:*. Open soft flags: 3. P(≥3x) 8% vs base 21%; P(≤0.5x) 24% vs base 11.3%; EV 5-yr multiple 1.25x vs hurdle 1.76x. Review 2027-06-30.",
+  "tickers": [
+   "SHOPERSTOP"
+  ],
+  "tags": [
+   "decision-card",
+   "stage-6",
+   "india"
+  ],
+  "date": "2026-12-10",
+  "data": {
+   "gates": [
+    {
+     "gate": "Stage 2 hard filters",
+     "result": "passed (7 rules)",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 PEAD avoid flag",
+     "result": "clear",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 3 survival cap",
+     "result": "TRIGGERED (interest cover 0.82x (< 1.5x)) → size cap 1%, no additions; balance-sheet question open",
+     "blocks": false
+    },
+    {
+     "gate": "Stage 4 soft flags",
+     "result": "3 open, variant view written",
+     "blocks": false
+    },
+    {
+     "gate": "Tail anchoring (v1.4 warning)",
+     "result": "anchoring lowered documented tails — check evidence note: P(≤0.5x)",
+     "blocks": false
+    },
+    {
+     "gate": "Expected value vs hurdle",
+     "result": "EV 1.47x anchored (raw 1.25x) vs hurdle 1.76x → below hurdle → size 0",
+     "blocks": true
+    }
+   ],
+   "size_after_gates": 0.0,
+   "survival_cap": {
+    "status": "TRIGGERED",
+    "triggered": true,
+    "blocks": false,
+    "mode": "cap",
+    "cap_size": 0.01,
+    "reasons": [
+     "interest cover 0.82x (< 1.5x)"
+    ],
+    "already_owned": false
+   },
+   "anchor_weight": 0.5,
+   "ev_mult5_raw": 1.2493414625898003,
+   "ev_mult5_anchored": 1.4683941213881018,
+   "p_blowup_anchored": 0.09185,
+   "p_le_half_anchored": 0.1783647644929353,
+   "anchor_lowered_tails": [
+    "P(≤0.5x)"
+   ],
+   "rule_size": 0.0,
+   "kelly_f_star": 0.0,
+   "open_soft_flags": 3,
+   "review_date": "2027-06-30",
+   "kill_criteria": [
+    {
+     "if": "Not debt-free (bank borrowings incl. overdraft > Rs 50 cr) at 31-Mar-2027",
+     "measure": "FY27 consolidated balance sheet",
+     "by": "2027-05-31"
+    },
+    {
+     "if": "FY27 pre-Ind AS EBITDA (Ind AS EBITDA ex OI - lease principal - lease interest) below 3.5% of revenue",
+     "measure": "FY27 AR P&L + cash flow + note 26",
+     "by": "2027-07-31"
+    },
+    {
+     "if": "INTUNE FY27 loss above Rs 35 cr or INTUNE breakeven pushed beyond FY28",
+     "measure": "Q4 FY27 call / AR segment commentary",
+     "by": "2027-05-31"
+    },
+    {
+     "if": "Rating downgrade below CRISIL A",
+     "measure": "NSE credit-rating filings",
+     "by": "2027-12-31"
+    }
+   ],
+   "override_log": [
+    {
+     "date": "2026-12-10",
+     "flag": "Survival: interest cover < 1.5x",
+     "decision": "kept (fires)",
+     "why": "L39: rule is mechanical. Balance-sheet answer written (section 7): bank debt Rs 154-236 cr vs CRISIL A+ lines Rs 450 cr; supplier credit funds inventory; real leverage is the lease book."
+    },
+    {
+     "date": "2026-12-10",
+     "flag": "Survival cap core-asset threat (v1.4)",
+     "decision": "not set",
+     "why": "L40: leases are many (113+ stores) and staggered; no single licence/lease is core; the service-tax EoM is Rs 20 cr."
+    },
+    {
+     "date": "2026-12-10",
+     "flag": "Consensus cross-check (L47)",
+     "decision": "not available",
+     "why": "consensus.py ERROR x2 for SHOPERSTOP.NS on 10-Dec-2026 (Yahoo quoteSummary), as for BBOX/PGIL; not worked around."
+    },
+    {
+     "date": "2026-12-10",
+     "flag": "News check (L50)",
+     "decision": "partial",
+     "why": "tools/news/news.py: Google News and ratings feeds HTTP 503 from the cloud; RBI/SEBI feeds 0 hits. NSE filings (236) used instead; rerun on the Pi when it is back (open item)."
+    }
+   ],
+   "paper_calls": [
+    "thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-ge3x",
+    "thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-le0p5x",
+    "thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-blowup"
+   ],
+   "practice": false
+  },
+  "sources": [
+   "research_notes/Deep dives/SHOPERSTOP_live.md",
+   "NSE SHOPERSTOP annual report FY2025-26 (AR_29443, filed 25-Jun-2026) and FY2024-25 (AR_26588, filed 23-Jun-2025)",
+   "NSE earnings-call transcripts Jan-2025..Oct-2026 (8 files) and Reg-30 filings Dec-2024..Dec-2026 (236 rows; rating, GSSBB investment, auditor, Pahadi, board outcome 05-May-2026 PDFs read)",
+   "https://www.screener.in/company/SHOPERSTOP/consolidated/ (10-Dec-2026)",
+   "Yahoo v8 chart SHOPERSTOP.NS (10y daily); NSE ind_close_all_10122026.csv"
+  ],
+  "confidence": "single-source",
+  "links": [
+   {
+    "to": "thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-ge3x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-le0p5x",
+    "rel": "about"
+   },
+   {
+    "to": "thesis:paper-call:SHOPERSTOP:card-2026-12-10-5y-blowup",
+    "rel": "about"
+   }
+  ]
+ }
+]

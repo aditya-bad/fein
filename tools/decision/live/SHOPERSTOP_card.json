@@ -1,0 +1,76 @@
+# LIVE deep dive #16 (method test; random draw, seed 20270106, "Consumer Services" frame in the Rs 1,000-20,000 cr band; walk #3, 2 skips on rule d). See research_notes/Deep dives/SHOPERSTOP_live.md. L9/L21: no buy/sell verdict; the card's paper calls are LIVE. Card v1.5 (code unchanged). No agy second opinion (agy stopped by the user 08-Dec-2026). Credibility is descriptive only (L71) and under-powered (n=9 < 10, L49).
+{
+ "worksheet": "../../valuation/live/SHOPERSTOP.json",
+ "decision_date": "2026-12-10", "practice": false, "analyst": "Claude",
+ "deep_dive": "research_notes/Deep dives/SHOPERSTOP_live.md",
+ "thesis": "Method-test thesis: Shoppers Stop Ltd (SHOPERSTOP; K Raheja Corp group 66.0%) runs 113 department stores (4.5m sq ft incl. 84 INTUNE value-fashion stores, 66 beauty stores, 12 HomeStop, 13 airport) plus a fast-growing beauty-brand distributor (Global SS Beauty Brands, FY26 revenue ~Rs 380 cr, +73%). FY26 consolidated revenue Rs 5,043.32 cr (+9.0%), Ind AS PAT -36.09 after an exceptional labour-code charge 18.99; PRE-Ind AS 116 (rent as a cost) EBITDA only ~161 (3.2%) and PBT ~-1 [EST from AR26 note 26]. H1 FY27 revenue +~10%, Q2 FY27 PAT +3.11 (Ind AS). The business is cash-generative only because suppliers fund the inventory (payables 2,456 vs inventory 2,100) and landlords fund the stores (lease liabilities 3,081).",
+ "variant_view": "Market: at Rs 410.75 (mcap Rs 4,523 cr; close 10-Dec-2026) the stock is priced on Ind AS EBITDA (~786 TTM, ~6x EV/Ind AS EBITDA) and on the 'Shoppers Stop 2.0' premiumisation story (premium mix 73%, ATV +9%, beauty distribution +59%, debt-free by Mar-2027). Our read: no claimable mispricing; on economic (pre-Ind AS) earnings the stock is at ~94x our normalised FY27E EPS 4.36 and ~21x EV/pre-Ind AS EBITDA, so the price already assumes the margin roughly doubles. (1) The margin is the whole case: pre-Ind AS EBITDA was 3.9% (FY25) and 3.2% (FY26) against management's repeated 'mid-to-high single digit' aim; (2) the promise ledger splits cleanly - balance-sheet promises kept 3/3 (debt cut, net debt Rs 150-160 cr, LFL mid-single digit), growth/margin/INTUNE promises missed 0/6 (INTUNE breakeven moved FY26 -> FY28; INTUNE stores 40-60 guided vs 14 opened; renovations ~10 vs 3; Q3 FY26 'double-digit growth' vs +2.6%; GSSBB FY25 240-250 vs ~220); (3) normalised 10-year EPS is ~0 and the price CAGR over 10 years is 4%. For the other side: 4.7% department-store LFL in FY26 (decade high ex-Covid), mid-teens festive LFL in Oct-2026, store openings raised 9 -> 12, beauty distribution compounding ~50%/yr, CRISIL A+/Stable, K Raheja as promoter and landlord partner, debt-free target Mar-2027, small float (ADV ~Rs 1.6 cr). Departure from the outside view: raw P(blow-up) 3% < class (low on-book debt, A+ rating, supplier-funded inventory, strong promoter) and raw P(>=3x) ~8% < class because a 3x from 94x normalised needs ~32%/yr EPS growth AND a 70x exit. Default w=0.5. Checked by paper calls thesis:paper-call:SHOPERSTOP:*.",
+ "stage2": {
+  "source": "S2 checklist in research_notes/Deep dives/SHOPERSTOP_live.md section 1 (FY26 AR filed 25-Jun-2026 and FY25 AR via NSE; NSE announcements 08-Dec-2024..09-Dec-2026 (236 rows) incl. CRISIL letters 12/13-May-2025 and 05-Jun-2026, board outcome 05-May-2026, GSSBB preference-share filings, Pahadi OCD sale; Q2 FY27 call 16-Oct-2026; solvency_screen 06-Dec-2026). NSE API via the repo's nse_fetch.py; attachment PDFs by plain curl from nsearchives (no block met).",
+  "hard": [
+   {"rule": "H1a fake-cash signal", "status": "pass", "evidence": "Cash only 12.68 vs borrowings 235.77 (Mar-2026); finance costs ex-lease 22.08 vs cash other income ~3 - no idle-cash anomaly; bank overdraft 47.91 used (AR26 BS, CF)"},
+   {"rule": "H1b economics implausible", "status": "pass", "evidence": "Pre-Ind AS EBITDA 3.2-3.9% and gross margin typical for an Indian department store (concession + outright mix); revenue/sq ft ~Rs 10,600/yr on 4.5m sq ft; nothing above peer economics"},
+   {"rule": "H1c profits unverifiable by outsiders", "status": "pass", "evidence": "SRBC & Co LLP (EY network) audits the group (4 subsidiaries, all India); KAMs = inventory shrinkage/obsolescence and PPE/ROU impairment (AR26 consolidated audit report)"},
+   {"rule": "H2 auditor exit / qualified opinion", "status": "pass", "evidence": "FY26 opinions unmodified; Emphasis of Matter = legacy service tax on renting 01-Jun-2007..31-Mar-2010, Rs 20.11 cr consolidated / 16.60 standalone, pending in the Supreme Court (industry-wide issue). The 05-May-2026 'Change in Auditors' filing = re-appointment of PwC as INTERNAL auditor for Jul-2026..Jun-2027; SRBC is in its second (final) 5-year statutory term FY2022-23..FY2026-27 (AR26 Board's report), so a mandatory rotation is due at the 2027 AGM - a scheduled change, not a resignation (watch item)"},
+   {"rule": "H3 rating non-cooperation", "status": "pass", "evidence": "CRISIL A+/Stable, A1+ on Rs 450 cr reaffirmed 05-Jun-2026 (and 12-May-2025); subsidiary GSSBB CRISIL A/Stable, A1 on Rs 180 cr (enhanced from 120)"},
+   {"rule": "H4 pump", "status": "pass", "evidence": "Main board, CRISIL-rated, 26% DII holding; NSE volume-spurt queries Jun-2026 and Sep-2026 (low float); no rumour clarifications or promoter selling"},
+   {"rule": "H5 related-party leakage", "status": "pass (watch)", "evidence": "Promoter K Raheja Corp group is also a mall developer/landlord - store rents to group malls are the RPT to read (open item, section 6); no loans to promoter entities seen in the filings read"}
+  ],
+  "graded": [
+   {"rule": "G1 promoter pledge > 25% (v3: >50% strong red)", "status": "clear", "evidence": "NSE pledge API 0 rows (selection 09-Dec-2026); promoters' annual Reg 31(4) no-encumbrance declaration filed 17-Jun-2026; promoters 66.01% (Sep-2026)"},
+   {"rule": "G2 accounting trouble (5y)", "status": "clear", "evidence": "No restatement, no SEBI/ED/SFIO item in 236 filings; GST demands 63.10 cr contested (AR26 note 28)"},
+   {"rule": "G3 dilution", "status": "clear", "evidence": "Shares 11.0059 -> 11.0117 cr in FY26 (ESOP only); authorised capital raised Rs 80 -> 110 cr incl. Rs 105 cr preference capital (purpose to confirm, open item)"},
+   {"rule": "G4 solvency", "status": "fired (soft)", "evidence": "solvency_screen FY26: interest cover 0.82x (EBIT 236 / interest 289) - 92% of interest is lease interest (267.38). Pre-Ind AS: EBIT ~18 + cash OI ~3 vs non-lease interest 22.08 -> ~1.0x. Balance-sheet answer in section 7"},
+   {"rule": "Q CFO/PAT", "status": "watch", "evidence": "Ind AS CFO 837.68 vs PAT -36 is meaningless (rent sits in financing); pre-Ind AS cash after rent: FY26 +97.65, FY25 -175.9 [EST]"},
+   {"rule": "Q negative FCF", "status": "watch", "evidence": "Pre-Ind AS FCF FY25 -175.9, FY26 +97.65 (working capital +155 in FY26)"},
+   {"rule": "Q other income", "status": "fired (soft)", "evidence": "Other income 52.14 FY26 is 94% Ind AS artefacts (lease remeasurement gain 34.15 + notional deposit interest 15.04); Q2 FY27 other income 22.88 turned a ~-20 PBT into +4.13 (Q2 FY27 composition not read: open item)"}
+  ]
+ },
+ "stage3": {
+  "pead": {"applicable": true, "quintile": 4, "event_date": "2026-10-16", "note": "Q2 FY27 SUE +1.18 -> quintile 4 (live_tracker.sue_for on eps_history.csv; selection log). Not in the avoid window."},
+  "credibility": {"score": 0.33, "peer_median": null, "n": 9, "category": "hand promise ledger (research_notes/Deep dives/SHOPERSTOP_promises/ledger.md; 17 rows from 7 call transcripts Jan-2025..Oct-2026)", "note": "UNDER-POWERED (n=9 < 10, L49). Resolved 9: kept 3 (debt reduction FY26; net debt 150-160 cr; LFL mid-single digit FY26 4.7%), missed 6 (GSSBB FY25 240-250; INTUNE breakeven FY26 H2; INTUNE 40-60 stores FY26; ~10 renovations FY26; Q3 FY26 double-digit growth; core EBITDA mid-single digit FY26). Pattern: balance-sheet promises 3/3, growth/margin promises 0/6. Open and scoreable: debt-free by Mar-2027; 12 department stores FY27; INTUNE FY27 loss Rs 20-25 cr; high-single-digit core margin by ~FY28."},
+  "detectors": [
+   {"name": "Price move without filings", "date": "2026-12-10", "detail": "Close 382.75 (08-Dec) -> 410.75 (10-Dec), +7.3% in two sessions; last NSE filing 04-Dec (investor meet schedule)", "severity": "low"},
+   {"name": "Interest cover < 1.5x (solvency_screen)", "date": "2026-12-06", "detail": "0.82x Ind AS (lease interest), ~1.0x pre-Ind AS", "severity": "med"},
+   {"name": "Promoter reclassification", "date": "2026-10-08", "detail": "Reg 31A applications (Jan, Jul, Oct-2026) to move certain promoter-group entities to public; promoter % 65.5 -> 66.0 over the year (no selling seen); entities not named in subjects (open item)", "severity": "low"}
+  ]
+ },
+ "stage4": {
+  "soft_flags": [
+   {"flag": "Economic margin: pre-Ind AS EBITDA 3.2% (FY26), PBT ~break-even; valuation 94x normalised FY27E EPS", "status": "open", "changes_mind": "FY28 pre-Ind AS EBITDA >= 6% of revenue (i.e. Ind AS EBITDA minus lease cash)", "review": "2028-05-31"},
+   {"flag": "Promise pattern: growth/margin promises 0/6 kept", "status": "open", "changes_mind": "INTUNE FY27 loss <= Rs 25 cr AND 12 department stores opened in FY27", "review": "2027-05-31"},
+   {"flag": "Other income artefacts flatter Ind AS PBT (lease remeasurement gains every year 34/34)", "status": "watch", "changes_mind": "Remeasurement gain stops recurring or is disclosed per quarter", "review": "2027-05-31"},
+   {"flag": "Lease book Rs 3,081 cr ~ 13x pre-Ind AS EBITDA; variable-with-minimum rent", "status": "watch", "changes_mind": "Store-level impairment or onerous-lease provisions in FY27 AR", "review": "2027-07-31"},
+   {"flag": "Low float: ADV ~Rs 1.6 cr", "status": "watch", "changes_mind": "n/a (sizing input)", "review": "2027-06-30"},
+   {"flag": "K Raheja group is promoter AND mall landlord (rent RPT not yet read)", "status": "open", "changes_mind": "RPT rent to group malls < 10% of lease cash at market rates", "review": "2027-01-31"}
+  ],
+  "override_log": [
+   {"date": "2026-12-10", "flag": "Survival: interest cover < 1.5x", "decision": "kept (fires)", "why": "L39: rule is mechanical. Balance-sheet answer written (section 7): bank debt Rs 154-236 cr vs CRISIL A+ lines Rs 450 cr; supplier credit funds inventory; real leverage is the lease book."},
+   {"date": "2026-12-10", "flag": "Survival cap core-asset threat (v1.4)", "decision": "not set", "why": "L40: leases are many (113+ stores) and staggered; no single licence/lease is core; the service-tax EoM is Rs 20 cr."},
+   {"date": "2026-12-10", "flag": "Consensus cross-check (L47)", "decision": "not available", "why": "consensus.py ERROR x2 for SHOPERSTOP.NS on 10-Dec-2026 (Yahoo quoteSummary), as for BBOX/PGIL; not worked around."},
+   {"date": "2026-12-10", "flag": "News check (L50)", "decision": "partial", "why": "tools/news/news.py: Google News and ratings feeds HTTP 503 from the cloud; RBI/SEBI feeds 0 hits. NSE filings (236) used instead; rerun on the Pi when it is back (open item)."}
+  ]
+ },
+ "survival": {
+  "pledge_pct_of_promoter": 0.0, "interest_cover": 0.82, "already_owned": false, "is_financial": false,
+  "as_of": "2026-12-10",
+  "source": "NSE pledge API 0 rows + Reg 31(4) declaration 17-Jun-2026; solvency_screen FY26 consolidated ICR 0.82x (selection 06-Dec-2026)",
+  "note": "Period stated (L64): FY26 Ind AS 0.82x (EBIT 236 / interest 289, of which lease 267.38); pre-Ind AS ~1.0x. Bank debt Rs 236 cr incl. overdraft (Mar-2026), promised debt-free by Mar-2027.",
+  "core_asset_threat": null
+ },
+ "tail_anchor": {"base_weight": 0.5, "evidence": "Default weight. Raw P(blow-up) 3% < class (A+ rating, low bank debt, supplier-funded inventory, strong promoter) and raw P(>=3x) 8% < class (starting multiple 94x normalised, margin promises missed); departures argued in variant_view."},
+ "base_rate_class": "india_nonfin_1000_20000cr_5y",
+ "sizing": {"tier": "satellite", "kelly_fraction": 0.25, "max_pct_at_cost": null, "portfolio_value": 1.0, "adv_value": 1.6, "adv_pct": 0.1, "days_to_exit": 5},
+ "kill_criteria": [
+  {"if": "Not debt-free (bank borrowings incl. overdraft > Rs 50 cr) at 31-Mar-2027", "measure": "FY27 consolidated balance sheet", "by": "2027-05-31"},
+  {"if": "FY27 pre-Ind AS EBITDA (Ind AS EBITDA ex OI - lease principal - lease interest) below 3.5% of revenue", "measure": "FY27 AR P&L + cash flow + note 26", "by": "2027-07-31"},
+  {"if": "INTUNE FY27 loss above Rs 35 cr or INTUNE breakeven pushed beyond FY28", "measure": "Q4 FY27 call / AR segment commentary", "by": "2027-05-31"},
+  {"if": "Rating downgrade below CRISIL A", "measure": "NSE credit-rating filings", "by": "2027-12-31"}
+ ],
+ "pre_mortem": [
+  "Margin never came: department-store pre-Ind AS EBITDA stayed 3-4% because rent and staff costs rose with the premium refit, INTUNE kept losing money, and the market moved from Ind AS EBITDA to cash earnings - the stock went back to the Rs 270-300 range it saw in 2025-26.",
+  "Consumption slowdown (fuel/raw-material inflation flagged by management May-2026): LFL turned negative for 3-4 quarters while minimum rents held; Ind AS losses widened and the debt-free target slipped.",
+  "The good path we underweighted: premiumisation lifts margin to ~7-8% by FY29 as management promised, beauty distribution becomes a Rs 1,000 cr business, and the market pays 30-35x on real earnings - a ~3x."
+ ],
+ "review_date": "2027-06-30"
+}

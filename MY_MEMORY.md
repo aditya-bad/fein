@@ -221,6 +221,14 @@ Nothing on the Pi accepts incoming connections, passwords stay only on the Pi, a
 - **Fund-selling test (#22)** is pre-registered and frozen; it waits for the Pi to finish downloading shareholding data (~1–1.5 days).
 - **New rule L75:** the cloud session must never run the Antigravity queue script (it ran one job by mistake today; undone).
 
+## 5k. 10 Dec 2026 (plain language)
+- **Live dive #16: Shoppers Stop (SHOPERSTOP)** — done early from the cloud while the Pi rests. The card says size 0 (not cheap enough by our numbers).
+- **The key finding:** the reported profit margin (~15%) leaves out store rent because of an accounting rule (Ind AS 116). After paying rent,
+  the business earned about **3%** in FY26 and roughly zero profit. The share price already assumes that margin roughly doubles.
+- **Management's record:** promises about debt were kept (3 of 3); promises about growth, margins and the INTUNE value stores were missed (0 of 6).
+  The next clean test: they say they will be debt-free by March 2027.
+- **New habit:** for any company that rents most of its space (retail, restaurants, hotels, hospitals), we rebuild the profit with rent counted as a cost.
+
 ## 6. Our rules
 
 1. No F&O, no day trading, no borrowed money that could force us to sell.
