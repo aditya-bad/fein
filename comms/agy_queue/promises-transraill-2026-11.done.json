@@ -1,9 +1,16 @@
 {
  "id": "promises-transraill-2026-11",
- "status": "claimed",
+ "status": "done",
  "lane": "claude-cloud",
  "model": "Claude (cloud session, one subagent at a time)",
- "note": "User request 10/11-Dec-2026 (~23:49 IST): finish the remaining queue after the 00:20 IST Claude limit reset; cloud takes jobs from the END of the list, one at a time; Gemini (out of quota until 14-Dec) keeps sonacoms. This file exists so run_queue.py skips the job.",
+ "note": "User request 10/11-Dec-2026 (~23:49 IST): finish the remaining queue after the 00:20 IST Claude limit reset; cloud takes jobs from the END of the list, one at a time; Gemini (out of quota until 14-Dec) keeps sonacoms. This file exists so run_queue.py skips the job. DONE 10-Dec: 139 records; 64 resolvable (35 kept/22 missed/7 partly); EBITDA band restated 3x while called 'the same'; capacity dates slip 1-3 quarters; FY26 order intake missed; cloud spot check 10/10 quotes.",
  "claimed": "2026-12-10T18:51:37Z",
- "error": ""
+ "error": "",
+ "finished": "2026-12-10T19:00:13Z",
+ "minutes": 10.0,
+ "docs": 8,
+ "files": [
+  "promises.jsonl",
+  "summary.md"
+ ]
 }
