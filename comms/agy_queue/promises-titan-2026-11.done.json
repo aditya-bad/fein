@@ -1,0 +1,9 @@
+{
+ "id": "promises-titan-2026-11",
+ "status": "claimed",
+ "lane": "claude-cloud",
+ "model": "Claude (cloud session, one subagent at a time)",
+ "note": "User request 10/11-Dec-2026 (~23:49 IST): finish the remaining queue after the 00:20 IST Claude limit reset; cloud takes jobs from the END of the list, one at a time; Gemini (out of quota until 14-Dec) keeps sonacoms. This file exists so run_queue.py skips the job.",
+ "claimed": "2026-12-10T19:02:38Z",
+ "error": ""
+}
