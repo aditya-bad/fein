@@ -264,7 +264,8 @@ def run_job(j, dry=False, cmd=None, lane="gemini"):
     produced = [c for c in copied if c not in ("PROMPT.md", "agy_stdout.txt")
                 and os.path.getmtime(os.path.join(wdir, c)) >= t0 - 1]
     so = open(os.path.join(wdir, "agy_stdout.txt"), errors="replace").read() if os.path.exists(os.path.join(wdir, "agy_stdout.txt")) else ""
-    if not produced and re.search(r"quota|rate.?limit|RESOURCE_EXHAUSTED|limit reached|exceeded your", so, re.I):
+    # 11-Dec: also when rc != 0 after partial output (sonacoms wrote 7/8 transcripts, then 429) -> keep it pending
+    if (not produced or rc != 0) and re.search(r"quota|rate.?limit|RESOURCE_EXHAUSTED|limit reached|exceeded your", so, re.I):
         log("job", wid, lane, "hit the agy usage limit: left PENDING for a retry"); return "limit"
     status = "done" if rc == 0 and produced else (f"failed:{rc}" if rc != 0 else "failed:no_output")  # 28-Nov: rc 0 + no files = failure
     done = {"id": wid, "status": status, "started": started,
