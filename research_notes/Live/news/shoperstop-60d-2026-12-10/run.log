@@ -1,0 +1,10 @@
+2026-12-10 22:34:47,923 WARNING https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=2&ssid=9&smid=0 failed (HTTP 0); retry in 10s
+2026-12-10 22:35:14,949 WARNING https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=2&ssid=9&smid=0 failed (HTTP 0); retry in 20s
+2026-12-10 22:35:46,995 WARNING https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=6&ssid=23&smid=0 failed (HTTP 0); retry in 10s
+2026-12-10 22:36:09,016 WARNING https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=6&ssid=23&smid=0 failed (HTTP 0); retry in 20s
+2026-12-10 22:36:41,183 INFO news: 56 new items (0 material) -> research_notes/Live/news/shoperstop-60d-2026-12-10/2026-12-10.md/.csv
+2026-12-10 22:36:41,183 INFO   google_news  requests=1 failed=0 rows=58 new=56 
+2026-12-10 22:36:41,184 INFO   ratings_news requests=1 failed=0 rows=100 new=0 
+2026-12-10 22:36:41,184 INFO   rbi_press    requests=1 failed=0 rows=10 new=0 
+2026-12-10 22:36:41,184 INFO   sebi_order   requests=1 failed=1 rows=0 new=0 HTTP 0
+2026-12-10 22:36:41,184 INFO   sebi_press   requests=1 failed=1 rows=0 new=0 HTTP 0
