@@ -30,3 +30,14 @@ Not evidence of new pledging. Same detect.py issue as 08-Dec (post-season fix li
   - TVSMOTOR: 59 resolvable: 37 kept, 15 missed, 7 partly. Norton launch dates slip.
   - ULTRACEMCO: 39 resolvable: 26 kept, 7 partly, 6 missed. The ₹300/t efficiency target moved to FY28.
   - Outputs are in `research_notes/Antigravity/queue/promises-*-2026-11/`.
+
+**Addendum 23:40 IST (Pi report `pi-20261210-2333-1`, acked):**
+- **09-Dec backfill:** complete. 27 of the alerts are dated 09-Dec. Insider/PIT data cannot be backfilled because NSE's own feed stops at 30-Apr-2026.
+- **Pi health:** temperature 40–50 °C, no throttling. **The Pi rebooted by itself at about 23:11 IST, cause unknown**; it has no persistent journal to explain it.
+- **agy one-off (3 jobs on the Pi):**
+  - JASH: 352 records.
+  - KAYNES: 288 records. The first run was lost to the reboot, and the saved conversation was resumed.
+  - KIRLOSBROS: 75 records.
+  - These 3 jobs used about 18% of the weekly Gemini pool, which now has about 8% left.
+- **Cloud lane, 3 more jobs** (user request): NEOGEN 185, SHILPAMED 242, MPHASIS 65 records, each with a 10/10 quote spot check. Cross-check against our open calls: memdb `insight:metric-specific-track-record-vs-sector-credibility`.
+- **SHOPERSTOP news, 60 days:** 56 items, none material. Upcoming: an investor meeting with VEC Investments on 16-Dec. One headline cites a Motilal Oswal target of ₹435; that is a broker view, not an input to our work.
