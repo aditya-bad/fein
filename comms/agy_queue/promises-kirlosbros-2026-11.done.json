@@ -1,0 +1,30 @@
+{
+ "id": "promises-kirlosbros-2026-11",
+ "status": "done",
+ "started": "2026-12-10T23:19:21",
+ "finished": "2026-12-10T23:29:07",
+ "minutes": 9.0,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high",
+ "docs": 8,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "promises.jsonl",
+  "summary.md"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 10,
+  "Gemini Models | Five Hour": 35
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 8,
+  "Gemini Models | Five Hour": 29
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 2,
+  "Gemini Models | Five Hour": 6
+ }
+}
