@@ -1,0 +1,8 @@
+{
+ "id": "promises-tvsmotor-2026-11",
+ "status": "claimed-cloud",
+ "lane": "claude-cloud",
+ "model": "Claude (cloud session, one subagent at a time)",
+ "note": "User decision 10-Dec-2026: Gemini runs the FIRST 3 pending jobs; the cloud Claude session takes the LAST 3 (this one) and does them sequentially. This file exists so run_queue.py skips the job. Status becomes 'done' with files when the cloud finishes.",
+ "claimed": "2026-12-10T14:05:00Z"
+}
