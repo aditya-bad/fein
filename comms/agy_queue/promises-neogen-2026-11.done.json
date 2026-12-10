@@ -1,9 +1,16 @@
 {
  "id": "promises-neogen-2026-11",
- "status": "claimed",
+ "status": "done",
  "lane": "claude-cloud",
  "model": "Claude (cloud session, one subagent at a time)",
- "note": "User request 10-Dec-2026 evening (ONE-OFF): cloud takes 3 more jobs, chosen as the pending companies with the most open calls (NEOGEN, SHILPAMED, MPHASIS); done sequentially. This file exists so run_queue.py skips the job. Status becomes 'done' with files when the cloud finishes.",
+ "note": "User request 10-Dec-2026 evening (ONE-OFF): cloud takes 3 more jobs, chosen as the pending companies with the most open calls (NEOGEN, SHILPAMED, MPHASIS); done sequentially. This file exists so run_queue.py skips the job. Status becomes 'done' with files when the cloud finishes. DONE 10-Dec: 185 records; 44 resolvable (14 kept/11 partly/19 missed); cloud spot check 10/10 quotes. Battery FY27 guidance cut 1,000+ -> 400-500 -> 300 -> 250-300 cr, twice called 'unchanged'.",
  "claimed": "2026-12-10T17:35:32Z",
- "error": ""
+ "error": "",
+ "finished": "2026-12-10T17:46:05Z",
+ "minutes": 8.6,
+ "docs": 8,
+ "files": [
+  "promises.jsonl",
+  "summary.md"
+ ]
 }
