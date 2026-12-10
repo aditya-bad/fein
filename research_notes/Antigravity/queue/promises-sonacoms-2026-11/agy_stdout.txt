@@ -1,0 +1,12 @@
+I have inspected the dates and structure of all eight Sona Comstar earnings call transcripts (Q3 FY25 through Q2 FY27) and launched parallel extraction passes across every transcript to capture all forward-looking measurable management promises, reaffirmed guidance, and measurable-base comparisons. I will verify and consolidate the results once all eight passes complete.
+Received the extraction for Q2 FY27 (1 of 8 complete). Waiting for the remaining seven transcripts to finish.
+Received the extraction for Q3 FY25 (2 of 8 complete). Waiting for the remaining six transcripts to finish.
+Received the extraction for Q1 FY26 (3 of 8 complete). Waiting for the remaining five transcripts to finish.
+Received the extraction for Q4 FY26 (4 of 8 complete). Waiting for the remaining four transcripts to finish.
+Received the extraction for Q3 FY26 (5 of 8 complete). Waiting for the remaining three transcripts to finish.
+Received the extraction for Q4 FY25 (6 of 8 complete). Waiting for the final two transcripts (Q2 FY26 and Q1 FY27) to finish.
+Received the extraction for Q2 FY26 (7 of 8 complete). Waiting for the final transcript (Q1 FY27) to finish.
+
+--stderr--
+error: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h29m3s. (response may be truncated)
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h29m3s.","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"5e2c705b-b8f7-4ee3-a19d-cf3a7ef80a32-64"}
