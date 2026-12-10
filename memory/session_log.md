@@ -208,3 +208,10 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 - Files: SHOPERSTOP_live.md, SHOPERSTOP_promises/ledger.md, tools/valuation/live/SHOPERSTOP*.json/md, tools/decision/live/SHOPERSTOP_card.*; watchlist row added.
   memdb: analysis:shoperstop-live-deepdive-2026-12, insight:pre-indas-bridge-lessee-retailers, 3 card paper calls.
 - Next: when the Pi is back — pull, handle messages, daily analysis for 09/10-Dec, rerun news.py for SHOPERSTOP. Week of 14-Dec: pre-registered test only.
+
+### 2026-12-10 (evening addendum)
+- Pi came up ~19:30 IST. Per the user (ONE-OFF, not a standing rule): Pi ran nightly jobs + 09-Dec backfill (complete; NSE PIT feed stale at source since 30-Apr) + exactly 3 agy jobs (JASH 352, KAYNES 288, KIRLOSBROS 75 records); agy timer stays disabled; Gemini weekly ~8% left. Pi rebooted itself ~23:11 IST, cause unknown (no persistent journal).
+- User asked the cloud for 3 more queue jobs: NEOGEN (185 rec; 14K/11P/19M), SHILPAMED (242; 27K/20M/5P), MPHASIS (65; 14K/4M/1P), each 10/10 quote spot check. Cloud total today: 6 queue jobs.
+- Finding: metric-specific track record can disagree with the sector-adjusted company credibility used for our calls (MPHASIS DSO missed every quarter vs our P=0.75 for Q3 DSO<100; NEOGEN battery). Calls NOT changed (pre-registered). memdb insight:metric-specific-track-record-vs-sector-credibility; post-season test idea.
+- Daily analysis 09/10-Dec written (+ addendum); SHOPERSTOP card-call specs added to scoreboard specs.json.
+- Next: week of 14-Dec = pre-registered test only (dive quota used). Ask the user next session about agy/cloud split; default is agy stopped.
