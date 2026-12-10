@@ -1,0 +1,20 @@
+Extracted all forward-looking, measurable management promises (including guidance, dated milestones, capacity/capex plans, margin/debt/working-capital targets, reaffirmed guidance, and measurable-base comparisons) across all 8 Skipper Limited earnings call transcripts (Q3 FY25 through Q2 FY27).
+
+### Outputs Written
+- [promises.jsonl](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/promises.jsonl) — **150** JSON objects (one per line) with keys: `call_date`, `speaker`, `quote` (verbatim), `category`, `metric`, `target`, `deadline`, `page_or_line` (referencing `=== PAGE n ===` and exact line ranges), `number_source` (`management` | `analyst`), and `publicly_reported` (`yes` | `no`).
+- [summary.md](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/summary.md) — Per-call promise counts, the 3 most important promises per call with page/line citations, and a cross-call guidance evolution table.
+
+### Summary of Extraction Counts
+| Call Date | Quarter | Source Transcript | Promises | `number_source` (Mgmt / Analyst) | `publicly_reported` (Yes / No) |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| 2025-02-06 | Q3 FY25 | [SKIPPER_TR_2025-02-11.txt](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/docs/SKIPPER_TR_2025-02-11.txt) | **22** | 16 / 6 | 13 / 9 |
+| 2025-04-30 | Q4 FY25 | [SKIPPER_TR_2025-05-07.txt](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/docs/SKIPPER_TR_2025-05-07.txt) | **23** | 19 / 4 | 18 / 5 |
+| 2025-07-31 | Q1 FY26 | [SKIPPER_TR_2025-08-06.txt](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/docs/SKIPPER_TR_2025-08-06.txt) | **23** | 20 / 3 | 16 / 7 |
+| 2025-11-07 | Q2 FY26 | [SKIPPER_TR_2025-11-13.txt](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/docs/SKIPPER_TR_2025-11-13.txt) | **16** | 13 / 3 | 13 / 3 |
+| 2026-01-29 | Q3 FY26 | [SKIPPER_TR_2026-02-04.txt](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/docs/SKIPPER_TR_2026-02-04.txt) | **13** | 8 / 5 | 11 / 2 |
+| 2026-04-28 | Q4 FY26 | [SKIPPER_TR_2026-05-05.txt](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/docs/SKIPPER_TR_2026-05-05.txt) | **17** | 15 / 2 | 12 / 5 |
+| 2026-08-12 | Q1 FY27 | [SKIPPER_TR_2026-08-18.txt](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/docs/SKIPPER_TR_2026-08-18.txt) | **18** | 15 / 3 | 16 / 2 |
+| 2026-10-30 | Q2 FY27 | [SKIPPER_TR_2026-11-05.txt](file:///home/aditya/Desktop/money/agy-work/q/ja1596dcb72/docs/SKIPPER_TR_2026-11-05.txt) | **18** | 16 / 2 | 17 / 1 |
+| **Total** | **8 Calls** | — | **150** | **122 / 28** | **116 / 34** |
+
+--stderr--

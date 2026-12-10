@@ -1,0 +1,30 @@
+{
+ "id": "promises-skipper-2026-11",
+ "status": "done",
+ "started": "2026-12-10T23:42:55",
+ "finished": "2026-12-10T23:53:34",
+ "minutes": 9.7,
+ "lane": "gemini",
+ "model": "gemini-4-neon-high",
+ "agy_cmd": "agy --sandbox --model gemini-4-neon-high",
+ "docs": 8,
+ "files": [
+  "PROMPT.md",
+  "agy_stdout.txt",
+  "promises.jsonl",
+  "summary.md"
+ ],
+ "error": "",
+ "quota_before": {
+  "Gemini Models | Weekly": 8,
+  "Gemini Models | Five Hour": 29
+ },
+ "quota_after": {
+  "Gemini Models | Weekly": 6,
+  "Gemini Models | Five Hour": 21
+ },
+ "quota_used_pct": {
+  "Gemini Models | Weekly": 2,
+  "Gemini Models | Five Hour": 8
+ }
+}
