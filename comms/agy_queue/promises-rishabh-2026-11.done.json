@@ -1,9 +1,16 @@
 {
  "id": "promises-rishabh-2026-11",
- "status": "claimed",
+ "status": "done",
  "lane": "claude-cloud",
  "model": "Claude (cloud session, one subagent at a time)",
- "note": "User request 10/11-Dec-2026 (~23:49 IST): finish the remaining queue after the 00:20 IST Claude limit reset; cloud takes jobs from the END of the list, one at a time; Gemini (out of quota until 14-Dec) keeps sonacoms. This file exists so run_queue.py skips the job.",
+ "note": "User request 10/11-Dec-2026 (~23:49 IST): finish the remaining queue after the 00:20 IST Claude limit reset; cloud takes jobs from the END of the list, one at a time; Gemini (out of quota until 14-Dec) keeps sonacoms. This file exists so run_queue.py skips the job. DONE 10-Dec: 142 records; 36 resolvable (20 kept/10 partly/6 missed); profit/margin guides beaten, Alucast FY27 margin cut 4x, solar/US/Nashik slip; cloud spot check 10/10 quotes.",
  "claimed": "2026-12-10T19:54:56Z",
- "error": ""
+ "error": "",
+ "finished": "2026-12-10T20:03:56Z",
+ "minutes": 9.0,
+ "docs": 8,
+ "files": [
+  "promises.jsonl",
+  "summary.md"
+ ]
 }
