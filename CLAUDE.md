@@ -91,7 +91,7 @@ Don't add lanes, workers, models or batch sizes without the user's OK.
 **UPDATE 08-Dec-2026 (relayed by the Pi session, msg pi-20261208-1000-4, "per the user"): agy is STOPPED on the Pi.** `fein-agyq.timer`
 is stopped and disabled; pending jobs stay in `comms/agy_queue/` untouched. **Do not queue new agy work.** Bulk reading falls back to Claude
 (sparingly) until the user re-enables agy. The Pi listener and the SHP #22 run continue.
-**10-Dec-2026, ONE-OFF for that session only (user: "just temporary… not permanent… the decision might change"):** 3 agy jobs on the Pi (+1 more, SKIPPER, user ~23:55 IST: "use that 8% as well") + the last 3
+**10-Dec-2026, ONE-OFF for that session only (user: "just temporary… not permanent… the decision might change"):** 3 agy jobs on the Pi (+1 more, SKIPPER, user ~23:40 IST: "use that 8% as well"; user: after SKIPPER, if the Pi reports Gemini room left, the cloud may give it one more job) + the last 3
 queue jobs done by the cloud, chosen because of that day's Claude/agy limits. NOT a standing rule: ask the user each session. Default stays as in the 08-Dec update.
 **UPDATE 29-Nov-2026 (user): Opus fallback SKIPPED.** `fein-agyq-fb.timer` is disabled (overnight test: Opus finished 0 jobs and used
 50% of the weekly Claude/GPT pool in 4 min). The queue runs on **Gemini only, continuously, without asking the user**: when the
