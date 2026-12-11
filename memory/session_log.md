@@ -215,3 +215,8 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 - Finding: metric-specific track record can disagree with the sector-adjusted company credibility used for our calls (MPHASIS DSO missed every quarter vs our P=0.75 for Q3 DSO<100; NEOGEN battery). Calls NOT changed (pre-registered). memdb insight:metric-specific-track-record-vs-sector-credibility; post-season test idea.
 - Daily analysis 09/10-Dec written (+ addendum); SHOPERSTOP card-call specs added to scoreboard specs.json.
 - Next: week of 14-Dec = pre-registered test only (dive quota used). Ask the user next session about agy/cloud split; default is agy stopped.
+
+### 2026-12-11 (cloud, morning addendum)
+- Queue (cloud lane, one job at a time, per user "do one more" each time): POLYCAB 130 rec (10K/3M/2P), PERSISTENT 92 (18K/4M/3P; 03-Jul-2026 file = Nagarro special call, Q4FY26+Q1FY27 calls missing; "no QIP" reversed to USD 450m equity raise in 4 months), ORCHPHARMA 134 (10K/17M/5P; weakest record so far; denied US-deal timeline after giving one in 4 calls; merged with Dhanuka from Jul-2026), NTPC 186 (16K/12P/19M; finance kept, physical milestones slip; 02-Aug-2026 file = 22nd analyst meet). All 10/10 quote spot checks.
+- User shut down the Pi ~10:30 IST. Cloud keeps re-arming the listener. Queue PAUSED after each job until the user says "one more".
+- Remaining: navinfluor, marico, lupin, lauruslabs, krsnaa, kpittech (+ sonacoms reserved for Gemini, syngene blocked; Pi asks whether to try BSE for syngene - user's call).
