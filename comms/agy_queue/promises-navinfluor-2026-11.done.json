@@ -3,7 +3,7 @@
  "status": "done",
  "lane": "claude-cloud",
  "model": "Claude (cloud session, one subagent at a time)",
- "note": "User request 10/11-Dec-2026 (~23:49 IST): finish the remaining queue after the 00:20 IST Claude limit reset; cloud takes jobs from the END of the list, one at a time; Gemini (out of quota until 14-Dec) keeps sonacoms. This file exists so run_queue.py skips the job. DONE 10-Dec: 171 records; 171 records; 38 scored (22 kept incl 4 early/3 partly/13 missed); misses = AHF + Chemours plant delays; Nectar par walked back; cloud spot check 8/10 quotes.",
+ "note": "User request 10/11-Dec-2026 (~23:49 IST): finish the remaining queue after the 00:20 IST Claude limit reset; cloud takes jobs from the END of the list, one at a time; Gemini (out of quota until 14-Dec) keeps sonacoms. This file exists so run_queue.py skips the job. DONE 11-Dec: 171 records; 38 scored (22 kept incl 4 early/3 partly/13 missed); misses = AHF + Chemours plant delays; Nectar par walked back; cloud spot check 8/10 exact; the 2 misses are line-break hyphenation (scale-/up, double-/digit) and verified genuine by hand; full check: all 171 quotes found.",
  "claimed": "2026-12-11T09:48:31Z",
  "error": "",
  "finished": "2026-12-11T09:55:44Z",
