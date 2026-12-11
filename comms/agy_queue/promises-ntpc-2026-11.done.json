@@ -1,9 +1,16 @@
 {
  "id": "promises-ntpc-2026-11",
- "status": "claimed",
+ "status": "done",
  "lane": "claude-cloud",
  "model": "Claude (cloud session, one subagent at a time)",
- "note": "User request 10/11-Dec-2026 (~23:49 IST): finish the remaining queue after the 00:20 IST Claude limit reset; cloud takes jobs from the END of the list, one at a time; Gemini (out of quota until 14-Dec) keeps sonacoms. This file exists so run_queue.py skips the job.",
+ "note": "User request 10/11-Dec-2026 (~23:49 IST): finish the remaining queue after the 00:20 IST Claude limit reset; cloud takes jobs from the END of the list, one at a time; Gemini (out of quota until 14-Dec) keeps sonacoms. This file exists so run_queue.py skips the job. DONE 10-Dec: 186 records; 186 records; 47 resolvable (16 kept/12 partly/19 missed); 02-Aug-2026 file = 22nd analysts meet; Q4FY25 call absent; cloud spot check 10/10 quotes.",
  "claimed": "2026-12-11T04:58:28Z",
- "error": ""
+ "error": "",
+ "finished": "2026-12-11T05:09:54Z",
+ "minutes": 12.0,
+ "docs": 8,
+ "files": [
+  "promises.jsonl",
+  "summary.md"
+ ]
 }
