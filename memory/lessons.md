@@ -612,3 +612,8 @@ Most flags are pay resolutions; the SYMPHONY-type "limit raised then used" case 
   companies, 2018–2025: stocks where MFs cut ≥2 pp in a quarter did −2.4 pp vs same-quarter controls over 12 m (CI −8.4…+3.9),
   halves disagree. The bar was ≤ −5 pp with CI below 0. A stricter −3 pp cut showed −6.5 pp but was one of many reported forks —
   only a fresh pre-registered test could promote it. Third public-data signal retired (after L74 minority dissent).
+
+### L-usage-11Dec (11-Dec-2026): measured Claude cost of a promise-ledger job
+One Claude 5-hour window (reset 00:20 IST) covered **8 cloud promise-ledger jobs** (TRANSRAILL..RISHABH, one subagent at a time,
+~300k subagent tokens each, 6–10 min each) plus orchestration, then hit the limit ~01:35 IST on the 9th (POLYCAB). Use ~7–8
+such jobs per window as the planning number; a deep dive or data-heavy test costs roughly 3–4 of them (estimate, not measured).
