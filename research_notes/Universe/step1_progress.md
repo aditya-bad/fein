@@ -21,3 +21,14 @@ python3 tools/universe/step1_filter.py --asof 2026-12-12 --v2 research_notes/Uni
     --px-fresh <scratch>/step1/prices --out-dir research_notes/Universe --tag 2026-12
 ```
 (`--v2 DIR` reads `DIR/results/<SYM>.json`; the repo copy lives at `research_notes/Universe/data/nse_results/`, see note below.)
+
+## Update 12-Dec-2026 ~18:15 UTC — first dry run and hole repair
+- Dry run on 27-Nov prices: 1,547 -> 1,050 (mcap >= Rs 1,000 cr) -> 1,024 (pledge <= 50%) -> 762 with 16 quarters of data
+  -> 409 pass the quality gate. 262 dropped for missing data: mostly ONE empty quarter in the v2 cache (the first filing of
+  that quarter had only a half-year/full-year context or no profit tag; a later re-filing has it), plus banks (no XBRL rows)
+  and companies listed < 3.5 years.
+- `tools/universe/step1_repair.py` re-reads the NSE filings for those holes (later re-filing, else FY-9M / half-year minus
+  the other quarter, with a plausibility check). Running in background over 282 symbols:
+  log `scratchpad/step1/repair.log`, output `research_notes/Universe/data/nse_repair/<SYM>.json` (resumable).
+  Resume: `python3 tools/universe/step1_repair.py --syms-file <scratch>/step1/repair_syms.txt`
+- Prices: 1-month Yahoo refresh via curl (`scratchpad/step1/fetch_px2.sh`, log `fetch_px.log`), resumable.

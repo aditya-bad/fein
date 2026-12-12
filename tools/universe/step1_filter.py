@@ -125,6 +125,14 @@ def quarters(v2dir, sym):
         rev = r["rev"] * u if r.get("rev") is not None else None
         np_ = r["np"] * u if r.get("np") is not None else None
         out[b][qkey(dt.date.fromisoformat(qe))] = {"rev": rev, "np": np_, "eps": r.get("eps"), "src": r.get("src")}
+    rfn = os.path.join(os.path.dirname(v2dir.rstrip("/")) if v2dir.rstrip("/").endswith("results") else v2dir,
+                       "nse_repair", sym + ".json")
+    if os.path.exists(rfn):          # holes filled by step1_repair.py (later re-filing of the same quarter, or FY-9M / H-Q)
+        for k, r in (json.load(open(rfn)).get("q") or {}).items():
+            qe, b = k.split("|")
+            kk = qkey(dt.date.fromisoformat(qe))
+            if b in out and (kk not in out[b] or out[b][kk]["rev"] is None or out[b][kk]["np"] is None):
+                out[b][kk] = {"rev": r["rev"], "np": r["np"], "eps": r.get("eps"), "src": "repair:" + r["src"]}
     return out
 
 
@@ -148,13 +156,22 @@ def quality_gate(q, min_last=qkey(dt.date(2026, 6, 30))):
     """-> dict(status, basis, last_qe, pos_q, ttm_np, rev_ratio). status ok|nodata|stale|profit|ttm|rev (first failure)."""
     if q is None: return {"status": "nodata"}
     best = None
-    for b in ("C", "S"):
-        s = {k: v for k, v in q[b].items() if v["rev"] is not None and v["np"] is not None}
-        if not s: continue
+    full = {b: {k: v for k, v in q[b].items() if v["rev"] is not None and v["np"] is not None} for b in ("C", "S")}
+    newest = max((max(s) for s in full.values() if s), default=None)
+    for b in ("C", "S"):          # consolidated first, but only if it is as current as the newest basis
+        s = full[b]
+        if not s or max(s) < newest: continue
         last = max(s)
         ks = list(range(last - 15, last + 1))
         if all(k in s for k in ks):
             best = (b, fix_units({k: dict(s[k]) for k in ks}), last); break
+    if best is None:              # otherwise any complete basis (may then fail as stale)
+        for b in ("C", "S"):
+            s = full[b]
+            if not s: continue
+            last = max(s); ks = list(range(last - 15, last + 1))
+            if all(k in s for k in ks):
+                best = (b, fix_units({k: dict(s[k]) for k in ks}), last); break
     if best is None:
         return {"status": "nodata"}
     b, s, last = best
@@ -166,7 +183,8 @@ def quality_gate(q, min_last=qkey(dt.date(2026, 6, 30))):
     old_rev = sum(s[k]["rev"] for k in range(last - 15, last - 11))
     ratio = ttm_rev / old_rev if old_rev > 0 else None
     res.update(pos_q=pos, ttm_np_cr=ttm_np / 1e7, ttm_rev_cr=ttm_rev / 1e7, rev_ratio=ratio,
-               unit_fixes=sum(1 for v in s.values() if v.get("fixed")))
+               unit_fixes=sum(1 for v in s.values() if v.get("fixed")),
+               repaired=sum(1 for v in s.values() if str(v.get("src", "")).startswith("repair")))
     fails = []
     if last < min_last: fails.append("stale")
     if pos < 10: fails.append("profit")
@@ -410,7 +428,7 @@ def fmt(x, f="{:.1f}"):
 def write(rows, alive, funnel, meta, out_dir, tag):
     os.makedirs(out_dir, exist_ok=True)
     cols = ["symbol", "name", "macro", "sector", "industry", "basic_industry", "mcap_cr", "close", "close_date",
-            "qg_basis", "last_qe", "rev_growth_3y_x", "rev_cagr_3y_pct", "profit_quarters_of_12", "ttm_np_cr", "ttm_rev_cr",
+            "qg_basis", "last_qe", "quarters_repaired", "rev_growth_3y_x", "rev_cagr_3y_pct", "profit_quarters_of_12", "ttm_np_cr", "ttm_rev_cr",
             "pledge_of_promoter", "pledge_of_equity", "shp_date", "icr", "solv_fy0", "flags",
             "sue_last_qe", "sue_last", "sue_quintile_inq", "sue_quintile_fixed", "sue_entry",
             "pe_ttm", "pe_med_5y", "pe_vs_own_median", "z_linear_2000d", "z_log_2000d", "reason", "all_reasons"]
@@ -419,7 +437,7 @@ def write(rows, alive, funnel, meta, out_dir, tag):
         rr = q.get("rev_ratio")
         return {"symbol": R["symbol"], "name": R["name"], "macro": R["macro"], "sector": R["sector"], "industry": R["industry"],
                 "basic_industry": R["basic_industry"], "mcap_cr": fmt(R["mcap_cr"], "{:.0f}"), "close": fmt(R.get("close"), "{:.2f}"),
-                "close_date": R.get("close_date", ""), "qg_basis": q.get("basis", ""), "last_qe": q.get("last_qe", ""),
+                "close_date": R.get("close_date", ""), "qg_basis": q.get("basis", ""), "last_qe": q.get("last_qe", ""), "quarters_repaired": q.get("repaired", ""),
                 "rev_growth_3y_x": fmt(rr, "{:.2f}"), "rev_cagr_3y_pct": fmt((rr ** (1 / 3) - 1) * 100 if rr and rr > 0 else None),
                 "profit_quarters_of_12": q.get("pos_q", ""), "ttm_np_cr": fmt(q.get("ttm_np_cr"), "{:.0f}"),
                 "ttm_rev_cr": fmt(q.get("ttm_rev_cr"), "{:.0f}"),
