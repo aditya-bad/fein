@@ -98,6 +98,35 @@ def to_quarters_wide(per, deriv=True, fy_as_q4=False):
 Q.to_quarters = to_quarters_wide
 
 
+def first_filed_robust(rows):
+    """s3_quarters.first_filed, but when the first and later versions of a period differ by >= ~30x, keep whichever is
+    closer in scale to the median of that tag's other periods (impl). s3 always took the later version, which breaks when a
+    later filing restates the figure in the wrong scale (ANET/SCHW FY2025 net income re-tagged in thousands, Apr-2026)."""
+    vers = {}
+    for s_, e, v, form, fd in rows:
+        if not s_ or v is None: continue
+        vers.setdefault((D(s_), D(e)), []).append((fd, v))
+    firsts = sorted(abs(sorted(vs)[0][1]) for vs in vers.values() if sorted(vs)[0][1])
+    ref = firsts[len(firsts) // 2] if firsts else None
+    out = {}
+    for k, vs in vers.items():
+        vs.sort(key=lambda x: x[0])
+        fd0, v0 = vs[0]
+        later = [v for fd, v in vs[1:] if fd > fd0]
+        if later and v0:
+            lm = sorted(later)[len(later) // 2]
+            if lm and (lm / v0 > 0) and abs(math.log10(abs(lm / v0))) >= 1.5:
+                if ref and abs(math.log10(abs(lm) / ref)) < abs(math.log10(abs(v0) / ref)):
+                    v0 = lm; Q.STATS["unit_fix_from_later_filing"] += 1
+                else:
+                    Q.STATS["later_filing_scale_slip_ignored"] += 1
+        out[k] = (v0, fd0)
+    return out
+
+
+Q.first_filed = first_filed_robust
+
+
 # ---------------------------------------------------------------- prices
 def load_px(fn):
     if not os.path.exists(fn): return None
