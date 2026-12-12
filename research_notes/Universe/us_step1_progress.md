@@ -21,3 +21,10 @@ nohup python3 tools/universe/us_step1_fetch.py sec $W --workers 3 > $W/sec.log 2
 nohup python3 tools/universe/us_step1_fetch.py yahoo $W --reuse <scratch>/qdip_us/prices > $W/yahoo.log 2>&1 &
 ```
 If the scratchpad is gone: re-run all three (about 15 min SEC, about 45 min Yahoo).
+
+## Update 19:12 UTC
+- `tools/universe/us_step1_filter.py` written and committed; `--selftest` passes; trial run on partial data works (~5 s).
+- `tools/universe/us_step1_spotcheck.py` written (second source = Nasdaq.com company financials API, quarterly + annual).
+- SEC fetch ~1,100 / 2,772 (0.28 s/firm, no errors, no blocks). Yahoo ~300 / 2,772 (1.1 s/call).
+- Observed: Nasdaq screener `lastsale` differs >5% from the Yahoo 11-Dec close for ~9% of names (screener snapshot date
+  unknown, asOf null) -> Nasdaq is used only as a share-count tie-break and for 20-F/40-F filers' market cap.

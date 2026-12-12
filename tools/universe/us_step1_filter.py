@@ -400,6 +400,96 @@ def write(rows, alive, funnel, meta, a):
     return sl, ex, summ
 
 
+RULES_MD = """| Step | Rule | Kind | Source (tested where?) |
+|---|---|---|---|
+| Universe | Every SEC filer in company_tickers_exchange.json (current ticker), one row per CIK, primary = first-listed ticker | universe | task definition |
+| Prefilter | Fetched only if Nasdaq screener mcap >= $0.7bn on any ticker or latest cover-page public float >= $0.5bn | exclude (EX_MCAP_PRE) | impl, to avoid fetching ~5,000 small filers; a margin below the $1bn floor |
+| Size | Market cap >= $1bn: Yahoo close 11-Dec-2026 x latest cover-page shares (split-adjusted to today); weighted diluted shares if cover is missing or outside 0.6-3x of them (quality_dip_us s4 rule); if the two disagree > 1.3x, the one closest to Nasdaq's market cap; 20-F/40-F filers use Nasdaq's market cap (ADR ratios) | exclude | task band; same share method as the US quality-dip backtest |
+| Quality gate | 16 consecutive quarters with revenue and net income in SEC XBRL (first-filed values, derived Q4, unit fixes: quality_dip_us/s3_quarters.py) | exclude if missing (EX_QG_NODATA) | prereg_v1 s.2 needs 12 + 4 quarters |
+| Quality gate | Latest quarter ends on/after 1-Jun-2026 | exclude | task ("latest quarter >= Jun-2026") |
+| Quality gate | Net income > 0 in >= 10 of the last 12 quarters, and TTM net income > 0 | exclude | Quality dip prereg_v1 s.2 (tested in the US backtest) |
+| Quality gate | TTM revenue >= 1.3x TTM revenue 3 years earlier (~9% CAGR) | exclude | Quality dip prereg_v1 s.2 |
+| S1 | Negative equity, unless buyback-driven (FCF > 0 and treasury stock + 3 years of payouts >= the deficit); latest 10-K | flag: GRADED RED (look harder, size smaller) | solvency_flags_us.md: lift 2.31 [1.63, 3.11], 3.7% of winners; L24 |
+| S5 | >= 2 of S1-S4 on the latest 10-K | flag: GRADED RED | solvency_flags_us.md: lift 2.37 [1.90, 2.86], 8.0% of winners; L24 |
+| ICR<1.5 | EBIT / interest expense < 1.5x (S2) on the latest 10-K | flag: QUESTION / starter size | solvency_flags_us.md: lift 1.98 but cuts 27% of winners; L54: in the US blow-up model ICR<1.5 ranks risk (32-39% vs 9-12%) |
+| CHEAP_VS_OWN | Trailing P/E / own 5-year median daily P/E <= 0.574 (needs >= 3 years of positive-TTM history) | flag: warning, needs a written reason | results_v3_predictable_earnings.md: US bottom tercile (cut 0.574) held earnings 30% vs 46% top |
+| RESTATE | 8-K item 4.02 (non-reliance on earlier financials) in the last 5 years | flag: read why | H2b, hard_filters_test.md: graded on the Part A case set only (judgment-coded, not a systematic US test) |
+| LENDER / FIN / UTIL | SIC 6000-6199 / 6200-6799 / 4900-4999 | flag: quality gate is crude; solvency flags not computed (the US solvency test excluded these sectors) | prereg_v1 and solvency_flags_us.md both excluded them; L41, L69 for lenders (India-tested) |
+| FPI | Files 20-F / 40-F, no 10-Q | info (explains EX_QG_NODATA) | data availability |
+| Channel z | Std-dev channel z, 2,000 daily bars, linear and log | **information only, never a filter** | user decision; tools/bench/sd_channel.py |
+
+**Exclusions tested on US data: none qualified.** No US solvency flag met the HARD bar (lift >= 4) in solvency_flags_us.md, so all
+of them are flags here, not exclusions. Insider-buying clusters (L14), 10-K text change / Lazy Prices (L29, L30) failed as signals and
+are not used. **WAIT is omitted:** FEIN has no tested US earnings-miss (PEAD) rule (L34: the US avoid rule is uncalibrated); the India
+WAIT rule is not transferred (L25: US and India rules do not transfer as-is). S3 (short-term funding gap, QUESTION) and S4 (no
+signal) are computed in the CSV but not flagged."""
+
+
+def write_md(rows, sl, ex, summ, a):
+    L = ["# US step 1 shortlist (2026-12): US-listed SEC filers through FEIN's tested checks + the quality gate", "",
+         "*Run 2026-12-12 by Claude (cloud subagent). Roadmap stages 1-2 (universe -> hard filters); feeds stage 4 (deep dives).*",
+         "*This is a READING LIST for later study, not buy advice and not SEBI- or SEC-registered advice. Passing these filters says the",
+         "company is not obviously broken by our tested rules; it says nothing about price or edge (L1, L73).*", "",
+         "Code: `tools/universe/us_step1_fetch.py` (data), `tools/universe/us_step1_filter.py` (rules), `tools/universe/us_step1_spotcheck.py`.",
+         f"Files: `us_step1_shortlist_{a.tag}.csv`, `us_step1_excluded_{a.tag}.csv` (reason + every failed check), `us_step1_funnel_{a.tag}.json`,",
+         "`data_us/` (compact quarterly data + prices for audit/re-use). Mirrors the India step 1 (`step1_shortlist_2026-12.md`).", "",
+         "## 1. Data and how fresh it is", "", "DATA_PLACEHOLDER", "",
+         "## 2. Rules used (only rules FEIN has already tested, unless marked)", "", RULES_MD, "",
+         "## 3. Funnel", "", "| Step | Companies left | Removed | Reason code |", "|---|---|---|---|"]
+    prev = None
+    for name, n, code in summ["funnel"]:
+        L.append(f"| {name} | {n:,} | {'' if prev is None else f'{prev - n:,}'} | {code} |"); prev = n
+    L += ["", f"**Shortlist: {len(sl)} companies.**", "", "### Market-cap bands (fetched and priced companies)", "",
+          "| Band | Priced universe | Shortlist |", "|---|---|---|"]
+    for _, _, lab in BANDS:
+        b = summ["bands"][lab]; L.append(f"| {lab} | {b['universe_priced']:,} | {b['shortlist']} |")
+    L += ["", "### Every check each excluded company fails (a company can fail several; the funnel counts the first)", "",
+          "| Check | Companies failing |", "|---|---|"]
+    for k, v in summ["all_reasons"].items(): L.append(f"| {k} | {v:,} |")
+    L += ["", "### Why data was missing (EX_QG_NODATA, not a failure)", "", "| Sub-reason | Companies |", "|---|---|"]
+    for k, v in summ["nodata_why"].items(): L.append(f"| {k} | {v} |")
+    L += ["", "## 4. Shortlist by sector (Nasdaq screener sector) and cap band", "",
+          "| Sector | Companies | $1-5bn | $5-20bn | $20-100bn | $100bn+ |", "|---|---|---|---|---|---|"]
+    sec = Counter(rows[k]["nasdaq_sector"] or "unclassified" for k in sl)
+    for s_, v in sec.most_common():
+        bc = Counter(band(rows[k]["mcap"]) for k in sl if (rows[k]["nasdaq_sector"] or "unclassified") == s_)
+        L.append(f"| {s_} | {v} | " + " | ".join(str(bc.get(l_, 0)) for l_ in ("$1-5bn", "$5-20bn", "$20-100bn", "$100bn+")) + " |")
+    fc = Counter(f for k in sl for f in rows[k]["flags"])
+    nflag = sum(1 for k in sl if rows[k]["flags"])
+    L += ["", "## 5. Flags on the shortlist", "", f"{nflag} of {len(sl)} shortlisted companies carry at least one flag; "
+          f"{len(sl) - nflag} carry none.", "", "| Flag | Companies | What it means |", "|---|---|---|"]
+    mean = {"S1": "negative equity not explained by buybacks: graded red, look harder, size smaller",
+            "S5": ">= 2 solvency flags: graded red", "ICR<1.5": "interest cover < 1.5x: question, starter size only",
+            "CHEAP_VS_OWN": "P/E <= 0.574x own 5-y median: say why the market is wrong (v3 US)",
+            "RESTATE": "8-K 4.02 restatement in 5 years: read why", "LENDER": "bank/lender: use lender rules, gate is crude",
+            "FIN": "other financial (insurer, broker, REIT, asset manager): gate is crude, solvency flags not computed",
+            "UTIL": "utility: solvency flags not computed (untested sector)", "FPI": "foreign private issuer"}
+    for k, v in fc.most_common(): L.append(f"| {k} | {v} | {mean.get(k, '')} |")
+    pk = sum(1 for k in sl if rows[k]["pe_rel"] is not None)
+    L += ["", f"P/E vs own 5-year median is known for {pk} of {len(sl)} (needs >= 3 years of positive-TTM history).", "",
+          "## 6. Shortlist (sorted by market cap)", "",
+          "Rev x3y = TTM revenue / TTM revenue 3 years earlier. Profit q = quarters with net income > 0 of the last 12. ICR = EBIT / interest",
+          "(latest 10-K; blank = no interest expense or not computed). P/E rel = trailing P/E / own 5-y median. z lin / z log = std-dev",
+          "channel (2,000 days), information only.", "",
+          "| # | Ticker | Name | Sector | Mcap $bn | Rev x3y | Profit q | ICR | Flags | P/E | P/E rel | z lin | z log |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for i, k in enumerate(sl, 1):
+        R = rows[k]; q = R["qg"]
+        L.append(f"| {i} | {R['ticker']} | {(R['name'] or '')[:32]} | {R['nasdaq_sector'] or (R.get('sic_desc') or '')[:24]} | "
+                 f"{fmt(R['mcap'] / 1e9, '{:,.1f}')} | {fmt(q.get('rev_ratio'), '{:.2f}')} | {q.get('pos_q', '')} | "
+                 f"{fmt((R.get('solv') or {}).get('icr'), '{:.1f}')} | {' '.join(R['flags'])} | {fmt(R['pe_now'], '{:.1f}')} | "
+                 f"{fmt(R['pe_rel'], '{:.2f}')} | {fmt(R.get('z_linear'), '{:+.1f}')} | {fmt(R.get('z_log'), '{:+.1f}')} |")
+    L += ["", "## 7. Spot checks", "", "SPOTCHECK_PLACEHOLDER", "", "## 8. Limits and data gaps", "", "LIMITS_PLACEHOLDER", ""]
+    fn = os.path.join(a.out_dir, f"us_step1_shortlist_{a.tag}.md")
+    old = open(fn).read() if os.path.exists(fn) else ""
+    txt = "\n".join(L)
+    for ph, key in (("DATA_PLACEHOLDER", "## 1. Data and how fresh it is"), ("SPOTCHECK_PLACEHOLDER", "## 7. Spot checks"),
+                    ("LIMITS_PLACEHOLDER", "## 8. Limits and data gaps")):   # keep hand-written sections on re-runs
+        if key in old and ph not in old.split(key, 1)[1][:200]:
+            txt = txt.replace(ph, old.split(key, 1)[1].split("\n## ", 1)[0].strip("\n"))
+    open(fn, "w").write(txt)
+
+
 def write_compact(out, compact_q, compact_px, cands_src):
     os.makedirs(out, exist_ok=True)
     with gzip.open(os.path.join(out, "quarters.csv.gz"), "wt", newline="") as f:
@@ -431,6 +521,7 @@ if __name__ == "__main__":
     if a.selftest: selftest(); sys.exit()
     rows, alive, funnel, meta, cq, cpx = run(a)
     sl, ex, summ = write(rows, alive, funnel, meta, a)
+    write_md(rows, sl, ex, summ, a)
     if a.compact_out: write_compact(a.compact_out, cq, cpx, None)
     for n, c, code in funnel: print(f"{c:6d}  {n}  {code}")
     print(json.dumps({k: summ[k] for k in ("bands", "flags_shortlist", "sector_shortlist", "nodata_why", "meta")}, indent=1, default=str))
