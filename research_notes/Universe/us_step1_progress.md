@@ -36,3 +36,4 @@ If the scratchpad is gone: re-run all three (about 15 min SEC, about 45 min Yaho
   robust later-filing scale fix (ANET, SCHW FY2025 net income re-tagged in thousands), companyfacts-gap diagnosis
   (NEE, DUK, C, CAH: 10-Qs filed but missing from the SEC companyfacts API -> coded as data gap, not failure).
 - Yahoo still running (~930 / 2,772 at 19:17 UTC; ETA ~19:50 UTC).
+- 19:27 UTC: Yahoo 1,250 fetched + 374 reused (~1,624 / 2,773 incl. ^GSPC), no blocks; ETA ~19:47 UTC.
