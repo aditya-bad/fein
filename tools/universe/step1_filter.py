@@ -507,7 +507,7 @@ def write(rows, alive, funnel, meta, out_dir, tag):
 
 RULES_MD = """| Step | Rule | Kind | Source (tested where?) |
 |---|---|---|---|
-| Size | Market cap >= Rs 1,000 cr (NSE pledge-snapshot share count x latest close) | exclude | task band; base-rate class Rs 1,000-20,000 cr (L36) |
+| Size | Market cap >= Rs 1,000 cr (split-adjusted share count x 11-Dec close; no upper cap) | exclude | task band; L36 base rates use Rs 1,000-20,000 cr; no lesson argues for a different floor |
 | Pledge | Promoter pledge > 50% of promoter holding **or** of total equity | exclude | decision:adopt-disqualifiers-v3 (lift 2.43, 5.19x for liquidation); L28; bases per L6 |
 | Governance | Detector alert `rating_not_cooperating` (H3), `insolvency_new`, `default_delay` | exclude | disqualifiers v2/v3 hard-at-entry list (judgment rules; not mechanically tested) |
 | Insolvency | IBBI CIRP public announcement in the last 3 years | exclude | judgment rule, **not tested**; L25 says admission != death, so older CIRPs are only flagged |

@@ -1,0 +1,93 @@
+{
+ "funnel": [
+  [
+   "Universe (PEAD v2 live list)",
+   1547,
+   ""
+  ],
+  [
+   "Price and share count available",
+   1547,
+   "EX_NO_PRICE"
+  ],
+  [
+   "Market cap >= Rs 1,000 cr",
+   1055,
+   "EX_MCAP_LT1000"
+  ],
+  [
+   "Promoter pledge <= 50% (both bases)",
+   1030,
+   "EX_PLEDGE50"
+  ],
+  [
+   "No hard governance event alert (H3 / insolvency / default)",
+   1030,
+   "EX_GOV_EVENT"
+  ],
+  [
+   "No CIRP announcement in 3 years",
+   1030,
+   "EX_CIRP_RECENT"
+  ],
+  [
+   "Quality gate: 16 quarters of data",
+   876,
+   "EX_QG_NODATA"
+  ],
+  [
+   "Quality gate: latest quarter >= Jun-2026",
+   875,
+   "EX_QG_STALE"
+  ],
+  [
+   "Quality gate: profit in >= 10 of 12 quarters",
+   757,
+   "EX_QG_PROFIT"
+  ],
+  [
+   "Quality gate: TTM profit > 0",
+   743,
+   "EX_QG_TTM"
+  ],
+  [
+   "Quality gate: TTM revenue >= 1.3x 3 years earlier",
+   477,
+   "EX_QG_REV"
+  ]
+ ],
+ "meta": {
+  "asof": "2026-12-12",
+  "pledge_snapshot": "2026-12-04",
+  "pledge_shp_dates": {
+   "2026-09-30": 1405,
+   "2026-06-30": 33,
+   "2026-03-31": 7
+  },
+  "solvency_snapshot": "2026-12-06",
+  "alerts_range": [
+   "2026-12-03",
+   "2026-12-05"
+  ],
+  "price_last_date": "2026-12-11",
+  "price_dates": {
+   "2026-12-11": 1547
+  },
+  "wait_window_start": "2026-09-09",
+  "sue_quarters": {
+   "2025-03-31": 3,
+   "2025-06-30": 1,
+   "2025-09-30": 1,
+   "2026-03-31": 445,
+   "2026-06-30": 1533,
+   "2026-09-30": 1367
+  },
+  "eps_last_qe": {},
+  "cuts_fixed": [
+   -0.621188,
+   -0.00102384,
+   0.419229,
+   1.24054
+  ]
+ }
+}

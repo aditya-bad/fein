@@ -39,3 +39,13 @@ python3 tools/universe/step1_filter.py --asof 2026-12-12 --v2 research_notes/Uni
   its own date; where they disagree by > 1.3x (27 names) the candidate closest to screener's cached market cap is used.
 - `tools/universe/step1_spotcheck.py` compares rows with screener's public page (cached 06-Dec-2026 by the solvency screen).
 - Interim dry-run funnel (repair ~20% done): 1,547 -> 1,050 -> 1,026 -> 793 data -> 428 shortlist.
+
+## DONE ~19:30 UTC 12-Dec-2026 — final run
+- Repair finished: 282 companies, 335 of 610 missing quarter-basis rows filled. Prices refreshed to 11-Dec-2026 for all 1,547
+  (copied to `data/prices_dec11/`).
+- Final funnel: 1,547 -> 1,055 (mcap >= Rs 1,000 cr) -> 1,030 (pledge <= 50%) -> 1,030 (gov/CIRP) -> 876 (16 quarters of data)
+  -> 875 -> 757 (profit 10/12) -> 743 (TTM profit) -> **477 shortlist** (revenue >= 1.3x in 3 years).
+- Outputs: `step1_shortlist_2026-12.md/.csv`, `step1_excluded_2026-12.csv`, `step1_funnel_2026-12.json`. Spot check 10/10, no rule
+  decision changed (details in the .md, section 7).
+- Re-run (offline, ~10 s): `python3 tools/universe/step1_filter.py --asof 2026-12-12 --v2 research_notes/Universe/data
+  --px-fresh research_notes/Universe/data/prices_dec11 --out-dir research_notes/Universe --tag 2026-12`
