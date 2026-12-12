@@ -57,6 +57,47 @@ def fmt(x, f="{:.1f}"):
     return "" if x is None else f.format(x)
 
 
+# ---------------------------------------------------------------- quarter derivation (impl deviation from s3_quarters)
+def to_quarters_wide(per, deriv=True, fy_as_q4=False):
+    """s3_quarters.to_quarters with (a) wider period windows, so 12/16-week retail quarters (Costco, Kroger, AutoZone:
+    84 and 112 days; 24-week H1 = 168 days; 36/40-week 9M) are read, and (b) a general gap fill: a quarter still missing
+    = a year-to-date period (same fiscal start) minus the other quarters it covers, when exactly one is missing (e.g. Q2 =
+    9M - Q1 - Q3 when no H1 was tagged), and (c) quarter key = calendar quarter of (period end - 10 days) instead of - 45
+    days, so 12/16-week schedules do not put two quarters in one key (Costco Feb-15 and May-10 both map to Q1 with -45).
+    Replaces Q.to_quarters inside this process only; the backtests are unchanged."""
+    q, ytd = {}, {}
+    qk = lambda e: Q.qkey(e + dt.timedelta(days=35))
+    for (s_, e), (v, fd) in per.items():
+        n = (e - s_).days + 1
+        if 80 <= n <= 120:
+            k = qk(e)
+            if k not in q or fd < q[k][1]: q[k] = (v, fd, e)
+        elif 160 <= n <= 205: ytd[("h1", s_, qk(e))] = (v, fd, e)
+        elif 240 <= n <= 295: ytd[("m9", s_, qk(e))] = (v, fd, e)
+        elif 350 <= n <= 380: ytd[("fy", s_, qk(e))] = (v, fd, e)
+    if not deriv: return q
+    if fy_as_q4:
+        for (kind, s_, k), x in ytd.items():
+            if kind == "fy" and k not in q: q[k] = x; Q.STATS["wsh_q4_from_fy"] += 1
+        return q
+    nq = {"h1": 2, "m9": 3, "fy": 4}
+    for _ in range(3):
+        changed = False
+        for (kind, s_, k), (v, fd, e) in sorted(ytd.items(), key=lambda x: nq[x[0][0]]):
+            ks = list(range(k - nq[kind] + 1, k + 1))
+            miss = [x for x in ks if x not in q]
+            if len(miss) != 1: continue
+            other = [q[x] for x in ks if x != miss[0]]
+            q[miss[0]] = (v - sum(o[0] for o in other), max([fd] + [o[1] for o in other]), e if miss[0] == k else
+                          min((o[2] for o in other), key=lambda d: abs(qk(d) - miss[0] - 1)) - dt.timedelta(days=91))
+            Q.STATS["derived_gapfill_" + kind] += 1; changed = True
+        if not changed: break
+    return q
+
+
+Q.to_quarters = to_quarters_wide
+
+
 # ---------------------------------------------------------------- prices
 def load_px(fn):
     if not os.path.exists(fn): return None
@@ -262,6 +303,14 @@ def run(a):
         R["_qd"] = qd
         R["qg"] = quality_gate(qd)
         if R["fpi"] and R["qg"]["status"] == "nodata": R["qg"]["nodata_why"] = "20-F/40-F filer (no quarterly SEC XBRL)"
+        # periodic reports filed (submissions) whose period has no revenue+net income in companyfacts: an SEC API gap
+        have = {v["qe"] for v in qd.values() if v["rev"] is not None and v["np"] is not None}
+        gap = sorted({x[2] for x in firm.get("filings") or [] if x[0] in ("10-Q", "10-K") and x[2] and "2022-12-01" <= x[2] <= str(asof)
+                      and not any(abs((D(x[2]) - h).days) <= 7 for h in have)})
+        R["cf_gap"] = gap
+        if gap and R["qg"]["status"] in ("nodata", "stale"):
+            R["qg"]["nodata_why"] = (f"SEC companyfacts lacks {len(gap)} filed 10-Q/10-K period(s) ({gap[-1]} latest)"
+                                     if R["qg"]["status"] == "nodata" or gap[-1] > R["qg"].get("last_qe", "") else R["qg"].get("nodata_why", ""))
         if R["_px"]:
             R["close"], R["close_date"] = R["_px"]["c"][-1], str(R["_px"]["d"][-1]); px_last.append(R["close_date"])
             cover, wsh, cov_date = shares_now(red_q, qd, sp, asof)
@@ -351,7 +400,7 @@ COLS = ["ticker", "cik", "name", "all_tickers", "exchange", "sic", "sic_desc", "
         "mcap_usd_bn", "mcap_band", "close", "close_date", "shares_src", "shares_spread", "cover_date", "nasdaq_mcap_usd_bn", "nasdaq_last",
         "last_qe", "rev_growth_3y_x", "rev_cagr_3y_pct", "profit_quarters_of_12", "ttm_net_income_usd_m", "ttm_revenue_usd_m",
         "solv_fy0", "icr", "S1", "S2", "S3", "S4", "S5", "restate_402_dates", "filings_from", "flags",
-        "pe_ttm", "pe_med_5y", "pe_years", "pe_vs_own_median", "z_linear_2000d", "z_log_2000d", "reason", "all_reasons", "nodata_why"]
+        "pe_ttm", "pe_med_5y", "pe_years", "pe_vs_own_median", "z_linear_2000d", "z_log_2000d", "reason", "all_reasons", "nodata_why", "companyfacts_missing_periods"]
 
 
 def line(R):
@@ -375,7 +424,17 @@ def line(R):
             "pe_ttm": fmt(R.get("pe_now")), "pe_med_5y": fmt(R.get("pe_med5")), "pe_years": fmt(R.get("pe_years")),
             "pe_vs_own_median": fmt(R.get("pe_rel"), "{:.2f}"), "z_linear_2000d": fmt(R.get("z_linear"), "{:+.2f}"),
             "z_log_2000d": fmt(R.get("z_log"), "{:+.2f}"), "reason": R["reason"] or "SHORTLIST",
-            "all_reasons": ";".join(R["all_reasons"]), "nodata_why": q.get("nodata_why", "")}
+            "all_reasons": ";".join(R["all_reasons"]), "nodata_why": q.get("nodata_why", ""),
+            "companyfacts_missing_periods": ";".join(R.get("cf_gap") or [])}
+
+
+def nodata_bucket(R):
+    w = R["qg"].get("nodata_why") or ""
+    if w.startswith("20-F"): return "20-F/40-F filer (no quarterly SEC XBRL)"
+    if w.startswith("SEC companyfacts"): return "SEC companyfacts lacks filed 10-Q/10-K periods (API gap)"
+    if w.startswith("no quarterly"): return "no quarterly revenue + net income tags (banks, trusts, custom tags)"
+    if R.get("sector_tag") == "LENDER": return "lender: revenue tags not usable"
+    return "fewer than 16 consecutive quarters (recent listing, spin-off, fiscal-year change, tag holes)"
 
 
 def write(rows, alive, funnel, meta, a):
@@ -394,8 +453,9 @@ def write(rows, alive, funnel, meta, a):
             "all_reasons": dict(Counter(r for k in rows for r in rows[k]["all_reasons"]).most_common()),
             "flags_shortlist": dict(Counter(f for k in sl for f in rows[k]["flags"]).most_common()),
             "sector_shortlist": dict(Counter(rows[k]["nasdaq_sector"] or "unclassified" for k in sl).most_common()),
-            "nodata_why": dict(Counter((rows[k]["qg"].get("nodata_why") or "").split(";")[0].split(" (need")[0]
-                                       for k in rows if rows[k]["reason"] == "EX_QG_NODATA").most_common())}
+            "nodata_why": dict(Counter(nodata_bucket(rows[k]) for k in rows if rows[k]["reason"] == "EX_QG_NODATA").most_common()),
+            "stale_why": dict(Counter("SEC companyfacts lacks recent filed 10-Q/10-K" if (rows[k]["qg"].get("nodata_why") or "").startswith("SEC")
+                                      else "no recent periodic report in XBRL" for k in rows if rows[k]["reason"] == "EX_QG_STALE").most_common())}
     json.dump(summ, open(os.path.join(a.out_dir, f"us_step1_funnel_{a.tag}.json"), "w"), indent=1, default=str)
     return sl, ex, summ
 
