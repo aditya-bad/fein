@@ -229,3 +229,9 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 - Rotation: only GetMoneyRich (25-Nov) is stored.
 - Next: user decides on proposals (a)-(d) in next_steps; next creator to study.
 - 12-Dec-2026 (cont.): user chose (d) and noted that not all trades were shown (agreed: true return can't be rebuilt). Built tools/youtube/check_trades.py + _analysis/trade_ledger.json (90 stated prices). Results: 89/90 real; S&P figures honest; AMD +387% is from the lowest lot (+357% on avg), AMD +44% after his final exit; 25 public calls scored (buy picks 8/13 beat S&P, median +24 pts; HIMS/SOFI/ASTS big losers); channel gaps Feb-23..Jan-25 and Sep-25..Oct-26. memdb analysis:capitalgrowth-trade-check-2026-12.
+
+### 2026-12-12 (night) — Quality dip India backtest v1 results
+- Fetch finished (600 usable). Fixed one crash in s4 (non-positive share count in a filing -> treated as missing; listed as a deviation). Ran s4 at 30/25/40%, s5 at each; re-computed the headline numbers from the CSV with a separate script (match).
+- Result: Weak by the rule letter at 30% (test H1 +5.3 pts t0.70; H2 +4.2 t0.74; 111 IC events), but train opposite sign, H1 negative at 25%/40%, median IC event -11 pts (test)/-19 (train), only 38%/27% beat Nifty 500, and dips trail the size-matched control (-9/-19 pts, train t-3.7). H3 train win = March 2020. Intact label persists (64% vs 14%) but price doesn't reward it within 12 m.
+- Files: research_notes/Quality dip finder/results_india_v1.md, events_india_v1.csv, _runs/s5_*_india.txt; s4_events.py fix. memdb analysis:quality-dip-india-v1.
+- Next: US v1 (same prereg), then a v2 prereg on entry timing.

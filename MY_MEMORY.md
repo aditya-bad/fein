@@ -235,6 +235,7 @@ Nothing on the Pi accepts incoming connections, passwords stay only on the Pi, a
 - What we take: his sizing, cash and selling discipline, and his habit of naming "the case against me" plus one number to watch at the next results. What we don't take blindly: his +82% claim (self-reported, risky stocks, mostly one 2025 rebound) and his P/E-equals-growth rule, which rarely fits Indian quality stocks.
 - Full write-up: research_notes/YouTube/CapitalGrowthJT/analysis.md. Ideas to add to our system wait for your OK.
 - Price check (trade_check.md): 89 of his 90 stated prices were real, and his S&P numbers are honest. But he shows his best trades (AMD rose another 44% after he sold), and his public video picks were very mixed (big wins like AMD and Intel, big losses like HIMS and SoFi). As you said, we can't rebuild his true return because not all trades are shown.
+- Quality dip test, India (results_india_v1.md): the simple rule "good company + 30% below its high + cheap against its own past" does NOT reliably work in India. Over 2022-25 it was slightly ahead of the index (+4 points a year), but that could easily be luck: in 2019-21 it lost, with 25% or 40% drops instead of 30% it lost, and the typical pick still trailed the market by about 11 points. Stocks that have fallen in India tend to keep falling for months. The business usually stays healthy (64% still growing next quarter), so the next question is WHEN to buy such a dip, not which one. The US test runs next with the same rules.
 
 ## 6. Our rules
 

@@ -100,7 +100,7 @@ def load_quarters(sym, px, cur_sh):
     # shares: robust median of last 3 known values; unit slip vs current share count fixed by power of 10
     hist = []
     for q in qs:
-        s = q["sh"]
+        s = q["sh"] if q["sh"] and q["sh"] > 0 else None   # non-positive share count = bad filing -> missing
         if s and cur_sh:
             r = s / (cur_sh * split_factor(px["sp"], q["ev"]) ** -1)   # current count expressed at filing basis
             if r >= 30 or r <= 1 / 30: s = s / 10 ** round(math.log10(r)); fun["unit_rescaled_shares"] += 1
