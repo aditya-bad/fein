@@ -234,6 +234,7 @@ Nothing on the Pi accepts incoming connections, passwords stay only on the Pi, a
 - His method, in short: buy good businesses when people hate them; pay a P/E about equal to growth (at most 1.5x); start each stock at 1-7% of the portfolio; always keep 4-20% cash plus "safe" stocks to swap in a crash; buy and sell in small steps; never sell just because the price fell.
 - What we take: his sizing, cash and selling discipline, and his habit of naming "the case against me" plus one number to watch at the next results. What we don't take blindly: his +82% claim (self-reported, risky stocks, mostly one 2025 rebound) and his P/E-equals-growth rule, which rarely fits Indian quality stocks.
 - Full write-up: research_notes/YouTube/CapitalGrowthJT/analysis.md. Ideas to add to our system wait for your OK.
+- Price check (trade_check.md): 89 of his 90 stated prices were real, and his S&P numbers are honest. But he shows his best trades (AMD rose another 44% after he sold), and his public video picks were very mixed (big wins like AMD and Intel, big losses like HIMS and SoFi). As you said, we can't rebuild his true return because not all trades are shown.
 
 ## 6. Our rules
 

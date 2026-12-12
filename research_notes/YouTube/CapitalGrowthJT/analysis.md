@@ -127,6 +127,8 @@ He prefers **two reasons** before selling. **A falling price is never a reason.*
    - Our own worksheet hit this: Indian high-P/E names fail the hurdle (template §2.3). Use PEG as one lens, with the reverse-DCF "growth the price implies" line, not as a gate.
 7. **The method is not proprietary.** PEG plus moat plus contrarian buying is public knowledge, so there is no edge in the formula itself. If he has an edge, it is **temperament and process discipline** (buying in steps in panics, trimming in euphoria). That is the part worth copying, and it is exactly the part a formula can't capture.
 
+> **Update 12-Dec-2026, prices checked:** see `trade_check.md`. 89 of 90 stated prices were real and his S&P figures are honest. But the trades he shows are flattering (AMD rose another 44% after his exit), and his public calls are good on average but very uneven. Copy his rules, not his picks.
+
 ## 6. What this unlocks (roadmap)
 
 - **Stage 6 (decision):**
