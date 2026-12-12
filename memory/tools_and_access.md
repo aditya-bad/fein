@@ -58,10 +58,20 @@ Calendar: research_notes/Scoreboard/calendar.md/.ics. First due 31-Jan-2027.
 
 - `tools/nse_fetch.py annual_reports SYMBOL [--download DIR]` (NSE api/annual-reports; pre-FY24 dates from file-name stamp) — added 23-Nov-2026.
 
+## YouTube transcripts (12-Dec-2026) — tools/youtube/transcripts/ (run by the USER on their machine)
+- Cloud yt-dlp works for a few videos, then YouTube's "confirm you're not a bot" wall (seen 12-Dec after 2 videos).
+  Never work around it from the cloud (no cookies here). The user runs the tool locally instead.
+- Tool: `streamlit run app.py` (website: paste link → list videos → tick → download → ZIP) or `python cli.py --url ... --zip`.
+  English only, manual subs preferred, auto fallback, oldest first `NNN - title/transcript.md` + `index.md`, resumable.
+  Cookie options (browser / cookies.txt upload / paste); cookies never enter the repo or the chat. RUNBOOK.md in the folder.
+- Storage: research_notes/YouTube/<Channel>/ (CapitalGrowthJT = first channel). Ingest with
+  `memdb ingest-md ... --tag research --tag youtube --tag <channel>`.
+- Rule: validate yt-dlp text against 2-3 transcripts the user pastes by hand BEFORE analysing a channel.
+
 ## Blocked / missing
 - screener.in custom raw queries need login → ask user for a Screener account (paid w/ export ideal).
-- YouTube: yt-dlp blocked ("confirm you're not a bot"); youtubetotranscript 403 → need a
-  transcript API key (e.g. Supadata) or browser cookies.
+- ~~YouTube: yt-dlp blocked ("confirm you're not a bot"); youtubetotranscript 403 → need a
+  transcript API key (e.g. Supadata) or browser cookies.~~ (superseded 12-Dec-2026, see the YouTube section below)
 - businessinsider.in blocked by network; some Business Standard / ET pages 403.
 - No live market data feed. Options: Zerodha Kite MCP (user account), Trendlyne MCP.
 
