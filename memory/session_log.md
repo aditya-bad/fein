@@ -242,3 +242,4 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 - 12-Dec-2026: prereg v3 done (subagent; verified US terciles 29/97 vs 45/97). Only P/E-vs-own-median predicts earnings holding; no return gap. Bench cards: 'suddenly cheap vs history' = warning needing a written reason. Next: B) bench v1.
 - 12-Dec-2026: user: tell me when the bench is ready; asked about including US stocks. Answer: US already in this strategy; recorded US gaps (base rates, universe/filters, news, promise process) as next after bench batch 1.
 - 12-Dec-2026: bench v1 done by subagent (1e287e1); I re-checked 4 prices/drawdowns vs Yahoo (match). Calls due: POLYCAB, MSFT.
+- 12-Dec-2026: user parked the quality-dip/bench line; asked what the ~1,500 stocks were for. Recorded park + communication preference.

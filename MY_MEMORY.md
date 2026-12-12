@@ -244,6 +244,7 @@ Nothing on the Pi accepts incoming connections, passwords stay only on the Pi, a
 - HIMS and SoFi: as his own trades they were big wins (bought cheap, sold in steps on the way up, cut HIMS as growth slowed). They only lost for people who bought when he mentioned them in Aug 2025.
 - Which fallen companies keep their profits? Of 9 things we checked, only one helped: if a stock still isn't cheap against its own past P/E after the fall, its profit held up more often (India 49% vs 19%, US 46% vs 30%). A stock that suddenly looks very cheap is often cheap because its profit is about to drop. But this didn't translate into better returns, so it's a warning sign for our cards, not a buy signal.
 - The dip-ready bench v1 is built (research_notes/Bench/): India - Laurus Labs, Polycab, Marico, Titan, KPIL; US - Watts Water, Microsoft, Mastercard. Each has a card with thesis, what would break it, profit odds for the next year, a buy zone from its own past P/E, and a step plan. A weekly price check flags any name 20%+ off its high. Polycab (-26%) and Microsoft (-21%) are flagged now, so dated 'has the business changed?' calls are due on them. This is research for learning, not buy advice.
+- PARKED (12 Dec, your call): the quality-dip and bench work is saved as it is. We'll pick it up when you say.
 
 ## 6. Our rules
 

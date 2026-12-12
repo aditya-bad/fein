@@ -55,3 +55,4 @@ Last updated: 2026-11-19
   side idea (not mainstream). Do NOT ask "should I…?" for research steps. STILL ask first for the hard-rule items (secrets/keys, sudo,
   installs, network/system changes, broker actions, money, force-push/other branches, deleting data outside the repo, re-enabling agy,
   anything outward-facing or unusual) — those come from CLAUDE.md/security rules and are unchanged.
+- 12-Dec-2026: user got confused by a long chain of tests/results. Keep updates short: what we did, what it means, what (if anything) they need to do. Say up front when a step is a test (no stock list will come out) vs a list-producing step.
