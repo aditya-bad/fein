@@ -28,3 +28,11 @@ If the scratchpad is gone: re-run all three (about 15 min SEC, about 45 min Yaho
 - SEC fetch ~1,100 / 2,772 (0.28 s/firm, no errors, no blocks). Yahoo ~300 / 2,772 (1.1 s/call).
 - Observed: Nasdaq screener `lastsale` differs >5% from the Yahoo 11-Dec close for ~9% of names (screener snapshot date
   unknown, asOf null) -> Nasdaq is used only as a share-count tie-break and for 20-F/40-F filers' market cap.
+
+## Update 19:18 UTC — SEC fetch DONE
+- 2,772 / 2,772 CIKs fetched (submissions + reduced companyfacts), no errors, no blocks; 0.28 s/firm. ~530 MB raw in scratch
+  (too big for the repo -> a compact derived quarterly CSV + price file will be committed under data_us/ at the end).
+- Filter fixes found on partial data and committed: 12/16-week retail quarters (COST, KR, AZO), YTD gap fill (URI Q2),
+  robust later-filing scale fix (ANET, SCHW FY2025 net income re-tagged in thousands), companyfacts-gap diagnosis
+  (NEE, DUK, C, CAH: 10-Qs filed but missing from the SEC companyfacts API -> coded as data gap, not failure).
+- Yahoo still running (~930 / 2,772 at 19:17 UTC; ETA ~19:50 UTC).
