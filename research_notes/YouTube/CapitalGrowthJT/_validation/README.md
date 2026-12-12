@@ -1,6 +1,6 @@
 # Validation: can we trust yt-dlp transcripts for Capital Growth?
 
-Status (12-Dec-2026): **034 PASSED; auto-generated check (001 or 002) still pending.** No analysis of this channel until this passes.
+Status (12-Dec-2026): **034 PASSED; auto-generated check (001 or 002) still pending.** The user's own full run (ZIP, 12-Dec) gave identical text for 001 and the same 99.2% match for 034, so cloud and local yt-dlp agree. Baseline folders were replaced by the user's run (034 now has the retitled name "If You Don't Understand Interest Rates, You Don't Understand Stocks"); originals stay in git at 835cff0. No analysis of this channel until this passes.
 
 ## Baseline (fetched with yt-dlp from the cloud on 12-Dec-2026, frozen in git at commit 835cff0)
 | # | Video | Subtitles | Words | Baseline file |
