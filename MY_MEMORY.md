@@ -246,6 +246,7 @@ Nothing on the Pi accepts incoming connections, passwords stay only on the Pi, a
 - The dip-ready bench v1 is built (research_notes/Bench/): India - Laurus Labs, Polycab, Marico, Titan, KPIL; US - Watts Water, Microsoft, Mastercard. Each has a card with thesis, what would break it, profit odds for the next year, a buy zone from its own past P/E, and a step plan. A weekly price check flags any name 20%+ off its high. Polycab (-26%) and Microsoft (-21%) are flagged now, so dated 'has the business changed?' calls are due on them. This is research for learning, not buy advice.
 - PARKED (12 Dec, your call): the quality-dip and bench work is saved as it is. We'll pick it up when you say.
 - Step 1 done (12 Dec night): of 1,547 Indian companies, 477 passed our safety and quality checks (research_notes/Universe/step1_shortlist_2026-12.md). 211 have no warning marks at all. This is a reading list for deep study, not a buy list. Next: the same for US companies, then deep study with Aggie.
+- US step done (13 Dec): of 2,439 US companies worth $1bn+, 394 passed the same checks; 213 have no warning marks. Foreign companies like TSMC and ASML couldn't be checked (no quarterly US filings). Next: deep study, India and US, about 10 at a time.
 
 ## 6. Our rules
 
