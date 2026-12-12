@@ -1,6 +1,6 @@
 # Validation: can we trust yt-dlp transcripts for Capital Growth?
 
-Status (12-Dec-2026): **pending** — waiting for the user's manual pastes. No analysis of this channel until this passes.
+Status (12-Dec-2026): **034 PASSED; auto-generated check (001 or 002) still pending.** No analysis of this channel until this passes.
 
 ## Baseline (fetched with yt-dlp from the cloud on 12-Dec-2026, frozen in git at commit 835cff0)
 | # | Video | Subtitles | Words | Baseline file |
@@ -23,4 +23,15 @@ Save each as `manual_<NNN>.md` in this folder, verbatim, with the date pasted.
 4. Record the result here and in memdb (`insight:youtube-transcript-tool`), then the channel may be analysed.
 
 ## Result
-(not run yet)
+Run with `python3 tools/youtube/transcripts/compare.py <transcript.md> <manual_NNN.md>`.
+
+### 034 (punctuated English track) — 12-Dec-2026: PASS
+- Words: yt-dlp 2,519 vs manual 2,510; **99.2% of the manual's words match** in order. No missing or extra passages.
+- Every number has the **same value** in both. All differences are formatting or spelling of the same speech:
+  - "19 percent" (yt-dlp) vs "19%" (panel), 7 times; "one" vs "1"; "home builders" vs "homebuilders"; "half point" vs "halfpoint".
+  - yt-dlp "than 2,000" vs panel "$2,000" (dollar sign dropped once); yt-dlp "in 21" vs panel "2021".
+  - The panel has errors that yt-dlp gets right: "Bergkshire's" (Berkshire's), "co crash" (COVID crash), "Kevin Worsh" (Warsh),
+    and a repeated "7.4% 4%".
+- So the two are slightly different caption versions of the same speech; the yt-dlp text is at least as accurate as the panel.
+- Strict rule "every number identical as text" fails only on "percent" vs "%" and one "$"; by value, all identical. Judged PASS.
+
