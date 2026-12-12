@@ -10,7 +10,16 @@ Files: `us_step1_shortlist_2026-12.csv`, `us_step1_excluded_2026-12.csv` (reason
 
 ## 1. Data and how fresh it is
 
-DATA_PLACEHOLDER
+| Source | As of | Notes |
+|---|---|---|
+| Universe | SEC `company_tickers_exchange.json`, fetched 12-Dec-2026 | 10,338 tickers, 7,953 CIKs (NYSE 3,245, Nasdaq 4,336, OTC 2,550 tickers, other); one row per CIK, primary = first-listed ticker |
+| Prefilter | Nasdaq screener (all NYSE/Nasdaq/AMEX listings, 7,324 rows), fetched 12-Dec-2026, snapshot date not stated; SEC frames dei/EntityPublicFloat CY2025Q3I-CY2026Q3I | 2,772 CIKs fetched |
+| Quarterly results (revenue, net income, diluted EPS, diluted shares) | SEC companyfacts, fetched 12-Dec-2026 19:04-19:17 UTC; latest quarter on the shortlist: Sep-2026 342, Oct-2026 39, Aug 7, Jul 4, Nov 1, Jun 1 | first-filed value per period, derived Q4 = FY - 9M, unit fixes (quality_dip_us/s3_quarters.py plus the deviations in section 7) |
+| Solvency (S1-S5, interest cover) | latest 10-K filed within 15 months (mostly FY2025) | solvency_us/s3_flags.py definitions; not computed for SIC 6000-6799 and 4900-4999 (untested there) |
+| Restatements | SEC submissions, recent block (8-K item 4.02 since Dec-2021) | coverage starts 2019 or later for very active filers (`filings_from` column) |
+| Prices | Yahoo daily, split-adjusted; last close 11-Dec-2026 for 2,769 of 2,772 | 575 files reused from the 12-Dec quality-dip cache, 2,198 fetched 12-Dec-2026 |
+| P/E vs own history | daily close / TTM diluted EPS known before the day, 5 years to 11-Dec-2026 | needs >= 3 years of positive-TTM days; known for 359 of 394 |
+| Channel z | 2,000 daily bars | known for 349 of 394 (the rest have < 2,000 bars, i.e. listed after ~Jan-2019) |
 
 ## 2. Rules used (only rules FEIN has already tested, unless marked)
 
@@ -528,8 +537,70 @@ channel (2,000 days), information only.
 
 ## 7. Spot checks
 
-SPOTCHECK_PLACEHOLDER
+Second source: Nasdaq.com company financials (api.nasdaq.com/api/company/<T>/financials: last 4 quarters and last 4 fiscal
+years of the income statement), fetched 12-Dec-2026; Nasdaq screener for market cap and last price (snapshot date not stated).
+Sample: seeded random draw (seed 20261212, `tools/universe/us_step1_spotcheck.py`) of 5 shortlisted and 5 excluded companies
+(size exclusions left out because they are mechanical). Raw responses: `data_us/spotcheck_nasdaq/`, table: `us_step1_spotcheck_2026-12.json`.
+
+| Group | Ticker | Reason / flags | Ours (SEC): TTM rev $m / TTM NI $m / rev x3y (TTM vs TTM) / mcap $bn | Nasdaq: TTM rev / TTM NI / profitable q of 4 / FY rev x3y (FYs) / mcap $bn | Verdict |
+|---|---|---|---|---|---|
+| shortlist | TPL | SHORTLIST FIN | 968 / 588 / 1.57 / 17.6 | 968 / 588 / 4 / 1.2 (12/31/2022 -> 12/31/2025) / 18.5 | rev +0.0%; NI +0.1%; mcap -5% |
+| shortlist | SGI | SHORTLIST  | 7,844 / 519 / 1.59 / 14.7 | 7,844 / 519 / 4 / 1.52 (12/31/2022 -> 12/31/2025) / 14.1 | rev -0.0%; NI -0.1%; mcap +4% |
+| shortlist | RBA | SHORTLIST  | 5,030 / 529 / 1.63 / 16.8 | 5,030 / 529 / 4 / 2.65 (12/31/2022 -> 12/31/2025) / 16.7 | rev +0.0%; NI +0.0%; mcap +1% |
+| shortlist | RCL | SHORTLIST  | 19,134 / 4,550 / 1.45 / 88.5 | 19,135 / 4,552 / 4 / 2.03 (12/31/2022 -> 12/31/2025) / 87.3 | rev -0.0%; NI -0.0%; mcap +1% |
+| shortlist | HEI | SHORTLIST  | 5,177 / 848 / 1.96 / 51.4 | 5,177 / 848 / 4 / 2.03 (10/31/2022 -> 10/31/2025) / 49.4 | rev +0.0%; NI +0.0%; mcap +4% |
+| excluded | TGT | EX_QG_REV  | 109,502 / 4,915 / 1.02 / 74.4 | 109,502 / 4,914 / 4 / 0.96 (1/28/2023 -> 1/31/2026) / 74.7 | rev +0.0%; NI +0.0%; mcap -0% |
+| excluded | GNK | EX_QG_PROFIT S5;ICR<1.5 | 513 / 79 / 1.30 / 1.0 | 513 / 79 / 4 / 0.64 (12/31/2022 -> 12/31/2025) / 1.1 | rev +0.1%; NI -0.5%; mcap -4% |
+| excluded | SPB | EX_QG_REV  | 2,852 / 50 / 0.98 / 1.7 | 2,852 / 50 / 3 / 0.98 (9/30/2023 -> 9/30/2026) / 1.7 | rev -0.0%; NI +1.0%; mcap +2% |
+| excluded | GVA | EX_QG_PROFIT RESTATE | 5,300 / -265 / 1.58 / 5.7 | 5,300 / -265 / 2 / 1.34 (12/31/2022 -> 12/31/2025) / 5.6 | rev -0.0%; NI +0.1%; mcap +3% |
+| excluded | HLIT | EX_QG_PROFIT  | 351 / -35 / 0.58 / 1.1 | 502 / -35 / 2 / 0.58 (12/31/2022 -> 12/31/2025) / 1.1 | rev -30.1%; NI -0.5%; mcap +1% |
+
+**Result: no rule decision changed.**
+- TTM revenue: 9 of 10 agree within 0.1%; TTM net income: 10 of 10 within 1%. The Nasdaq last quarter matches ours in all 10.
+- HLIT (Harmonic) is the exception on revenue: ours $351m vs Nasdaq $502m (-30%). Ours uses the first-filed value of each quarter
+  (point-in-time method of the backtest); a later re-presentation (discontinued operations / segment sale) is the likely cause. It
+  does not matter for the decision: HLIT fails the profit test on both sources (Nasdaq: 2 of the last 4 quarters profitable).
+- Market cap within -5% to +4% of Nasdaq's. The gaps come from price dates: Nasdaq's screener price differs from the Yahoo
+  11-Dec close by 0-5% for these names (and by > 5% for about 9% of the universe), so its snapshot is from another day.
+- 3-year growth is the looser check, as in India. Ours is TTM vs TTM 12 quarters earlier (prereg_v1); Nasdaq's is fiscal year vs
+  fiscal year 3 years earlier. TPL 1.57 vs 1.20, RBA 1.63 vs 2.6 (RBA's FY2022 base predates the IAA acquisition, ours starts
+  after it), RCL 1.45 vs 2.0 (2022 was a COVID-recovery base). GNK 1.30 vs 0.6 (excluded for profit anyway). Both figures are
+  right for their windows; the rule follows the frozen prereg.
+- Bugs found and fixed before the final run (on the partial data): (1) a later SEC re-tag of ANET's and SCHW's FY2025 net income
+  in thousands was taken as a correction by the backtest's unit fix, turning their Q4-2025 into a large loss; the fix now keeps
+  whichever version matches the scale of the tag's other periods. (2) 12/16-week retail quarters (Costco, Kroger, AutoZone) were
+  dropped by the 80-100 day window and two quarters collided in one key; windows widened and the key moved to period end - 10 days.
+  (3) Q2 missing when only Q1, 9M and Q3 were tagged (URI): general year-to-date gap fill. (4) Partial revenue tags at banks and
+  REITs (Camden: $15m 'revenue' vs $1.1bn net income) now count as missing data, not as a pass.
 
 ## 8. Limits and data gaps
 
-LIMITS_PLACEHOLDER
+- **Universe gap: foreign companies.** 380 of the 2,439 companies above $1bn file 20-F/40-F (TSM, ASML, Toyota, Shell, Novo...).
+  SEC has no quarterly XBRL for them, so they are EX_QG_NODATA, not failures. A follow-up could test them on semi-annual data.
+- **Missing data is large: 849 companies above $1bn dropped for missing data (EX_QG_NODATA) plus 35 STALE, not for failing.**
+  Beyond the 380 foreign filers: 176 with fewer than 16 consecutive quarters (2023-26 IPOs and spin-offs such as RDDT, CRWV,
+  SOLV, GEV, holding-company re-registrations like ExxonMobil's new CIK, fiscal-year changes); 182 + 45 + 33 + 21 banks, REITs,
+  trusts, pre-revenue biotechs and companies with custom revenue tags (the gate's revenue tags miss bank interest income, utility
+  regulated revenue and REIT lease income); 12 + 32 where **SEC's companyfacts API lacks 10-Qs that were filed** (NextEra, Duke,
+  Southern, Citigroup, Cardinal Health, Digital Realty...: the 10-Q is on EDGAR, the XBRL facts are not in the API). The
+  `nodata_why` and `companyfacts_missing_periods` columns say which. Fix later: read those filings' XBRL directly.
+- **Financials and utilities pass the gate too easily or not at all.** 91 FIN + 10 LENDER + 11 UTIL shortlisted are flagged; US
+  lender rules are not tested (L41/L69 are India). Use sector-specific checks, not this gate.
+- **No US earnings-miss (WAIT) layer.** FEIN has no tested US PEAD rule; nothing here says "wait after a bad quarter".
+- **Restatement flag coverage.** Item 4.02 comes from the submissions 'recent' block; for very active filers it may not reach back
+  5 years (see `filings_from`). It is a graded flag from a judgment-coded case set, not a systematically tested rule.
+- **Share count.** Cover-page shares (split-adjusted) x Yahoo close; weighted diluted shares when the cover count is missing or
+  0.6-3x off (44 shortlisted); Nasdaq tie-break where the two disagree > 1.3x (10); Nasdaq market cap where SEC has no
+  non-dimensional share count or for foreign filers (6: V, ARM, ERIE, YOU, HLNE, PLNT). Multi-class firms use one class's price.
+- **CHEAP_VS_OWN reuses a cut point from dip events** (0.574 = the US v3 bottom tercile among Intact dips, not the general
+  universe). It fires on 66 of 394; read it as "the market expects something worse", not as a bargain list.
+- **Quality-gate data is first-filed SEC XBRL.** It matched Nasdaq within 1% on 9 of 10 spot checks; one re-presentation case
+  (HLIT) differed. Verify every number before a deep dive (two dated sources, CLAUDE.md).
+- **Prefilter.** Companies with Nasdaq market cap < $0.7bn and float < $0.5bn were not fetched (5,181, EX_MCAP_PRE); a company
+  that rose above $1bn since those snapshots could be missed. OTC-only filers rarely pass (5 fetched).
+- **Survivorship and snapshot.** A current snapshot judges only live companies; the rules themselves (quality gate, solvency flags)
+  were tested on survivorship-aware US data (solvency_flags_us.md) or on survivors (quality dip, stated there).
+- **Data files:** `data_us/quarters.csv.gz` (derived quarterly revenue, net income, EPS, diluted shares from 2016, with the date each
+  became known), `data_us/prices.jsonl.gz` (last ~2,150 daily closes + splits), `data_us/candidates.csv.gz` (universe + prefilter
+  fields), `data_us/spotcheck_nasdaq/` (second-source responses). The raw SEC files (~530 MB) stay in the scratch work dir; a full
+  re-run re-fetches them with `tools/universe/us_step1_fetch.py` (about 15 min SEC + 45 min Yahoo).

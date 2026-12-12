@@ -49,3 +49,12 @@ If the scratchpad is gone: re-run all three (about 15 min SEC, about 45 min Yaho
   (last ~2,150 daily closes + splits per ticker), `data_us/candidates.csv.gz` (universe + Nasdaq/float prefilter fields).
 - Next: spot check (5 + 5 vs Nasdaq.com financials), hand-written data/limits sections, final commit.
 Re-run (needs the scratch fetch; ~10 s): `python3 tools/universe/us_step1_filter.py $W --compact-out research_notes/Universe/data_us`
+
+## DONE ~20:00 UTC 12-Dec-2026 — final run
+- Final funnel: 7,953 -> 2,772 (prefilter) -> 2,770 (price + shares) -> 2,439 (mcap >= $1bn) -> 1,590 (16 quarters of data)
+  -> 1,555 (current) -> 1,075 (profit 10/12) -> 1,052 (TTM profit) -> **394 shortlist** (revenue >= 1.3x in 3 years).
+- Spot check 10/10 vs Nasdaq.com financials: no rule decision changed (details in the .md, section 7).
+- Outputs: `us_step1_shortlist_2026-12.md/.csv`, `us_step1_excluded_2026-12.csv`, `us_step1_funnel_2026-12.json`,
+  `us_step1_spotcheck_2026-12.json`, `data_us/`.
+- Re-run (with the scratch fetch present, ~10 s): `python3 tools/universe/us_step1_filter.py $W --compact-out research_notes/Universe/data_us`
+  (hand-written sections 1, 7, 8 of the .md are preserved on re-runs). Without the scratch: re-run the three fetch commands above first.
