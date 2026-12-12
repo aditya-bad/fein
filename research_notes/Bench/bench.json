@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "zones_as_of": "2026-12-12",
+  "author": "Claude (cloud subagent)",
+  "note": "Buy zone = core TTM EPS x [5-y 25th-pct P/E, 5-y median P/E] from each card. ttm_eps is the card's scored (core) basis. Refresh within a week of each result. Research, not SEBI-registered advice.",
+  "names": [
+    {"ticker": "LAURUSLABS", "market": "IN", "yahoo": "LAURUSLABS.NS", "currency": "INR", "ttm_eps": 24.82, "eps_basis": "reported consolidated, TTM Sep-2026", "pe_median_5y": 78.9, "pe_p25_5y": 33.7, "buy_zone": {"low": 836, "high": 1958}, "card": "research_notes/Bench/cards/LAURUSLABS.md"},
+    {"ticker": "POLYCAB", "market": "IN", "yahoo": "POLYCAB.NS", "currency": "INR", "ttm_eps": 210.44, "eps_basis": "reported consolidated, TTM Sep-2026", "pe_median_5y": 45.1, "pe_p25_5y": 40.1, "buy_zone": {"low": 8439, "high": 9491}, "card": "research_notes/Bench/cards/POLYCAB.md"},
+    {"ticker": "MARICO", "market": "IN", "yahoo": "MARICO.NS", "currency": "INR", "ttm_eps": 15.59, "eps_basis": "reported consolidated, TTM Sep-2026", "pe_median_5y": 54.4, "pe_p25_5y": 52.1, "buy_zone": {"low": 812, "high": 848}, "card": "research_notes/Bench/cards/MARICO.md"},
+    {"ticker": "TITAN", "market": "IN", "yahoo": "TITAN.NS", "currency": "INR", "ttm_eps": 68.9, "eps_basis": "core estimate: reported 79.22 minus Q2 FY27 customs-duty gains and excess other income (card)", "pe_median_5y": 89.7, "pe_p25_5y": 83.0, "buy_zone": {"low": 5719, "high": 6180}, "card": "research_notes/Bench/cards/TITAN.md"},
+    {"ticker": "KPIL", "market": "IN", "yahoo": "KPIL.NS", "currency": "INR", "ttm_eps": 69.41, "eps_basis": "reported consolidated, TTM Sep-2026", "pe_median_5y": 22.0, "pe_p25_5y": 18.3, "buy_zone": {"low": 1270, "high": 1527}, "card": "research_notes/Bench/cards/KPIL.md"},
+    {"ticker": "WTS", "market": "US", "yahoo": "WTS", "currency": "USD", "ttm_eps": 12.40, "eps_basis": "core: GAAP diluted 13.34 minus Q3-2026 special items 0.94 (tariff refunds)", "pe_median_5y": 25.3, "pe_p25_5y": 23.5, "buy_zone": {"low": 291, "high": 314}, "card": "research_notes/Bench/cards/WTS.md"},
+    {"ticker": "MSFT", "market": "US", "yahoo": "MSFT", "currency": "USD", "ttm_eps": 18.03, "eps_basis": "core: GAAP diluted 19.15 minus OpenAI net gains (1.02 + 0.00 + 0.07 + 0.03)", "pe_median_5y": 33.2, "pe_p25_5y": 27.6, "buy_zone": {"low": 498, "high": 599}, "card": "research_notes/Bench/cards/MSFT.md"},
+    {"ticker": "MA", "market": "US", "yahoo": "MA", "currency": "USD", "ttm_eps": 19.12, "eps_basis": "GAAP diluted, TTM Sep-2026", "pe_median_5y": 36.8, "pe_p25_5y": 34.3, "buy_zone": {"low": 656, "high": 704}, "card": "research_notes/Bench/cards/MA.md"}
+  ]
+}

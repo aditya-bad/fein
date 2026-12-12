@@ -1,0 +1,452 @@
+[
+ {
+  "type": "thesis",
+  "date": "2026-12-12",
+  "confidence": "single-source",
+  "tags": [
+   "bench",
+   "dip-ready-bench",
+   "bench-v1",
+   "stage-4",
+   "stage-6"
+  ],
+  "id": "thesis:bench-v1:LAURUSLABS",
+  "title": "Bench v1 card: LAURUSLABS - held/flat/broke 0.65/0.20/0.15; zone 836-1,958 vs INR 2,724.00 (above (+39%))",
+  "tickers": [
+   "LAURUSLABS"
+  ],
+  "body": "CDMO-led growth on a stable ARV base; margins reset up (H1 FY27 EBITDA 33.2%). Price far above zone. Card: research_notes/Bench/cards/LAURUSLABS.md. Scored EPS basis: reported, TTM 24.82. Own 5-y median P/E 78.9, P/E/median 1.39. Break conditions: small-molecule CDMO revenue falls YoY two quarters (run-rate < ~INR 700 cr); FY27 EBITDA < 28% or gross margin < 57%; asset turns < 1.0x or net debt/EBITDA > 2x while capex rises. One number to watch: Q3 FY27 small-molecule CDMO revenue vs INR 835 +/- 100 cr guide. Promise ledger: 21 kept / 2 partly / 4 missed of 27 (~81%). Forward window: TTM to Sep-2027; score at the first result after it. Research, not advice.",
+  "data": {
+   "market": "IN",
+   "as_of": "2026-12-12",
+   "price_close_2026_12_11": "INR 2,724.00",
+   "ttm_eps_scored": 24.82,
+   "eps_basis": "reported",
+   "pe_median_5y": 78.9,
+   "pe_vs_median": 1.39,
+   "buy_zone": {
+    "low": 836,
+    "high": 1958
+   },
+   "position": "above (+39%)",
+   "probabilities_fwd4q": {
+    "held": 0.65,
+    "flat": 0.2,
+    "broke": 0.15
+   },
+   "break_conditions": [
+    "small-molecule CDMO revenue falls YoY two quarters (run-rate < ~INR 700 cr)",
+    "FY27 EBITDA < 28% or gross margin < 57%",
+    "asset turns < 1.0x or net debt/EBITDA > 2x while capex rises"
+   ],
+   "watch_next_result": "Q3 FY27 small-molecule CDMO revenue vs INR 835 +/- 100 cr guide",
+   "ledger": "21 kept / 2 partly / 4 missed of 27 (~81%)",
+   "card": "research_notes/Bench/cards/LAURUSLABS.md",
+   "sizing": "staged ~1 pt steps, cap 4% (strategy:position-sizing); decision card gates bind"
+  },
+  "source": "research_notes/Bench/cards/LAURUSLABS.md",
+  "links": [
+   {
+    "id": "strategy:position-sizing",
+    "rel": "sizing"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "date": "2026-12-12",
+  "confidence": "single-source",
+  "tags": [
+   "bench",
+   "dip-ready-bench",
+   "bench-v1",
+   "stage-4",
+   "stage-6"
+  ],
+  "id": "thesis:bench-v1:POLYCAB",
+  "title": "Bench v1 card: POLYCAB - held/flat/broke 0.45/0.33/0.22; zone 8,439-9,491 vs INR 7,428.00 (BELOW (-12%))",
+  "tickers": [
+   "POLYCAB"
+  ],
+  "body": "Largest W&C maker; Project Spring (W&C 1.5x industry, 11-14% EBITDA); FY26 volume +18%. FLAGGED: -26% from high, below zone (v3 warning); cause of fall unverified. Card: research_notes/Bench/cards/POLYCAB.md. Scored EPS basis: reported, TTM 210.44. Own 5-y median P/E 45.1, P/E/median 0.78. Break conditions: domestic W&C volume growth below industry 3 quarters running; W&C EBIT < 11% two quarters; working capital > ~60 days / stuck EPC receivables. One number to watch: Q3 FY27 domestic W&C volume growth YoY vs market. Promise ledger: 10 kept / 2 partly / 3 missed of 15 (~73%); misses only on dates and working capital. Forward window: TTM to Sep-2027; score at the first result after it. Research, not advice.",
+  "data": {
+   "market": "IN",
+   "as_of": "2026-12-12",
+   "price_close_2026_12_11": "INR 7,428.00",
+   "ttm_eps_scored": 210.44,
+   "eps_basis": "reported",
+   "pe_median_5y": 45.1,
+   "pe_vs_median": 0.78,
+   "buy_zone": {
+    "low": 8439,
+    "high": 9491
+   },
+   "position": "BELOW (-12%)",
+   "probabilities_fwd4q": {
+    "held": 0.45,
+    "flat": 0.33,
+    "broke": 0.22
+   },
+   "break_conditions": [
+    "domestic W&C volume growth below industry 3 quarters running",
+    "W&C EBIT < 11% two quarters",
+    "working capital > ~60 days / stuck EPC receivables"
+   ],
+   "watch_next_result": "Q3 FY27 domestic W&C volume growth YoY vs market",
+   "ledger": "10 kept / 2 partly / 3 missed of 15 (~73%); misses only on dates and working capital",
+   "card": "research_notes/Bench/cards/POLYCAB.md",
+   "sizing": "staged ~1 pt steps, cap 4% (strategy:position-sizing); decision card gates bind"
+  },
+  "source": "research_notes/Bench/cards/POLYCAB.md",
+  "links": [
+   {
+    "id": "strategy:position-sizing",
+    "rel": "sizing"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "date": "2026-12-12",
+  "confidence": "single-source",
+  "tags": [
+   "bench",
+   "dip-ready-bench",
+   "bench-v1",
+   "stage-4",
+   "stage-6"
+  ],
+  "id": "thesis:bench-v1:MARICO",
+  "title": "Bench v1 card: MARICO - held/flat/broke 0.60/0.30/0.10; zone 812-848 vs INR 952.80 (above (+12%))",
+  "tickers": [
+   "MARICO"
+  ],
+  "body": "Defensive staples franchise; FY27 copra-deflation margin recovery (EBITDA growth ~20%+ guided); digital-first/foods diversification. Price 12% above zone at a 52-w high. Card: research_notes/Bench/cards/MARICO.md. Scored EPS basis: reported, TTM 15.59. Own 5-y median P/E 54.4, P/E/median 1.12. Break conditions: copra re-inflation; FY27 EBITDA growth < 10%; Foods growth < 15% / digital-first losses; India volume growth < 4% two quarters. One number to watch: Q3 FY27 consolidated EBITDA growth YoY. Promise ledger: 17 kept / 5 partly / 4 missed of 26 (~75%). Forward window: TTM to Sep-2027; score at the first result after it. Research, not advice.",
+  "data": {
+   "market": "IN",
+   "as_of": "2026-12-12",
+   "price_close_2026_12_11": "INR 952.80",
+   "ttm_eps_scored": 15.59,
+   "eps_basis": "reported",
+   "pe_median_5y": 54.4,
+   "pe_vs_median": 1.12,
+   "buy_zone": {
+    "low": 812,
+    "high": 848
+   },
+   "position": "above (+12%)",
+   "probabilities_fwd4q": {
+    "held": 0.6,
+    "flat": 0.3,
+    "broke": 0.1
+   },
+   "break_conditions": [
+    "copra re-inflation; FY27 EBITDA growth < 10%",
+    "Foods growth < 15% / digital-first losses",
+    "India volume growth < 4% two quarters"
+   ],
+   "watch_next_result": "Q3 FY27 consolidated EBITDA growth YoY",
+   "ledger": "17 kept / 5 partly / 4 missed of 26 (~75%)",
+   "card": "research_notes/Bench/cards/MARICO.md",
+   "sizing": "staged ~1 pt steps, cap 4% (strategy:position-sizing); decision card gates bind"
+  },
+  "source": "research_notes/Bench/cards/MARICO.md",
+  "links": [
+   {
+    "id": "strategy:position-sizing",
+    "rel": "sizing"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "date": "2026-12-12",
+  "confidence": "single-source",
+  "tags": [
+   "bench",
+   "dip-ready-bench",
+   "bench-v1",
+   "stage-4",
+   "stage-6"
+  ],
+  "id": "thesis:bench-v1:TITAN",
+  "title": "Bench v1 card: TITAN - held/flat/broke 0.55/0.30/0.15; zone 5,719-6,180 vs INR 4,811.80 (BELOW (-16%))",
+  "tickers": [
+   "TITAN"
+  ],
+  "body": "Dominant organised jeweller (Tanishq) taking share; '20s' growth goal at ~11% EBIT. FLAGGED below zone, but from an EPS spike (gold, customs-duty gains, one-off other income), not a price fall; core TTM EPS ~68.9 is our estimate. Card: research_notes/Bench/cards/TITAN.md. Scored EPS basis: core estimate (reported 79.22 minus Q2 FY27 customs gains and excess other income), TTM 68.9. Own 5-y median P/E 89.7, P/E/median 0.78. Break conditions: normalised TMZ EBIT < 10% for a full year; gold-price crash with jewellery revenue down YoY two quarters; international EBIT negative in FY27. One number to watch: Q3 FY27 normalised jewellery (TMZ) EBIT margin vs ~11% anchor. Promise ledger: 13 kept / 3 partly / 2 missed of 18 (~81%). Forward window: TTM to Sep-2027; score at the first result after it. Research, not advice.",
+  "data": {
+   "market": "IN",
+   "as_of": "2026-12-12",
+   "price_close_2026_12_11": "INR 4,811.80",
+   "ttm_eps_scored": 68.9,
+   "eps_basis": "core estimate (reported 79.22 minus Q2 FY27 customs gains and excess other income)",
+   "pe_median_5y": 89.7,
+   "pe_vs_median": 0.78,
+   "buy_zone": {
+    "low": 5719,
+    "high": 6180
+   },
+   "position": "BELOW (-16%)",
+   "probabilities_fwd4q": {
+    "held": 0.55,
+    "flat": 0.3,
+    "broke": 0.15
+   },
+   "break_conditions": [
+    "normalised TMZ EBIT < 10% for a full year",
+    "gold-price crash with jewellery revenue down YoY two quarters",
+    "international EBIT negative in FY27"
+   ],
+   "watch_next_result": "Q3 FY27 normalised jewellery (TMZ) EBIT margin vs ~11% anchor",
+   "ledger": "13 kept / 3 partly / 2 missed of 18 (~81%)",
+   "card": "research_notes/Bench/cards/TITAN.md",
+   "sizing": "staged ~1 pt steps, cap 4% (strategy:position-sizing); decision card gates bind"
+  },
+  "source": "research_notes/Bench/cards/TITAN.md",
+  "links": [
+   {
+    "id": "strategy:position-sizing",
+    "rel": "sizing"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "date": "2026-12-12",
+  "confidence": "single-source",
+  "tags": [
+   "bench",
+   "dip-ready-bench",
+   "bench-v1",
+   "stage-4",
+   "stage-6"
+  ],
+  "id": "thesis:bench-v1:KPIL",
+  "title": "Bench v1 card: KPIL - held/flat/broke 0.50/0.30/0.20; zone 1,270-1,527 vs INR 1,303.40 (IN ZONE)",
+  "tickers": [
+   "KPIL"
+  ],
+  "body": "Diversified EPC (T&D, B&F, water, O&G, rail) with the best execution record FEIN has scored among EPC firms (76.7%, B+); FY27 guide >=15% revenue, +75 bp PBT, >INR 30,000 cr inflow. In zone (near bottom). Card: research_notes/Bench/cards/KPIL.md. Scored EPS basis: reported, TTM 69.41. Own 5-y median P/E 22.0, P/E/median 0.85. Break conditions: JJM receivables still stuck by mid-2027, net debt up; consolidated PBT margin < 4.5% pre-exceptional; FY27 order inflow < INR 25,000 cr. One number to watch: 9M FY27 standalone revenue growth vs 15% FY guide. Promise ledger: weighted delivery 76.7% (63 scored), grade B+. Forward window: TTM to Sep-2027; score at the first result after it. Research, not advice.",
+  "data": {
+   "market": "IN",
+   "as_of": "2026-12-12",
+   "price_close_2026_12_11": "INR 1,303.40",
+   "ttm_eps_scored": 69.41,
+   "eps_basis": "reported",
+   "pe_median_5y": 22.0,
+   "pe_vs_median": 0.85,
+   "buy_zone": {
+    "low": 1270,
+    "high": 1527
+   },
+   "position": "IN ZONE",
+   "probabilities_fwd4q": {
+    "held": 0.5,
+    "flat": 0.3,
+    "broke": 0.2
+   },
+   "break_conditions": [
+    "JJM receivables still stuck by mid-2027, net debt up",
+    "consolidated PBT margin < 4.5% pre-exceptional",
+    "FY27 order inflow < INR 25,000 cr"
+   ],
+   "watch_next_result": "9M FY27 standalone revenue growth vs 15% FY guide",
+   "ledger": "weighted delivery 76.7% (63 scored), grade B+",
+   "card": "research_notes/Bench/cards/KPIL.md",
+   "sizing": "staged ~1 pt steps, cap 4% (strategy:position-sizing); decision card gates bind"
+  },
+  "source": "research_notes/Bench/cards/KPIL.md",
+  "links": [
+   {
+    "id": "strategy:position-sizing",
+    "rel": "sizing"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "date": "2026-12-12",
+  "confidence": "single-source",
+  "tags": [
+   "bench",
+   "dip-ready-bench",
+   "bench-v1",
+   "stage-4",
+   "stage-6"
+  ],
+  "id": "thesis:bench-v1:US-WTS",
+  "title": "Bench v1 card: WTS - held/flat/broke 0.60/0.32/0.08; zone 291-314 vs USD 352.75 (above (+12%))",
+  "tickers": [
+   "US-WTS"
+  ],
+  "body": "Code-driven plumbing/heating/water products with pricing power plus a data-centre leg; systematic sandbagger (12/12 promises beaten). Price 12% above zone on core EPS (GAAP TTM includes $0.94 tariff refunds). Card: research_notes/Bench/cards/WTS.md. Scored EPS basis: core (GAAP 13.34 minus Q3-2026 special items 0.94), TTM 12.4. Own 5-y median P/E 25.3, P/E/median 1.12. Break conditions: organic growth negative two quarters; adjusted operating margin < 18% for a year; a guide cut instead of a raise. One number to watch: FY2027 organic growth guide (Feb-2027). Promise ledger: 12/12 scored promises delivered (100%, conservative guider). Forward window: TTM to Sep-2027; score at the first result after it. Research, not advice.",
+  "data": {
+   "market": "US",
+   "as_of": "2026-12-12",
+   "price_close_2026_12_11": "USD 352.75",
+   "ttm_eps_scored": 12.4,
+   "eps_basis": "core (GAAP 13.34 minus Q3-2026 special items 0.94)",
+   "pe_median_5y": 25.3,
+   "pe_vs_median": 1.12,
+   "buy_zone": {
+    "low": 291,
+    "high": 314
+   },
+   "position": "above (+12%)",
+   "probabilities_fwd4q": {
+    "held": 0.6,
+    "flat": 0.32,
+    "broke": 0.08
+   },
+   "break_conditions": [
+    "organic growth negative two quarters",
+    "adjusted operating margin < 18% for a year",
+    "a guide cut instead of a raise"
+   ],
+   "watch_next_result": "FY2027 organic growth guide (Feb-2027)",
+   "ledger": "12/12 scored promises delivered (100%, conservative guider)",
+   "card": "research_notes/Bench/cards/WTS.md",
+   "sizing": "staged ~1 pt steps, cap 4% (strategy:position-sizing); decision card gates bind"
+  },
+  "source": "research_notes/Bench/cards/WTS.md",
+  "links": [
+   {
+    "id": "strategy:position-sizing",
+    "rel": "sizing"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "date": "2026-12-12",
+  "confidence": "single-source",
+  "tags": [
+   "bench",
+   "dip-ready-bench",
+   "bench-v1",
+   "stage-4",
+   "stage-6"
+  ],
+  "id": "thesis:bench-v1:US-MSFT",
+  "title": "Bench v1 card: MSFT - held/flat/broke 0.55/0.33/0.12; zone 498-599 vs USD 439.91 (BELOW (-12%))",
+  "tickers": [
+   "US-MSFT"
+  ],
+  "body": "Cloud + productivity franchise compounding mid-to-high-teens; lowest 5-y multiple on core (ex-OpenAI) EPS. FLAGGED: -21% from high, below zone (v3 warning). No promise ledger; discipline-only slot. Card: research_notes/Bench/cards/MSFT.md. Scored EPS basis: core (GAAP 19.15 minus OpenAI net gains per 8-Ks), TTM 18.03. Own 5-y median P/E 33.2, P/E/median 0.73. Break conditions: GAAP operating margin < 40% for a fiscal year; Azure growth < 20% two quarters while capex rises; OpenAI economics leave Microsoft (exclusivity/IP lost, large impairments). One number to watch: Q2 FY27 Azure and other cloud services growth (with capex). Promise ledger: none (no US ledger). Forward window: TTM to Sep-2027; score at the first result after it. Research, not advice.",
+  "data": {
+   "market": "US",
+   "as_of": "2026-12-12",
+   "price_close_2026_12_11": "USD 439.91",
+   "ttm_eps_scored": 18.03,
+   "eps_basis": "core (GAAP 19.15 minus OpenAI net gains per 8-Ks)",
+   "pe_median_5y": 33.2,
+   "pe_vs_median": 0.73,
+   "buy_zone": {
+    "low": 498,
+    "high": 599
+   },
+   "position": "BELOW (-12%)",
+   "probabilities_fwd4q": {
+    "held": 0.55,
+    "flat": 0.33,
+    "broke": 0.12
+   },
+   "break_conditions": [
+    "GAAP operating margin < 40% for a fiscal year",
+    "Azure growth < 20% two quarters while capex rises",
+    "OpenAI economics leave Microsoft (exclusivity/IP lost, large impairments)"
+   ],
+   "watch_next_result": "Q2 FY27 Azure and other cloud services growth (with capex)",
+   "ledger": "none (no US ledger)",
+   "card": "research_notes/Bench/cards/MSFT.md",
+   "sizing": "staged ~1 pt steps, cap 4% (strategy:position-sizing); decision card gates bind"
+  },
+  "source": "research_notes/Bench/cards/MSFT.md",
+  "links": [
+   {
+    "id": "strategy:position-sizing",
+    "rel": "sizing"
+   }
+  ]
+ },
+ {
+  "type": "thesis",
+  "date": "2026-12-12",
+  "confidence": "single-source",
+  "tags": [
+   "bench",
+   "dip-ready-bench",
+   "bench-v1",
+   "stage-4",
+   "stage-6"
+  ],
+  "id": "thesis:bench-v1:US-MA",
+  "title": "Bench v1 card: MA - held/flat/broke 0.75/0.20/0.05; zone 656-704 vs USD 661.33 (IN ZONE)",
+  "tickers": [
+   "US-MA"
+  ],
+  "body": "Global card-network duopoly; high-50s operating margin; EPS +16-19%/yr 2023-25. In zone (just above bottom) after a steady de-rating, not a dip. Chosen over Visa because Visa's class-based EPS is not in SEC companyfacts. Card: research_notes/Bench/cards/MA.md. Scored EPS basis: GAAP, TTM 19.12. Own 5-y median P/E 36.8, P/E/median 0.94. Break conditions: US routing/interchange regulation pushes US net revenue growth < 5%; switched transactions growth < 5% two quarters (A2A/stablecoin); cross-border volume negative two quarters. One number to watch: Q4-2026 cross-border volume growth. Promise ledger: none (no US ledger). Forward window: TTM to Sep-2027; score at the first result after it. Research, not advice.",
+  "data": {
+   "market": "US",
+   "as_of": "2026-12-12",
+   "price_close_2026_12_11": "USD 661.33",
+   "ttm_eps_scored": 19.12,
+   "eps_basis": "GAAP",
+   "pe_median_5y": 36.8,
+   "pe_vs_median": 0.94,
+   "buy_zone": {
+    "low": 656,
+    "high": 704
+   },
+   "position": "IN ZONE",
+   "probabilities_fwd4q": {
+    "held": 0.75,
+    "flat": 0.2,
+    "broke": 0.05
+   },
+   "break_conditions": [
+    "US routing/interchange regulation pushes US net revenue growth < 5%",
+    "switched transactions growth < 5% two quarters (A2A/stablecoin)",
+    "cross-border volume negative two quarters"
+   ],
+   "watch_next_result": "Q4-2026 cross-border volume growth",
+   "ledger": "none (no US ledger)",
+   "card": "research_notes/Bench/cards/MA.md",
+   "sizing": "staged ~1 pt steps, cap 4% (strategy:position-sizing); decision card gates bind"
+  },
+  "source": "research_notes/Bench/cards/MA.md",
+  "links": [
+   {
+    "id": "strategy:position-sizing",
+    "rel": "sizing"
+   }
+  ]
+ },
+ {
+  "type": "analysis",
+  "id": "analysis:bench-v1-2026-12-12",
+  "date": "2026-12-12",
+  "confidence": "single-source",
+  "title": "Dip-ready bench v1 built (12-Dec-2026): 8 cards (LAURUSLABS, POLYCAB, MARICO, TITAN, KPIL, WTS, MSFT, MA); 3 flagged below zone (POLYCAB, TITAN, MSFT), 2 drawdown calls due (POLYCAB, MSFT)",
+  "tags": [
+   "bench",
+   "dip-ready-bench",
+   "bench-v1",
+   "stage-4",
+   "process"
+  ],
+  "tickers": [
+   "LAURUSLABS",
+   "POLYCAB",
+   "MARICO",
+   "TITAN",
+   "KPIL",
+   "US-WTS",
+   "US-MSFT",
+   "US-MA"
+  ],
+  "body": "Bench v1 per connect_the_dots.md section 4: entry = v1 quality gate + explainable + India promise ledger + not in a business-changed state. Watch list (not bench): PERSISTENT (Nagarro pending), KPITTECH (-55%, margin guide gap; off-bench call due), COFORGE (acquisition-driven jump, data gap), SONACOMS (Denso JV carve-outs). Gate fails: SANSERA, MPHASIS, KEC, LECO, SSD, AOS. Visa dropped (class EPS not in SEC companyfacts). Monitor: tools/bench/monitor.py -> research_notes/Bench/monitor_2026-12-12.md. Judgement log: research_notes/Bench/judgement_log.md (calls due: POLYCAB, MSFT, KPITTECH off-bench). Research, not advice.",
+  "source": "research_notes/Bench/README.md"
+ }
+]
