@@ -31,7 +31,7 @@ Flags (kept, marked):
   FPI        files 20-F/40-F (no US quarterly XBRL) - informational, explains NODATA
   WAIT is NOT used: FEIN has no tested US earnings-miss (PEAD) rule (L34: 'US uncalibrated').
 Informational only (never a filter, user decision): std-dev channel z, 2000 daily bars, linear and log (tools/bench/sd_channel.py)."""
-import argparse, bisect, csv, datetime as dt, gzip, json, math, os, statistics as st, sys
+import argparse, bisect, csv, datetime as dt, gzip, io, json, math, os, statistics as st, sys
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -594,9 +594,10 @@ def write_md(rows, sl, ex, summ, a):
 
 def write_compact(out, compact_q, compact_px, cands_src):
     os.makedirs(out, exist_ok=True)
-    with gzip.open(os.path.join(out, "quarters.csv.gz"), "wt", newline="") as f:
+    gz = lambda fn: io.TextIOWrapper(gzip.GzipFile(os.path.join(out, fn), "wb", mtime=0), newline="")  # stable bytes on re-runs
+    with gz("quarters.csv.gz") as f:
         w = csv.writer(f); w.writerow(["cik", "qe", "known", "revenue", "net_income", "eps_diluted_adj", "wsh_diluted_adj"]); w.writerows(compact_q)
-    with gzip.open(os.path.join(out, "prices.jsonl.gz"), "wt") as f:
+    with gz("prices.jsonl.gz") as f:
         for r in compact_px: f.write(json.dumps({"t": r[0], "d": r[2], "c": r[3], "sp": r[4]}, separators=(",", ":")) + "\n")
 
 
