@@ -92,6 +92,9 @@ doing the damage, not the businesses. In that setting:
   limited; trailing-EPS version only. Context, not a trigger, given the EY-gap result.
 - **Hedge funds net short gold** (the one clean gold-bottom sign in our study) as a context flag for the gold rebalance.
 
-**What this can't fix:** foresight about AI and other structural change is the hard part. His own record shows both the wins
-(AMD, Meta) and the misses (HIMS, SoFi, ASTS). The bench approach keeps sizes small and staged so a wrong "nothing changed" call
+**What this can't fix:** foresight about AI and other structural change is the hard part. His own record shows this: HIMS (bought ~$14 in 2024) and SoFi (~$11–15
+in early 2025) were big wins *as trades* because he trimmed on the way up ($44–69 and $20–32) and kept cutting HIMS as revenue
+growth slowed (027/032: down to 2.8% of the portfolio). But anyone who bought on his Aug-2025 video (HIMS $42, SoFi $23) is
+down 68% and 44%, and ASTS ($41 → $25) is a plain miss. The same stock can be a win or a loss depending on entry price and on
+noticing that the business changed, which is exactly the judgement the bench must make. The bench approach keeps sizes small and staged so a wrong "nothing changed" call
 can't do much damage.
