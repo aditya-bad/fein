@@ -32,3 +32,10 @@ python3 tools/universe/step1_filter.py --asof 2026-12-12 --v2 research_notes/Uni
   log `scratchpad/step1/repair.log`, output `research_notes/Universe/data/nse_repair/<SYM>.json` (resumable).
   Resume: `python3 tools/universe/step1_repair.py --syms-file <scratch>/step1/repair_syms.txt`
 - Prices: 1-month Yahoo refresh via curl (`scratchpad/step1/fetch_px2.sh`, log `fetch_px.log`), resumable.
+
+## Update ~18:40 UTC — share-count fix, spot-check tool
+- Bug found by the spot check: JSW Dulux market cap 10x low (10:1 split in Oct-2026 after the Sep-2026 shareholding count).
+  Fix: share count = median of (NSE pledge snapshot, latest filing paid-up/face, universe.csv), each split-adjusted after
+  its own date; where they disagree by > 1.3x (27 names) the candidate closest to screener's cached market cap is used.
+- `tools/universe/step1_spotcheck.py` compares rows with screener's public page (cached 06-Dec-2026 by the solvency screen).
+- Interim dry-run funnel (repair ~20% done): 1,547 -> 1,050 -> 1,026 -> 793 data -> 428 shortlist.
