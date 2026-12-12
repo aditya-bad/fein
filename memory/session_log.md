@@ -244,3 +244,4 @@ Hit usage limit again; resumed 20-Nov after reset. Tracker scripts saved in tool
 - 12-Dec-2026: bench v1 done by subagent (1e287e1); I re-checked 4 prices/drawdowns vs Yahoo (match). Calls due: POLYCAB, MSFT.
 - 12-Dec-2026: user parked the quality-dip/bench line; asked what the ~1,500 stocks were for. Recorded park + communication preference.
 - 12-Dec-2026: user recalled deleted CG video (leojez std-dev channel, 2000d, -3/-4 buy zones). Built tools/bench/sd_channel.py; quick check on 8 bench + META -> research_notes/Bench/sd_channel_check_2026-12-12.md. Optional metric only (user). Next: step 1 (India universe filters) on user's go.
+- 12-Dec-2026: user rule: save memory at every step incl. during running tasks. Added to CLAUDE.md + user_profile; told the step-1 job to commit code, a progress/resume file and fetched NSE data in batches. Step 1 running (cloud).

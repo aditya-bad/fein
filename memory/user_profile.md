@@ -56,3 +56,4 @@ Last updated: 2026-11-19
   installs, network/system changes, broker actions, money, force-push/other branches, deleting data outside the repo, re-enabling agy,
   anything outward-facing or unusual) — those come from CLAUDE.md/security rules and are unchanged.
 - 12-Dec-2026: user got confused by a long chain of tests/results. Keep updates short: what we did, what it means, what (if anything) they need to do. Say up front when a step is a test (no stock list will come out) vs a list-producing step.
+- 12-Dec-2026 (USER): "Make sure at every step you save the memory, even with that running task, because if the limit runs out, we lose everything." -> save-as-you-go rule added to CLAUDE.md; running jobs keep committed progress files + data checkpoints.

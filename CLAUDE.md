@@ -116,6 +116,12 @@ Don't ask permission for research/analysis steps you judge worthwhile — do the
 not the main line. Still ask first for: secrets/keys, sudo/installs/system or network changes, broker or money actions, force-push/other
 branches, deleting data outside the repo, re-enabling agy, anything outward-facing or unusual.
 
+## Save-as-you-go rule (user, 12-Dec-2026, all future work)
+Save memory and progress at EVERY step, including during long-running jobs, so a usage limit or container restart loses nothing:
+update memory/next_steps.md + session_log.md after each step, commit + push immediately; every long job keeps a
+`*_progress.md` (done / running / counts / exact resume commands) and commits its code, intermediate data (if small) and progress
+file at milestones. Never leave results only in the scratchpad.
+
 ## Hard rules (learned the hard way — see memory/lessons.md)
 - **Edge before stocks.** Don't jump to producing stock lists. First ask: what is our
   advantage on this question that the market doesn't have? Public screens = no edge.
