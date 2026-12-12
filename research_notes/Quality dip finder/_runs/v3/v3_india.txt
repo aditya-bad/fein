@@ -1,0 +1,43 @@
+india labelled intact events: 271 held: 95 problems: {'no_label': 42, 'no_prices': 0, 'L_mismatch': 0}
+missing per trait: {'eps_stab': 0, 'eps_cv': 0, 'rev_cons': 0, 'margin_sd': 0, 'log_mcap': 0, 'drawdown': 0, 'market_wide': 0, 'pe_rel': 7, 'eps_yoy': 0}
+
+## India: held rate by tercile (top = highest trait values; market_wide: 1 = flag set, 3 = flag)
+| Trait | n | Bottom (range) | Middle | Top (range) | Top − bottom |
+|---|---|---|---|---|---|
+| eps_stab | 271 | 27/77 = 35% (0.25–0.636) | 41/102 = 40% | 27/92 = 29% (0.889–1) | -5.7 |
+| eps_cv | 271 | 31/90 = 34% (0.124–0.4) | 33/91 = 36% | 31/90 = 34% (0.733–61.7) | +0.0 |
+| rev_cons | 271 | 31/79 = 39% (2–6) | 27/67 = 40% | 37/125 = 30% (8–8) | -9.6 |
+| margin_sd | 271 | 35/90 = 39% (0.00212–0.024) | 27/91 = 30% | 33/90 = 37% (0.0551–43.9) | -2.2 |
+| log_mcap | 271 | 30/90 = 33% (6.93–7.79) | 33/91 = 36% | 32/90 = 36% (8.88–11.7) | +2.2 |
+| drawdown | 271 | 24/90 = 27% (-0.652–-0.337) | 33/91 = 36% | 38/90 = 42% (-0.311–-0.3) | +15.6 |
+| market_wide | 271 | 45/150 = 30% (0–0) | — | 50/121 = 41% (1–1) | +11.3 |
+| pe_rel | 264 | 17/88 = 19% (0.0205–0.73) | 30/88 = 34% | 43/88 = 49% (1.02–5.34) | +29.5 |
+| eps_yoy | 271 | 35/91 = 38% (0.0107–0.276) | 32/90 = 36% | 28/90 = 31% (0.766–499) | -7.4 |
+
+## India logistic (complete cases n = 264, held = 90; standardised; intercept -0.897)
+| Trait | Coef | SE | z |
+|---|---|---|---|
+| eps_stab | -0.201 | 0.149 | -1.35 |
+| eps_cv | -0.185 | 0.276 | -0.67 |
+| rev_cons | -0.096 | 0.150 | -0.64 |
+| margin_sd | -0.310 | 0.671 | -0.46 |
+| log_mcap | -0.034 | 0.143 | -0.23 |
+| drawdown | +0.329 | 0.170 | +1.94 |
+| market_wide | +0.244 | 0.139 | +1.76 |
+| pe_rel | +0.437 | 0.159 | +2.76 |
+| eps_yoy | -2.488 | 2.897 | -0.86 |
+
+Sensitivity (NOT used for selection): mean-imputed fit, n = 271: eps_stab -1.17, eps_cv -0.69, rev_cons -0.76, margin_sd -0.52, log_mcap -0.38, drawdown +2.05, market_wide +1.94, pe_rel +2.75, eps_yoy -0.74
+selection eps_stab: gap -5.7 z -1.35 -> fail
+selection eps_cv: gap +0.0 z -0.67 -> fail
+selection rev_cons: gap -9.6 z -0.64 -> fail
+selection margin_sd: gap -2.2 z -0.46 -> fail
+selection log_mcap: gap +2.2 z -0.23 -> fail
+selection drawdown: gap +15.6 z +1.94 -> fail
+selection market_wide: gap +11.3 z +1.76 -> fail
+selection pe_rel: gap +29.5 z +2.76 -> PASS
+selection eps_yoy: gap -7.4 z -0.86 -> fail
+
+India in-sample score split (descriptive only): top 43/88 vs bottom 17/88, gap +29.5, z +4.13; ex12 top -4.4 bottom -6.8 diff +2.4 t +0.21
+
+CHOSEN: {'pe_rel': 1}
