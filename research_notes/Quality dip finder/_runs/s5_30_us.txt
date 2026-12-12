@@ -1,0 +1,63 @@
+=== train (threshold 30%) counts: {'events': 105, 'intact': 66, 'intact_cheap': 54, 'intact_not_cheap': 4, 'intact_cheap_na': 8, 'middle': 12, 'falling': 27, 'ic_market_wide': 11, 'ic_idio': 43}
+  H1_ex12 {'n_a': '54', 'n_b': '27', 'months_a': '28', 'months_b': '22', 'diff': '+0.058', 't': '+0.555', 'ci': '[-0.144, +0.259]', 'mean_a_event': '+0.008', 'mean_b_event': '-0.053', 'median_a_event': '-0.118', 'median_b_event': '-0.090', 'diff_median_event': '-0.028', 'paired_months': '9', 'paired_diff': '-0.102', 'paired_t': '-1.073'}
+  H2_ex12 {'n': '54', 'n_months': '28', 'mean_event': '+0.008', 'median_event': '-0.118', 'cohort_mean': '-0.016', 't': '-0.265', 'ci': '[-0.131, +0.106]'}
+  H3_ex12 {'n_a': '11', 'n_b': '43', 'months_a': '5', 'months_b': '26', 'diff': '+0.097', 't': '+0.639', 'ci': '[-0.165, +0.373]', 'mean_a_event': '+0.154', 'mean_b_event': '-0.029', 'median_a_event': '+0.028', 'median_b_event': '-0.169', 'diff_median_event': '+0.198', 'paired_months': '3', 'paired_diff': '-0.013', 'paired_t': '-0.080'}
+  falling_ex12 {'n': '27', 'n_months': '22', 'mean_event': '-0.053', 'median_event': '-0.090', 'cohort_mean': '-0.074', 't': '-0.873', 'ci': '[-0.235, +0.087]'}
+  intact_all_ex12 {'n': '66', 'n_months': '32', 'mean_event': '-0.023', 'median_event': '-0.156', 'cohort_mean': '-0.039', 't': '-0.729', 'ci': '[-0.141, +0.062]'}
+  middle_ex12 {'n': '12', 'n_months': '10', 'mean_event': '-0.058', 'median_event': '-0.014', 'cohort_mean': '-0.041', 't': '-0.505', 'ci': '[-0.197, +0.106]'}
+  intact_not_cheap_ex12 {'n': '4', 'n_months': '3', 'mean_event': '-0.393', 'median_event': '-0.285', 'cohort_mean': '-0.323', 't': '-2.299', 'ci': '[-0.601, -0.146]'}
+  H1_exc12 {'n_a': '54', 'n_b': '27', 'months_a': '28', 'months_b': '22', 'diff': '+0.046', 't': '+0.440', 'ci': '[-0.163, +0.246]', 'mean_a_event': '+0.003', 'mean_b_event': '-0.032', 'median_a_event': '-0.124', 'median_b_event': '-0.071', 'diff_median_event': '-0.053', 'paired_months': '9', 'paired_diff': '-0.120', 'paired_t': '-1.246'}
+  H2_exc12 {'n': '54', 'n_months': '28', 'mean_event': '+0.003', 'median_event': '-0.124', 'cohort_mean': '-0.013', 't': '-0.211', 'ci': '[-0.129, +0.112]'}
+  H3_exc12 {'n_a': '11', 'n_b': '43', 'months_a': '5', 'months_b': '26', 'diff': '+0.088', 't': '+0.610', 'ci': '[-0.162, +0.349]', 'mean_a_event': '+0.131', 'mean_b_event': '-0.030', 'median_a_event': '-0.013', 'median_b_event': '-0.134', 'diff_median_event': '+0.121', 'paired_months': '3', 'paired_diff': '+0.016', 'paired_t': '+0.109'}
+  falling_exc12 {'n': '27', 'n_months': '22', 'mean_event': '-0.032', 'median_event': '-0.071', 'cohort_mean': '-0.059', 't': '-0.698', 'ci': '[-0.218, +0.106]'}
+  intact_all_exc12 {'n': '66', 'n_months': '32', 'mean_event': '-0.033', 'median_event': '-0.126', 'cohort_mean': '-0.046', 't': '-0.864', 'ci': '[-0.147, +0.057]'}
+  middle_exc12 {'n': '12', 'n_months': '10', 'mean_event': '-0.046', 'median_event': '-0.007', 'cohort_mean': '-0.027', 't': '-0.326', 'ci': '[-0.189, +0.119]'}
+  intact_not_cheap_exc12 {'n': '4', 'n_months': '3', 'mean_event': '-0.397', 'median_event': '-0.338', 'cohort_mean': '-0.347', 't': '-2.844', 'ci': '[-0.546, -0.125]'}
+  H1_ex6 {'n_a': '54', 'n_b': '27', 'months_a': '28', 'months_b': '22', 'diff': '+0.037', 't': '+0.620', 'ci': '[-0.076, +0.154]', 'mean_a_event': '-0.035', 'mean_b_event': '-0.066', 'median_a_event': '-0.071', 'median_b_event': '-0.084', 'diff_median_event': '+0.013', 'paired_months': '9', 'paired_diff': '+0.022', 'paired_t': '+0.288'}
+  H2_ex6 {'n': '54', 'n_months': '28', 'mean_event': '-0.035', 'median_event': '-0.071', 'cohort_mean': '-0.045', 't': '-1.271', 'ci': '[-0.113, +0.024]'}
+  H3_ex6 {'n_a': '11', 'n_b': '43', 'months_a': '5', 'months_b': '26', 'diff': '+0.015', 't': '+0.131', 'ci': '[-0.176, +0.217]', 'mean_a_event': '+0.019', 'mean_b_event': '-0.049', 'median_a_event': '+0.042', 'median_b_event': '-0.076', 'diff_median_event': '+0.118', 'paired_months': '3', 'paired_diff': '+0.008', 'paired_t': '+0.069'}
+  falling_ex6 {'n': '27', 'n_months': '22', 'mean_event': '-0.066', 'median_event': '-0.084', 'cohort_mean': '-0.082', 't': '-1.685', 'ci': '[-0.176, +0.009]'}
+  intact_all_ex6 {'n': '66', 'n_months': '32', 'mean_event': '-0.047', 'median_event': '-0.071', 'cohort_mean': '-0.052', 't': '-1.672', 'ci': '[-0.113, +0.007]'}
+  middle_ex6 {'n': '12', 'n_months': '10', 'mean_event': '-0.016', 'median_event': '-0.032', 'cohort_mean': '-0.024', 't': '-0.437', 'ci': '[-0.119, +0.077]'}
+  intact_not_cheap_ex6 {'n': '4', 'n_months': '3', 'mean_event': '-0.228', 'median_event': '-0.166', 'cohort_mean': '-0.169', 't': '-1.288', 'ci': '[-0.407, +0.044]'}
+  H2_raw12_net {'n': '54', 'n_months': '28', 'mean_event': '+0.121', 'median_event': '+0.017', 'cohort_mean': '+0.086', 't': '+1.294', 'ci': '[-0.041, +0.218]'}
+  maxdd_ic {'median': '-0.205', 'mean': '-0.224', 'share_worse_than_-20pct': '+0.500'}
+  next_intact_ic {'n': '48', 'rate': '+0.688'}
+  maxdd_falling {'median': '-0.227', 'mean': '-0.273', 'share_worse_than_-20pct': '+0.556'}
+  next_intact_falling {'n': '24', 'rate': '+0.125'}
+  maxdd_intact {'median': '-0.197', 'mean': '-0.227', 'share_worse_than_-20pct': '+0.485'}
+  next_intact_intact {'n': '60', 'rate': '+0.683'}
+  maxdd_middle {'median': '-0.249', 'mean': '-0.250', 'share_worse_than_-20pct': '+0.750'}
+  next_intact_middle {'n': '11', 'rate': '+0.273'}
+=== test (threshold 30%) counts: {'events': 412, 'intact': 244, 'intact_cheap': 217, 'intact_not_cheap': 15, 'intact_cheap_na': 12, 'middle': 18, 'falling': 150, 'ic_market_wide': 103, 'ic_idio': 114}
+  H1_ex12 {'n_a': '217', 'n_b': '150', 'months_a': '52', 'months_b': '55', 'diff': '+0.047', 't': '+0.738', 'ci': '[-0.083, +0.175]', 'mean_a_event': '+0.058', 'mean_b_event': '+0.010', 'median_a_event': '+0.040', 'median_b_event': '+0.005', 'diff_median_event': '+0.034', 'paired_months': '39', 'paired_diff': '+0.053', 'paired_t': '+0.782'}
+  H2_ex12 {'n': '217', 'n_months': '52', 'mean_event': '+0.058', 'median_event': '+0.040', 'cohort_mean': '+0.026', 't': '+0.643', 'ci': '[-0.051, +0.106]'}
+  H3_ex12 {'n_a': '103', 'n_b': '114', 'months_a': '19', 'months_b': '40', 'diff': '+0.097', 't': '+1.341', 'ci': '[-0.046, +0.230]', 'mean_a_event': '+0.132', 'mean_b_event': '-0.009', 'median_a_event': '+0.087', 'median_b_event': '-0.048', 'diff_median_event': '+0.136', 'paired_months': '7', 'paired_diff': '+0.097', 'paired_t': '+1.511'}
+  falling_ex12 {'n': '150', 'n_months': '55', 'mean_event': '+0.010', 'median_event': '+0.005', 'cohort_mean': '-0.021', 't': '-0.429', 'ci': '[-0.118, +0.077]'}
+  intact_all_ex12 {'n': '244', 'n_months': '55', 'mean_event': '+0.049', 'median_event': '+0.027', 'cohort_mean': '+0.029', 't': '+0.761', 'ci': '[-0.042, +0.104]'}
+  middle_ex12 {'n': '18', 'n_months': '14', 'mean_event': '-0.043', 'median_event': '-0.144', 'cohort_mean': '-0.075', 't': '-0.931', 'ci': '[-0.228, +0.078]'}
+  intact_not_cheap_ex12 {'n': '15', 'n_months': '11', 'mean_event': '+0.003', 'median_event': '-0.064', 'cohort_mean': '+0.044', 't': '+0.272', 'ci': '[-0.208, +0.386]'}
+  H1_exc12 {'n_a': '217', 'n_b': '150', 'months_a': '52', 'months_b': '55', 'diff': '+0.049', 't': '+0.839', 'ci': '[-0.069, +0.164]', 'mean_a_event': '+0.043', 'mean_b_event': '-0.006', 'median_a_event': '+0.026', 'median_b_event': '-0.085', 'diff_median_event': '+0.112', 'paired_months': '39', 'paired_diff': '+0.058', 'paired_t': '+0.940'}
+  H2_exc12 {'n': '217', 'n_months': '52', 'mean_event': '+0.043', 'median_event': '+0.026', 'cohort_mean': '+0.050', 't': '+1.301', 'ci': '[-0.025, +0.123]'}
+  H3_exc12 {'n_a': '103', 'n_b': '114', 'months_a': '19', 'months_b': '40', 'diff': '+0.074', 't': '+1.099', 'ci': '[-0.057, +0.204]', 'mean_a_event': '+0.058', 'mean_b_event': '+0.030', 'median_a_event': '+0.056', 'median_b_event': '-0.018', 'diff_median_event': '+0.074', 'paired_months': '7', 'paired_diff': '+0.074', 'paired_t': '+1.246'}
+  falling_exc12 {'n': '150', 'n_months': '55', 'mean_event': '-0.006', 'median_event': '-0.085', 'cohort_mean': '+0.000', 't': '+0.007', 'ci': '[-0.086, +0.087]'}
+  intact_all_exc12 {'n': '244', 'n_months': '55', 'mean_event': '+0.031', 'median_event': '+0.001', 'cohort_mean': '+0.055', 't': '+1.558', 'ci': '[-0.013, +0.127]'}
+  middle_exc12 {'n': '18', 'n_months': '14', 'mean_event': '-0.082', 'median_event': '-0.108', 'cohort_mean': '-0.089', 't': '-1.136', 'ci': '[-0.238, +0.057]'}
+  intact_not_cheap_exc12 {'n': '15', 'n_months': '11', 'mean_event': '-0.012', 'median_event': '-0.057', 'cohort_mean': '+0.020', 't': '+0.113', 'ci': '[-0.254, +0.386]'}
+  H1_ex6 {'n_a': '217', 'n_b': '150', 'months_a': '52', 'months_b': '55', 'diff': '+0.008', 't': '+0.186', 'ci': '[-0.081, +0.095]', 'mean_a_event': '+0.018', 'mean_b_event': '+0.012', 'median_a_event': '-0.014', 'median_b_event': '-0.043', 'diff_median_event': '+0.030', 'paired_months': '39', 'paired_diff': '+0.034', 'paired_t': '+0.843'}
+  H2_ex6 {'n': '217', 'n_months': '52', 'mean_event': '+0.018', 'median_event': '-0.014', 'cohort_mean': '+0.020', 't': '+0.835', 'ci': '[-0.026, +0.069]'}
+  H3_ex6 {'n_a': '103', 'n_b': '114', 'months_a': '19', 'months_b': '40', 'diff': '+0.057', 't': '+1.170', 'ci': '[-0.034, +0.154]', 'mean_a_event': '+0.056', 'mean_b_event': '-0.016', 'median_a_event': '+0.023', 'median_b_event': '-0.036', 'diff_median_event': '+0.060', 'paired_months': '7', 'paired_diff': '+0.047', 'paired_t': '+0.525'}
+  falling_ex6 {'n': '150', 'n_months': '55', 'mean_event': '+0.012', 'median_event': '-0.043', 'cohort_mean': '+0.012', 't': '+0.317', 'ci': '[-0.062, +0.088]'}
+  intact_all_ex6 {'n': '244', 'n_months': '55', 'mean_event': '+0.019', 'median_event': '-0.014', 'cohort_mean': '+0.020', 't': '+0.851', 'ci': '[-0.025, +0.070]'}
+  middle_ex6 {'n': '18', 'n_months': '14', 'mean_event': '-0.016', 'median_event': '-0.076', 'cohort_mean': '-0.033', 't': '-0.423', 'ci': '[-0.179, +0.113]'}
+  intact_not_cheap_ex6 {'n': '15', 'n_months': '11', 'mean_event': '+0.019', 'median_event': '+0.022', 'cohort_mean': '+0.035', 't': '+0.369', 'ci': '[-0.129, +0.224]'}
+  H2_raw12_net {'n': '217', 'n_months': '52', 'mean_event': '+0.232', 'median_event': '+0.167', 'cohort_mean': '+0.163', 't': '+3.506', 'ci': '[+0.075, +0.254]'}
+  maxdd_ic {'median': '-0.201', 'mean': '-0.230', 'share_worse_than_-20pct': '+0.502'}
+  next_intact_ic {'n': '208', 'rate': '+0.760'}
+  maxdd_falling {'median': '-0.243', 'mean': '-0.261', 'share_worse_than_-20pct': '+0.593'}
+  next_intact_falling {'n': '145', 'rate': '+0.090'}
+  maxdd_intact {'median': '-0.211', 'mean': '-0.235', 'share_worse_than_-20pct': '+0.516'}
+  next_intact_intact {'n': '234', 'rate': '+0.756'}
+  maxdd_middle {'median': '-0.161', 'mean': '-0.209', 'share_worse_than_-20pct': '+0.444'}
+  next_intact_middle {'n': '18', 'rate': '+0.222'}
+VERDICT (rule): Weak
