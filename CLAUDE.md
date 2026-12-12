@@ -111,6 +111,11 @@ Default to 2–3 subagents at a time, as a pipeline: finish tasks, then start th
 Read `memory/strategy_review.md` and `memory/roadmap.md`. Every task must name which of the 7 stages (universe → hard filters → signals →
 deep dive → valuation → decision → scorekeeping) it builds and what it unlocks next. No random analysis.
 
+## Autonomy rule (user, 12-Dec-2026, all future work)
+Don't ask permission for research/analysis steps you judge worthwhile — do them and report. If unsure, do it as a labelled side idea,
+not the main line. Still ask first for: secrets/keys, sudo/installs/system or network changes, broker or money actions, force-push/other
+branches, deleting data outside the repo, re-enabling agy, anything outward-facing or unusual.
+
 ## Hard rules (learned the hard way — see memory/lessons.md)
 - **Edge before stocks.** Don't jump to producing stock lists. First ask: what is our
   advantage on this question that the market doesn't have? Public screens = no edge.

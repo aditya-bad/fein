@@ -49,3 +49,9 @@ Last updated: 2026-11-19
   (independent second opinions), via the Pi (Pi fetches docs, agy reads; L57). Then continue the next-in-line items.
 - 28-Nov-2026: user: use a strong agy model for deep research; Hydrogen = everyday help only. Record model+effort per agy output.
 
+- **12-Dec-2026 (USER, standing rule for ALL future work): "why are you asking me permission for everything… you can do it… if you think
+  what he is saying is worth it then why not. If you are not sure then you can add it as one of the things but not a main stream idea."**
+  → Research/analysis next steps that Claude judges worthwhile: just do them, then report. If unsure, still do/record it but label it a
+  side idea (not mainstream). Do NOT ask "should I…?" for research steps. STILL ask first for the hard-rule items (secrets/keys, sudo,
+  installs, network/system changes, broker actions, money, force-push/other branches, deleting data outside the repo, re-enabling agy,
+  anything outward-facing or unusual) — those come from CLAUDE.md/security rules and are unchanged.
