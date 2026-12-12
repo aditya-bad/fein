@@ -1,0 +1,149 @@
+{
+ "funnel": [
+  [
+   "Universe: SEC filers with a current ticker (one row per CIK)",
+   7953,
+   ""
+  ],
+  [
+   "Prefilter: Nasdaq mcap >= $0.7bn or float >= $0.5bn (else not fetched)",
+   2772,
+   "EX_MCAP_PRE"
+  ],
+  [
+   "Price and share count available",
+   2770,
+   "EX_NO_PRICE"
+  ],
+  [
+   "Market cap >= $1bn",
+   2439,
+   "EX_MCAP_LT1BN"
+  ],
+  [
+   "Quality gate: 16 quarters of data",
+   1590,
+   "EX_QG_NODATA"
+  ],
+  [
+   "Quality gate: latest quarter ends >= Jun-2026",
+   1555,
+   "EX_QG_STALE"
+  ],
+  [
+   "Quality gate: profit in >= 10 of 12 quarters",
+   1075,
+   "EX_QG_PROFIT"
+  ],
+  [
+   "Quality gate: TTM profit > 0",
+   1052,
+   "EX_QG_TTM"
+  ],
+  [
+   "Quality gate: TTM revenue >= 1.3x 3 years earlier",
+   394,
+   "EX_QG_REV"
+  ]
+ ],
+ "meta": {
+  "asof": "2026-12-12",
+  "price_dates": {
+   "2026-12-11": 2769,
+   "2026-12-01": 1,
+   "2026-12-10": 1,
+   "2026-11-30": 1
+  },
+  "last_qe_counts": {
+   "2026-09": 342,
+   "2026-10": 39,
+   "2026-08": 7,
+   "2026-07": 4,
+   "2026-11": 1,
+   "2026-06": 1
+  },
+  "s3_stats": {
+   "derived_gapfill_h1": 5361,
+   "derived_gapfill_fy": 63358,
+   "wsh_q4_from_fy": 20512,
+   "eps_missing_used_np_over_shares": 1257,
+   "eps_replaced_by_np_over_shares": 2480,
+   "later_filing_scale_slip_ignored": 858,
+   "unit_fix_from_later_filing": 948,
+   "unit_rescaled_wsh": 396,
+   "derived_gapfill_m9": 2747,
+   "unit_rescaled_rev": 25
+  },
+  "cheap_cut": 0.574021,
+  "min_last_qe": "2026-06-01"
+ },
+ "bands": {
+  "< $1bn": {
+   "universe_priced": 331,
+   "shortlist": 0
+  },
+  "$1-5bn": {
+   "universe_priced": 1129,
+   "shortlist": 117
+  },
+  "$5-20bn": {
+   "universe_priced": 725,
+   "shortlist": 146
+  },
+  "$20-100bn": {
+   "universe_priced": 427,
+   "shortlist": 83
+  },
+  "$100bn+": {
+   "universe_priced": 158,
+   "shortlist": 48
+  }
+ },
+ "all_reasons": {
+  "EX_MCAP_PRE": 5181,
+  "EX_QG_REV": 1068,
+  "EX_QG_NODATA": 1016,
+  "EX_QG_PROFIT": 591,
+  "EX_QG_TTM": 334,
+  "EX_MCAP_LT1BN": 331,
+  "EX_QG_STALE": 35,
+  "EX_NO_PRICE": 2
+ },
+ "flags_shortlist": {
+  "FIN": 91,
+  "CHEAP_VS_OWN": 66,
+  "RESTATE": 18,
+  "UTIL": 11,
+  "LENDER": 10,
+  "S5": 5,
+  "ICR<1.5": 3,
+  "FPI": 1
+ },
+ "sector_shortlist": {
+  "Finance": 81,
+  "Technology": 76,
+  "Consumer Discretionary": 73,
+  "Industrials": 60,
+  "Health Care": 42,
+  "Real Estate": 23,
+  "Utilities": 13,
+  "Energy": 12,
+  "Consumer Staples": 8,
+  "Basic Materials": 3,
+  "Telecommunications": 2,
+  "Miscellaneous": 1
+ },
+ "nodata_why": {
+  "20-F/40-F filer (no quarterly SEC XBRL)": 380,
+  "no quarterly revenue + net income tags (banks, trusts, custom tags)": 182,
+  "fewer than 16 consecutive quarters (recent listing, spin-off, fiscal-year change, tag holes)": 176,
+  "lender: revenue tags not usable": 45,
+  "revenue tag missing in recent quarters (pre-revenue biotech, banks, custom revenue tags)": 33,
+  "revenue tag incomplete: TTM net income > TTM revenue (banks, REITs)": 21,
+  "SEC companyfacts lacks filed 10-Q/10-K periods (API gap)": 12
+ },
+ "stale_why": {
+  "SEC companyfacts lacks recent filed 10-Q/10-K": 32,
+  "no recent periodic report in XBRL": 3
+ }
+}

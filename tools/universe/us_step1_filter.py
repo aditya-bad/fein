@@ -160,6 +160,9 @@ def quality_gate(qd):
     full = {k: v for k, v in qd.items() if v["rev"] is not None and v["np"] is not None}
     if not full: return {"status": "nodata", "nodata_why": "no quarterly revenue+net income in XBRL"}
     last = max(full)
+    if full[last]["qe"] < MIN_LAST_QE and any(v["np"] is not None and v["qe"] >= MIN_LAST_QE for v in qd.values()):
+        return {"status": "nodata", "last_qe": str(full[last]["qe"]),     # recent results exist, revenue tag stopped
+                "nodata_why": f"only 0 recent quarters with a revenue tag (net income filed to {max(v['qe'] for v in qd.values() if v['np'] is not None)})"}
     ks = list(range(last - 15, last + 1))
     miss = [k for k in ks if k not in full]
     if miss:
@@ -178,6 +181,10 @@ def quality_gate(qd):
     ratio = ttm_rev / old_rev if old_rev > 0 else None
     res = {"last_qe": str(s[last]["qe"]), "pos_q": pos, "ttm_np": ttm_np, "ttm_rev": ttm_rev, "old_rev": old_rev,
            "rev_ratio": ratio, "last_k": last}
+    if ttm_np > 0 and ttm_np > ttm_rev:   # revenue tag covers only part of revenue (bank fee income, REIT non-lease income)
+        res.update(status="nodata", fails=["nodata"], nodata_why="revenue tag incomplete: TTM net income > TTM revenue "
+                   "(bank/REIT partial revenue tag)")
+        return res
     fails = []
     if s[last]["qe"] < MIN_LAST_QE: fails.append("stale")
     if pos < 10: fails.append("profit")
@@ -333,7 +340,8 @@ def run(a):
         R["qg"] = quality_gate(qd)
         if R["fpi"] and R["qg"]["status"] == "nodata": R["qg"]["nodata_why"] = "20-F/40-F filer (no quarterly SEC XBRL)"
         # periodic reports filed (submissions) whose period has no revenue+net income in companyfacts: an SEC API gap
-        have = {v["qe"] for v in qd.values() if v["rev"] is not None and v["np"] is not None}
+        # an API gap = no fact of ANY fetched tag ends within 7 days of the filed period (a missing revenue tag is not a gap)
+        have = {D(r[1]) for rows_ in firm["facts"].values() for r in rows_ if r[1] >= "2022-11-01"}
         gap = sorted({x[2] for x in firm.get("filings") or [] if x[0] in ("10-Q", "10-K") and x[2] and "2022-12-01" <= x[2] <= str(asof)
                       and not any(abs((D(x[2]) - h).days) <= 7 for h in have)})
         R["cf_gap"] = gap
@@ -347,6 +355,8 @@ def run(a):
             R["mcap"], R["shares_src"], R["shares_spread"] = pick_mcap(R["close"], cover, wsh, R["nasdaq_mcap"])
             if R["fpi"] and R["nasdaq_mcap"]:   # ADR ratio unknown to us: cover shares are ordinary shares (impl)
                 R["mcap"], R["shares_src"] = R["nasdaq_mcap"], "nasdaq (20-F/40-F filer, ADR ratio unknown)"
+            elif R["mcap"] is None and R["nasdaq_mcap"]:   # no non-dimensional SEC share count (multi-class: V, BRK) (impl)
+                R["mcap"], R["shares_src"] = R["nasdaq_mcap"], "nasdaq (no SEC share count)"
             if R["close_date"] < str(asof - dt.timedelta(days=10)): R["mcap"] = None; R["shares_src"] = "stale price"
         R["solv"] = solvency(firm, asof) if firm.get("filings") else {"why": "no filings"}
         R["restate"], R["filings_from"] = restatements(firm, asof)
@@ -460,9 +470,12 @@ def line(R):
 def nodata_bucket(R):
     w = R["qg"].get("nodata_why") or ""
     if w.startswith("20-F"): return "20-F/40-F filer (no quarterly SEC XBRL)"
+    if w.startswith("revenue tag incomplete"): return "revenue tag incomplete: TTM net income > TTM revenue (banks, REITs)"
     if w.startswith("SEC companyfacts"): return "SEC companyfacts lacks filed 10-Q/10-K periods (API gap)"
     if w.startswith("no quarterly"): return "no quarterly revenue + net income tags (banks, trusts, custom tags)"
     if R.get("sector_tag") == "LENDER": return "lender: revenue tags not usable"
+    if w.startswith("only 0") or w.startswith("only 1 ") or w.startswith("only 2 "):
+        return "revenue tag missing in recent quarters (pre-revenue biotech, banks, custom revenue tags)"
     return "fewer than 16 consecutive quarters (recent listing, spin-off, fiscal-year change, tag holes)"
 
 

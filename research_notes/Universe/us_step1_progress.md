@@ -37,3 +37,15 @@ If the scratchpad is gone: re-run all three (about 15 min SEC, about 45 min Yaho
   (NEE, DUK, C, CAH: 10-Qs filed but missing from the SEC companyfacts API -> coded as data gap, not failure).
 - Yahoo still running (~930 / 2,772 at 19:17 UTC; ETA ~19:50 UTC).
 - 19:27 UTC: Yahoo 1,250 fetched + 374 reused (~1,624 / 2,773 incl. ^GSPC), no blocks; ETA ~19:47 UTC.
+
+## Update 19:50 UTC — Yahoo DONE, first full run
+- Yahoo: 2,198 fetched + 575 reused, 0 missing, no blocks.
+- More filter fixes (committed): Nasdaq market cap where SEC has no non-dimensional share count (V, BRK) or for 20-F/40-F filers;
+  API-gap test now means "no fact of any tag for a filed period"; revenue-tag-stopped and "TTM net income > TTM revenue"
+  (bank/REIT partial revenue tags, e.g. CPT) coded EX_QG_NODATA, not pass/fail.
+- Full funnel: 7,953 -> 2,772 fetched -> 2,770 priced -> 2,439 mcap >= $1bn -> 1,590 with 16 quarters -> 1,555 current
+  -> 1,075 profit 10/12 -> 1,052 TTM profit -> **394 shortlist**.
+- Compact data committed: `data_us/quarters.csv.gz` (derived quarterly rev/NI/EPS/shares from 2016), `data_us/prices.jsonl.gz`
+  (last ~2,150 daily closes + splits per ticker), `data_us/candidates.csv.gz` (universe + Nasdaq/float prefilter fields).
+- Next: spot check (5 + 5 vs Nasdaq.com financials), hand-written data/limits sections, final commit.
+Re-run (needs the scratch fetch; ~10 s): `python3 tools/universe/us_step1_filter.py $W --compact-out research_notes/Universe/data_us`
