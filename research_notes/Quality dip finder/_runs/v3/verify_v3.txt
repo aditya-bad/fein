@@ -1,0 +1,2 @@
+india: n 264; top 43/88 bottom 17/88; held gap +29.5 z +4.13; ex12 cohort top -4.4 bottom -6.8 diff +2.4 Welch t +0.21; medians top -19.8 bottom -17.5
+us: n 290; top 45/97 bottom 29/97; held gap +16.5 z +2.36; ex12 cohort top +3.3 bottom +3.0 diff +0.3 Welch t +0.03; medians top -6.4 bottom +2.3

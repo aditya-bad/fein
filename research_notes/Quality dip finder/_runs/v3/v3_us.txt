@@ -1,0 +1,12 @@
+us labelled intact events: 310 held: 113 problems: {'no_label': 0, 'no_prices': 0, 'L_mismatch': 0}
+missing per chosen trait: {'pe_rel': 20}
+chosen {'pe_rel': 1}; scored 290
+top: n 97 held 45 rate 46.4% ex12 cohort +3.3 t +0.57 median -6.4
+mid: n 96 held 35 rate 36.5% ex12 cohort -3.9 t -0.88 median +4.3
+bottom: n 97 held 29 rate 29.9% ex12 cohort +3.0 t +0.51 median +2.3
+held gap +16.5 z +2.36; ex12 diff +0.3 Welch t +0.03 CI [-0.15595352591036415, 0.15775541520774977]
+score cuts {'top_min': 3, 'bottom_max': 1}
+US train (terciles re-formed within period, descriptive): gap +50.5 z +3.11 ex12 diff -9.6 t -0.49
+US test (terciles re-formed within period, descriptive): gap +9.3 z +1.20 ex12 diff +2.8 t +0.30
+US single trait pe_rel: bottom 29/97 top 45/97 gap +16.5
+VERDICT (mechanical): Confirmed
