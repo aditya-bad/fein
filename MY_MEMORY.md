@@ -229,6 +229,12 @@ Nothing on the Pi accepts incoming connections, passwords stay only on the Pi, a
   The next clean test: they say they will be debt-free by March 2027.
 - **New habit:** for any company that rents most of its space (retail, restaurants, hotels, hospitals), we rebuild the profit with rent counted as a cost.
 
+## 5l. 12 Dec 2026 (plain language)
+- All 34 Capital Growth YouTube transcripts are stored (research_notes/YouTube/CapitalGrowthJT/). Your hand-copied video 034 matched 99.2%.
+- His method, in short: buy good businesses when people hate them; pay a P/E about equal to growth (at most 1.5x); start each stock at 1-7% of the portfolio; always keep 4-20% cash plus "safe" stocks to swap in a crash; buy and sell in small steps; never sell just because the price fell.
+- What we take: his sizing, cash and selling discipline, and his habit of naming "the case against me" plus one number to watch at the next results. What we don't take blindly: his +82% claim (self-reported, risky stocks, mostly one 2025 rebound) and his P/E-equals-growth rule, which rarely fits Indian quality stocks.
+- Full write-up: research_notes/YouTube/CapitalGrowthJT/analysis.md. Ideas to add to our system wait for your OK.
+
 ## 6. Our rules
 
 1. No F&O, no day trading, no borrowed money that could force us to sell.
